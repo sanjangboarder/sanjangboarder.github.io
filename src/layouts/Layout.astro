@@ -226,6 +226,15 @@ const schemaJson = isArticle
 				
 				<nav class="sidebar-nav">
 					<div class="nav-section">
+						<div class="sj-portal-toolbar">
+							<a href="https://sanjangboarder.duckdns.org" target="_blank" rel="noopener noreferrer" class="sj-portal-badge" title="SanJang Server Portal">
+								<span>🧭</span>
+								<span>Server Portal</span>
+							</a>
+							<button type="button" id="sj-blog-theme-btn" class="sj-blog-theme-btn" title="Light / Dark Glass 전환">
+								🌙 Dark
+							</button>
+						</div>
 						<div class="sidebar-lang-switcher">
 							<a href={koUrl} class={!isEn ? "active" : ""}>한글</a>
 							<span class="sep">|</span>
@@ -341,6 +350,33 @@ const schemaJson = isArticle
 					u.textContent = UV_OFFSET.toLocaleString();
 				}
 			}, 2500);
+		})();
+		</script>
+
+		<!-- Frosted Cobalt Light / Dark Glass Theme Toggle -->
+		<script type="text/javascript" is:inline>
+		(function() {
+			var KEY = 'sj_theme_mode';
+			var btn = document.getElementById('sj-blog-theme-btn');
+			function apply(mode, persist) {
+				var next = mode === 'light' ? 'light' : 'dark';
+				document.documentElement.setAttribute('data-sj-theme', next);
+				if (persist) {
+					try { localStorage.setItem(KEY, next); } catch (e) {}
+				}
+				if (btn) {
+					btn.textContent = next === 'light' ? '☀️ Light' : '🌙 Dark';
+				}
+			}
+			var saved = null;
+			try { saved = localStorage.getItem(KEY); } catch (e) {}
+			apply(saved === 'light' ? 'light' : 'dark', false);
+			if (btn) {
+				btn.addEventListener('click', function() {
+					var cur = document.documentElement.getAttribute('data-sj-theme') || 'dark';
+					apply(cur === 'light' ? 'dark' : 'light', true);
+				});
+			}
 		})();
 		</script>
 	</body>

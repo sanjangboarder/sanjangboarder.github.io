@@ -1,8 +1,9 @@
 :root {
-  /* Premium Sophisticated Dark Palette */
-  --accent: #818cf8; /* 인디고 블루 - 신뢰감 있고 눈이 편안한 톤 */
-  --accent-light: #c7d2fe;
-  --accent-dark: #4f46e5;
+  /* Premium Sophisticated Dark Cobalt Palette */
+  --accent: #3b82f6;
+  --accent-light: #93c5fd;
+  --accent-dark: #2557e8;
+  --mint: #12d6a0;
   --accent-gradient: linear-gradient(
     135deg,
     #ffffff 0%,
@@ -11,11 +12,11 @@
   );
 
   --bg-color: #0b0f1a; /* 깊이감 있는 딥 네이비 블랙 */
-  --card-bg: rgba(30, 41, 59, 0.4);
+  --card-bg: rgba(30, 41, 59, 0.45);
   --text-color: #f1f5f9; /* 가독성 좋은 오프 화이트 */
   --text-muted: #94a3b8; /* 차분한 슬레이트 그레이 */
-  --border-color: rgba(255, 255, 255, 0.06);
-  --glass-border: rgba(255, 255, 255, 0.1);
+  --border-color: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.12);
   
   --max-width: 1200px;
   --nav-height: 70px;
@@ -25,6 +26,20 @@
   --shadow-lg: 0 20px 25px -5px rgb(0 0 0 / 0.2);
 
   --post-font: 'Pretendard', sans-serif;
+}
+
+/* Frosted Cobalt Light Editorial Theme */
+html[data-sj-theme="light"] {
+  --bg-color: #ecf2fa;
+  --card-bg: rgba(255, 255, 255, 0.82);
+  --text-color: #0f1c3f;
+  --text-muted: #475569;
+  --border-color: rgba(148, 163, 184, 0.28);
+  --glass-border: rgba(255, 255, 255, 0.9);
+  --accent: #2557e8;
+  --accent-light: #1d49d8;
+  --accent-gradient: linear-gradient(135deg, #0f1c3f 0%, #2557e8 55%, #1d49d8 100%);
+  --shadow-lg: 0 16px 36px -14px rgba(23, 59, 168, 0.16);
 }
 
 * {
@@ -566,4 +581,75 @@ h1, h2, h3, h4 {
 .sidebar-lang-switcher .sep {
   color: rgba(255, 255, 255, 0.1);
   font-weight: 300;
+}
+
+/* --- Portal Sync Toolbar & Theme Switcher --- */
+.sj-portal-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+}
+
+.sj-portal-badge,
+.sj-blog-theme-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.42rem 0.72rem;
+  border-radius: 9999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  background: rgba(37, 87, 232, 0.16);
+  color: #dbeafe;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sj-portal-badge:hover,
+.sj-blog-theme-btn:hover {
+  background: var(--accent-dark);
+  border-color: var(--accent);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+html[data-sj-theme="light"] body {
+  background-image:
+    radial-gradient(at 14% 8%, rgba(49, 100, 244, 0.14) 0px, transparent 42%),
+    radial-gradient(at 88% 12%, rgba(56, 189, 248, 0.14) 0px, transparent 38%),
+    linear-gradient(180deg, #f3f7fd 0%, #e7eef9 52%, #edf3fb 100%);
+}
+
+html[data-sj-theme="light"] .fc-title,
+html[data-sj-theme="light"] .stat-value,
+html[data-sj-theme="light"] .link-card-title {
+  color: #0f1c3f;
+}
+
+html[data-sj-theme="light"] .fc-sub {
+  color: #475569;
+}
+
+html[data-sj-theme="light"] .sidebar-lang-switcher,
+html[data-sj-theme="light"] .visitor-stats {
+  background: rgba(255, 255, 255, 0.65);
+  border-color: rgba(148, 163, 184, 0.28);
+}
+
+html[data-sj-theme="light"] .sj-portal-badge,
+html[data-sj-theme="light"] .sj-blog-theme-btn {
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(37, 87, 232, 0.28);
+  color: #173ba8;
+}
+
+html[data-sj-theme="light"] .sj-portal-badge:hover,
+html[data-sj-theme="light"] .sj-blog-theme-btn:hover {
+  background: #2557e8;
+  color: #ffffff;
 }
