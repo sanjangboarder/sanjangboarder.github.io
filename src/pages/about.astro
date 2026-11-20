@@ -184,6 +184,10 @@ import Layout from '../layouts/Layout.astro';
     background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(15, 23, 42, 0.6) 100%);
   }
 
+  :global(html[data-sj-theme="light"]) .vision-section {
+    background: var(--card-bg);
+  }
+
   h2 {
     font-size: 2rem;
     margin-bottom: 2rem;

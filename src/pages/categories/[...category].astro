@@ -106,8 +106,13 @@ const categoryDescription = isEn
     margin: 1rem 0;
     font-size: 1.4rem;
     line-height: 1.4;
-    color: #ffffff; /* 가독성 좋은 흰색으로 고정 */
+    color: var(--text-color);
     transition: color 0.3s ease;
+  }
+
+  .post-card {
+    text-decoration: none;
+    color: var(--text-color);
   }
 
   .post-card:hover h3 {
@@ -115,7 +120,7 @@ const categoryDescription = isEn
   }
 
   .post-card:visited h3 {
-    color: rgba(255, 255, 255, 0.4); /* 방문한 글은 은은하게 처리 */
+    color: var(--text-muted); /* 방문한 글은 은은하게 처리 */
   }
 
   p {

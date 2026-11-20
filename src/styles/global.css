@@ -31,13 +31,14 @@
 /* Frosted Cobalt Light Editorial Theme */
 html[data-sj-theme="light"] {
   --bg-color: #ecf2fa;
-  --card-bg: rgba(255, 255, 255, 0.82);
+  --card-bg: rgba(255, 255, 255, 0.92);
   --text-color: #0f1c3f;
   --text-muted: #475569;
-  --border-color: rgba(148, 163, 184, 0.28);
-  --glass-border: rgba(255, 255, 255, 0.9);
+  --border-color: rgba(148, 163, 184, 0.36);
+  --glass-border: rgba(191, 209, 242, 0.9);
   --accent: #2557e8;
   --accent-light: #1d49d8;
+  --accent-dark: #173ba8;
   --accent-gradient: linear-gradient(135deg, #0f1c3f 0%, #2557e8 55%, #1d49d8 100%);
   --shadow-lg: 0 16px 36px -14px rgba(23, 59, 168, 0.16);
 }
@@ -625,6 +626,36 @@ html[data-sj-theme="light"] body {
     linear-gradient(180deg, #f3f7fd 0%, #e7eef9 52%, #edf3fb 100%);
 }
 
+html[data-sj-theme="light"] .sidebar.glass {
+  background: rgba(248, 251, 255, 0.94);
+  border-right: 1px solid rgba(191, 209, 242, 0.85) !important;
+}
+
+html[data-sj-theme="light"] .social-icon {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: rgba(148, 163, 184, 0.35);
+}
+
+html[data-sj-theme="light"] .feature-card-link {
+  background: linear-gradient(135deg, rgba(224, 242, 254, 0.95), rgba(207, 250, 254, 0.85));
+  border-color: rgba(2, 132, 199, 0.35);
+  box-shadow: 0 8px 20px -8px rgba(2, 132, 199, 0.2);
+}
+
+html[data-sj-theme="light"] .category-item {
+  color: #334155;
+}
+
+html[data-sj-theme="light"] .category-item:hover {
+  background: rgba(37, 87, 232, 0.08);
+  color: #1d49d8;
+}
+
+html[data-sj-theme="light"] .cat-count {
+  color: #64748b;
+  opacity: 0.95;
+}
+
 html[data-sj-theme="light"] .fc-title,
 html[data-sj-theme="light"] .stat-value,
 html[data-sj-theme="light"] .link-card-title {
@@ -635,15 +666,35 @@ html[data-sj-theme="light"] .fc-sub {
   color: #475569;
 }
 
+html[data-sj-theme="light"] .footer-link:hover {
+  color: #173ba8;
+}
+
+html[data-sj-theme="light"] .map-card,
+html[data-sj-theme="light"] .video-link-card,
+html[data-sj-theme="light"] .link-card {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: rgba(191, 209, 242, 0.85);
+}
+
 html[data-sj-theme="light"] .sidebar-lang-switcher,
 html[data-sj-theme="light"] .visitor-stats {
-  background: rgba(255, 255, 255, 0.65);
-  border-color: rgba(148, 163, 184, 0.28);
+  background: rgba(255, 255, 255, 0.78);
+  border-color: rgba(148, 163, 184, 0.32);
+}
+
+html[data-sj-theme="light"] .sidebar-lang-switcher a.active {
+  background: #2557e8;
+  color: #ffffff;
+}
+
+html[data-sj-theme="light"] .sidebar-lang-switcher .sep {
+  color: #94a3b8;
 }
 
 html[data-sj-theme="light"] .sj-portal-badge,
 html[data-sj-theme="light"] .sj-blog-theme-btn {
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.92);
   border-color: rgba(37, 87, 232, 0.28);
   color: #173ba8;
 }
@@ -652,4 +703,68 @@ html[data-sj-theme="light"] .sj-portal-badge:hover,
 html[data-sj-theme="light"] .sj-blog-theme-btn:hover {
   background: #2557e8;
   color: #ffffff;
+}
+
+/* Global Light Theme Safety Overrides for Headings, Cards & Markdown Body */
+html[data-sj-theme="light"] .section-header h2,
+html[data-sj-theme="light"] .card-title,
+html[data-sj-theme="light"] .post-card h3,
+html[data-sj-theme="light"] .category-card h3,
+html[data-sj-theme="light"] .archive-item h3,
+html[data-sj-theme="light"] .port-name,
+html[data-sj-theme="light"] .step-card h4,
+html[data-sj-theme="light"] .tide-subtitle strong,
+html[data-sj-theme="light"] .port-desc strong {
+  color: #0f1c3f !important;
+}
+
+html[data-sj-theme="light"] .post-card:hover .card-title,
+html[data-sj-theme="light"] .post-card:hover h3,
+html[data-sj-theme="light"] .archive-item:hover h3,
+html[data-sj-theme="light"] .category-card:hover h3 {
+  color: #2557e8 !important;
+}
+
+html[data-sj-theme="light"] .post-card:visited .card-title,
+html[data-sj-theme="light"] .post-card:visited h3 {
+  color: #475569 !important;
+}
+
+html[data-sj-theme="light"] .card-date,
+html[data-sj-theme="light"] .post-card .date {
+  color: #64748b !important;
+}
+
+html[data-sj-theme="light"] .post-card.glass {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border-color: rgba(191, 209, 242, 0.85) !important;
+}
+
+html[data-sj-theme="light"] .post-card.glass:hover {
+  background: #ffffff !important;
+  border-color: rgba(37, 87, 232, 0.45) !important;
+}
+
+html[data-sj-theme="light"] .post-body code:not(pre code) {
+  background: rgba(37, 87, 232, 0.08);
+  color: #1d4ed8;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+}
+
+html[data-sj-theme="light"] .post-body blockquote {
+  background: rgba(255, 255, 255, 0.85);
+  border-left: 4px solid #2557e8;
+  color: #334155;
+  padding: 1rem 1.25rem;
+  border-radius: 0.5rem;
+}
+
+html[data-sj-theme="light"] .post-body table th {
+  background: #e8f0fe;
+  color: #0f1c3f;
+}
+
+html[data-sj-theme="light"] .post-body table td {
+  border-color: rgba(148, 163, 184, 0.35);
 }
