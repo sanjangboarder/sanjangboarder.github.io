@@ -2,47 +2,45 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout 
+<Layout
   title="About - 산장보더"
   description="26년 선상낚시 전문가이자 IT 엔지니어 산장보더 소개. 생생한 현장 중심의 바다루어낚시 노하우와 내돈내산 장비 솔직 리뷰를 공유하며, 실전 팁부터 스마트 테크까지 생생한 인사이트를 전합니다."
 >
   <main class="container">
-    <div class="bg-orb orb-1"></div>
-    <div class="bg-orb orb-2"></div>
-    
     <header class="page-header">
-      <h1 class="gradient-text">About Sanjangboarder</h1>
+      <div class="eyebrow mono">PROFILE · ABOUT SANJANGBOARDER</div>
+      <h1>About Sanjangboarder</h1>
       <p>기록은 기억을 지배하고, 경험은 가치가 됩니다.</p>
     </header>
 
     <div class="about-grid">
-      <section class="intro-section glass">
-        <h2>안녕하세요, 산장보더입니다. 🎣</h2>
+      <section class="intro-section card">
+        <h2>안녕하세요, 산장보더입니다.</h2>
         <p>
-          26년이라는 긴 시간 동안 선상낚시와 루어낚시의 현장을 누비며, 
-          그곳에서 얻은 생생한 경험들을 기록으로 남기고 있습니다. 
-          처음 낚싯대를 잡았을 때의 설렘부터, 대물과의 사투 끝에 얻은 깨달음까지 
+          26년이라는 긴 시간 동안 선상낚시와 루어낚시의 현장을 누비며,
+          그곳에서 얻은 생생한 경험들을 기록으로 남기고 있습니다.
+          처음 낚싯대를 잡았을 때의 설렘부터, 대물과의 사투 끝에 얻은 깨달음까지
           제 블로그는 단순한 정보 공유를 넘어 저의 삶 그 자체를 담고 있습니다.
         </p>
         <p>
-          단순히 '많이 잡는 법'보다는 '어떻게 하면 더 즐겁고 스마트하게 낚시를 즐길 수 있을까'를 고민합니다. 
-          최신 장비의 경량화 트렌드부터 내돈내산 솔직 리뷰, 그리고 낚시 여정 속에서 만난 
+          단순히 '많이 잡는 법'보다는 '어떻게 하면 더 즐겁고 스마트하게 낚시를 즐길 수 있을까'를 고민합니다.
+          최신 장비의 경량화 트렌드부터 내돈내산 솔직 리뷰, 그리고 낚시 여정 속에서 만난
           맛있는 음식과 아름다운 풍경들까지 모두 이 공간에 모았습니다.
         </p>
       </section>
 
       <div class="stats-grid">
-        <div class="stat-card glass">
-          <span class="number">26+</span>
+        <div class="stat-card card">
+          <span class="number mono tabular-nums">26+</span>
           <span class="label">Years of Fishing</span>
         </div>
-        <div class="stat-card glass">
-          <span class="number">1,500+</span>
+        <div class="stat-card card">
+          <span class="number mono tabular-nums">1,500+</span>
           <span class="label">Total Stories</span>
         </div>
       </div>
 
-      <section class="topics-section glass">
+      <section class="topics-section card">
         <h2>What I Share</h2>
         <ul class="topic-list">
           <li>
@@ -58,18 +56,18 @@ import Layout from '../layouts/Layout.astro';
             <span>낚시인의 관점에서 바라본 IT 기기, 자동차, 그리고 스마트한 취미 생활</span>
           </li>
           <li>
-            <strong>Food & Travel</strong>
+            <strong>Food &amp; Travel</strong>
             <span>낚시 여행 중 발견한 현지인 맛집과 소중한 여행의 순간들</span>
           </li>
         </ul>
       </section>
 
-      <section class="vision-section glass">
+      <section class="vision-section card">
         <h2>Future with AI</h2>
         <p>
-          2026년, 이제 저의 방대한 기록들은 인공지능을 통해 새로운 생명력을 얻었습니다. 
-          제가 직접 겪은 수천 개의 데이터는 AI와 결합하여 더 정확하고 보기 편한 
-          프리미엄 콘텐츠로 재탄생하며, 앞으로도 변함없이 정직하고 유익한 정보로 
+          2026년, 이제 저의 방대한 기록들은 인공지능을 통해 새로운 생명력을 얻었습니다.
+          제가 직접 겪은 수천 개의 데이터는 AI와 결합하여 더 정확하고 보기 편한
+          프리미엄 콘텐츠로 재탄생하며, 앞으로도 변함없이 정직하고 유익한 정보로
           독자 여러분과 소통하고자 합니다.
         </p>
       </section>
@@ -82,76 +80,115 @@ import Layout from '../layouts/Layout.astro';
 </Layout>
 
 <style>
-  .container {
-    padding: 150px 2rem 100px;
-    max-width: 1100px;
-    margin: 0 auto;
+  .page-header {
+    text-align: left;
+    margin-bottom: 2rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--p-border);
   }
 
-  .page-header {
-    text-align: center;
-    margin-bottom: 5rem;
+  .eyebrow {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--p-accent);
+    letter-spacing: 0.08em;
+    margin-bottom: 0.45rem;
   }
 
   .page-header h1 {
-    font-size: clamp(3rem, 8vw, 5rem);
-    margin-bottom: 1.5rem;
+    font-size: clamp(1.9rem, 4vw, 2.75rem);
+    margin-bottom: 0.5rem;
+  }
+
+  .page-header p {
+    font-size: 1rem;
+    color: var(--p-secondary);
   }
 
   .about-grid {
     display: grid;
     grid-template-columns: 2fr 1fr;
-    gap: 2rem;
+    gap: 1.25rem;
+  }
+
+  .card {
+    background: var(--p-surface);
+    border: 1px solid var(--p-border);
+    border-radius: 16px;
+    padding: 2rem 2.25rem;
   }
 
   .intro-section {
     grid-column: 1 / 2;
-    padding: 4rem;
+  }
+
+  .intro-section h2,
+  .topics-section h2,
+  .vision-section h2 {
+    font-size: 1.35rem;
+    margin-bottom: 1rem;
+    color: var(--p-text);
+  }
+
+  .intro-section p,
+  .vision-section p {
+    font-size: 0.98rem;
+    color: var(--p-secondary);
+    line-height: 1.78;
+    margin-bottom: 1rem;
+    word-break: keep-all;
+  }
+
+  .intro-section p:last-child,
+  .vision-section p:last-child {
+    margin-bottom: 0;
   }
 
   .stats-grid {
     display: flex;
     flex-direction: column;
-    gap: 2rem;
+    gap: 1.25rem;
   }
 
   .stat-card {
-    padding: 2.5rem;
+    flex: 1;
     text-align: center;
     display: flex;
     flex-direction: column;
     justify-content: center;
+    padding: 1.75rem;
   }
 
   .stat-card .number {
-    font-size: 3rem;
-    font-weight: 800;
-    color: var(--accent-light);
+    font-size: 2.35rem;
+    font-weight: 700;
+    color: var(--p-accent);
     display: block;
+    line-height: 1.1;
   }
 
   .stat-card .label {
-    font-size: 1rem;
-    color: var(--text-muted);
+    margin-top: 0.45rem;
+    font-size: 0.88rem;
+    color: var(--p-muted);
     font-weight: 600;
   }
 
   .topics-section {
     grid-column: 1 / 3;
-    padding: 4rem;
   }
 
   .topic-list {
     list-style: none;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-    gap: 3rem;
-    margin-top: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem 2rem;
+    margin-top: 0.75rem;
   }
 
   .topic-list li {
     position: relative;
-    padding-left: 1.5rem;
+    padding-left: 1.15rem;
   }
 
   .topic-list li::before {
@@ -161,57 +198,54 @@ import Layout from '../layouts/Layout.astro';
     top: 0.5rem;
     width: 6px;
     height: 6px;
-    background: var(--accent);
+    background: var(--p-accent);
     border-radius: 50%;
   }
 
   .topic-list li strong {
     display: block;
-    font-size: 1.25rem;
-    margin-bottom: 0.5rem;
-    color: var(--text-color);
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 0.3rem;
+    color: var(--p-text);
   }
 
   .topic-list li span {
-    color: var(--text-muted);
-    font-size: 1rem;
+    color: var(--p-secondary);
+    font-size: 0.92rem;
     line-height: 1.6;
   }
 
   .vision-section {
     grid-column: 1 / 3;
-    padding: 4rem;
-    background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(15, 23, 42, 0.6) 100%);
-  }
-
-  :global(html[data-sj-theme="light"]) .vision-section {
-    background: var(--card-bg);
-  }
-
-  h2 {
-    font-size: 2rem;
-    margin-bottom: 2rem;
-  }
-
-  p {
-    font-size: 1.15rem;
-    color: var(--text-muted);
-    line-height: 1.8;
-    margin-bottom: 1.5rem;
+    border-left: 4px solid var(--p-accent);
+    background: var(--p-surface-subtle);
   }
 
   .about-footer {
-    margin-top: 8rem;
-    text-align: center;
-  }
-
-  .about-footer p {
-    margin-bottom: 2rem;
+    margin-top: 2.5rem;
+    display: flex;
+    justify-content: center;
   }
 
   @media (max-width: 900px) {
-    .about-grid { grid-template-columns: 1fr; }
-    .intro-section, .topics-section, .vision-section { grid-column: 1 / 2; padding: 2rem; }
-    .topic-list { grid-template-columns: 1fr; gap: 2rem; }
+    .about-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .intro-section,
+    .topics-section,
+    .vision-section {
+      grid-column: 1 / 2;
+    }
+
+    .card {
+      padding: 1.5rem;
+    }
+
+    .topic-list {
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
   }
 </style>

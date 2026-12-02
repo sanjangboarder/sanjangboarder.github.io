@@ -5,30 +5,63 @@ interface Props {
 
 const { lang = 'ko' } = Astro.props;
 ---
-<section class="giscus-wrapper glass">
-  <script is:inline
-    src="https://giscus.app/client.js"
-    data-repo="sanjangboarder/sanjangboarder.github.io"
-    data-repo-id="R_kgDOSYYI6g"
-    data-category="Announcements"
-    data-category-id="DIC_kwDOSYYI6s4C8sDf"
-    data-mapping="pathname"
-    data-strict="0"
-    data-reactions-enabled="1"
-    data-emit-metadata="0"
-    data-input-position="top"
-    data-theme="transparent_dark"
-    data-lang={lang}
-    data-loading="lazy"
-    crossorigin="anonymous"
-    async>
+<section class="giscus-wrapper" aria-label={lang === 'en' ? 'Comments' : '댓글'}>
+  <div id="giscus-container" data-lang={lang}></div>
+  <script is:inline>
+  (function() {
+    var container = document.getElementById('giscus-container');
+    if (!container) return;
+
+    function getGiscusTheme(mode) {
+      return mode === 'dark' ? 'dark_dimmed' : 'light';
+    }
+
+    var currentMode = document.documentElement.getAttribute('data-sj-theme') || 'light';
+    var script = document.createElement('script');
+    script.src = 'https://giscus.app/client.js';
+    script.setAttribute('data-repo', 'sanjangboarder/sanjangboarder.github.io');
+    script.setAttribute('data-repo-id', 'R_kgDOSYYI6g');
+    script.setAttribute('data-category', 'Announcements');
+    script.setAttribute('data-category-id', 'DIC_kwDOSYYI6s4C8sDf');
+    script.setAttribute('data-mapping', 'pathname');
+    script.setAttribute('data-strict', '0');
+    script.setAttribute('data-reactions-enabled', '1');
+    script.setAttribute('data-emit-metadata', '0');
+    script.setAttribute('data-input-position', 'top');
+    script.setAttribute('data-theme', getGiscusTheme(currentMode));
+    script.setAttribute('data-lang', container.getAttribute('data-lang') || 'ko');
+    script.setAttribute('data-loading', 'lazy');
+    script.crossOrigin = 'anonymous';
+    script.async = true;
+    container.appendChild(script);
+
+    window.addEventListener('sj-theme-change', function(e) {
+      var mode = (e && e.detail && e.detail.theme) || document.documentElement.getAttribute('data-sj-theme') || 'light';
+      var iframe = document.querySelector('iframe.giscus-frame');
+      if (iframe && iframe.contentWindow) {
+        iframe.contentWindow.postMessage(
+          { giscus: { setConfig: { theme: getGiscusTheme(mode) } } },
+          'https://giscus.app'
+        );
+      }
+    });
+  })();
   </script>
 </section>
 
 <style>
   .giscus-wrapper {
-    margin-top: 5rem;
-    padding: 3rem;
-    border-radius: 1.5rem;
+    margin-top: 3.5rem;
+    padding: 2rem;
+    border-radius: 16px;
+    background: var(--p-surface-subtle);
+    border: 1px solid var(--p-border);
+  }
+
+  @media (max-width: 768px) {
+    .giscus-wrapper {
+      padding: 1.25rem;
+      margin-top: 2.5rem;
+    }
   }
 </style>

@@ -138,12 +138,12 @@ const generalWebcalUrl = getWebcalUrl(generalSubpath);
 >
   <main class="tide-page container">
     <!-- Hero Section -->
-    <header class="tide-hero glass">
+    <header class="tide-hero">
       <div class="tide-hero-badges">
-        <span class="pill-badge pill-accent">2027 EXCLUSIVE</span>
-        <span class="pill-badge">GOOGLE CALENDAR SYNC</span>
+        <span class="pill-badge pill-accent mono">2027 EXCLUSIVE</span>
+        <span class="pill-badge mono">GOOGLE · APPLE CALENDAR SYNC</span>
       </div>
-      <h1 class="tide-title gradient-text">
+      <h1 class="tide-title">
         2027 서해 물때표 구글 캘린더
       </h1>
       <p class="tide-subtitle">
@@ -203,7 +203,7 @@ const generalWebcalUrl = getWebcalUrl(generalSubpath);
           <h2>🎣 2027 거점별 [낚시물때] 캘린더</h2>
           <p>월별 대표 대상어(우럭, 광어, 참돔, 농어, 백조기, 쭈꾸미)에 적합한 조류 유속(고저차 비율)을 계산하여 출조 신호등을 제공합니다.</p>
         </div>
-        <div class="legend-box glass">
+        <div class="legend-box">
           <span class="legend-item"><span class="sig-dot dot-green"></span> 🟢 최고 (황금조류)</span>
           <span class="legend-item"><span class="sig-dot dot-yellow"></span> 🟡 양호 (추천)</span>
           <span class="legend-item"><span class="sig-dot dot-white"></span> ⚪ 보통 (무난)</span>
@@ -218,7 +218,7 @@ const generalWebcalUrl = getWebcalUrl(generalSubpath);
           const gCalFishUrl = getGoogleCalUrl(fishSubpath);
           const webcalFishUrl = getWebcalUrl(fishSubpath);
           return (
-            <article class="port-card glass">
+            <article class="port-card">
               <div class="port-card-header">
                 <div class="port-title-group">
                   <span class="port-badge">{port.badge}</span>
@@ -269,7 +269,7 @@ const generalWebcalUrl = getWebcalUrl(generalSubpath);
           <h2>🤿 2027 거점별 [해루질물때] 캘린더</h2>
           <p>물이 가장 많이 빠지는 사리(대조기) 전후 간조 최저 수위와 마이너스 조위를 분석하여 해루질 최적 물때와 안전 퇴수시간을 알려드립니다.</p>
         </div>
-        <div class="legend-box glass">
+        <div class="legend-box">
           <span class="legend-item"><span class="sig-dot dot-green"></span> 🟢 최상 (대박 물때 95%↑)</span>
           <span class="legend-item"><span class="sig-dot dot-yellow"></span> 🟡 좋음 (적극 추천 88~94%)</span>
           <span class="legend-item"><span class="sig-dot dot-white"></span> ⚪ 괜찮음 (무난 80~87%)</span>
@@ -284,7 +284,7 @@ const generalWebcalUrl = getWebcalUrl(generalSubpath);
           const gCalHaerujilUrl = getGoogleCalUrl(haerujilSubpath);
           const webcalHaerujilUrl = getWebcalUrl(haerujilSubpath);
           return (
-            <article class="port-card glass haerujil-card">
+            <article class="port-card haerujil-card">
               <div class="port-card-header">
                 <div class="port-title-group">
                   <span class="port-badge haerujil-badge">{port.badge}</span>
@@ -338,7 +338,7 @@ const generalWebcalUrl = getWebcalUrl(generalSubpath);
       </div>
 
       <div class="general-card-wrapper">
-        <article class="port-card glass general-featured-card">
+        <article class="port-card general-featured-card">
           <div class="port-card-header">
             <div class="port-title-group">
               <span class="port-badge">서해 전역 통합</span>
@@ -381,7 +381,7 @@ const generalWebcalUrl = getWebcalUrl(generalSubpath);
 
     <!-- Information & Guide Section -->
     <section class="tide-info-section">
-      <div class="info-card glass">
+      <div class="info-card">
         <div class="info-header">
           <span class="info-icon">📱</span>
           <h3>스마트폰 캘린더에서 어떻게 표시되나요?</h3>
@@ -430,7 +430,7 @@ const generalWebcalUrl = getWebcalUrl(generalSubpath);
       </div>
 
       <!-- 30s Setup Guide -->
-      <div class="info-card glass">
+      <div class="info-card">
         <div class="info-header">
           <span class="info-icon">⚡</span>
           <h3>구글 & 애플 캘린더 30초 등록 방법</h3>
@@ -547,64 +547,67 @@ const generalWebcalUrl = getWebcalUrl(generalSubpath);
 
 <style>
   .tide-page {
-    padding-top: 1rem;
+    padding-top: 2rem;
     padding-bottom: 5rem;
   }
 
   /* Hero */
   .tide-hero {
-    padding: 3rem 2.5rem;
-    border-radius: 2rem;
-    margin-bottom: 2rem;
+    padding: 2.5rem 2.25rem;
+    border-radius: 18px;
+    margin-bottom: 1.75rem;
     text-align: center;
-    position: relative;
-    overflow: hidden;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    background: radial-gradient(circle at 50% 0%, rgba(37, 99, 235, 0.15), transparent 70%),
-                rgba(255, 255, 255, 0.02);
+    background: var(--p-surface);
+    border: 1px solid var(--p-border);
+    border-top: 4px solid var(--p-accent);
   }
 
   .tide-hero-badges {
     display: flex;
     justify-content: center;
-    gap: 0.5rem;
-    margin-bottom: 1.25rem;
+    gap: 0.45rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
   }
 
   .pill-badge {
-    font-size: 0.72rem;
-    font-weight: 800;
-    letter-spacing: 0.08em;
-    padding: 0.35rem 0.9rem;
-    border-radius: 100px;
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    color: var(--text-muted);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    padding: 0.25rem 0.72rem;
+    border-radius: 6px;
+    background: var(--p-surface-2);
+    border: 1px solid var(--p-border);
+    color: var(--p-secondary);
   }
 
   .pill-accent {
-    background: linear-gradient(135deg, rgba(37, 99, 235, 0.3), rgba(6, 182, 212, 0.3));
-    border-color: rgba(6, 182, 212, 0.5);
-    color: #67e8f9;
+    background: var(--p-accent-soft);
+    border-color: var(--p-accent-border);
+    color: var(--p-accent);
   }
 
   .tide-title {
-    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-size: clamp(1.85rem, 4.2vw, 2.75rem);
     font-weight: 800;
-    line-height: 1.15;
-    margin-bottom: 1.25rem;
+    line-height: 1.22;
+    margin-bottom: 0.9rem;
+    color: var(--p-text);
+    word-break: keep-all;
   }
 
   .tide-subtitle {
-    font-size: 1.1rem;
-    line-height: 1.7;
-    color: var(--text-muted);
-    max-width: 780px;
-    margin: 0 auto 2.5rem;
+    font-size: 1rem;
+    line-height: 1.72;
+    color: var(--p-secondary);
+    max-width: 740px;
+    margin: 0 auto 2rem;
+    word-break: keep-all;
   }
 
   .tide-subtitle strong {
-    color: #ffffff;
+    color: var(--p-text);
+    font-weight: 700;
   }
 
   /* Hero Stats */
@@ -612,11 +615,11 @@ const generalWebcalUrl = getWebcalUrl(generalSubpath);
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 1.5rem;
-    padding: 1rem 2rem;
-    background: rgba(0, 0, 0, 0.3);
-    border-radius: 100px;
-    border: 1px solid rgba(255, 255, 255, 0.06);
+    gap: 1.35rem;
+    padding: 0.85rem 1.75rem;
+    background: var(--p-surface-subtle);
+    border-radius: 14px;
+    border: 1px solid var(--p-border);
     flex-wrap: wrap;
   }
 
@@ -627,36 +630,38 @@ const generalWebcalUrl = getWebcalUrl(generalSubpath);
   }
 
   .h-stat-num {
-    font-family: 'Outfit', sans-serif;
-    font-size: 1.4rem;
-    font-weight: 800;
-    color: var(--accent-light);
+    font-family: var(--mono-font);
+    font-variant-numeric: tabular-nums;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--p-accent);
   }
 
   .h-stat-label {
     font-size: 0.75rem;
-    color: var(--text-muted);
+    color: var(--p-muted);
     margin-top: 0.15rem;
+    font-weight: 500;
   }
 
   .h-stat-divider {
     width: 1px;
-    height: 28px;
-    background: rgba(255, 255, 255, 0.1);
+    height: 26px;
+    background: var(--p-border);
   }
 
   /* Tabs */
   .tide-tabs-wrapper {
-    margin-bottom: 2rem;
+    margin-bottom: 1.75rem;
   }
 
   .tide-tabs {
     display: flex;
-    gap: 0.75rem;
-    background: rgba(255, 255, 255, 0.03);
-    padding: 0.5rem;
-    border-radius: 1.2rem;
-    border: 1px solid rgba(255, 255, 255, 0.06);
+    gap: 0.5rem;
+    background: var(--p-surface-2);
+    padding: 0.4rem;
+    border-radius: 14px;
+    border: 1px solid var(--p-border);
     overflow-x: auto;
   }
 
@@ -665,180 +670,187 @@ const generalWebcalUrl = getWebcalUrl(generalSubpath);
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 0.6rem;
-    padding: 0.9rem 1.25rem;
-    border: none;
+    gap: 0.5rem;
+    padding: 0.78rem 1rem;
+    border: 1px solid transparent;
     background: transparent;
-    border-radius: 0.85rem;
-    color: var(--text-muted);
-    font-size: 0.95rem;
-    font-weight: 700;
+    border-radius: 10px;
+    color: var(--p-secondary);
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
     cursor: pointer;
-    transition: all 0.25s ease;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
     white-space: nowrap;
   }
 
   .tide-tab:hover {
-    color: #ffffff;
-    background: rgba(255, 255, 255, 0.05);
+    color: var(--p-text);
+    background: var(--p-surface-subtle);
   }
 
   .tide-tab.active {
-    background: linear-gradient(135deg, rgba(37, 99, 235, 0.6), rgba(6, 182, 212, 0.6));
-    color: #ffffff;
-    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+    background: var(--p-surface);
+    color: var(--p-text);
+    border-color: var(--p-border);
+    box-shadow: var(--p-shadow-sm);
+    font-weight: 700;
   }
 
   .tab-icon {
-    font-size: 1.15rem;
+    font-size: 1.05rem;
   }
 
   .tab-pill {
-    font-size: 0.7rem;
-    padding: 0.2rem 0.5rem;
-    border-radius: 50px;
-    background: rgba(0, 0, 0, 0.25);
-    opacity: 0.85;
+    font-size: 0.68rem;
+    font-weight: 600;
+    padding: 0.16rem 0.48rem;
+    border-radius: 999px;
+    background: var(--p-surface-2);
+    color: var(--p-muted);
+  }
+
+  .tide-tab.active .tab-pill {
+    background: var(--p-accent-soft);
+    color: var(--p-accent);
   }
 
   /* Tab Panels */
   .tab-panel {
     display: none;
-    animation: fadeIn 0.35s ease-out;
   }
 
   .tab-panel.active {
     display: block;
   }
 
-  @keyframes fadeIn {
-    from { opacity: 0; transform: translateY(6px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-
   .panel-header {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
-    margin-bottom: 1.5rem;
-    gap: 1.5rem;
+    margin-bottom: 1.35rem;
+    gap: 1.25rem;
     flex-wrap: wrap;
   }
 
   .panel-info h2 {
-    font-size: 1.6rem;
-    font-weight: 800;
-    margin-bottom: 0.5rem;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+    color: var(--p-text);
   }
 
   .panel-info p {
-    color: var(--text-muted);
-    font-size: 0.95rem;
+    color: var(--p-secondary);
+    font-size: 0.92rem;
     max-width: 650px;
     line-height: 1.6;
   }
 
   .legend-box {
     display: flex;
-    gap: 0.9rem;
-    padding: 0.65rem 1rem;
-    border-radius: 0.8rem;
-    font-size: 0.8rem;
+    gap: 0.85rem;
+    padding: 0.6rem 0.95rem;
+    border-radius: 10px;
+    background: var(--p-surface);
+    border: 1px solid var(--p-border);
+    font-size: 0.78rem;
     font-weight: 600;
+    color: var(--p-secondary);
     flex-wrap: wrap;
   }
 
   .legend-item {
     display: flex;
     align-items: center;
-    gap: 0.35rem;
+    gap: 0.3rem;
   }
 
   /* Port Grid */
   .ports-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
-    gap: 1.25rem;
-    margin-bottom: 3.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 1.15rem;
+    margin-bottom: 3rem;
   }
 
   .port-card {
-    padding: 1.5rem;
-    border-radius: 1.25rem;
+    padding: 1.4rem;
+    border-radius: 16px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    transition: transform 0.25s ease, border-color 0.25s ease;
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: var(--p-surface);
+    border: 1px solid var(--p-border);
+    transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
   }
 
   .port-card:hover {
-    transform: translateY(-4px);
-    border-color: rgba(6, 182, 212, 0.4);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
-  }
-
-  .haerujil-card:hover {
-    border-color: rgba(14, 165, 233, 0.4);
+    transform: translateY(-2px);
+    border-color: var(--p-border-hover);
+    box-shadow: var(--p-shadow-md);
   }
 
   .port-card-header {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    margin-bottom: 1rem;
+    gap: 0.75rem;
+    margin-bottom: 0.9rem;
   }
 
   .port-badge {
     display: inline-block;
     font-size: 0.68rem;
     font-weight: 700;
-    padding: 0.2rem 0.55rem;
+    padding: 0.18rem 0.52rem;
     border-radius: 6px;
-    background: rgba(37, 99, 235, 0.25);
-    color: #93c5fd;
-    border: 1px solid rgba(37, 99, 235, 0.4);
-    margin-bottom: 0.4rem;
+    background: var(--p-accent-soft);
+    color: var(--p-accent);
+    border: 1px solid var(--p-accent-border);
+    margin-bottom: 0.35rem;
   }
 
   .haerujil-badge {
-    background: rgba(14, 165, 233, 0.25);
-    color: #7dd3fc;
-    border-color: rgba(14, 165, 233, 0.4);
+    background: var(--p-surface-2);
+    color: var(--p-secondary);
+    border-color: var(--p-border);
   }
 
   .port-name {
-    font-size: 1.35rem;
-    font-weight: 800;
-    color: #ffffff;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--p-text);
     margin: 0;
   }
 
   .port-pin {
-    font-size: 1.4rem;
-    opacity: 0.8;
+    font-size: 1.2rem;
+    opacity: 0.85;
+    flex-shrink: 0;
   }
 
   .port-desc {
-    font-size: 0.88rem;
-    color: var(--text-muted);
+    font-size: 0.86rem;
+    color: var(--p-secondary);
     line-height: 1.55;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.25rem;
   }
 
   .port-desc p {
-    margin-bottom: 0.4rem;
+    margin-bottom: 0.35rem;
   }
 
   .port-desc strong {
-    color: #e2e8f0;
+    color: var(--p-text);
+    font-weight: 600;
   }
 
   /* Card Actions */
   .port-card-actions {
     display: flex;
     flex-direction: column;
-    gap: 0.65rem;
+    gap: 0.55rem;
     margin-top: auto;
   }
 
@@ -846,228 +858,221 @@ const generalWebcalUrl = getWebcalUrl(generalSubpath);
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 0.5rem;
-    padding: 0.85rem 1.25rem;
-    background: linear-gradient(135deg, #2563eb, #0891b2);
-    color: #ffffff;
-    border-radius: 0.75rem;
-    font-weight: 700;
-    font-size: 0.95rem;
+    gap: 0.45rem;
+    padding: 0.78rem 1.15rem;
+    background: var(--p-accent);
+    color: var(--p-accent-ink);
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.9rem;
     text-decoration: none;
-    transition: all 0.25s ease;
-    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.35);
+    transition: opacity 0.15s ease, transform 0.15s ease;
   }
 
   .btn-gcal:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.55);
-    filter: brightness(1.1);
-  }
-
-  .btn-gcal-blue {
-    background: linear-gradient(135deg, #0284c7, #0d9488);
-    box-shadow: 0 4px 15px rgba(2, 132, 199, 0.35);
-  }
-
-  .btn-gcal-cyan {
-    background: linear-gradient(135deg, #059669, #0284c7);
+    transform: translateY(-1px);
+    opacity: 0.92;
   }
 
   .sub-actions {
     display: grid;
     grid-template-columns: 1fr 1fr auto;
-    gap: 0.45rem;
+    gap: 0.4rem;
   }
 
-  .btn-copy, .btn-apple, .btn-download {
+  .btn-copy,
+  .btn-apple,
+  .btn-download {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 0.35rem;
-    padding: 0.55rem 0.75rem;
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    color: var(--text-muted);
-    border-radius: 0.6rem;
-    font-size: 0.82rem;
+    gap: 0.3rem;
+    padding: 0.5rem 0.65rem;
+    background: var(--p-surface-subtle);
+    border: 1px solid var(--p-border);
+    color: var(--p-secondary);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.8rem;
     font-weight: 600;
     text-decoration: none;
     cursor: pointer;
-    transition: all 0.2s ease;
+    transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
   }
 
-  .btn-copy:hover, .btn-apple:hover, .btn-download:hover {
-    background: rgba(255, 255, 255, 0.12);
-    color: #ffffff;
-    border-color: rgba(255, 255, 255, 0.2);
+  .btn-copy:hover,
+  .btn-apple:hover,
+  .btn-download:hover {
+    background: var(--p-surface-2);
+    border-color: var(--p-border-hover);
+    color: var(--p-text);
   }
 
   /* General Tab */
   .general-card-wrapper {
-    max-width: 680px;
-    margin: 0 auto 3.5rem;
+    max-width: 660px;
+    margin: 0 auto 3rem;
   }
 
   .general-featured-card {
-    padding: 2.2rem;
+    padding: 2rem;
   }
 
   .general-desc {
-    font-size: 1rem;
-    color: var(--text-muted);
+    font-size: 0.95rem;
+    color: var(--p-secondary);
     line-height: 1.7;
-    margin-bottom: 2rem;
+    margin-bottom: 1.5rem;
   }
 
   .general-desc code {
-    background: rgba(255, 255, 255, 0.08);
-    padding: 0.2rem 0.5rem;
-    border-radius: 4px;
-    color: #67e8f9;
+    font-family: var(--mono-font);
+    background: var(--p-surface-2);
+    border: 1px solid var(--p-border);
+    padding: 0.15rem 0.45rem;
+    border-radius: 5px;
+    color: var(--p-accent);
+    font-size: 0.86em;
   }
 
   /* Guide & Mockup */
   .tide-info-section {
     display: flex;
     flex-direction: column;
-    gap: 2rem;
+    gap: 1.5rem;
   }
 
   .info-card {
-    padding: 2.2rem;
-    border-radius: 1.5rem;
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 2rem;
+    border-radius: 16px;
+    background: var(--p-surface);
+    border: 1px solid var(--p-border);
   }
 
   .info-header {
     display: flex;
     align-items: center;
-    gap: 0.75rem;
-    margin-bottom: 0.75rem;
+    gap: 0.65rem;
+    margin-bottom: 0.65rem;
   }
 
   .info-header h3 {
-    font-size: 1.45rem;
-    font-weight: 800;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--p-text);
   }
 
   .info-icon {
-    font-size: 1.6rem;
+    font-size: 1.35rem;
   }
 
   .info-intro {
-    color: var(--text-muted);
-    font-size: 0.95rem;
-    margin-bottom: 1.75rem;
+    color: var(--p-secondary);
+    font-size: 0.92rem;
+    margin-bottom: 1.35rem;
   }
 
   .preview-mockups {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 1.25rem;
+    gap: 1.15rem;
   }
 
   .mockup-box {
-    background: rgba(0, 0, 0, 0.45);
-    border-radius: 1rem;
-    padding: 1.25rem;
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: var(--p-code-bg);
+    border-radius: 12px;
+    padding: 1.2rem;
+    border: 1px solid var(--p-border);
   }
 
   .mockup-title {
     font-weight: 700;
-    font-size: 0.9rem;
-    color: var(--accent-light);
-    margin-bottom: 0.75rem;
+    font-size: 0.88rem;
+    color: #2DD4BF;
+    margin-bottom: 0.7rem;
   }
 
   .mockup-code {
-    font-family: 'Consolas', 'Menlo', monospace;
-    font-size: 0.8rem;
-    line-height: 1.6;
-    color: #cbd5e1;
+    font-family: var(--mono-font);
+    font-size: 0.78rem;
+    line-height: 1.62;
+    color: var(--p-code-text);
     white-space: pre-wrap;
     margin: 0;
   }
 
   .guide-steps {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 1.25rem;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.15rem;
     margin-top: 1rem;
   }
 
   .step-card {
-    background: rgba(255, 255, 255, 0.03);
-    border: 1px solid rgba(255, 255, 255, 0.06);
-    padding: 1.4rem;
-    border-radius: 1rem;
+    background: var(--p-surface-subtle);
+    border: 1px solid var(--p-border);
+    padding: 1.4rem 1.3rem 1.3rem;
+    border-radius: 12px;
     position: relative;
   }
 
   .step-num {
-    position: absolute;
-    top: -10px;
-    left: -10px;
-    width: 28px;
-    height: 28px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, #2563eb, #0891b2);
-    color: #ffffff;
-    display: flex;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    font-weight: 800;
-    font-size: 0.85rem;
-    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.4);
+    width: 24px;
+    height: 24px;
+    border-radius: 999px;
+    background: var(--p-accent);
+    color: var(--p-accent-ink);
+    font-family: var(--mono-font);
+    font-weight: 700;
+    font-size: 0.78rem;
+    margin-bottom: 0.6rem;
   }
 
   .step-card h4 {
-    font-size: 1.05rem;
+    font-size: 1rem;
     font-weight: 700;
-    margin-bottom: 0.6rem;
-    color: #ffffff;
+    margin-bottom: 0.5rem;
+    color: var(--p-text);
   }
 
   .step-card p {
-    font-size: 0.88rem;
-    color: var(--text-muted);
+    font-size: 0.86rem;
+    color: var(--p-secondary);
     line-height: 1.6;
   }
 
-  .step-card code {
-    background: rgba(255, 255, 255, 0.08);
-    padding: 0.15rem 0.4rem;
-    border-radius: 4px;
-    color: #67e8f9;
+  .step-card strong {
+    color: var(--p-text);
   }
 
   .highlight-step {
-    border-color: rgba(6, 182, 212, 0.35);
-    background: linear-gradient(135deg, rgba(37, 99, 235, 0.1), rgba(6, 182, 212, 0.05));
+    border-color: var(--p-accent-border);
+    background: var(--p-accent-soft);
   }
 
   .btn-direct-add {
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
+    gap: 0.35rem;
     margin-top: 0.85rem;
-    padding: 0.5rem 0.9rem;
-    background: rgba(6, 182, 212, 0.15);
-    border: 1px solid rgba(6, 182, 212, 0.4);
-    border-radius: 6px;
-    color: #67e8f9;
-    font-size: 0.82rem;
-    font-weight: 700;
+    padding: 0.5rem 0.85rem;
+    background: var(--p-surface);
+    border: 1px solid var(--p-accent-border);
+    border-radius: 8px;
+    color: var(--p-accent);
+    font-size: 0.8rem;
+    font-weight: 600;
     text-decoration: none;
-    transition: all 0.2s ease;
+    transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
   }
 
   .btn-direct-add:hover {
-    background: rgba(6, 182, 212, 0.3);
-    color: #ffffff;
-    border-color: rgba(6, 182, 212, 0.7);
-    transform: translateX(2px);
+    background: var(--p-accent);
+    color: var(--p-accent-ink);
+    border-color: var(--p-accent);
   }
 
   /* Toast */
@@ -1076,22 +1081,21 @@ const generalWebcalUrl = getWebcalUrl(generalSubpath);
     bottom: 2rem;
     left: 50%;
     transform: translateX(-50%) translateY(100px);
-    background: rgba(15, 23, 42, 0.95);
-    border: 1px solid rgba(6, 182, 212, 0.4);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
-    padding: 0.85rem 1.6rem;
-    border-radius: 100px;
+    background: var(--p-code-bg);
+    border: 1px solid var(--p-accent);
+    box-shadow: var(--p-shadow-lg);
+    padding: 0.8rem 1.4rem;
+    border-radius: 999px;
     display: flex;
     align-items: center;
-    gap: 0.6rem;
-    font-size: 0.95rem;
-    font-weight: 700;
-    color: #ffffff;
+    gap: 0.55rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--p-code-text);
     z-index: 9999;
     opacity: 0;
     pointer-events: none;
-    transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    backdrop-filter: blur(12px);
+    transition: transform 0.25s ease, opacity 0.25s ease;
   }
 
   .tide-toast.show {
@@ -1101,122 +1105,30 @@ const generalWebcalUrl = getWebcalUrl(generalSubpath);
   }
 
   @media (max-width: 768px) {
+    .tide-hero {
+      padding: 1.75rem 1.25rem;
+    }
+
+    .ports-grid,
     .preview-mockups {
       grid-template-columns: 1fr;
     }
+
     .panel-header {
       flex-direction: column;
       align-items: flex-start;
     }
+
     .legend-box {
       width: 100%;
     }
+
+    .info-card {
+      padding: 1.35rem;
+    }
+
     .pc-only {
       display: none;
     }
-  }
-
-  /* Light Editorial Theme Contrast Overrides */
-  :global(html[data-sj-theme="light"]) .tide-subtitle strong,
-  :global(html[data-sj-theme="light"]) .port-name,
-  :global(html[data-sj-theme="light"]) .step-card h4,
-  :global(html[data-sj-theme="light"]) .port-desc strong {
-    color: #0f1c3f;
-  }
-
-  :global(html[data-sj-theme="light"]) .pill-accent {
-    background: linear-gradient(135deg, rgba(37, 87, 232, 0.16), rgba(8, 145, 178, 0.18));
-    border-color: rgba(37, 87, 232, 0.38);
-    color: #0e7490;
-  }
-
-  :global(html[data-sj-theme="light"]) .hero-stats {
-    background: rgba(255, 255, 255, 0.86);
-    border-color: rgba(191, 209, 242, 0.85);
-    box-shadow: 0 8px 24px -10px rgba(23, 59, 168, 0.15);
-  }
-
-  :global(html[data-sj-theme="light"]) .h-stat-divider {
-    background: rgba(148, 163, 184, 0.35);
-  }
-
-  :global(html[data-sj-theme="light"]) .tide-tabs {
-    background: rgba(255, 255, 255, 0.86);
-    border-color: rgba(191, 209, 242, 0.85);
-  }
-
-  :global(html[data-sj-theme="light"]) .tide-tab:hover {
-    color: #0f1c3f;
-    background: rgba(37, 87, 232, 0.08);
-  }
-
-  :global(html[data-sj-theme="light"]) .tide-tab.active {
-    background: linear-gradient(135deg, #2557e8, #0891b2);
-    color: #ffffff;
-  }
-
-  :global(html[data-sj-theme="light"]) .port-card,
-  :global(html[data-sj-theme="light"]) .info-card {
-    border-color: rgba(191, 209, 242, 0.85);
-  }
-
-  :global(html[data-sj-theme="light"]) .port-badge {
-    background: rgba(37, 87, 232, 0.12);
-    color: #1d4ed8;
-    border-color: rgba(37, 87, 232, 0.3);
-  }
-
-  :global(html[data-sj-theme="light"]) .haerujil-badge {
-    background: rgba(14, 165, 233, 0.14);
-    color: #0369a1;
-    border-color: rgba(14, 165, 233, 0.32);
-  }
-
-  :global(html[data-sj-theme="light"]) .btn-copy,
-  :global(html[data-sj-theme="light"]) .btn-apple,
-  :global(html[data-sj-theme="light"]) .btn-download {
-    background: rgba(255, 255, 255, 0.92);
-    border-color: rgba(148, 163, 184, 0.4);
-    color: #334155;
-  }
-
-  :global(html[data-sj-theme="light"]) .btn-copy:hover,
-  :global(html[data-sj-theme="light"]) .btn-apple:hover,
-  :global(html[data-sj-theme="light"]) .btn-download:hover {
-    background: #2557e8;
-    border-color: #2557e8;
-    color: #ffffff;
-  }
-
-  :global(html[data-sj-theme="light"]) .general-desc code,
-  :global(html[data-sj-theme="light"]) .step-card code {
-    background: rgba(37, 87, 232, 0.1);
-    color: #0e7490;
-  }
-
-  :global(html[data-sj-theme="light"]) .step-card {
-    background: rgba(255, 255, 255, 0.88);
-    border-color: rgba(191, 209, 242, 0.85);
-  }
-
-  :global(html[data-sj-theme="light"]) .mockup-box {
-    background: #0f1c3f;
-    border-color: rgba(37, 87, 232, 0.35);
-  }
-
-  :global(html[data-sj-theme="light"]) .mockup-title {
-    color: #93c5fd;
-  }
-
-  :global(html[data-sj-theme="light"]) .btn-direct-add {
-    background: rgba(8, 145, 178, 0.12);
-    border-color: rgba(8, 145, 178, 0.42);
-    color: #0e7490;
-  }
-
-  :global(html[data-sj-theme="light"]) .btn-direct-add:hover {
-    background: #0891b2;
-    color: #ffffff;
-    border-color: #0891b2;
   }
 </style>

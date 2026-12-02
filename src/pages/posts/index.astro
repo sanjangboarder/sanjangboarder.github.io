@@ -8,27 +8,26 @@ const sortedPosts = allPosts
   .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 ---
 
-<Layout 
-  title="전체 포스트 - 산장보더" 
+<Layout
+  title="전체 포스트 - 산장보더"
   description="산장보더 블로그의 전체 글 아카이브 목록입니다. 2016년부터 축적된 26년 선상낚시 조행기, 내돈내산 낚시장비 솔직 리뷰, IT 및 일상 기록들을 최신순으로 확인하시고 필요한 정보를 찾아보세요."
 >
   <main class="container">
-    <div class="bg-orb orb-1"></div>
-    
     <header class="archive-header">
-      <h1 class="gradient-text">All Stories</h1>
-      <p>{sortedPosts.length}개의 소중한 기록들이 담겨 있습니다.</p>
+      <div class="eyebrow mono">ARCHIVE · KOREAN</div>
+      <h1>All Stories</h1>
+      <p><span class="mono tabular-nums">{sortedPosts.length.toLocaleString()}</span>개의 기록이 최신순으로 정리되어 있습니다.</p>
     </header>
 
     <div class="posts-list">
       {sortedPosts.map((post) => (
-        <a href={`/posts/${post.slug}`} class="archive-item glass">
-          <div class="date">{post.data.date.toLocaleDateString('ko-KR')}</div>
+        <a href={`/posts/${post.slug}/`} class="archive-item">
+          <time class="date mono tabular-nums">{post.data.date.toLocaleDateString('ko-KR')}</time>
           <div class="content">
             <h3>{post.data.title}</h3>
-            <span class="category">{post.data.category}</span>
           </div>
-          <div class="arrow">→</div>
+          <span class="category">{post.data.category || '미분류'}</span>
+          <span class="arrow" aria-hidden="true">→</span>
         </a>
       ))}
     </div>
@@ -36,76 +35,116 @@ const sortedPosts = allPosts
 </Layout>
 
 <style>
-  .container {
-    padding: 150px 2rem 80px;
-    max-width: 1000px;
-    margin: 0 auto;
+  .archive-header {
+    text-align: left;
+    margin-bottom: 2rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--p-border);
   }
 
-  .archive-header {
-    text-align: center;
-    margin-bottom: 5rem;
+  .eyebrow {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--p-accent);
+    letter-spacing: 0.08em;
+    margin-bottom: 0.45rem;
   }
 
   .archive-header h1 {
-    font-size: 4rem;
-    margin-bottom: 1rem;
+    font-size: clamp(1.8rem, 3.6vw, 2.5rem);
+    margin-bottom: 0.45rem;
+  }
+
+  .archive-header p {
+    font-size: 0.95rem;
+    color: var(--p-secondary);
   }
 
   .posts-list {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
+    background: var(--p-surface);
+    border: 1px solid var(--p-border);
+    border-radius: 16px;
+    overflow: hidden;
   }
 
   .archive-item {
     display: flex;
     align-items: center;
-    padding: 1.5rem 2.5rem;
-    gap: 2rem;
-    color: var(--text-color);
+    padding: 1rem 1.4rem;
+    gap: 1.25rem;
+    color: var(--p-text);
     text-decoration: none;
+    border-bottom: 1px solid var(--p-border);
+    transition: background-color 0.14s ease;
+  }
+
+  .archive-item:last-child {
+    border-bottom: none;
+  }
+
+  .archive-item:hover {
+    background: var(--p-surface-2);
   }
 
   .date {
-    font-size: 0.9rem;
-    color: var(--text-muted);
-    min-width: 100px;
+    font-size: 0.8rem;
+    color: var(--p-muted);
+    min-width: 96px;
+    flex-shrink: 0;
   }
 
   .content {
     flex: 1;
+    min-width: 0;
   }
 
   .content h3 {
-    font-size: 1.25rem;
-    margin-bottom: 0.25rem;
+    font-size: 0.98rem;
+    font-weight: 600;
+    line-height: 1.45;
+    color: var(--p-text);
+    word-break: keep-all;
+    transition: color 0.14s ease;
+  }
+
+  .archive-item:hover .content h3 {
+    color: var(--p-accent);
   }
 
   .category {
-    font-size: 0.75rem;
-    color: var(--accent-light);
-    font-weight: 700;
-    text-transform: uppercase;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--p-secondary);
+    background: var(--p-surface-subtle);
+    border: 1px solid var(--p-border);
+    padding: 0.2rem 0.55rem;
+    border-radius: 6px;
+    white-space: nowrap;
+    flex-shrink: 0;
   }
 
   .arrow {
-    font-size: 1.5rem;
-    opacity: 0.3;
-    transition: transform 0.3s;
+    font-size: 0.95rem;
+    color: var(--p-muted);
+    flex-shrink: 0;
+    transition: transform 0.14s ease, color 0.14s ease;
   }
 
   .archive-item:hover .arrow {
-    opacity: 1;
-    transform: translateX(10px);
+    color: var(--p-accent);
+    transform: translateX(3px);
   }
 
   @media (max-width: 768px) {
     .archive-item {
       flex-direction: column;
       align-items: flex-start;
-      gap: 0.5rem;
-      padding: 1.5rem;
+      gap: 0.45rem;
+      padding: 1rem 1.1rem;
+    }
+
+    .arrow {
+      display: none;
     }
   }
 </style>

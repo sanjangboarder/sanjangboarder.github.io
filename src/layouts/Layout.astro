@@ -2,7 +2,6 @@
 import { getCollection } from 'astro:content';
 import '../styles/global.css';
 
-import Giscus from '../components/Giscus.astro';
 import Search from '../components/Search.astro';
 
 interface Props {
@@ -46,39 +45,19 @@ const totalPosts = allPosts.filter(p => {
 
 // 다국어 토글 URL 계산
 const pathname = Astro.url.pathname;
-let koUrl = "/";
-let enUrl = "/en";
-
-if (pathname.includes('/posts/')) {
-  const match = pathname.match(/\/posts\/(.+)/);
-  if (match) {
-    let slug = match[1];
-    if (slug.endsWith('/')) slug = slug.slice(0, -1);
-    const currentPost = allPosts.find(p => p.slug === slug);
-    if (currentPost && currentPost.data.logNo) {
-      const matchTrans = allPosts.find(p => p.data.logNo === currentPost.data.logNo && (p.data.lang || 'ko') !== (currentPost.data.lang || 'ko'));
-      if (matchTrans) {
-        if (currentPost.data.lang === 'en') {
-          koUrl = `/posts/${matchTrans.slug}`;
-          enUrl = pathname;
-        } else {
-          koUrl = pathname;
-          enUrl = `/posts/${matchTrans.slug}`;
-        }
-      }
-    }
-  }
+let decodedPath = pathname;
+try {
+  decodedPath = decodeURIComponent(pathname);
+} catch {
+  decodedPath = pathname;
 }
 
-const siteUrl = Astro.site ? Astro.site.origin : 'https://sanjangboarder.github.io';
-const canonicalUrl = new URL(pathname, siteUrl).toString();
+let koUrl = "/";
+let enUrl = "/en/";
 
-let koAlternate = null;
-let enAlternate = null;
-
-if (pathname === '/' || pathname === '/en' || pathname === '/en/') {
-  koAlternate = siteUrl + '/';
-  enAlternate = siteUrl + '/en';
+if (pathname === '/posts' || pathname === '/posts/' || pathname === '/en/posts' || pathname === '/en/posts/') {
+  koUrl = "/posts/";
+  enUrl = "/en/posts/";
 } else if (pathname.includes('/posts/')) {
   const match = pathname.match(/\/posts\/(.+)/);
   if (match) {
@@ -89,11 +68,43 @@ if (pathname === '/' || pathname === '/en' || pathname === '/en/') {
       const matchTrans = allPosts.find(p => p.data.logNo === currentPost.data.logNo && (p.data.lang || 'ko') !== (currentPost.data.lang || 'ko'));
       if (matchTrans) {
         if (currentPost.data.lang === 'en') {
-          koAlternate = siteUrl + `/posts/${matchTrans.slug}`;
+          koUrl = `/posts/${matchTrans.slug}/`;
+          enUrl = pathname;
+        } else {
+          koUrl = pathname;
+          enUrl = `/posts/${matchTrans.slug}/`;
+        }
+      }
+    }
+  }
+}
+
+const isAllPostsActive = decodedPath === '/posts/' || decodedPath === '/posts' || decodedPath === '/en/posts/' || decodedPath === '/en/posts';
+
+const siteUrl = Astro.site ? Astro.site.origin : 'https://sanjangboarder.github.io';
+const canonicalUrl = new URL(pathname, siteUrl).toString();
+
+let koAlternate = null;
+let enAlternate = null;
+
+if (pathname === '/' || pathname === '/en' || pathname === '/en/') {
+  koAlternate = siteUrl + '/';
+  enAlternate = siteUrl + '/en/';
+} else if (pathname.includes('/posts/')) {
+  const match = pathname.match(/\/posts\/(.+)/);
+  if (match) {
+    let slug = match[1];
+    if (slug.endsWith('/')) slug = slug.slice(0, -1);
+    const currentPost = allPosts.find(p => p.slug === slug);
+    if (currentPost && currentPost.data.logNo) {
+      const matchTrans = allPosts.find(p => p.data.logNo === currentPost.data.logNo && (p.data.lang || 'ko') !== (currentPost.data.lang || 'ko'));
+      if (matchTrans) {
+        if (currentPost.data.lang === 'en') {
+          koAlternate = siteUrl + `/posts/${matchTrans.slug}/`;
           enAlternate = siteUrl + pathname;
         } else {
           koAlternate = siteUrl + pathname;
-          enAlternate = siteUrl + `/posts/${matchTrans.slug}`;
+          enAlternate = siteUrl + `/posts/${matchTrans.slug}/`;
         }
       }
     }
@@ -108,7 +119,7 @@ if (pathname === '/' || pathname === '/en' || pathname === '/en/') {
 }
 
 // Google JSON-LD Structured Data
-const isArticle = pathname.includes('/posts/') && pathname !== '/posts' && pathname !== '/posts/';
+const isArticle = pathname.includes('/posts/') && pathname !== '/posts' && pathname !== '/posts/' && pathname !== '/en/posts' && pathname !== '/en/posts/';
 const schemaJson = isArticle
   ? {
       "@context": "https://schema.org",
@@ -124,7 +135,7 @@ const schemaJson = isArticle
       "author": {
         "@type": "Person",
         "name": isEn ? "Sanjangboarder" : "산장보더",
-        "url": siteUrl + "/about"
+        "url": siteUrl + "/about/"
       },
       "publisher": {
         "@type": "Organization",
@@ -146,7 +157,7 @@ const schemaJson = isArticle
 ---
 
 <!doctype html>
-<html lang={lang}>
+<html lang={lang} data-sj-theme="light">
 	<head>
 		<!-- Google tag (gtag.js) -->
 		<script async src="https://www.googletagmanager.com/gtag/js?id=G-0J8Y7BE5J7"></script>
@@ -160,15 +171,25 @@ const schemaJson = isArticle
 
 		<meta charset="UTF-8" />
 		<meta name="description" content={finalDesc} />
-		<meta name="viewport" content="width=device-width" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="alternate icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
 		<meta name="referrer" content="no-referrer" />
 		<title>{title} | {isEn ? "Sanjangboarder" : "산장보더"}</title>
 
+		<!-- Apply saved theme before first paint (Nordic Light default) -->
+		<script is:inline>
+		(function() {
+			var saved = null;
+			try { saved = localStorage.getItem('sj_theme_mode'); } catch (e) {}
+			var mode = saved === 'dark' ? 'dark' : 'light';
+			document.documentElement.setAttribute('data-sj-theme', mode);
+		})();
+		</script>
+
 		<!-- Open Graph / Facebook -->
-		<meta property="og:type" content={type || (pathname.includes('/posts/') ? "article" : "website")} />
+		<meta property="og:type" content={type || (isArticle ? "article" : "website")} />
 		<meta property="og:url" content={canonicalUrl} />
 		<meta property="og:title" content={`${title} | ${isEn ? "Sanjangboarder" : "산장보더"}`} />
 		<meta property="og:description" content={finalDesc} />
@@ -192,87 +213,150 @@ const schemaJson = isArticle
 		<!-- Google JSON-LD Structured Data -->
 		<script type="application/ld+json" set:html={JSON.stringify(schemaJson)} />
 
+		<!-- Nordic Typography: Pretendard + Inter + JetBrains Mono -->
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 		<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 
 		<!-- Visitor Counter Script (Vercount) -->
 		<script defer src="https://events.vercount.one/js"></script>
-		<!-- FontAwesome (Icons) -->
-		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 	</head>
 	<body>
+		<!-- Mobile Top Navigation Bar -->
+		<header class="mobile-topbar">
+			<a href={isEn ? "/en/" : "/"} class="mobile-brand">
+				<span class="brand-badge">SJ</span>
+				<span class="mobile-brand-name">SANJANGBOARDER</span>
+			</a>
+			<div class="mobile-actions">
+				<a href={isEn ? koUrl : enUrl} class="mobile-icon-btn" title={isEn ? "Switch to Korean" : "Switch to English"}>
+					{isEn ? "한글" : "EN"}
+				</a>
+				<button type="button" class="mobile-icon-btn" data-sj-theme-toggle-btn aria-label={isEn ? "Toggle light or dark theme" : "라이트 / 다크 테마 전환"} title={isEn ? "Toggle theme" : "테마 전환"}>
+					<span data-theme-sun style="display:none">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>
+					</span>
+					<span data-theme-moon>
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+					</span>
+				</button>
+				<a href="https://sanjangboarder.duckdns.org" target="_blank" rel="noopener noreferrer" class="mobile-icon-btn" title="SanJang Server Portal">
+					<span>{isEn ? "Portal" : "포털"}</span>
+				</a>
+				<button type="button" id="sj-mobile-menu-btn" class="mobile-icon-btn" aria-label={isEn ? "Open navigation menu" : "내비게이션 메뉴 열기"} aria-controls="sj-sidebar" aria-expanded="false">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="7" y2="7"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="17" y2="17"></line></svg>
+				</button>
+			</div>
+		</header>
+
+		<div id="sj-sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
 		<div class="app-layout">
-			<!-- Sidebar -->
-			<aside class="sidebar glass">
+			<!-- Nordic Rail Sidebar -->
+			<aside class="sidebar" id="sj-sidebar" aria-label={isEn ? "Blog Sidebar" : "블로그 사이드바"}>
 				<div class="sidebar-header">
-					<a href={isEn ? "/en" : "/"} class="logo gradient-text">SANJANGBOARDER</a>
-					<div class="social-links">
-						<a href="https://www.instagram.com/sanjangboarder/" target="_blank" title="Instagram" class="social-icon instagram">
-							<i class="fa-brands fa-instagram"></i>
+					<div class="brand-row">
+						<a href={isEn ? "/en/" : "/"} class="brand-lockup">
+							<span class="brand-badge">SJ</span>
+							<span class="brand-meta">
+								<span class="brand-name">SANJANGBOARDER</span>
+								<span class="brand-domain">sanjangboarder.github.io</span>
+							</span>
 						</a>
-						<a href="https://blog.naver.com/sanjangboarder" target="_blank" title="Naver Blog" class="social-icon blog">
-							<i class="fa-solid fa-n"></i>
+						<button type="button" id="sj-sidebar-close-btn" class="sidebar-close-btn" aria-label={isEn ? "Close menu" : "메뉴 닫기"}>
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+						</button>
+					</div>
+
+					<div class="sj-portal-toolbar">
+						<a href="https://sanjangboarder.duckdns.org" target="_blank" rel="noopener noreferrer" class="sj-portal-badge" title="SanJang Server Portal">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+							<span>Server Portal</span>
 						</a>
-						<a href="https://in.naver.com/sanjangboarder" target="_blank" title="Influencer" class="social-icon influencer">
-							<i class="fa-solid fa-user-check"></i>
-						</a>
-						<a href="https://www.youtube.com/@sanjangboarder" target="_blank" title="YouTube" class="social-icon youtube">
-							<i class="fa-brands fa-youtube"></i>
-						</a>
+						<button type="button" class="sj-blog-theme-btn" data-sj-theme-toggle-btn title={isEn ? "Switch Light / Dark" : "라이트 / 다크 전환"}>
+							<span data-theme-sun style="display:none">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>
+							</span>
+							<span data-theme-moon>
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+							</span>
+							<span data-theme-label>{isEn ? "Dark" : "다크"}</span>
+						</button>
+					</div>
+
+					<div class="sidebar-lang-switcher">
+						<a href={koUrl} class={!isEn ? "active" : ""}>한글</a>
+						<a href={enUrl} class={isEn ? "active" : ""}>English</a>
 					</div>
 				</div>
-				
+
 				<nav class="sidebar-nav">
 					<div class="nav-section">
-						<div class="sj-portal-toolbar">
-							<a href="https://sanjangboarder.duckdns.org" target="_blank" rel="noopener noreferrer" class="sj-portal-badge" title="SanJang Server Portal">
-								<span>🧭</span>
-								<span>Server Portal</span>
-							</a>
-							<button type="button" id="sj-blog-theme-btn" class="sj-blog-theme-btn" title="Light / Dark Glass 전환">
-								🌙 Dark
-							</button>
-						</div>
-						<div class="sidebar-lang-switcher">
-							<a href={koUrl} class={!isEn ? "active" : ""}>한글</a>
-							<span class="sep">|</span>
-							<a href={enUrl} class={isEn ? "active" : ""}>English</a>
-						</div>
 						<Search />
+
 						<div class="sidebar-feature-card">
-							<a href="/tide-calendar" class="feature-card-link">
+							<a href="/tide-calendar/" class="feature-card-link">
 								<div class="fc-top">
-									<span class="fc-badge">2027 NEW</span>
-									<span class="fc-icon">🌊</span>
+									<span class="fc-badge">2027 · FREE</span>
+									<span class="fc-icon">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+									</span>
 								</div>
 								<div class="fc-title">{isEn ? "2027 Tide Calendar" : "2027 물때 캘린더"}</div>
-								<div class="fc-sub">{isEn ? "West Sea 9 Ports Sync" : "서해 9대 거점 낚시/해루질"}</div>
+								<div class="fc-sub">{isEn ? "West Sea 9 Ports Sync" : "서해 9대 거점 낚시·해루질"}</div>
 							</a>
 						</div>
+
 						<h3 class="nav-title">{isEn ? "Categories" : "카테고리"}</h3>
 						<ul class="category-list">
 							<li>
-								<a href={isEn ? "/en/posts/" : "/posts/"} class="category-item">
-									<span class="cat-icon">📁</span>
+								<a href={isEn ? "/en/posts/" : "/posts/"} class={`category-item${isAllPostsActive ? " active" : ""}`}>
 									<span class="cat-name">{isEn ? "All Posts" : "전체보기"}</span>
-									<span class="cat-count">({totalPosts})</span>
+									<span class="cat-count">{totalPosts.toLocaleString()}</span>
 								</a>
 							</li>
-							<div class="divider"></div>
-							{categories.map(([name, count]) => (
-								<li>
-									<a href={`/categories/${name}`} class="category-item">
-										<span class="cat-icon">▫️</span>
-										<span class="cat-name">{name}</span>
-										<span class="cat-count">({count})</span>
-									</a>
-								</li>
-							))}
+							<li class="divider" role="separator"></li>
+							{categories.map(([name, count]) => {
+								const catPath = `/categories/${name}/`;
+								const isCatActive = decodedPath === `/categories/${name}` || decodedPath === catPath;
+								return (
+									<li>
+										<a href={catPath} class={`category-item${isCatActive ? " active" : ""}`}>
+											<span class="cat-name">{name}</span>
+											<span class="cat-count">{count}</span>
+										</a>
+									</li>
+								);
+							})}
 						</ul>
 					</div>
 				</nav>
+
+				<!-- 6 Creator Social Channels -->
+				<div class="social-box">
+					<div class="social-box-label">{isEn ? "Creator Channels" : "크리에이터 채널"}</div>
+					<div class="social-links">
+						<a href="https://blog.naver.com/sanjangboarder" target="_blank" rel="noopener noreferrer" title="Naver Blog" aria-label="Naver Blog" class="social-icon">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="3"></rect><path d="M8.5 16V8l7 8V8"></path></svg>
+						</a>
+						<a href="https://sanjangboarder.tistory.com" target="_blank" rel="noopener noreferrer" title="Tistory" aria-label="Tistory" class="social-icon">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6.5" cy="7.5" r="1.5"></circle><circle cx="12" cy="7.5" r="1.5"></circle><circle cx="17.5" cy="7.5" r="1.5"></circle><circle cx="12" cy="12.5" r="1.5"></circle><circle cx="12" cy="17.5" r="1.5"></circle></svg>
+						</a>
+						<a href="https://www.youtube.com/@sanjangboarder" target="_blank" rel="noopener noreferrer" title="YouTube" aria-label="YouTube" class="social-icon">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="4"></rect><polygon points="10 9 15 12 10 15 10 9"></polygon></svg>
+						</a>
+						<a href="https://in.naver.com/sanjangboarder" target="_blank" rel="noopener noreferrer" title="Naver Influencer" aria-label="Naver Influencer" class="social-icon">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+						</a>
+						<a href="https://www.instagram.com/sanjangboarder/" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram" class="social-icon">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+						</a>
+						<a href="https://www.tiktok.com/@sanjangboarder" target="_blank" rel="noopener noreferrer" title="TikTok" aria-label="TikTok" class="social-icon">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
+						</a>
+					</div>
+				</div>
 
 				<div class="sidebar-footer">
 					<div class="visitor-stats">
@@ -282,19 +366,21 @@ const schemaJson = isArticle
 						</div>
 						<div class="stat-sep"></div>
 						<div class="stat-item">
-							<span class="stat-label">TOTAL VISITORS</span>
+							<span class="stat-label">VISITORS</span>
 							<span id="busuanzi_value_site_uv" class="stat-value">...</span>
 						</div>
 					</div>
-					<a href="/about" class="footer-link">{isEn ? "About Me" : "소개"}</a>
+					<div class="footer-links">
+						<a href="/about/" class="footer-link">{isEn ? "About" : "소개"}</a>
+						<a href="/categories/" class="footer-link">{isEn ? "Categories" : "전체 카테고리"}</a>
+					</div>
 				</div>
 			</aside>
 
 			<!-- Main Content -->
-			<main class="main-content">
-				<div class="bg-orb orb-1"></div>
+			<div class="main-content">
 				<slot />
-			</main>
+			</div>
 		</div>
 
 		<!-- Naver Analytics -->
@@ -353,30 +439,70 @@ const schemaJson = isArticle
 		})();
 		</script>
 
-		<!-- Frosted Cobalt Light / Dark Glass Theme Toggle -->
+		<!-- Nordic Light / Dark Theme Toggle & Mobile Drawer -->
 		<script type="text/javascript" is:inline>
 		(function() {
 			var KEY = 'sj_theme_mode';
-			var btn = document.getElementById('sj-blog-theme-btn');
-			function apply(mode, persist) {
-				var next = mode === 'light' ? 'light' : 'dark';
+			var isEnDoc = document.documentElement.lang === 'en';
+			var buttons = document.querySelectorAll('[data-sj-theme-toggle-btn]');
+
+			function syncThemeUI(mode) {
+				buttons.forEach(function(btn) {
+					var sun = btn.querySelector('[data-theme-sun]');
+					var moon = btn.querySelector('[data-theme-moon]');
+					var label = btn.querySelector('[data-theme-label]');
+					if (sun) sun.style.display = mode === 'dark' ? 'inline-flex' : 'none';
+					if (moon) moon.style.display = mode === 'dark' ? 'none' : 'inline-flex';
+					if (label) {
+						label.textContent = isEnDoc
+							? (mode === 'dark' ? 'Light' : 'Dark')
+							: (mode === 'dark' ? '라이트' : '다크');
+					}
+				});
+			}
+
+			function applyTheme(mode, persist) {
+				var next = mode === 'dark' ? 'dark' : 'light';
 				document.documentElement.setAttribute('data-sj-theme', next);
 				if (persist) {
 					try { localStorage.setItem(KEY, next); } catch (e) {}
 				}
-				if (btn) {
-					btn.textContent = next === 'light' ? '☀️ Light' : '🌙 Dark';
-				}
+				syncThemeUI(next);
+				try {
+					window.dispatchEvent(new CustomEvent('sj-theme-change', { detail: { theme: next } }));
+				} catch (e) {}
 			}
+
 			var saved = null;
 			try { saved = localStorage.getItem(KEY); } catch (e) {}
-			apply(saved === 'light' ? 'light' : 'dark', false);
-			if (btn) {
+			applyTheme(saved === 'dark' ? 'dark' : 'light', false);
+
+			buttons.forEach(function(btn) {
 				btn.addEventListener('click', function() {
-					var cur = document.documentElement.getAttribute('data-sj-theme') || 'dark';
-					apply(cur === 'light' ? 'dark' : 'light', true);
+					var cur = document.documentElement.getAttribute('data-sj-theme') || 'light';
+					applyTheme(cur === 'dark' ? 'light' : 'dark', true);
 				});
+			});
+
+			// Mobile Sidebar Drawer
+			var sidebar = document.getElementById('sj-sidebar');
+			var backdrop = document.getElementById('sj-sidebar-backdrop');
+			var openBtn = document.getElementById('sj-mobile-menu-btn');
+			var closeBtn = document.getElementById('sj-sidebar-close-btn');
+
+			function setDrawer(open) {
+				if (!sidebar || !backdrop) return;
+				sidebar.classList.toggle('open', open);
+				backdrop.classList.toggle('open', open);
+				if (openBtn) openBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
 			}
+
+			if (openBtn) openBtn.addEventListener('click', function() { setDrawer(true); });
+			if (closeBtn) closeBtn.addEventListener('click', function() { setDrawer(false); });
+			if (backdrop) backdrop.addEventListener('click', function() { setDrawer(false); });
+			document.addEventListener('keydown', function(e) {
+				if (e.key === 'Escape') setDrawer(false);
+			});
 		})();
 		</script>
 	</body>

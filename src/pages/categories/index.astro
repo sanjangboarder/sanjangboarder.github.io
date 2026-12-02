@@ -5,37 +5,35 @@ import Layout from '../../layouts/Layout.astro';
 const allPosts = await getCollection('posts');
 
 // 카테고리별 포스트 개수 집계 (Sample 제외)
-const categoryCounts = allPosts.reduce((acc, post) => {
+const categoryCounts = allPosts.reduce((acc: Record<string, number>, post) => {
   const category = post.data.category || '미분류';
-  if (category === 'Sample') return acc; // Sample 제외
+  if (category === 'Sample') return acc;
   acc[category] = (acc[category] || 0) + 1;
   return acc;
 }, {});
 
-const categories = Object.keys(categoryCounts).sort();
+const categories = Object.keys(categoryCounts).sort((a, b) => categoryCounts[b] - categoryCounts[a]);
 ---
 
-<Layout 
-  title="Categories - 산장보더" 
+<Layout
+  title="Categories - 산장보더"
   description="산장보더 블로그의 전체 카테고리 목록입니다. 바다낚시 조행기, 낚시용품 리뷰, 생활낚시 팁, IT 소프트웨어 및 자동차 등 다양한 주제별 글을 탐색해 보세요. 26년 선상낚시 노하우와 내돈내산 솔직 후기가 가득합니다."
 >
   <main class="container">
-    <div class="bg-orb orb-1"></div>
-    
     <header class="page-header">
-      <h1 class="gradient-text">Categories</h1>
-      <p>관심 있는 주제를 선택해 보세요.</p>
+      <div class="eyebrow mono">TAXONOMY</div>
+      <h1>Categories</h1>
+      <p>관심 있는 주제별 기록을 선택해 살펴보세요.</p>
     </header>
 
     <div class="category-grid">
       {categories.map((category) => (
-        <a href={`/categories/${category}`} class="category-card glass">
+        <a href={`/categories/${category}/`} class="category-card">
           <div class="category-info">
-            <span class="icon">📂</span>
             <h3>{category}</h3>
-            <span class="count">{categoryCounts[category]} posts</span>
+            <span class="count mono tabular-nums">{categoryCounts[category].toLocaleString()} posts</span>
           </div>
-          <div class="arrow">→</div>
+          <span class="arrow" aria-hidden="true">→</span>
         </a>
       ))}
     </div>
@@ -43,58 +41,94 @@ const categories = Object.keys(categoryCounts).sort();
 </Layout>
 
 <style>
-  .container {
-    padding: 150px 2rem 80px;
-    max-width: 1000px;
-    margin: 0 auto;
+  .page-header {
+    text-align: left;
+    margin-bottom: 2rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--p-border);
   }
 
-  .page-header {
-    text-align: center;
-    margin-bottom: 5rem;
+  .eyebrow {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--p-accent);
+    letter-spacing: 0.08em;
+    margin-bottom: 0.45rem;
   }
 
   .page-header h1 {
-    font-size: 4rem;
+    font-size: clamp(1.8rem, 3.6vw, 2.5rem);
+    margin-bottom: 0.45rem;
+  }
+
+  .page-header p {
+    font-size: 0.95rem;
+    color: var(--p-secondary);
   }
 
   .category-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 2rem;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
   }
 
   .category-card {
-    padding: 2.5rem;
+    padding: 1.35rem 1.5rem;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    color: var(--text-color);
+    gap: 1rem;
+    background: var(--p-surface);
+    border: 1px solid var(--p-border);
+    border-radius: 16px;
+    color: var(--p-text);
     text-decoration: none;
+    transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+  }
+
+  .category-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--p-border-hover);
+    box-shadow: var(--p-shadow-md);
+  }
+
+  .category-info {
+    min-width: 0;
   }
 
   .category-info h3 {
-    font-size: 1.5rem;
-    margin: 0.5rem 0;
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--p-text);
+    margin-bottom: 0.35rem;
+    transition: color 0.14s ease;
+    word-break: keep-all;
+  }
+
+  .category-card:hover .category-info h3 {
+    color: var(--p-accent);
   }
 
   .count {
-    font-size: 0.9rem;
-    color: var(--text-muted);
-  }
-
-  .icon {
-    font-size: 1.5rem;
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--p-muted);
+    background: var(--p-surface-subtle);
+    border: 1px solid var(--p-border);
+    padding: 0.15rem 0.5rem;
+    border-radius: 6px;
   }
 
   .arrow {
-    font-size: 1.5rem;
-    opacity: 0.2;
-    transition: transform 0.3s, opacity 0.3s;
+    font-size: 1rem;
+    color: var(--p-muted);
+    flex-shrink: 0;
+    transition: transform 0.14s ease, color 0.14s ease;
   }
 
   .category-card:hover .arrow {
-    opacity: 1;
-    transform: translateX(10px);
+    color: var(--p-accent);
+    transform: translateX(3px);
   }
 </style>

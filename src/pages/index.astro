@@ -4,452 +4,513 @@ import { getCollection } from 'astro:content';
 
 // 게시글 데이터 가져오기 (최신순 12개, Sample 및 영어 포스트 제외)
 const allPosts = await getCollection('posts');
-const latestPosts = allPosts
-  .filter(post => post.data.category !== 'Sample' && (!post.data.lang || post.data.lang === 'ko'))
+const koPosts = allPosts.filter(
+  post => post.data.category !== 'Sample' && (!post.data.lang || post.data.lang === 'ko')
+);
+const koPostsCount = koPosts.length;
+const latestPosts = koPosts
   .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
   .slice(0, 12);
 ---
 
-<Layout 
-	title="산장보더 - Premium AI Fishing & Life Blog"
+<Layout
+	title="산장보더 - Fishing & Smart Life Journal"
 	description="26년 선상낚시의 정수와 스마트한 라이프스타일! 산장보더의 생생한 바다낚시 조행기, 내돈내산 낚시장비 솔직 리뷰, 실전 낚시 포인트 및 최신 IT 테크 정보를 깊이 있는 고품질 콘텐츠로 공유합니다."
 >
 	<main class="container">
 		<header class="hero">
 			<div class="hero-content">
-				<div class="badge">EST. 2016 • AI REBORN 2026</div>
-				<h1 class="gradient-text">기록을 예술로, 경험을 정보로.</h1>
+				<div class="hero-eyebrow mono">EST. 2016 · FISHING &amp; SMART LIFE JOURNAL</div>
+				<h1>기록을 예술로, 경험을 정보로.</h1>
 				<p class="hero-desc">
-					바다생활낚시의 정수와 스마트한 라이프 스타일. 산장보더의 모든 경험을 콘텐츠로 만들었습니다.
+					바다생활낚시의 정수와 스마트한 라이프 스타일. 산장보더의 모든 현장 경험을 깊이 있는 기록으로 담았습니다.
 				</p>
 			</div>
 		</header>
 
-		<!-- 2027 Tide Calendar Feature Banner -->
+		<!-- 2027 Tide Calendar Feature Card -->
 		<section class="tide-feature-banner-wrap">
-			<a href="/tide-calendar" class="tide-feature-banner glass">
-				<div class="tfb-glow"></div>
+			<a href="/tide-calendar/" class="tide-feature-banner">
 				<div class="tfb-left">
 					<div class="tfb-badge-row">
-						<span class="tfb-badge">✨ 2027 NEW SERVICE</span>
-						<span class="tfb-pill">GOOGLE / APPLE CALENDAR SYNC</span>
+						<span class="tfb-badge">2027 SERVICE</span>
+						<span class="tfb-pill mono">GOOGLE · APPLE CALENDAR SYNC</span>
 					</div>
 					<h2 class="tfb-title">
-						🌊 2027 서해 물때표 구글 캘린더 오픈!
+						<svg class="tfb-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+						<span>2027 서해 물때표 구글 캘린더</span>
 					</h2>
 					<p class="tfb-desc">
-						인천부터 목포까지 9대 거점 <strong>[어종 맞춤 출조 신호등]</strong>과 <strong>[해루질 황금 간조물때]</strong>를 내 스마트폰 캘린더에 바로 등록하세요.
+						인천부터 목포까지 서해 9대 거점 <strong>어종 맞춤 출조 신호등</strong>과 <strong>해루질 황금 간조물때</strong>를 내 스마트폰 캘린더에 바로 구독하세요.
 					</p>
 					<div class="tfb-tags">
-						<span class="tfb-tag tag-green">🟢 최고 (황금조류)</span>
-						<span class="tfb-tag tag-yellow">🟡 양호 (추천)</span>
-						<span class="tfb-tag tag-blue">🤿 마이너스 간조</span>
-						<span class="tfb-tag tag-free">⚡ 100% 무료 구독</span>
+						<span class="tfb-tag"><span class="sig sig-green"></span>출조 신호등 4단계</span>
+						<span class="tfb-tag"><span class="sig sig-accent"></span>최저 간조 · 안전 퇴수</span>
+						<span class="tfb-tag">서해 9대 거점</span>
+						<span class="tfb-tag">100% 무료 구독</span>
 					</div>
 				</div>
 				<div class="tfb-right">
-					<div class="tfb-btn">
-						<span>물때 캘린더 보러가기</span>
-						<span class="tfb-arrow">→</span>
-					</div>
+					<span class="tfb-btn">
+						<span>물때 캘린더 보기</span>
+						<svg class="tfb-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+					</span>
 				</div>
 			</a>
 		</section>
 
 		<section id="posts" class="posts-section">
 			<div class="section-header">
-				<h2 class="section-title">Latest Stories</h2>
+				<div>
+					<h2 class="section-title">Latest Stories</h2>
+					<p class="section-sub">최신 조행기 · 장비 리뷰 · 테크 노트</p>
+				</div>
+				<a href="/posts/" class="section-more">전체 글 ({koPostsCount.toLocaleString()}) →</a>
 			</div>
 
 			<div class="posts-grid">
 				{latestPosts.length > 0 ? (
 					latestPosts.map((post) => (
-						<article class="post-card glass">
-							<a href={`/posts/${post.slug}`} class="card-link">
+						<article class="post-card">
+							<a href={`/posts/${post.slug}/`} class="card-link">
 								<div class="card-content">
 									<div class="card-meta">
 										<span class="category-tag">{post.data.category}</span>
-										<span class="card-date">{post.data.date.toLocaleDateString('ko-KR')}</span>
+										<time class="card-date mono tabular-nums">{post.data.date.toLocaleDateString('ko-KR')}</time>
 									</div>
 									<h3 class="card-title">{post.data.title}</h3>
 									<p class="card-desc">{post.data.description}</p>
 									<div class="card-footer">
-										<span class="read-more">Read Full Story</span>
-										<div class="arrow-icon">→</div>
+										<span class="read-more">자세히 읽기</span>
+										<span class="arrow-icon" aria-hidden="true">→</span>
 									</div>
 								</div>
 							</a>
 						</article>
 					))
 				) : (
-					<div class="no-posts glass">
-						<p>아직 포스트가 없습니다. 마이그레이션된 글을 src/content/posts 폴더에 넣어주세요!</p>
+					<div class="no-posts">
+						<p>아직 포스트가 없습니다. 마이그레이션된 글을 src/content/posts 폴더에 넣어주세요.</p>
 					</div>
 				)}
 			</div>
 
 			<div class="archive-btn-wrapper">
-				<a href="/posts" class="archive-btn glass">전체 포스트 아카이브 보러가기 ({allPosts.length}개) →</a>
+				<a href="/posts/" class="archive-btn">전체 포스트 아카이브 보러가기 ({koPostsCount.toLocaleString()}개) →</a>
 			</div>
 		</section>
 	</main>
 </Layout>
 
 <style>
-	/* Hero */
+	/* Nordic Hero Banner */
 	.hero {
-		padding: 2.2rem 2.8rem;
+		padding: 2.5rem 2.75rem;
 		position: relative;
-		background: linear-gradient(to right, rgba(11, 15, 26, 0.85), rgba(11, 15, 26, 0.45)), url('/images/hero-bg.png');
+		background: linear-gradient(105deg, rgba(19, 18, 16, 0.86) 0%, rgba(19, 18, 16, 0.56) 60%, rgba(15, 76, 92, 0.44) 100%), url('/images/hero-bg.png');
 		background-size: cover;
 		background-position: center;
-		border-radius: 1.8rem;
-		margin-top: 1rem;
-		border: 1px solid rgba(255, 255, 255, 0.08);
+		border-radius: 18px;
+		border: 1px solid var(--p-border);
 		overflow: hidden;
 	}
+
 	.hero-content {
-		max-width: 900px;
+		max-width: 760px;
 		text-align: left;
 	}
-	.badge {
+
+	.hero-eyebrow {
 		display: inline-block;
-		padding: 0.35rem 0.9rem;
-		background: rgba(255, 255, 255, 0.04);
-		border: 1px solid rgba(255, 255, 255, 0.1);
-		border-radius: 100px;
+		padding: 0.28rem 0.72rem;
+		background: rgba(245, 242, 235, 0.12);
+		border: 1px solid rgba(245, 242, 235, 0.24);
+		border-radius: 999px;
 		font-size: 0.68rem;
-		font-weight: 700;
-		color: var(--text-muted);
-		letter-spacing: 0.12em;
-		margin-bottom: 0.85rem;
+		font-weight: 600;
+		color: #F5F2EB;
+		letter-spacing: 0.08em;
+		margin-bottom: 0.9rem;
 	}
+
 	.hero h1 {
-		font-size: clamp(1.6rem, 3.2vw, 2.4rem);
-		margin-bottom: 0.75rem;
-		line-height: 1.25;
-		color: #ffffff;
+		font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+		margin-bottom: 0.7rem;
+		line-height: 1.24;
+		color: #F5F2EB;
 		word-break: keep-all;
 	}
+
 	.hero-desc {
-		font-size: 1.05rem;
-		color: #cbd5e1;
-		line-height: 1.6;
-		max-width: 780px;
+		font-size: 1rem;
+		color: #D6D1C7;
+		line-height: 1.65;
+		max-width: 680px;
 		word-break: keep-all;
 	}
 
-	/* Posts Section */
-	.posts-section {
-		padding: 40px 0 100px;
-	}
-	.section-header {
-		margin-bottom: 4rem;
-		border-bottom: 1px solid var(--border-color);
-		padding-bottom: 1rem;
-	}
-	.section-header h2 {
-		font-size: 1.8rem;
-		font-family: 'Outfit', sans-serif;
-		color: var(--text-color);
-		letter-spacing: -0.01em;
-	}
-
-	.posts-grid {
-		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-		gap: 2.5rem;
-	}
-
-	.post-card {
-		height: 100%;
-		overflow: hidden;
-		transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-		background: var(--card-bg);
-	}
-	.post-card:hover {
-		background: var(--card-bg);
-		border-color: var(--accent);
-		transform: translateY(-10px);
-	}
-	
-	.card-link {
-		display: flex;
-		flex-direction: column;
-		height: 100%;
-		text-decoration: none;
-	}
-
-	.card-image {
-		height: 220px;
-		overflow: hidden;
-		position: relative;
-	}
-	.card-image img {
-		width: 100%;
-		height: 100%;
-		object-fit: cover;
-		transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
-	}
-	.post-card:hover .card-image img {
-		transform: scale(1.05);
-	}
-
-	.card-content {
-		padding: 2rem;
-		flex: 1;
-		display: flex;
-		flex-direction: column;
-	}
-	.card-meta {
-		display: flex;
-		gap: 1rem;
-		align-items: center;
-		margin-bottom: 1.25rem;
-	}
-	.category-tag {
-		font-size: 0.65rem;
-		font-weight: 800;
-		color: var(--accent);
-		text-transform: uppercase;
-		letter-spacing: 0.1em;
-	}
-	.card-date {
-		font-size: 0.8rem;
-		color: var(--text-muted);
-	}
-	.card-title {
-		font-size: 1.35rem;
-		margin-bottom: 1rem;
-		line-height: 1.4;
-		font-weight: 700;
-		color: var(--text-color);
-		transition: color 0.3s ease;
-	}
-	.post-card:hover .card-title {
-		color: var(--accent-light);
-	}
-	.post-card:visited .card-title {
-		color: var(--text-muted);
-	}
-	.card-desc {
-		color: var(--text-muted);
-		font-size: 0.95rem;
-		line-height: 1.6;
-		margin-bottom: 2rem;
-		display: -webkit-box;
-		-webkit-line-clamp: 2;
-		-webkit-box-orient: vertical;
-		overflow: hidden;
-	}
-	.card-footer {
-		margin-top: auto;
-		display: flex;
-		justify-content: space-between;
-		align-items: center;
-		padding-top: 1.5rem;
-		border-top: 1px solid var(--border-color);
-	}
-	.read-more {
-		font-weight: 700;
-		font-size: 0.8rem;
-		color: var(--text-muted);
-		text-transform: uppercase;
-		letter-spacing: 0.05em;
-	}
-	.arrow-icon {
-		color: var(--text-muted);
-		transition: transform 0.3s ease;
-	}
-	.post-card:hover .arrow-icon {
-		transform: translateX(5px);
-		color: var(--accent);
-	}
-
-	.no-posts {
-		grid-column: 1 / -1;
-		padding: 5rem;
-		text-align: center;
-		color: var(--text-muted);
-	}
-
-	.archive-btn-wrapper {
-		display: flex;
-		justify-content: center;
-		margin-top: 3.5rem;
-	}
-	.archive-btn {
-		display: inline-flex;
-		align-items: center;
-		padding: 1.1rem 2.8rem;
-		border-radius: 100px;
-		font-weight: 700;
-		font-size: 1.1rem;
-		color: var(--text-color);
-		transition: all 0.3s ease;
-		border: 1px solid var(--border-color);
-	}
-	.archive-btn:hover {
-		background: var(--accent);
-		transform: translateY(-2px);
-		border-color: var(--accent);
-		color: #ffffff;
-	}
-
-	/* Tide Calendar Highlight Banner */
+	/* 2027 Tide Calendar Feature Card */
 	.tide-feature-banner-wrap {
-		margin: 2rem 0 3.5rem;
+		margin: 1.5rem 0 2.75rem;
 	}
 
 	.tide-feature-banner {
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
-		padding: 2.2rem 2.8rem;
-		border-radius: 1.6rem;
+		gap: 2rem;
+		padding: 1.75rem 2rem;
+		border-radius: 16px;
 		text-decoration: none;
-		position: relative;
-		overflow: hidden;
-		border: 1px solid rgba(6, 182, 212, 0.3);
-		background: linear-gradient(135deg, #173ba8 0%, #0f1c3f 55%, #0d6e6e 100%);
-		transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-		box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+		background: var(--p-surface);
+		border: 1px solid var(--p-border);
+		border-left: 4px solid var(--p-accent);
+		transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
 	}
 
 	.tide-feature-banner:hover {
-		transform: translateY(-4px);
-		border-color: rgba(6, 182, 212, 0.65);
-		box-shadow: 0 15px 40px rgba(6, 182, 212, 0.25);
-	}
-
-	.tfb-glow {
-		position: absolute;
-		top: -40px;
-		right: 10%;
-		width: 250px;
-		height: 250px;
-		background: radial-gradient(circle, rgba(6, 182, 212, 0.25), transparent 70%);
-		pointer-events: none;
+		transform: translateY(-2px);
+		border-color: var(--p-border-hover);
+		border-left-color: var(--p-accent);
+		box-shadow: var(--p-shadow-md);
 	}
 
 	.tfb-left {
-		max-width: 720px;
-		z-index: 1;
+		max-width: 680px;
+		min-width: 0;
 	}
 
 	.tfb-badge-row {
 		display: flex;
-		gap: 0.5rem;
+		gap: 0.45rem;
 		align-items: center;
-		margin-bottom: 0.85rem;
+		margin-bottom: 0.75rem;
 		flex-wrap: wrap;
 	}
 
 	.tfb-badge {
-		font-size: 0.72rem;
-		font-weight: 800;
-		padding: 0.3rem 0.75rem;
-		border-radius: 100px;
-		background: linear-gradient(135deg, #0284c7, #06b6d4);
-		color: #ffffff;
-		letter-spacing: 0.05em;
+		font-size: 0.7rem;
+		font-weight: 700;
+		padding: 0.22rem 0.62rem;
+		border-radius: 6px;
+		background: var(--p-accent-soft);
+		border: 1px solid var(--p-accent-border);
+		color: var(--p-accent);
+		letter-spacing: 0.04em;
 	}
 
 	.tfb-pill {
-		font-size: 0.7rem;
-		font-weight: 700;
-		padding: 0.3rem 0.7rem;
-		border-radius: 100px;
-		background: rgba(255, 255, 255, 0.06);
-		border: 1px solid rgba(255, 255, 255, 0.12);
-		color: #94a3b8;
-		letter-spacing: 0.05em;
+		font-size: 0.68rem;
+		font-weight: 600;
+		padding: 0.22rem 0.6rem;
+		border-radius: 6px;
+		background: var(--p-surface-2);
+		border: 1px solid var(--p-border);
+		color: var(--p-secondary);
+		letter-spacing: 0.03em;
 	}
 
 	.tfb-title {
-		font-size: clamp(1.4rem, 3vw, 1.9rem);
-		font-weight: 800;
-		color: #ffffff;
-		margin-bottom: 0.75rem;
-		line-height: 1.25;
+		display: flex;
+		align-items: center;
+		gap: 0.55rem;
+		font-size: clamp(1.22rem, 2.4vw, 1.55rem);
+		font-weight: 700;
+		color: var(--p-text);
+		margin-bottom: 0.55rem;
+		line-height: 1.3;
+	}
+
+	.tfb-icon {
+		width: 22px;
+		height: 22px;
+		color: var(--p-accent);
+		flex-shrink: 0;
 	}
 
 	.tfb-desc {
-		font-size: 1rem;
-		color: #cbd5e1;
+		font-size: 0.94rem;
+		color: var(--p-secondary);
 		line-height: 1.6;
-		margin-bottom: 1.25rem;
+		margin-bottom: 1rem;
+		word-break: keep-all;
 	}
 
 	.tfb-desc strong {
-		color: #38bdf8;
+		color: var(--p-text);
+		font-weight: 600;
 	}
 
 	.tfb-tags {
 		display: flex;
-		gap: 0.5rem;
+		gap: 0.45rem;
 		flex-wrap: wrap;
 	}
 
 	.tfb-tag {
-		font-size: 0.78rem;
-		font-weight: 700;
-		padding: 0.3rem 0.65rem;
+		display: inline-flex;
+		align-items: center;
+		gap: 0.35rem;
+		font-size: 0.75rem;
+		font-weight: 600;
+		padding: 0.24rem 0.6rem;
 		border-radius: 6px;
-		background: rgba(0, 0, 0, 0.35);
-		border: 1px solid rgba(255, 255, 255, 0.08);
-		color: #e2e8f0;
+		background: var(--p-surface-subtle);
+		border: 1px solid var(--p-border);
+		color: var(--p-secondary);
 	}
 
-	.tag-green { border-color: rgba(34, 197, 94, 0.4); color: #86efac; }
-	.tag-yellow { border-color: rgba(234, 179, 8, 0.4); color: #fde047; }
-	.tag-blue { border-color: rgba(56, 189, 248, 0.4); color: #7dd3fc; }
-	.tag-free { border-color: rgba(168, 85, 247, 0.4); color: #d8b4fe; }
+	.sig {
+		width: 7px;
+		height: 7px;
+		border-radius: 999px;
+		display: inline-block;
+	}
+
+	.sig-green {
+		background: #10b981;
+	}
+
+	.sig-accent {
+		background: var(--p-accent);
+	}
 
 	.tfb-right {
-		margin-left: 2rem;
 		flex-shrink: 0;
-		z-index: 1;
 	}
 
 	.tfb-btn {
 		display: inline-flex;
 		align-items: center;
-		gap: 0.6rem;
-		padding: 1.1rem 2rem;
-		background: linear-gradient(135deg, #0284c7, #06b6d4);
-		color: #ffffff;
-		font-size: 1.05rem;
-		font-weight: 800;
-		border-radius: 100px;
-		box-shadow: 0 4px 20px rgba(6, 182, 212, 0.4);
-		transition: all 0.25s ease;
+		gap: 0.45rem;
+		padding: 0.8rem 1.35rem;
+		background: var(--p-accent);
+		color: var(--p-accent-ink);
+		font-size: 0.9rem;
+		font-weight: 600;
+		border-radius: 12px;
 		white-space: nowrap;
+		transition: opacity 0.15s ease;
 	}
 
 	.tide-feature-banner:hover .tfb-btn {
-		transform: scale(1.05);
-		box-shadow: 0 6px 25px rgba(6, 182, 212, 0.6);
+		opacity: 0.92;
 	}
 
 	.tfb-arrow {
-		font-size: 1.2rem;
-		transition: transform 0.25s ease;
+		width: 16px;
+		height: 16px;
+		transition: transform 0.15s ease;
 	}
 
 	.tide-feature-banner:hover .tfb-arrow {
-		transform: translateX(4px);
+		transform: translateX(3px);
+	}
+
+	/* Latest Posts Section */
+	.posts-section {
+		padding: 0.5rem 0 2rem;
+	}
+
+	.section-header {
+		display: flex;
+		align-items: flex-end;
+		justify-content: space-between;
+		gap: 1rem;
+		margin-bottom: 1.5rem;
+		padding-bottom: 0.9rem;
+		border-bottom: 1px solid var(--p-border);
+	}
+
+	.section-title {
+		font-size: 1.45rem;
+		font-weight: 700;
+		color: var(--p-text);
+		letter-spacing: -0.02em;
+	}
+
+	.section-sub {
+		font-size: 0.86rem;
+		color: var(--p-muted);
+		margin-top: 0.2rem;
+	}
+
+	.section-more {
+		font-size: 0.84rem;
+		font-weight: 600;
+		color: var(--p-accent);
+		text-decoration: none;
+		white-space: nowrap;
+	}
+
+	.section-more:hover {
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
+
+	.posts-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+		gap: 1.25rem;
+	}
+
+	.post-card {
+		height: 100%;
+		background: var(--p-surface);
+		border: 1px solid var(--p-border);
+		border-radius: 16px;
+		overflow: hidden;
+		transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+	}
+
+	.post-card:hover {
+		transform: translateY(-2px);
+		border-color: var(--p-border-hover);
+		box-shadow: var(--p-shadow-md);
+	}
+
+	.card-link {
+		display: flex;
+		flex-direction: column;
+		height: 100%;
+		text-decoration: none;
+		color: inherit;
+	}
+
+	.card-content {
+		padding: 1.5rem;
+		flex: 1;
+		display: flex;
+		flex-direction: column;
+	}
+
+	.card-meta {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 0.75rem;
+		margin-bottom: 0.9rem;
+	}
+
+	.category-tag {
+		font-size: 0.7rem;
+		font-weight: 600;
+		color: var(--p-accent);
+		background: var(--p-accent-soft);
+		border: 1px solid var(--p-accent-border);
+		padding: 0.16rem 0.5rem;
+		border-radius: 6px;
+		max-width: 170px;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+
+	.card-date {
+		font-size: 0.75rem;
+		color: var(--p-muted);
+		flex-shrink: 0;
+	}
+
+	.card-title {
+		font-size: 1.12rem;
+		font-weight: 700;
+		line-height: 1.45;
+		margin-bottom: 0.65rem;
+		color: var(--p-text);
+		transition: color 0.14s ease;
+		word-break: keep-all;
+	}
+
+	.post-card:hover .card-title {
+		color: var(--p-accent);
+	}
+
+	.card-desc {
+		color: var(--p-secondary);
+		font-size: 0.88rem;
+		line-height: 1.6;
+		margin-bottom: 1.25rem;
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+	}
+
+	.card-footer {
+		margin-top: auto;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding-top: 0.9rem;
+		border-top: 1px solid var(--p-border);
+	}
+
+	.read-more {
+		font-weight: 600;
+		font-size: 0.78rem;
+		color: var(--p-muted);
+	}
+
+	.arrow-icon {
+		font-size: 0.9rem;
+		color: var(--p-muted);
+		transition: transform 0.14s ease, color 0.14s ease;
+	}
+
+	.post-card:hover .read-more,
+	.post-card:hover .arrow-icon {
+		color: var(--p-accent);
+	}
+
+	.post-card:hover .arrow-icon {
+		transform: translateX(3px);
+	}
+
+	.no-posts {
+		grid-column: 1 / -1;
+		padding: 3rem;
+		text-align: center;
+		background: var(--p-surface);
+		border: 1px solid var(--p-border);
+		border-radius: 16px;
+		color: var(--p-muted);
+	}
+
+	.archive-btn-wrapper {
+		display: flex;
+		justify-content: center;
+		margin-top: 2.5rem;
+	}
+
+	.archive-btn {
+		display: inline-flex;
+		align-items: center;
+		padding: 0.85rem 1.75rem;
+		border-radius: 12px;
+		font-weight: 600;
+		font-size: 0.92rem;
+		background: var(--p-surface);
+		color: var(--p-text);
+		border: 1px solid var(--p-border);
+		text-decoration: none;
+		transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+	}
+
+	.archive-btn:hover {
+		background: var(--p-accent);
+		border-color: var(--p-accent);
+		color: var(--p-accent-ink);
 	}
 
 	@media (max-width: 900px) {
 		.tide-feature-banner {
 			flex-direction: column;
 			align-items: flex-start;
-			padding: 1.8rem;
+			gap: 1.25rem;
+			padding: 1.4rem;
 		}
 		.tfb-right {
-			margin-left: 0;
-			margin-top: 1.5rem;
 			width: 100%;
 		}
 		.tfb-btn {
@@ -460,14 +521,16 @@ const latestPosts = allPosts
 
 	@media (max-width: 768px) {
 		.hero {
-			padding: 1.8rem 1.4rem;
+			padding: 1.75rem 1.35rem;
 		}
 		.hero h1 {
-			font-size: clamp(1.3rem, 5.2vw, 1.75rem);
+			font-size: clamp(1.35rem, 5.2vw, 1.8rem);
 		}
 		.hero-desc {
-			font-size: 0.95rem;
+			font-size: 0.92rem;
 		}
-		.posts-grid { grid-template-columns: 1fr; }
+		.posts-grid {
+			grid-template-columns: 1fr;
+		}
 	}
 </style>

@@ -1,12 +1,13 @@
 <div id="search" class="search-wrapper"></div>
 
 <script is:inline>
-  window.addEventListener('DOMContentLoaded', (event) => {
-    const lang = document.documentElement.lang || 'ko';
-    const isEn = lang === 'en';
-    
-    new PagefindUI({ 
-      element: "#search", 
+  window.addEventListener('DOMContentLoaded', function() {
+    if (typeof PagefindUI === 'undefined') return;
+    var lang = document.documentElement.lang || 'ko';
+    var isEn = lang === 'en';
+
+    new PagefindUI({
+      element: "#search",
       showSubResults: true,
       translations: isEn ? {
         placeholder: "Search posts...",
@@ -44,83 +45,110 @@
 </script>
 
 <style is:global>
-  :root {
-    --pagefind-ui-primary: var(--accent);
-    --pagefind-ui-text: var(--text-color);
-    --pagefind-ui-background: rgba(255, 255, 255, 0.03);
-    --pagefind-ui-border: var(--border-color);
-    --pagefind-ui-tag: var(--accent-light);
+  :root,
+  html[data-sj-theme="light"],
+  html[data-sj-theme="dark"] {
+    --pagefind-ui-scale: 0.85;
+    --pagefind-ui-primary: var(--p-accent);
+    --pagefind-ui-text: var(--p-text);
+    --pagefind-ui-background: var(--p-surface);
+    --pagefind-ui-border: var(--p-border);
+    --pagefind-ui-tag: var(--p-surface-2);
     --pagefind-ui-border-width: 1px;
-    --pagefind-ui-border-radius: 12px;
+    --pagefind-ui-border-radius: 10px;
     --pagefind-ui-image-border-radius: 8px;
     --pagefind-ui-image-box-ratio: 3 / 2;
-    --pagefind-ui-font: 'Pretendard', sans-serif;
+    --pagefind-ui-font: var(--ui-font);
   }
 
   .search-wrapper {
-    margin-bottom: 2rem;
+    margin: 0;
+  }
+
+  .pagefind-ui .pagefind-ui__search-input {
+    background: var(--p-surface) !important;
+    border: 1px solid var(--p-border) !important;
+    color: var(--p-text) !important;
+    font-weight: 500;
+    height: 38px !important;
+    font-size: 0.84rem !important;
+    border-radius: 10px !important;
+    transition: border-color 0.14s ease;
+  }
+
+  .pagefind-ui .pagefind-ui__search-input:focus {
+    outline: none !important;
+    border-color: var(--p-accent) !important;
+  }
+
+  .pagefind-ui .pagefind-ui__search-input::placeholder {
+    color: var(--p-muted) !important;
+    opacity: 1 !important;
+  }
+
+  .pagefind-ui .pagefind-ui__search-clear {
+    background: var(--p-surface-2) !important;
+    color: var(--p-secondary) !important;
+    border-radius: 7px !important;
+    font-size: 0.72rem !important;
   }
 
   .pagefind-ui .pagefind-ui__drawer {
-    background: rgba(15, 17, 26, 0.95) !important;
-    backdrop-filter: blur(20px);
-    border: 1px solid var(--border-color);
-    border-radius: 16px;
-    box-shadow: var(--shadow-lg);
-    padding: 1rem;
+    background: var(--p-surface) !important;
+    border: 1px solid var(--p-border) !important;
+    border-radius: 12px !important;
+    box-shadow: var(--p-shadow-lg) !important;
+    padding: 0.75rem !important;
     margin-top: 0.5rem;
-    max-height: 60vh;
+    max-height: 55vh;
     overflow-y: auto;
     scrollbar-width: thin;
-    scrollbar-color: rgba(129, 140, 248, 0.3) transparent;
+    scrollbar-color: var(--p-border-hover) transparent;
   }
 
-  /* 결과 수 상태 텍스트 완전히 숨기기 */
   .pagefind-ui .pagefind-ui__status {
     display: none !important;
   }
 
-  .pagefind-ui .pagefind-ui__search-input {
-    background: rgba(255, 255, 255, 0.05) !important;
-    border: 1px solid var(--border-color) !important;
-    color: #fff !important;
-    font-weight: 500;
+  .pagefind-ui .pagefind-ui__result {
+    border-top: 1px solid var(--p-border) !important;
+    padding: 0.75rem 0 !important;
   }
 
+  .pagefind-ui .pagefind-ui__result:first-child {
+    border-top: none !important;
+  }
+
+  .pagefind-ui .pagefind-ui__result-title,
   .pagefind-ui .pagefind-ui__result-link {
-    color: var(--accent-light) !important;
-    font-weight: 700 !important;
+    color: var(--p-text) !important;
+    font-weight: 600 !important;
+    font-size: 0.86rem !important;
+  }
+
+  .pagefind-ui .pagefind-ui__result-link:hover {
+    color: var(--p-accent) !important;
   }
 
   .pagefind-ui .pagefind-ui__result-excerpt {
-    color: var(--text-muted) !important;
-    font-size: 0.9rem !important;
+    color: var(--p-secondary) !important;
+    font-size: 0.8rem !important;
+    line-height: 1.5 !important;
   }
 
-  html[data-sj-theme="light"] .pagefind-ui .pagefind-ui__search-input {
-    background: rgba(255, 255, 255, 0.92) !important;
-    border: 1px solid rgba(148, 163, 184, 0.42) !important;
-    color: #0f1c3f !important;
+  .pagefind-ui mark {
+    background: var(--p-accent-soft) !important;
+    color: var(--p-accent) !important;
+    padding: 0 0.2rem;
+    border-radius: 3px;
   }
 
-  html[data-sj-theme="light"] .pagefind-ui .pagefind-ui__search-input::placeholder {
-    color: #64748b !important;
-    opacity: 1 !important;
-  }
-
-  html[data-sj-theme="light"] .pagefind-ui .pagefind-ui__drawer {
-    background: rgba(255, 255, 255, 0.98) !important;
-    border: 1px solid rgba(191, 209, 242, 0.9) !important;
-    box-shadow: 0 20px 45px rgba(15, 28, 63, 0.18) !important;
-  }
-
-  html[data-sj-theme="light"] .pagefind-ui .pagefind-ui__result-title,
-  html[data-sj-theme="light"] .pagefind-ui .pagefind-ui__result-link {
-    color: #0f1c3f !important;
-  }
-
-  html[data-sj-theme="light"] .pagefind-ui .pagefind-ui__result-excerpt {
-    color: #475569 !important;
+  .pagefind-ui .pagefind-ui__button {
+    background: var(--p-surface-2) !important;
+    color: var(--p-text) !important;
+    border: 1px solid var(--p-border) !important;
+    border-radius: 8px !important;
+    font-size: 0.8rem !important;
   }
 </style>
 
