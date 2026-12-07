@@ -5,92 +5,110 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: "pages"
-  cancel-in-progress: false
 
 jobs:
   # ────────────────────────────────────────────
-  # JOB 1: 환경 검증 (빌드 전 사전 점검)
+  # JOB 1: 검증 및 빌드 (PR 및 main 공통 실행)
   # ────────────────────────────────────────────
-  validate:
-    name: Validate Environment
+  build:
+    name: Validate & Build
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+
+      - name: Validate project structure
+        run: |
+          echo "=== Project Structure Check ==="
+          MISSING=0
+          for f in astro.config.mjs src/content/config.ts src/pages/index.astro public/robots.txt engine/validate_posts.py; do
+            if [ -f "$f" ]; then
+              echo "✅ $f"
+            else
+              echo "❌ Missing required file: $f"
+              MISSING=1
+            fi
+          done
+          if [ "$MISSING" -ne 0 ]; then
+            exit 1
+          fi
+          TOTAL=$(find src/content/posts -name "*.md" 2>/dev/null | wc -l)
+          echo "Total markdown posts: $TOTAL"
+
+      - name: Validate all posts (frontmatter, SEO, translations)
+        run: python3 engine/validate_posts.py
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 22
+          package-manager-cache: false
 
       - name: Install dependencies
         run: npm install
 
-      - name: Check Node & npm versions
+      - name: Check toolchain versions
         run: |
           echo "Node version: $(node -v)"
           echo "npm version: $(npm -v)"
           echo "Astro version: $(npx astro --version)"
 
-      - name: Validate project structure
-        run: |
-          echo "=== Project Structure Check ==="
-          echo "astro.config.mjs exists: $(test -f astro.config.mjs && echo '✅' || echo '❌')"
-          echo "src/content/config.ts exists: $(test -f src/content/config.ts && echo '✅' || echo '❌')"
-          echo "src/pages/index.astro exists: $(test -f src/pages/index.astro && echo '✅' || echo '❌')"
-          echo ""
-          echo "=== Content Posts Count ==="
-          TOTAL=$(find src/content/posts -name "*.md" 2>/dev/null | wc -l)
-          echo "Total posts: $TOTAL"
+      - name: Build site (Astro + Sitemap + Pagefind)
+        run: npm run build
 
-      - name: Validate frontmatter (sample check)
+      - name: Verify build artifacts
         run: |
-          echo "=== Frontmatter Validation (first 20 files) ==="
-          ERRORS=0
-          COUNT=0
-          find src/content/posts -name "*.md" | head -20 | while read file; do
-            COUNT=$((COUNT+1))
-            # frontmatter가 ---로 시작하는지 확인
-            if ! head -1 "$file" | grep -q "^---"; then
-              echo "❌ Missing frontmatter: $file"
-              ERRORS=$((ERRORS+1))
+          echo "=== Build Artifact Check ==="
+          MISSING=0
+          for f in dist/index.html dist/en/index.html dist/sitemap-index.xml dist/sitemap.xml dist/pagefind/pagefind.js dist/robots.txt dist/.nojekyll; do
+            if [ -s "$f" ]; then
+              echo "✅ $f ($(wc -c < "$f") bytes)"
+            else
+              echo "❌ Missing or empty build artifact: $f"
+              MISSING=1
             fi
           done
-          echo "✅ Frontmatter sample check complete"
+          if [ "$MISSING" -ne 0 ]; then
+            exit 1
+          fi
+
+      - name: Upload Pages artifact
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./dist
 
   # ────────────────────────────────────────────
-  # JOB 2: 빌드 및 배포
+  # JOB 2: GitHub Pages 배포 (main push / 수동 실행 전용)
   # ────────────────────────────────────────────
-  build-and-deploy:
-    name: Build & Deploy
-    needs: validate
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: "pages"
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
       - name: Setup Pages
-        uses: actions/configure-pages@v4
-
-      - name: Build with Astro
-        uses: withastro/action@v2
-        with:
-          package-manager: npm
+        uses: actions/configure-pages@v6
 
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
       - name: Print deployment URL
         run: |
@@ -99,47 +117,65 @@ jobs:
           echo "==================================="
 
   # ────────────────────────────────────────────
-  # JOB 3: 배포 후 검증 (smoke test)
+  # JOB 3: 배포 후 검증 (실제 실패 감지 + 재시도)
   # ────────────────────────────────────────────
   verify:
     name: Post-Deploy Verification
-    needs: build-and-deploy
+    needs: deploy
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
-      - name: Wait for deployment to propagate
-        run: sleep 30
-
-      - name: Smoke test - Check homepage responds
-        continue-on-error: true
+      - name: Smoke test - Verify live site & core endpoints
         run: |
-          URL="https://sanjangboarder.github.io"
-          echo "Testing: $URL"
-          STATUS=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 "$URL")
-          echo "HTTP Status: $STATUS"
-          if [ "$STATUS" = "200" ]; then
-            echo "✅ Homepage is UP (HTTP 200)"
-          else
-            echo "⚠️ Homepage returned HTTP $STATUS (may still be propagating)"
-          fi
+          BASE_URL="https://sanjangboarder.github.io"
+          ENDPOINTS=(
+            "/"
+            "/en/"
+            "/sitemap.xml"
+            "/pagefind/pagefind.js"
+          )
 
-      - name: Smoke test - Check that HTML contains blog title
-        continue-on-error: true
-        run: |
-          URL="https://sanjangboarder.github.io"
-          CONTENT=$(curl -s --max-time 30 "$URL")
-          if echo "$CONTENT" | grep -q "SANJANG"; then
-            echo "✅ Blog title found in HTML"
-          else
-            echo "⚠️ Blog title not found (may still be propagating)"
-          fi
+          for attempt in $(seq 1 8); do
+            echo "=== Smoke test attempt $attempt/8 ==="
+            ALL_OK=1
+
+            for path in "${ENDPOINTS[@]}"; do
+              URL="${BASE_URL}${path}"
+              STATUS=$(curl -sS -o /tmp/page_body -w "%{http_code}" --max-time 20 -H "Cache-Control: no-cache" "$URL" || echo "000")
+              if [ "$STATUS" != "200" ]; then
+                echo "❌ $URL returned HTTP $STATUS"
+                ALL_OK=0
+              elif [ "$path" = "/" ] && ! grep -q "SANJANGBOARDER" /tmp/page_body; then
+                echo "❌ $URL returned HTTP 200 but missing SANJANGBOARDER brand marker"
+                ALL_OK=0
+              else
+                echo "✅ $URL -> HTTP $STATUS"
+              fi
+            done
+
+            if [ "$ALL_OK" -eq 1 ]; then
+              echo "✅ All post-deploy smoke tests passed!"
+              exit 0
+            fi
+
+            if [ "$attempt" -lt 8 ]; then
+              echo "Waiting 10s before retry..."
+              sleep 10
+            fi
+          done
+
+          echo "❌ Post-deploy verification failed after 8 attempts."
+          exit 1
 
       - name: Deployment summary
         run: |
-          echo "==================================="
-          echo "📋 Deployment Summary"
-          echo "==================================="
-          echo "Repository: sanjangboarder/sanjangboarder.github.io"
-          echo "Branch: main"
-          echo "Site URL: https://sanjangboarder.github.io"
-          echo "Timestamp: $(date -u)"
-          echo "==================================="
+          {
+            echo "## Deployment Summary"
+            echo "- **Repository**: \`sanjangboarder/sanjangboarder.github.io\`"
+            echo "- **Branch**: \`main\`"
+            echo "- **Site URL**: https://sanjangboarder.github.io"
+            echo "- **Verified**: \`/\`, \`/en/\`, \`/sitemap.xml\`, \`/pagefind/pagefind.js\`"
+            echo "- **Timestamp (UTC)**: $(date -u)"
+          } >> "$GITHUB_STEP_SUMMARY"
