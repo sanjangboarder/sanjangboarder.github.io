@@ -22,6 +22,7 @@ const matchingTranslation = post.data.logNo
 
 const isEn = post.data.lang === 'en';
 const postCategory = post.data.category || (isEn ? 'Uncategorized' : '미분류');
+const isNoIndex = Boolean(post.data.noindex || post.slug.startsWith('samples/') || post.data.category === 'Sample');
 
 // Ensure a rich, unique 150-160 character meta description
 let postDescription = post.data.description?.trim();
@@ -39,7 +40,7 @@ if (!postDescription || postDescription.length < 30) {
 }
 ---
 
-<Layout title={post.data.title} description={postDescription} image={post.data.thumbnail} lang={post.data.lang || 'ko'}>
+<Layout title={post.data.title} description={postDescription} image={post.data.thumbnail} lang={post.data.lang || 'ko'} noindex={isNoIndex}>
   <main class="post-container">
     <div class="article-topbar">
       <a href={isEn ? "/en/posts/" : "/posts/"} class="back-pill">
@@ -67,14 +68,6 @@ if (!postDescription || postDescription.length < 30) {
           </time>
         </div>
         <h1>{post.data.title}</h1>
-        {(post.data.source || post.data.logNo) && (
-          <div class="original-link-wrapper">
-            <a href={post.data.source || `https://blog.naver.com/sanjangboarder/${post.data.logNo}`} target="_blank" rel="noopener noreferrer" class="original-link">
-              <span>{isEn ? "Original Naver Blog Post" : "산장보더 네이버 블로그 원본글"}</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        )}
       </header>
 
       <div class="post-body">
@@ -85,11 +78,9 @@ if (!postDescription || postDescription.length < 30) {
 
       <footer class="post-footer">
         <a href={isEn ? "/en/" : "/"} class="btn-back">← {isEn ? "Back to Home" : "홈으로 돌아가기"}</a>
-        {(post.data.source || post.data.logNo) && (
-          <a href={post.data.source || `https://blog.naver.com/sanjangboarder/${post.data.logNo}`} target="_blank" rel="noopener noreferrer" class="btn-source">
-            {isEn ? "Original Post ↗" : "원본 보기 ↗"}
-          </a>
-        )}
+        <a href={`/categories/${postCategory}/`} class="btn-category-more">
+          {isEn ? `More in ${postCategory} →` : `${postCategory} 글 더보기 →`}
+        </a>
       </footer>
     </article>
   </main>
@@ -210,32 +201,6 @@ if (!postDescription || postDescription.length < 30) {
     word-break: keep-all;
   }
 
-  .original-link-wrapper {
-    margin-top: 1rem;
-    display: flex;
-    justify-content: flex-end;
-  }
-
-  .original-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.3rem;
-    font-size: 0.82rem;
-    font-weight: 600;
-    color: var(--p-muted);
-    text-decoration: none;
-    padding: 0.28rem 0.68rem;
-    border-radius: 8px;
-    background: var(--p-surface-subtle);
-    border: 1px solid var(--p-border);
-    transition: color 0.14s ease, border-color 0.14s ease;
-  }
-
-  .original-link:hover {
-    color: var(--p-accent);
-    border-color: var(--p-border-hover);
-  }
-
   /* 마크다운 이미지 레이아웃 */
   .post-body :global(p) {
     margin-bottom: 1.45rem;
@@ -279,7 +244,7 @@ if (!postDescription || postDescription.length < 30) {
   }
 
   .btn-back,
-  .btn-source {
+  .btn-category-more {
     display: inline-flex;
     align-items: center;
     padding: 0.5rem 0.95rem;
@@ -294,7 +259,7 @@ if (!postDescription || postDescription.length < 30) {
   }
 
   .btn-back:hover,
-  .btn-source:hover {
+  .btn-category-more:hover {
     border-color: var(--p-border-hover);
     background: var(--p-surface-2);
     color: var(--p-accent);

@@ -10,9 +10,10 @@ interface Props {
 	lang?: 'ko' | 'en';
 	image?: string;
 	type?: string;
+	noindex?: boolean;
 }
 
-const { title, description, lang = 'ko', image, type } = Astro.props;
+const { title, description, lang = 'ko', image, type, noindex = false } = Astro.props;
 
 const isEn = lang === 'en';
 
@@ -58,6 +59,9 @@ let enUrl = "/en/";
 if (pathname === '/posts' || pathname === '/posts/' || pathname === '/en/posts' || pathname === '/en/posts/') {
   koUrl = "/posts/";
   enUrl = "/en/posts/";
+} else if (pathname === '/privacy' || pathname === '/privacy/' || pathname === '/en/privacy' || pathname === '/en/privacy/') {
+  koUrl = "/privacy/";
+  enUrl = "/en/privacy/";
 } else if (pathname.includes('/posts/')) {
   const match = pathname.match(/\/posts\/(.+)/);
   if (match) {
@@ -82,6 +86,7 @@ if (pathname === '/posts' || pathname === '/posts/' || pathname === '/en/posts' 
 const isAllPostsActive = decodedPath === '/posts/' || decodedPath === '/posts' || decodedPath === '/en/posts/' || decodedPath === '/en/posts';
 
 const siteUrl = Astro.site ? Astro.site.origin : 'https://sanjangboarder.github.io';
+const siteHost = Astro.site ? Astro.site.host : 'sanjangboarder.github.io';
 const canonicalUrl = new URL(pathname, siteUrl).toString();
 
 let koAlternate = null;
@@ -90,6 +95,9 @@ let enAlternate = null;
 if (pathname === '/' || pathname === '/en' || pathname === '/en/') {
   koAlternate = siteUrl + '/';
   enAlternate = siteUrl + '/en/';
+} else if (pathname === '/privacy' || pathname === '/privacy/' || pathname === '/en/privacy' || pathname === '/en/privacy/') {
+  koAlternate = siteUrl + '/privacy/';
+  enAlternate = siteUrl + '/en/privacy/';
 } else if (pathname.includes('/posts/')) {
   const match = pathname.match(/\/posts\/(.+)/);
   if (match) {
@@ -175,7 +183,8 @@ const schemaJson = isArticle
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="alternate icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
-		<meta name="referrer" content="no-referrer" />
+		<meta name="referrer" content="strict-origin-when-cross-origin" />
+		{noindex && <meta name="robots" content="noindex, follow" />}
 		<title>{title} | {isEn ? "Sanjangboarder" : "산장보더"}</title>
 
 		<!-- Apply saved theme before first paint (Nordic Light default) -->
@@ -261,7 +270,7 @@ const schemaJson = isArticle
 							<span class="brand-badge">SJ</span>
 							<span class="brand-meta">
 								<span class="brand-name">SANJANGBOARDER</span>
-								<span class="brand-domain">sanjangboarder.github.io</span>
+								<span class="brand-domain">{siteHost}</span>
 							</span>
 						</a>
 						<button type="button" id="sj-sidebar-close-btn" class="sidebar-close-btn" aria-label={isEn ? "Close menu" : "메뉴 닫기"}>
@@ -372,7 +381,8 @@ const schemaJson = isArticle
 					</div>
 					<div class="footer-links">
 						<a href="/about/" class="footer-link">{isEn ? "About" : "소개"}</a>
-						<a href="/categories/" class="footer-link">{isEn ? "Categories" : "전체 카테고리"}</a>
+						<a href="/categories/" class="footer-link">{isEn ? "Categories" : "카테고리"}</a>
+						<a href={isEn ? "/en/privacy/" : "/privacy/"} class="footer-link">{isEn ? "Privacy" : "개인정보처리방침"}</a>
 					</div>
 				</div>
 			</aside>

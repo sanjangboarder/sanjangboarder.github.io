@@ -12,6 +12,8 @@ const posts = defineCollection({
     thumbnail: z.string().optional().default(''),
     description: z.string().optional().default(''),
     lang: z.enum(['ko', 'en']).optional().default('ko'),
+    noindex: z.boolean().optional().default(false),
+    rewritten: z.boolean().optional().default(false),
   }),
 });
 

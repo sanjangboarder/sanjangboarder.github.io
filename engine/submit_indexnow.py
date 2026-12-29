@@ -1,5 +1,6 @@
 import sys
 import os
+import re
 import json
 import urllib.request
 import urllib.parse
@@ -8,11 +9,22 @@ from pathlib import Path
 if sys.stdout.encoding != 'utf-8':
     sys.stdout.reconfigure(encoding='utf-8')
 
-HOST = "sanjangboarder.github.io"
+HOST = os.getenv("BLOG_HOST", "sanjangboarder.github.io")
 KEY = "b0d7426bd0eb4753914b62c418457275"
 KEY_LOCATION = f"https://{HOST}/{KEY}.txt"
 INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow"
 BING_ENDPOINT = "https://www.bing.com/indexnow"
+
+def _is_noindex_file(md_file: Path) -> bool:
+    try:
+        with md_file.open("r", encoding="utf-8", errors="ignore") as f:
+            head = f.read(2048)
+    except OSError:
+        return False
+    m = re.match(r'^---\r?\n(.*?)\r?\n---', head, re.DOTALL)
+    if not m:
+        return False
+    return bool(re.search(r'^\s*noindex:\s*true\b', m.group(1), re.MULTILINE | re.IGNORECASE))
 
 def get_all_urls():
     urls = [f"https://{HOST}/"]
@@ -20,6 +32,10 @@ def get_all_urls():
     
     for md_file in posts_dir.rglob("*.md"):
         rel_parts = md_file.relative_to(posts_dir).parts
+        if "Samples" in rel_parts or ".deleted" in rel_parts:
+            continue
+        if _is_noindex_file(md_file):
+            continue
         slug_parts = []
         for part in rel_parts:
             if part.endswith('.md'):

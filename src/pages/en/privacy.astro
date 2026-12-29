@@ -1,0 +1,194 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout
+  title="Privacy Policy"
+  description="Privacy Policy and Contact information for Sanjangboarder Journal, covering cookies, Google AdSense personalized ads, analytics tools, and opt-out options."
+  lang="en"
+>
+  <main class="container">
+    <header class="page-header">
+      <div class="eyebrow mono">POLICY · PRIVACY &amp; CONTACT</div>
+      <h1>Privacy Policy</h1>
+      <p>Effective Date: December 29, 2026</p>
+    </header>
+
+    <div class="policy-stack">
+      <section class="card">
+        <h2>1. Information We Collect Automatically</h2>
+        <p>
+          Sanjangboarder Journal does not offer user registration, account logins, or payment processing,
+          and does not directly collect or store personally identifiable information such as names,
+          phone numbers, or postal addresses.
+        </p>
+        <p>
+          To maintain reliability, security, and content quality, standard non-identifying technical data
+          such as browser type, operating system, visit timestamps, pages viewed, referring URLs, anonymized
+          IP addresses, and cookies may be processed automatically by third-party hosting and analytics providers.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Google AdSense &amp; Third-Party Advertising Cookies</h2>
+        <p>
+          This site may display advertisements served by third-party vendors, including Google AdSense.
+          Google and other third-party vendors use cookies (including the DoubleClick/DART cookie) to serve
+          ads based on a visitor's prior visits to this site or other websites on the internet.
+        </p>
+        <p>
+          Google's use of advertising cookies enables Google and its partners to serve personalized ads to
+          visitors based on their browsing activity. You may opt out of personalized advertising at any time
+          or disable cookies in your browser settings:
+        </p>
+        <ul>
+          <li>
+            Google Ads Settings (opt out of personalized ads):
+            <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">https://adssettings.google.com</a>
+          </li>
+          <li>
+            Third-party vendor cookie opt-out:
+            <a href="https://www.aboutads.info" target="_blank" rel="noopener noreferrer">https://www.aboutads.info</a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Analytics &amp; Comment Services</h2>
+        <p>
+          We use the following third-party services to understand readership trends and support reader discussions.
+          Data processed by these tools is governed by each provider's respective privacy policy:
+        </p>
+        <ul>
+          <li><strong>Google Analytics 4 (GA4)</strong>: Aggregated traffic and page engagement statistics</li>
+          <li><strong>Naver Analytics</strong>: Regional readership and referral statistics</li>
+          <li><strong>Vercount</strong>: Aggregate page view and visitor counts</li>
+          <li><strong>GitHub Giscus</strong>: Comment system powered by GitHub Discussions (requires a GitHub account when commenting)</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. External &amp; Affiliate Links</h2>
+        <p>
+          Articles on this site may include links to external websites as well as affiliate links for fishing gear,
+          tech products, or travel services. If you purchase through an affiliate link, the site operator may earn
+          a small commission at no additional cost to you.
+        </p>
+        <p>
+          Once you leave this site, your interactions are governed by the privacy and cookie policies of those external websites.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Contact &amp; Site Operator</h2>
+        <p>
+          For questions regarding this Privacy Policy, content corrections, copyright inquiries, or collaborations,
+          please contact the site operator via email below. You can also learn more on the <a href="/about/">About page</a>.
+        </p>
+        <div class="contact-box">
+          <p><strong>Operator</strong>: Sanjangboarder</p>
+          <p><strong>Email</strong>: <a href="mailto:seungbum.cha@gmail.com">seungbum.cha@gmail.com</a></p>
+          <p><strong>Effective Date</strong>: December 29, 2026</p>
+        </div>
+      </section>
+    </div>
+  </main>
+</Layout>
+
+<style>
+  .page-header {
+    text-align: left;
+    margin-bottom: 2rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--p-border);
+  }
+
+  .eyebrow {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--p-accent);
+    letter-spacing: 0.08em;
+    margin-bottom: 0.45rem;
+  }
+
+  .page-header h1 {
+    font-size: clamp(1.9rem, 4vw, 2.5rem);
+    margin-bottom: 0.45rem;
+    color: var(--p-text);
+  }
+
+  .page-header p {
+    font-size: 0.94rem;
+    color: var(--p-secondary);
+  }
+
+  .policy-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .card {
+    background: var(--p-surface);
+    border: 1px solid var(--p-border);
+    border-radius: 16px;
+    padding: 1.75rem 2rem;
+  }
+
+  .card h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.85rem;
+    color: var(--p-text);
+  }
+
+  .card p {
+    font-size: 0.96rem;
+    color: var(--p-secondary);
+    line-height: 1.78;
+    margin-bottom: 0.85rem;
+  }
+
+  .card p:last-child {
+    margin-bottom: 0;
+  }
+
+  .card ul {
+    margin: 0.5rem 0 0;
+    padding-left: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    color: var(--p-secondary);
+    font-size: 0.94rem;
+    line-height: 1.68;
+  }
+
+  .card a {
+    color: var(--p-accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .contact-box {
+    margin-top: 0.85rem;
+    padding: 1rem 1.25rem;
+    border-radius: 12px;
+    background: var(--p-surface-subtle);
+    border: 1px solid var(--p-border);
+  }
+
+  .contact-box p {
+    margin-bottom: 0.35rem;
+  }
+
+  .contact-box p:last-child {
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 768px) {
+    .card {
+      padding: 1.35rem 1.25rem;
+      border-radius: 14px;
+    }
+  }
+</style>
