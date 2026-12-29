@@ -62,8 +62,8 @@ if (pathname === '/posts' || pathname === '/posts/' || pathname === '/en/posts' 
 } else if (pathname === '/privacy' || pathname === '/privacy/' || pathname === '/en/privacy' || pathname === '/en/privacy/') {
   koUrl = "/privacy/";
   enUrl = "/en/privacy/";
-} else if (pathname.includes('/posts/')) {
-  const match = pathname.match(/\/posts\/(.+)/);
+} else if (decodedPath.includes('/posts/')) {
+  const match = decodedPath.match(/\/posts\/(.+)/);
   if (match) {
     let slug = match[1];
     if (slug.endsWith('/')) slug = slug.slice(0, -1);
@@ -98,8 +98,8 @@ if (pathname === '/' || pathname === '/en' || pathname === '/en/') {
 } else if (pathname === '/privacy' || pathname === '/privacy/' || pathname === '/en/privacy' || pathname === '/en/privacy/') {
   koAlternate = siteUrl + '/privacy/';
   enAlternate = siteUrl + '/en/privacy/';
-} else if (pathname.includes('/posts/')) {
-  const match = pathname.match(/\/posts\/(.+)/);
+} else if (decodedPath.includes('/posts/')) {
+  const match = decodedPath.match(/\/posts\/(.+)/);
   if (match) {
     let slug = match[1];
     if (slug.endsWith('/')) slug = slug.slice(0, -1);
@@ -115,19 +115,20 @@ if (pathname === '/' || pathname === '/en' || pathname === '/en/') {
           )
         : null;
       if (matchTrans) {
+        const transUrl = new URL(`/posts/${matchTrans.slug}/`, siteUrl).toString();
         if (currentPost.data.lang === 'en') {
           koUrl = `/posts/${matchTrans.slug}/`;
-          koAlternate = siteUrl + `/posts/${matchTrans.slug}/`;
-          enAlternate = siteUrl + pathname;
+          koAlternate = transUrl;
+          enAlternate = canonicalUrl;
         } else {
           enUrl = `/posts/${matchTrans.slug}/`;
-          koAlternate = siteUrl + pathname;
-          enAlternate = siteUrl + `/posts/${matchTrans.slug}/`;
+          koAlternate = canonicalUrl;
+          enAlternate = transUrl;
         }
       } else if (isEn) {
-        enAlternate = siteUrl + pathname;
+        enAlternate = canonicalUrl;
       } else {
-        koAlternate = siteUrl + pathname;
+        koAlternate = canonicalUrl;
       }
     }
   }
