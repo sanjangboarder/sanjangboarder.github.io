@@ -207,15 +207,6 @@ if (!postDescription || postDescription.length < 30) {
     display: flow-root;
   }
 
-  .post-body :global(p:has(img + img)) {
-    display: flex;
-    gap: 0.9rem;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    margin: 1.75rem 0;
-  }
-
   .post-body :global(img) {
     max-width: 100%;
     height: auto;
@@ -225,11 +216,67 @@ if (!postDescription || postDescription.length < 30) {
     border: 1px solid var(--p-border);
   }
 
-  .post-body :global(p:has(img + img) img) {
+  .post-body :global(.image-grid) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    align-items: center;
+    margin: 1.75rem 0;
+  }
+
+  .post-body :global(.image-grid[data-cols="3"]),
+  .post-body :global(.image-grid:has(> img:nth-child(3):last-child)) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .post-body :global(.image-grid[data-cols="1"]),
+  .post-body :global(.image-grid.image-grid--stacked) {
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
+  }
+
+  .post-body :global(.image-grid img) {
+    width: 100%;
+    height: auto;
     margin: 0;
-    flex: 1;
-    min-width: 240px;
-    object-fit: cover;
+  }
+
+  .post-body :global(.image-grid[data-cols="1"] img),
+  .post-body :global(.image-grid.image-grid--stacked img) {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .post-body :global(.single-image img) {
+    margin: 0 auto;
+  }
+
+  .post-body :global(p:has(img + img)) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    align-items: center;
+    margin: 1.75rem 0;
+  }
+
+  .post-body :global(p:has(img + img):has(> img:nth-child(3):last-child)) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .post-body :global(p:has(img + img).image-grid--stacked) {
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
+  }
+
+  .post-body :global(p:has(img + img) img) {
+    width: 100%;
+    height: auto;
+    margin: 0;
+  }
+
+  .post-body :global(p:has(img + img).image-grid--stacked img) {
+    max-width: 900px;
+    margin: 0 auto;
   }
 
   .post-footer {
@@ -283,5 +330,56 @@ if (!postDescription || postDescription.length < 30) {
     .post-header h1 {
       font-size: 1.5rem;
     }
+
+    .post-body :global(.image-grid),
+    .post-body :global(p:has(img + img)) {
+      gap: 8px;
+    }
   }
 </style>
+
+<script is:inline>
+  (() => {
+    const applyTallPairSplit = () => {
+      const containers = document.querySelectorAll('.post-body .image-grid, .post-body p');
+      containers.forEach((container) => {
+        const isGrid = container.classList.contains('image-grid');
+        if (!isGrid && (container.textContent || '').trim() !== '') return;
+        const imgs = Array.from(container.querySelectorAll('img'));
+        if (imgs.length !== 2) return;
+
+        const evaluate = () => {
+          const [img1, img2] = imgs;
+          if (
+            !img1.complete || !img2.complete ||
+            img1.naturalWidth <= 0 || img1.naturalHeight <= 0 ||
+            img2.naturalWidth <= 0 || img2.naturalHeight <= 0
+          ) {
+            return;
+          }
+          const r1 = img1.naturalHeight / img1.naturalWidth;
+          const r2 = img2.naturalHeight / img2.naturalWidth;
+          const diff = Math.max(r1, r2) / Math.min(r1, r2);
+          if (diff >= 4) {
+            container.classList.add('image-grid--stacked');
+            container.dataset.cols = '1';
+            container.dataset.layoutReason = 'height-ratio-4x';
+          }
+        };
+
+        imgs.forEach((img) => {
+          if (!img.complete || img.naturalWidth === 0) {
+            img.addEventListener('load', evaluate, { once: true });
+          }
+        });
+        evaluate();
+      });
+    };
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', applyTallPairSplit, { once: true });
+    } else {
+      applyTallPairSplit();
+    }
+  })();
+</script>

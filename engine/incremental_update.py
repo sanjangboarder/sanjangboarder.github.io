@@ -63,8 +63,11 @@ def sanitize_yaml(v):
 
 def clean_markdown(md_text, title=""):
     md_text = re.sub(r'\[!\[\]\((.*?)\)\]\(#\)', r'![](\1)', md_text)
-    md_text = re.sub(r'(!\[.*?\]\(.*?\))\s*\n\s*(!\[.*?\]\(.*?\))', r'\1\n\2', md_text)
-    md_text = re.sub(r'(!\[.*?\]\(.*?\))\s*\n\s*(!\[.*?\]\(.*?\))', r'\1\n\2', md_text)
+    md_text = re.sub(
+        r'(!\[.*?\]\([^\)]+\))[ \t]*\n(?:[ \t]*\n)+(?=!\[.*?\]\([^\)]+\))',
+        r'\1\n',
+        md_text,
+    )
 
     if title:
         title_keywords = [k for k in re.findall(r'[가-힣\w]+', title) if len(k) > 1]

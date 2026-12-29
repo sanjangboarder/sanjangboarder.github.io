@@ -8,6 +8,7 @@ import os
 import re
 import time
 import json
+import struct
 import requests
 import sys
 from bs4 import BeautifulSoup
@@ -60,6 +61,68 @@ def get_existing_log_nos():
         if match:
             log_nos.add(str(match.group(1)))
     return log_nos
+
+def _parse_image_size(data: bytes):
+    """Parse (width, height) from PNG/GIF/WebP/JPEG header bytes without extra deps."""
+    if len(data) < 24:
+        return None
+    if data[:8] == b'\x89PNG\r\n\x1a\n':
+        return struct.unpack('>II', data[16:24])
+    if data[:6] in (b'GIF87a', b'GIF89a'):
+        return struct.unpack('<HH', data[6:10])
+    if data[:4] == b'RIFF' and data[8:12] == b'WEBP':
+        chunk = data[12:16]
+        if chunk == b'VP8X' and len(data) >= 30:
+            w = 1 + int.from_bytes(data[24:27], 'little')
+            h = 1 + int.from_bytes(data[27:30], 'little')
+            return w, h
+        if chunk == b'VP8 ' and len(data) >= 30:
+            w, h = struct.unpack('<HH', data[26:30])
+            return w & 0x3fff, h & 0x3fff
+        if chunk == b'VP8L' and len(data) >= 25:
+            b0, b1, b2, b3 = data[21:25]
+            w = 1 + (((b1 & 0x3F) << 8) | b0)
+            h = 1 + (((b3 & 0x0F) << 10) | (b2 << 2) | ((b1 & 0xC0) >> 6))
+            return w, h
+        return None
+    if data[:2] == b'\xff\xd8':
+        i = 2
+        while i < len(data) - 9:
+            if data[i] != 0xff:
+                i += 1
+                continue
+            marker = data[i + 1]
+            if marker in (0xC0, 0xC1, 0xC2, 0xC3):
+                h, w = struct.unpack('>HH', data[i + 5:i + 9])
+                return w, h
+            if marker in (0xD8, 0xD9, 0x01) or (0xD0 <= marker <= 0xD7):
+                i += 2
+                continue
+            seg_len = struct.unpack('>H', data[i + 2:i + 4])[0]
+            if seg_len < 2:
+                break
+            i += 2 + seg_len
+    return None
+
+def _probe_image_ratio(url: str):
+    """Fetch up to 64KB of an image header and return height/width ratio or None."""
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=5, stream=True)
+        if resp.status_code != 200:
+            resp.close()
+            return None
+        buf = bytearray()
+        for chunk in resp.iter_content(chunk_size=16384):
+            buf.extend(chunk)
+            if len(buf) >= 65536:
+                break
+        resp.close()
+        size = _parse_image_size(bytes(buf))
+        if not size or size[0] <= 0 or size[1] <= 0:
+            return None
+        return size[1] / size[0]
+    except Exception:
+        return None
 
 def get_post_content(blog_id, log_no):
     url = f"https://m.blog.naver.com/{blog_id}/{log_no}"
@@ -130,11 +193,19 @@ def get_post_content(blog_id, log_no):
         # 마크다운 변환
         md = markdownify.markdownify(str(content_div), heading_style="ATX")
 
-        # 5. 이미지 그리드 처리
+        # 5. 이미지 그리드 처리 (3장 1줄 유지 / 2장 세로 비율 4배 이상 시 2줄 단독 분리)
         def replace_images(match):
             text = match.group(0).strip()
             urls = re.findall(r'!\[.*?\]\((.*?)\)', text)
             if not urls: return text
+            if len(urls) == 2:
+                r1 = _probe_image_ratio(urls[0])
+                r2 = _probe_image_ratio(urls[1])
+                if r1 and r2 and (max(r1, r2) / min(r1, r2)) >= 4.0:
+                    return (
+                        f'\n<div class="single-image">\n<img src="{urls[0]}" />\n</div>\n\n'
+                        f'<div class="single-image">\n<img src="{urls[1]}" />\n</div>\n\n'
+                    )
             if len(urls) >= 2:
                 img_tags = "\n".join([f'<img src="{url}" />' for url in urls])
                 return f'\n<div class="image-grid">\n{img_tags}\n</div>\n\n'

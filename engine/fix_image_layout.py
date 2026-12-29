@@ -5,14 +5,12 @@ from pathlib import Path
 BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "src", "content", "posts"))
 
 def fix_image_layout(content):
-    # 연속된 이미지 사이의 빈 줄 제거
-    # ![](...)\n\n![](...) -> ![](...)\n![](...)
-    # 여러 번 반복 실행하여 3개 이상의 이미지도 처리
-    prev_content = ""
-    while prev_content != content:
-        prev_content = content
-        content = re.sub(r'(\!\[.*?\]\(.*?\))\s*\n\s*(\!\[.*?\]\(.*?\))', r'\1\n\2', content)
-    return content
+    # 연속된 이미지 사이의 빈 줄 제거 (2장, 3장, 4장+ 모두 병합)
+    return re.sub(
+        r'(!\[.*?\]\([^\)]+\))[ \t]*\n(?:[ \t]*\n)+(?=!\[.*?\]\([^\)]+\))',
+        r'\1\n',
+        content,
+    )
 
 def main():
     print(f"이미지 레이아웃 수정 시작: {BASE_DIR}")

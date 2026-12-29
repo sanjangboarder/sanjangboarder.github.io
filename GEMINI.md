@@ -40,3 +40,11 @@ Whenever working on content updates, translations, bug fixes, or feature additio
 ## 4. ✍️ Korean Post Drafting & Unified Writing Skill
 - 신규 국문 포스트 초안 작성, 조행기/장비·IT·맛집 리뷰 집필, 또는 원고 리라이팅 요청 시 전역 통합 스킬 **`sanjangboarder-blog-writer`** (`~/.gemini/config/skills/sanjangboarder-blog-writer/SKILL.md`)를 활성화하여 산장보더 고유의 구어체 문체 DNA 및 카테고리별 템플릿을 준수합니다.
 - 집필 후 GitHub 블로그 배포 시에는 위 1~3번의 1:1 영문 번역, SEO `description`, 검증(`validate_posts.py`), IndexNow 제출 절차를 이어서 준수합니다.
+
+---
+
+## 5. 🖼️ Image Layout & Grid Rules (사진 배치 및 그리드 규격)
+1. **문단 사이 사진 3장 → 1줄 3열 배치**:
+   - 문단과 문단 사이에 사진이 3장 연속되는 경우 2+1(2줄)로 나누지 않고 반드시 1줄에 3장이 나란히 표시되도록 `<div class="image-grid">` 1개 블록 또는 빈 줄 없는 연속 마크다운 이미지로 작성합니다. (`astro.config.mjs`의 `rehypeImageLayout` 플러그인이 빌드 시 `data-img-count="3" data-cols="3"`으로 자동 정규화합니다.)
+2. **1줄 2장 세로 길이 차이 4배 이상 → 2줄 단독 배치**:
+   - 한 줄에 사진 2장을 나란히 배치할 때 동일 폭 기준 세로 비율(`naturalHeight / naturalWidth`) 차이가 **4배 이상**이면 나란히 묶지 않고 2줄로 1장씩 단독 배치합니다. (`<div class="single-image">` 2개로 분리 권장; 기존·동기화 포스트는 `src/pages/posts/[...slug].astro` 런타임 스크립트가 이미지 로드 시 자동 감지하여 `image-grid--stacked` 1열 레이아웃으로 전환합니다.)

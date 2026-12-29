@@ -3,6 +3,111 @@ import path from 'node:path';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
+function getGridCols(count) {
+  if (count <= 1) return 1;
+  if (count === 2 || count === 4) return 2;
+  return 3;
+}
+
+function extractImagesFromImageOnlyP(node) {
+  if (!node || node.type !== 'element' || node.tagName !== 'p' || !Array.isArray(node.children)) {
+    return null;
+  }
+  const imgs = [];
+  for (const child of node.children) {
+    if (child && child.type === 'element' && child.tagName === 'img') {
+      imgs.push(child);
+    } else if (child && child.type === 'element' && child.tagName === 'br') {
+      continue;
+    } else if (child && child.type === 'text' && /^\s*$/.test(child.value || '')) {
+      continue;
+    } else {
+      return null;
+    }
+  }
+  return imgs.length > 0 ? imgs : null;
+}
+
+function annotateRawImageGrid(html) {
+  return html.replace(
+    /<div\s+class=(["'])image-grid\1(?![^>]*\bdata-img-count=)([^>]*)>([\s\S]*?)<\/div>/gi,
+    (match, quote, rest, inner) => {
+      const count = (inner.match(/<img\b/gi) || []).length;
+      if (count < 1) return match;
+      return `<div class=${quote}image-grid${quote} data-img-count="${count}" data-cols="${getGridCols(count)}"${rest}>${inner}</div>`;
+    },
+  );
+}
+
+function rehypeImageLayout() {
+  return (tree) => {
+    if (!tree || !Array.isArray(tree.children)) return;
+    const children = tree.children;
+    const nextChildren = [];
+    let i = 0;
+
+    while (i < children.length) {
+      const child = children[i];
+      if (child && child.type === 'raw' && typeof child.value === 'string' && /\bimage-grid\b/.test(child.value)) {
+        child.value = annotateRawImageGrid(child.value);
+        nextChildren.push(child);
+        i += 1;
+        continue;
+      }
+
+      const firstImgs = extractImagesFromImageOnlyP(child);
+      if (firstImgs) {
+        const imgs = [...firstImgs];
+        const rawGroup = [child];
+        let lastImgEnd = i + 1;
+        let j = i + 1;
+
+        while (j < children.length) {
+          const next = children[j];
+          if (next && next.type === 'text' && /^\s*$/.test(next.value || '')) {
+            rawGroup.push(next);
+            j += 1;
+            continue;
+          }
+          const nextImgs = extractImagesFromImageOnlyP(next);
+          if (nextImgs) {
+            imgs.push(...nextImgs);
+            rawGroup.push(next);
+            lastImgEnd = j + 1;
+            j += 1;
+            continue;
+          }
+          break;
+        }
+
+        if (imgs.length >= 2) {
+          nextChildren.push({
+            type: 'element',
+            tagName: 'div',
+            properties: {
+              className: ['image-grid'],
+              'data-img-count': String(imgs.length),
+              'data-cols': String(getGridCols(imgs.length)),
+            },
+            children: imgs,
+          });
+          i = lastImgEnd;
+          continue;
+        }
+
+        nextChildren.push(child);
+        i += 1;
+        continue;
+      }
+
+      nextChildren.push(child);
+      i += 1;
+    }
+
+    tree.children = nextChildren;
+  };
+}
+
 function injectImgAttrs(html) {
   return html.replace(/<img\b([^>]*?)(\/?)>/gi, (match, attrs, selfClose) => {
     let next = attrs;
@@ -58,7 +163,7 @@ export default defineConfig({
   site: 'https://sanjangboarder.github.io',
   trailingSlash: 'always',
   markdown: {
-    rehypePlugins: [rehypeNoReferrerImages],
+    rehypePlugins: [rehypeImageLayout, rehypeNoReferrerImages],
   },
   integrations: [
     sitemap({
