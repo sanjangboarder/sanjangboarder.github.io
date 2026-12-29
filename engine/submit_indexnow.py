@@ -26,10 +26,41 @@ def _is_noindex_file(md_file: Path) -> bool:
         return False
     return bool(re.search(r'^\s*noindex:\s*true\b', m.group(1), re.MULTILINE | re.IGNORECASE))
 
+def get_sitemap_urls():
+    """Fetch exact canonical percent-encoded URLs from the live sitemap."""
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; IndexNowSubmitter/1.0)", "Cache-Control": "no-cache"}
+    def _fetch(url: str) -> str:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return resp.read().decode("utf-8", errors="replace")
+
+    index_url = f"https://{HOST}/sitemap-index.xml"
+    index_xml = _fetch(index_url)
+    child_sitemaps = re.findall(r"<loc>(.*?)</loc>", index_xml) or [f"https://{HOST}/sitemap-0.xml"]
+
+    urls = []
+    seen = set()
+    for sm_url in child_sitemaps:
+        sm_xml = _fetch(sm_url.strip())
+        for loc in re.findall(r"<loc>(.*?)</loc>", sm_xml):
+            u = loc.strip()
+            if u and u not in seen:
+                seen.add(u)
+                urls.append(u)
+    return urls
+
 def get_all_urls():
+    try:
+        sitemap_urls = get_sitemap_urls()
+        if sitemap_urls:
+            print(f"🗺️ 라이브 사이트맵에서 정확한 Canonical URL {len(sitemap_urls)}개를 가져왔습니다.")
+            return sitemap_urls
+    except Exception as e:
+        print(f"⚠️ 라이브 사이트맵 조회 실패 ({e}) — 로컬 마크다운 fallback을 사용합니다.")
+
     urls = [f"https://{HOST}/"]
     posts_dir = Path(__file__).parent.parent / "src" / "content" / "posts"
-    
+
     for md_file in posts_dir.rglob("*.md"):
         rel_parts = md_file.relative_to(posts_dir).parts
         if "Samples" in rel_parts or ".deleted" in rel_parts:
@@ -40,12 +71,12 @@ def get_all_urls():
         for part in rel_parts:
             if part.endswith('.md'):
                 part = part[:-3]
-            part_slug = part.lower().replace(' ', '-').replace('_', '-')
+            part_slug = urllib.parse.quote(part.lower().replace(' ', '-'), safe='-_.~')
             slug_parts.append(part_slug)
-            
+
         url = f"https://{HOST}/posts/" + "/".join(slug_parts) + "/"
         urls.append(url)
-        
+
     return urls
 
 def submit_single_url(target_url):
