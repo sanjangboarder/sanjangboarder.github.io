@@ -7,6 +7,7 @@ logNo: 222809669230
 source: "https://m.blog.naver.com/sanjangboarder/222809669230"
 thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyMjA3MTJfODkg/MDAxNjU3NTkyNzQ5Njkw.Tc0gPYCgSTCVTP5SE71J1fNWfo6Qc7qK6v7QzX09-nMg.jz8k9sM7R7GMzIpo8P5XOKMA3Nsf4TPnpvlqe7HTYB0g.JPEG.seulgi77/20220709%A3%DF182545.jpg"
 description: "안녕하세요 산장보더입니다. 지난 알리익스프레스 썸머세일에 저는 주로 메탈지그와 냄새나는 웜을 주문했는데요. 하나씩 소개시켜드려볼께요. 이번 포스팅에서는 냄새나는 웜을 먼저 보여드리겠습니다. 이 제품은 이미 20년부터 호기심에 구입했었는데요. 나름 좋은 반응을 보여줬기 때문에 모양이나 냄새에 따른 성능차이가 있을까 싶어서 제가 테스트 해보고자 싹다 구매해봤습니다. ㅋ WEIHA FSTK 사에서 만든 웜 종류인데요.. 이 판매자가 파는 웜을 몇개를 제외하고 다 구입했습니다. 위 사진 보시면 그림에 오징어, 새우, 물고기 모양이 있는데요.. 웜에 포함된 향이 틀립니다. 뚜껑을 열었을때 역한거? 냄새가 강한걸로 따지자면 오징어 &gt; 물고기 &gt; 새우 향 순입니다. 되도록 실내에서는 열지 않는게 좋습니다. 마눌님 앞에서 열었다가 등짝 스매씽 당할 뻔 했습니다. 제가 구입하진 않았지만 마늘향과 치즈향도 있는데.. 일부 제품에 있습니다. 이번에 구입한거 다 소진하면 마늘향과 치즈향도 한번 구입해 볼 예정입니다. 뒤집어 보면 어떤 모양인지 색상인지 볼 수 있는데요.. 이걸 구입한게 위에서 2번째 흰색 쉐드웜 반응이 워낙 좋아서 한번 다 ..."
+noindex: true
 ---
 
 안녕하세요 산장보더입니다.
@@ -77,7 +78,5 @@ WEIHA FSTK 사에서 만든 웜 종류인데요.. 이 판매자가 파는 웜을
 궁금하심 한번 써보세요.. 기본은 합니다. 가격이 높은만큼 보시면 퀄리티도 상당해서 한번 소개해드리고 싶었습니다.
 
 제조사의 자세한 설명은 아래 판매자 page 들어가셔서 확인해 보시구요.. 엄청 다양해서 다 언급하기 힘들정도로 많습니다. 제품page의 판매자 눌러 보심 엄청 많이 나와요.. 이 판매자 메탈도 퀄리티 장난 아닌데.. 이것도 다음에 소개시켜 드릴께요..
-
-[Link: 4.03US $ 35% OFF|Silicone Soft worm Bait 60mm 1g 20pcs Gummiköder Probaits Fishing Lure Pesca Isca Artificial Wobblers Attractive Fish Soft Bait|Fishing Lures| - AliExpress](https://s.click.aliexpress.com/e/\_DdLHxIx)
 
 감사합니다.

@@ -138,11 +138,3 @@ The KF Taco Black Label Taco Master octopus rod is an exceptional value, priced 
 Thank you.
 
 For detailed specifications from the manufacturer or purchase information, please refer to the link below.
-
-[![KF Outlet Fishing Taco Black Label Taco Master C150XH National Octopus Rod](https://shop-phinf.pstatic.net/20260928_27/17905610092788XXvC_PNG/37306014563573903_1333239523.png)
-
-## KF Outlet Fishing Taco Black Label Taco Master C150XH National Octopus Rod
-
-Outlet Fishing
-
-naver.me](https://brandconnect.naver.com/affiliates/1004106570236640?channelProductNo=12088726099&ac=b_ed)

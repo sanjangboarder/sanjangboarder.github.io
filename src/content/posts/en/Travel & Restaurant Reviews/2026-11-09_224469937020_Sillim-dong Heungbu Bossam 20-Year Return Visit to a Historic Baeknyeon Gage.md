@@ -61,27 +61,11 @@ First, I picked up a piece of the boiled pork to taste it on its own. Made from 
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMjk2/MDAxNzk0MTE5MTc4MDU1.Nigpk2PNGWiXdhcfrnyyNbmfYEPbFlv5yv7xDyWlTHsg.q1EbdfJED-SDk0UfcEqeyQmSR7ARYH_zbx4R324mn0Ag.PNG/image.png?type=w800)
 
-[![Whole Pork Belly 400g x2 Packs Pork Suyuk Jokbal Herbal Bossam Camping Food](https://shop-phinf.pstatic.net/20240911_150/1726032311798bzFyw_JPEG/60165135950097203_908834388.jpg)
-
-## Whole Pork Belly 400g x2 Packs Pork Suyuk Jokbal Herbal Bossam Camping Food
-
-Jeongseong Dameun Food
-
-naver.me](https://brandconnect.naver.com/affiliates/1015336783525664?channelProductNo=10865959763&ac=b_ed)
-
 Next up is the bossam's essential partner, the house-made bossam kimchi. Sprinkled with nuts on top for extra nuttiness, it mixes crisp cabbage kimchi with crunchy dried radish strips (mumallaengi). Unlike modern franchise bossam chains that tend to taste overly sweet or heavy on MSG, this has a refreshing, classic old-school sweet-and-spicy kick that pairs really well with the pork.
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfNjMg/MDAxNzk0MTE5MTkxMjI4.KmvU8Sd2RNXWQ1AkoPDWkvEUZHjALcd-8_1HrChXneQg.ukz6svR9-CgkVnjPvzqIwaYwEPa8CQx_5eiOM5b6JhYg.PNG/image.png?type=w800)
 
 Laying a piece of pork onto the crisp yellow pickled cabbage, topping it with salted shrimp (saeujeot), bossam kimchi, and a slice of garlic for a big wrap really brings back a nostalgic flavor from years past.
-
-[![Kimchi Dalin Fresh-Made Jeolla-do Domestic Bossam Kimchi 2kg, 1 Pack](https://shop-phinf.pstatic.net/20220127_239/1643214070635VzdB8_JPEG/44349905392702167_429361712.jpg)
-
-## Kimchi Dalin Fresh-Made Jeolla-do Domestic Bossam Kimchi 2kg, 1 Pack
-
-Kimchi Dalin
-
-naver.me](https://brandconnect.naver.com/affiliates/1015336870102528?channelProductNo=5552467614&ac=b_ed)
 
 While we were enjoying a few slices of bossam, the jaengban guksu we ordered as part of the set joined the table. Chewy buckwheat noodles are piled with lettuce, cucumber, carrots, boiled egg, and plenty of nutty crushed peanuts, sitting over a pool of tangy sweet-and-spicy broth at the bottom.
 

@@ -87,8 +87,6 @@ While hinge-protection cases add extra armor against drops, they introduce bulky
 
 ​
 
-🔗 [AliExpress 600D MagSafe Aramid Case Product Link](https://s.click.aliexpress.com/e/_c4MIhrWx)
-
 ​
 
 Thank you!

@@ -146,8 +146,6 @@ With the hairtail season just a month away, anglers are preparing their gear. I 
 
 For detailed specifications and purchasing, refer to the link below:
 
-🔗 [153 Workshop Mangeumi Long Cast PE Braided Line](https://brandconnect.naver.com/affiliates/971135495529472?channelProductNo=13626953375&ac=b_ed)
-
 ​
 
 Thank you.

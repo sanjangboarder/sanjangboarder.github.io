@@ -84,14 +84,6 @@ For lures, I used Haedong Roy BB Nude Gochujang and Military Green as my main eg
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDVfNjQg/MDAxNzkxMTgwMTU2ODE3.cZSPPAo5f7ytiRt-KyUTtd2FqcqTsHnaHPnmT_ljyDYg.J2KGpHYsGEbLdcRMl0xS_THB3L5dtxp4GJJr_3bExSsg.JPEG/900_20261005_092840.jpg?type=w800)
 
-[![HDF Roy BB Egi FE-2618 Ball Bearing Webfoot Octopus Cuttlefish Horizontal 06](https://shop-phinf.pstatic.net/20260906_115/1788706388433HpDvy_JPEG/138952808433424165_2034339202.jpg)
-
-## HDF Roy BB Egi FE-2618 Ball Bearing Webfoot Octopus Cuttlefish Horizontal 06
-
-Gossi Fishing
-
-naver.me](https://brandconnect.naver.com/affiliates/1003086200435488?channelProductNo=13749264747&ac=b_ed)
-
 Around 6:20 AM, we departed from Incheon Namhang Port. The run to the spot took about 30 minutes, heading past Incheon Grand Bridge towards Palmido Island.
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDVfMjc5/MDAxNzkxMTgwMTU4NTAw.Px7fI2CX-itiafnN4boV5ZwUYHiRzSGdMUgtR1J2y58g.P4D1outjfYLC0PxmyxippenreDDOPOXJvpd2XS7cSoYg.JPEG/900_20261005_062249.jpg?type=w800)
@@ -118,14 +110,6 @@ My final personal tally was 10 cuttlefish and 66 webfoot octopus, which felt qui
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDVfMjcz/MDAxNzkxMTgwMTU0NDc5.gRX_8VBffcybOZyfO6c02Duk-1O5G6rPRROY2FLhSHcg.jOXFV8t2JltcqrC80daJEcFUqsUFBefcsKFKh51FNjQg.JPEG/900_20261005_103028.jpg?type=w800)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDVfMTc1/MDAxNzkxMTgwNTEyMjk3.KF00_XRC6O3XElieuasOmH2SkDsiXwf6f34zoKhk_esg.tA-7_6ucwQtd6V-i14XR_dIE2eeglonNo5kK546u_-Ag.JPEG/900_1791180479594.jpg?type=w800)
-
-[![Poseidon Korea 2.0 Dual Counter Premium Manual Double Counter Octopus and Cuttlefish Tally](https://shop-phinf.pstatic.net/20250821_12/17557782092419qBPS_JPEG/89911029368436119_1633942095.jpg)
-
-## Poseidon Korea 2.0 Dual Counter Premium Manual Double Counter Octopus and Cuttlefish Tally
-
-Rare Fishing
-
-naver.me](https://brandconnect.naver.com/affiliates/980728354576960?channelProductNo=12282464682&ac=b_ed)
 
 Beginner #1 delivered an astonishing score of 31 catches. It was her very first time sea fishing and her first time ever touching a fishing rod and baitcasting reel, but perhaps because my coaching was effective, she blew past our initial 10-fish goal by more than triple.
 

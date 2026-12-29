@@ -105,14 +105,6 @@ Regrouping for the afternoon session, I picked lures carefully. Seeing that gree
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMyAg/MDAxNzkxMDcwNTQwMDg0.5ssLw8MG-dvTUq0YSt3vqy7NQ16JRgAKwb01v4qqafog.DQuRCnEXhlRCfriO-wTyTVuy3tLrqT5_dh4wJTFCZxIg.JPEG/900_20261002_111154.jpg?type=w800)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMTY3/MDAxNzkxMDcwNTQzNTg0.QLvTSKcfMqE-pLoGyo8zSpxr960c8YRQkyFrkxOAks4g.A_ICAZy9jQ4W6pR-40zpFS5Yi38fc3XlO0IZvinH0u8g.JPEG/900_20261002_115414.jpg?type=w800)
 
-[![Cinex Silver Scale Anchovy 500 Cuttlefish Webfoot Octopus Offshore Boat Fishing Egi SE500 5-Piece Set](https://shop-phinf.pstatic.net/20260617_44/1781684582718yhov9_JPEG/115817453819737131_1454084703.jpg)
-
-## Cinex Silver Scale Anchovy 500 Cuttlefish Webfoot Octopus Offshore Boat Fishing Egi SE500 5-Piece Set
-
-Chokomi.com
-
-naver.me](https://brandconnect.naver.com/affiliates/945714073253408?channelProductNo=12224098752&ac=b_ed)
-
 The Cinex Silver Scale Anchovy egi is a new release this year, and because both cuttlefish and octopus pounced on it so readily, it feels like an ideal primary lure starting from October. I had another trip scheduled out of Yeongheungdo the following day, so I planned to put it to the test once more.
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMTYg/MDAxNzkxMDcwNTQyMTg3.qMbzY15eU6-_ZK0xwUELT_XhC1RPksEO8oYlBIbsJkYg.x-8KZCAVMsExxJRHtC_AC9MUGzGwcqZedhb7aJ3S1uog.JPEG/900_20261002_105047.jpg?type=w800)
@@ -129,14 +121,6 @@ My final tally was 159 webfoot octopus and 13 cuttlefish. The octopus had notice
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjgz/MDAxNzkxMDcwNTM5MDgx.ZXd2nUQ0vfa0EqpGX-gyXRFvC4fbK3D71cadaeBEQJkg.lBSKDAhfAuhgawtOcQLOGu7NfNrCE_uU_SbVJlKCFocg.JPEG/900_20261002_150506.jpg?type=w800)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjU1/MDAxNzkxMDcxMjE1NDQ2.ZVpI-JAWu27cfIGSMra-yrilc0J4ZQvqX8t6paobXHUg.sHlTYbt4sbPjttZHb-Ac-5imxsNUw0p0956BOI4TZFog.JPEG/SE-21ebd2f5-bf83-11f1-9454-131fc40045fe.jpg?type=w800)
-
-[![Poseidon Korea 2.0 Dual Counter Premium Manual Double Counter Octopus and Cuttlefish Tally](https://shop-phinf.pstatic.net/20250821_12/17557782092419qBPS_JPEG/89911029368436119_1633942095.jpg)
-
-## Poseidon Korea 2.0 Dual Counter Premium Manual Double Counter Octopus and Cuttlefish Tally
-
-Rare Fishing
-
-naver.me](https://brandconnect.naver.com/affiliates/980728354576960?channelProductNo=12282464682&ac=b_ed)
 
 On our return, the boat docked right around 3:00 PM sharp. This was because the return shuttle was scheduled for 3:40 PM. While hardcore combat anglers might find that finish time a bit early, I was out with beginners on this trip, and everyone felt the duration was just right.
 

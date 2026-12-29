@@ -93,14 +93,6 @@ Its coverage includes Osaka Metro (subway) as a baseline plus major private rail
 
 Because the 2-day pass price was raised to 5,600 yen, on a day where you simply take a round-trip from Namba to just one city like Kyoto or Kobe, a single-line pass (such as the Hankyu 1-Day Pass) or ICOCA/Travel Card is actually cheaper. On the other hand, this pass really shines on heavy-transit days when you combine both Kobe and Kyoto in one day or hop between Osaka Metro and multiple private railways before and after an out-of-town excursion.
 
-[![Japan Osaka JR West Kansai Wide Area Pass](https://shop-phinf.pstatic.net/20221009_189/1665298005428I3sU1_PNG/66433851010003785_43045507.png)
-
-## Japan Osaka JR West Kansai Wide Area Pass
-
-Hot Youth Travel
-
-naver.me](https://brandconnect.naver.com/affiliates/1015337041511936?channelProductNo=7350158763&ac=b_ed)
-
 ---
 
 **📊 At-a-Glance Comparison of 4 Osaka Public Transit Payment Options**

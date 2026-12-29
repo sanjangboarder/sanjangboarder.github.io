@@ -121,8 +121,6 @@ Considering its remarkably accessible price, anyone seeking an affordable, flexi
 
 For detailed technical specifications and direct purchase options, see the link below. I purchased mine directly through AliExpress, which consistently offered the lowest price compared to domestic retail imports.
 
-🔗 [ZEUSLAP 16](https://s.click.aliexpress.com/e/_c3e6xtLb)
-
 ​
 
 Thank you.

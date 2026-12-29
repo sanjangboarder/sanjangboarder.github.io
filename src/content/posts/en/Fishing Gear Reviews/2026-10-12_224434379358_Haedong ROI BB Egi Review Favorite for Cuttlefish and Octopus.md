@@ -90,11 +90,3 @@ If you are looking for high-quality egis that consistently trigger strikes from 
 Thank you.
 
 For more detailed manufacturer descriptions or purchase options, please check the link below.
-
-[![HDF ROI BB Egi FE-2618 Ball Bearing Webfoot Octopus Cuttlefish Horizontal 06](https://shop-phinf.pstatic.net/20260906_115/1788706388433HpDvy_JPEG/138952808433424165_2034339202.jpg)
-
-## HDF ROI BB Egi FE-2618 Ball Bearing Webfoot Octopus Cuttlefish Horizontal 06
-
-Gossi Fishing
-
-naver.me](https://brandconnect.naver.com/affiliates/1003086200435488?channelProductNo=13749264747&ac=b_ed)

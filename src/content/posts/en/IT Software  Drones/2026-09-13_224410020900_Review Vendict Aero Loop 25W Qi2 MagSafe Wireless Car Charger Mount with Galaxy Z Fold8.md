@@ -126,8 +126,6 @@ The Vendict Luna Aero Lock mount and Aero Loop 25W Qi2.2 MagSafe wireless charge
 
 ​
 
-🔗 [Vendict Aero Loop 25W Qi2.2 MagSafe Car Charger Store](https://brandconnect.naver.com/affiliates/995189039448224?channelProductNo=13359089165&ac=b_ed)
-
 ​
 
 Thank you!

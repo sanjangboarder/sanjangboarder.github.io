@@ -33,6 +33,18 @@ CATEGORIES = [
     (27, "AI, SW개발"), (55, "경제관련공부")
 ]
 
+AFFILIATE_HOSTS = (
+    "brandconnect.naver.com",
+    "link.coupang.com",
+    "coupa.ng",
+    "s.click.aliexpress.com",
+    "a.aliexpress.com",
+)
+
+def _is_affiliate_href(href):
+    low = (href or "").lower()
+    return any(host in low for host in AFFILIATE_HOSTS)
+
 def ts_to_date(ms_timestamp):
     try:
         return datetime.fromtimestamp(ms_timestamp / 1000, tz=timezone.utc).strftime("%Y-%m-%d")
@@ -76,6 +88,8 @@ def clean_markdown(md_text, title=""):
         md_text = '\n'.join(body_lines)
 
     md_text = md_text.replace('\u200b', '')
+    # Unescape markdown-escaped underscores inside URLs
+    md_text = re.sub(r'\((https?://[^)\s]+)\)', lambda m: '(' + m.group(1).replace(r'\_', '_') + ')', md_text)
     md_text = re.sub(r'\n{3,}', '\n\n', md_text)
     return md_text.strip()
 
@@ -99,10 +113,24 @@ def get_post_content(blog_id, log_no, title=""):
         content_div = (soup.select_one('div.se-main-container') or soup.select_one('div#postViewArea'))
         if not content_div: return None
 
+        # Remove Naver shopping/affiliate widgets before processing OG links
+        for shop in content_div.select('.se-module-shopping'):
+            shop.decompose()
+        for a_tag in list(content_div.select('a[href]')):
+            if _is_affiliate_href(a_tag.get('href', '')):
+                parent_comp = a_tag.find_parent(class_=re.compile(r'se-oglink|se-module-oglink|se-module-shopping|se-component'))
+                if parent_comp is not None and not parent_comp.select_one('.se-module-text'):
+                    parent_comp.decompose()
+                else:
+                    a_tag.decompose()
+
         for og in content_div.select('.se-oglink, .se-module-oglink'):
             a = og.find('a')
             if a and a.get('href'):
                 href = a['href']
+                if _is_affiliate_href(href):
+                    og.decompose()
+                    continue
                 og_title = og.select_one('.se-oglink-title')
                 txt = og_title.get_text(strip=True) if og_title else "상세보기"
                 new_p = soup.new_tag('p')

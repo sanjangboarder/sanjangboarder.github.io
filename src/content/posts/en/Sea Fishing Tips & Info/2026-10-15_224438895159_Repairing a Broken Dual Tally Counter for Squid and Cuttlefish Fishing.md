@@ -18,17 +18,6 @@ On a recent fishing trip with my wife, one of the push buttons on my dual tally 
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTJfODQg/MDAxNzkxNzczNzg3ODM2.qREf_8_M6VVhGqLBDecJ4NvwjOON3_0DDjvuiTYdK_gg.V9OB2anaejkYfDienrQeEyLwe3aWPusJrym9S1RK8z8g.JPEG/SE-7f66f050-c082-11f1-a44b-dfb95b7ae361.jpg?type=w800" />
 </div>
 
-[
-<div class="single-image">
-<img src="https://shop-phinf.pstatic.net/20250821_12/17557782092419qBPS_JPEG/89911029368436119_1633942095.jpg" />
-</div>
-
-## Poseidon Korea 2.0 Dual Counter Premium Manual Double Tally Counter for Squid and Cuttlefish
-
-Rare Fishing
-
-naver.me](https://brandconnect.naver.com/affiliates/980728354576960?channelProductNo=12282464682&ac=b_ed)
-
 Since the push button—the most vital component of a tally counter—was broken, I wondered if I should just toss it in the trash. But wondering if it could be fixed, I decided to take it apart. Disassembly turned out to be remarkably simple. As you can see below, unfastening the screws allows it to come apart very easily.
 
 <div class="image-grid">

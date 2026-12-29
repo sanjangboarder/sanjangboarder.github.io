@@ -147,8 +147,6 @@ Using long 8ft to 9ft shore inshore rods on crowded charter decks creates consta
 
 ​
 
-🔗 [JS Company 2026 Liberty Ocean Boat Casting Rod Store](https://brandconnect.naver.com/affiliates/991617891308032?channelProductNo=13503145518&ac=b_ed)
-
 ​
 
 Thank you!

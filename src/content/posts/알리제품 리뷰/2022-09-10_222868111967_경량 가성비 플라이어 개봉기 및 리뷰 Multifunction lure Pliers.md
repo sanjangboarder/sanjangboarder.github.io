@@ -7,6 +7,7 @@ logNo: 222868111967
 source: "https://m.blog.naver.com/sanjangboarder/222868111967"
 thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyMjA5MDZfMTc4/MDAxNjYyNDI3NTk1ODU5.hkgY69bzqWMk6Cpbw0j8c1QaeELlOJEZe2vGnTgu3E8g.lb41wX71qMkWWlwU00ZCVvc1wzwUbfxY32IwSY7QDv8g.PNG.seulgi77/image.png"
 description: "안녕하세요 산장보더입니다. 워킹낚시를 자주 가시는 분들은 어떻게든 무게를 줄이시려는 노력을 하실텐데요. 저도 그렇습니다. 그래서 낚시장비를 보다 가벼운게 있으면 더 혹 하는편인데요. 알리익스프레스를 그냥 산책하듯이 스캔중에 눈에 띄는 녀석을 하나 발견했습니다. 플라이어인데요. 안그래도 무게 줄여보고자 작은 플라이어를 선상낚시 갈때 쓰고 있었는데요. 정말 작고 귀엽고 가벼운데 단점이 있었습니다 ㅋ 작아서 큰 힘이 필요한 상황에 플라이어 역할을 제대로 하지 못한다는 점이였는데요 약 1년간 잘 사용했지만 이제는 신상 플라이어로 대체할때가 온 것 같습니다. 새로 구입한 녀석 일단 한번 보시죠. 비슷한 크기의 플라이어랑 한번 비교를 해봅니다. 아래 그림 오른쪽과 비슷한 형태의 플라이어를 아마 엄청 많이 쓰실듯 합니다. 저만 해도 색상만 다르게 해서 3개나 가지고 있으니까요 ㅎㅎ 주요 연결부위와 날을 한번 비교해 봤는데요.. 기존 플라이어와 모 거의 비슷합니다. 가볍다고 강도가 안나오는게 아닐까 걱정할 수 있는데 제가 만져보고 라인컷팅, 봉돌을 찝어본 결과 성능상 차이는 거의 없습니다. 이 제품 설명을 보면 부식에 강한 티타튬 ..."
+noindex: true
 ---
 
 안녕하세요 산장보더입니다.
@@ -58,8 +59,6 @@ description: "안녕하세요 산장보더입니다. 워킹낚시를 자주 가�
 제품 크기는 대략 20cm에서 조금 모자라는 수준이고 일반적인 플라이어 크기라고 이해하심 될듯 합니다.
 
 이 제품은 아래 링크에서 구입가능합니다. 13불 정도 하는데요 싼 거의 1.7만원 정도 합니다 싼 가격은 아니지만 경량화된 점을 감안하면 구입해볼만 한 가치는 있는듯 합니다.
-
-[Link: 9.18US $ 31% OFF|Ultra Light Fishing Pliers 150g Aluminum Alloy Fishing Tackle,Serrated Super Bite Force,Hook Recover Cutter Line Split Ring| | - AliExpress](https://s.click.aliexpress.com/e/\_Dn0Tzlp)
 
 알리 구입할 때 TIP을 하나 드리자면 첫구입시 할인 쿠폰이 약 4달러 정도 들어가는데요... Email을 다르게 해서 다시 가입해도 쿠폰이 부여되기 때문에 이정도 가격대를 구입해보실때는 한번 써먹을 수 있는 방법이니 참고하세요..
 

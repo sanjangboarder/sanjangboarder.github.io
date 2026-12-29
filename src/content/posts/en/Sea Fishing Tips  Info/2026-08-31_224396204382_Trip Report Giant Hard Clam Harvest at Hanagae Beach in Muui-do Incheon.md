@@ -38,8 +38,6 @@ Arriving at low tide, we hurried out onto the mudflats.
 
 ​
 
-🔗 [Monster Power XHP360 Rechargeable Motion Sensor Headlamp](https://brandconnect.naver.com/affiliates/991604434731616?channelProductNo=7661537435&ac=b_ed)
-
 ​
 
 As tide waters receded leaving shallow 1cm to 5cm water layers, exposed Hard Clams were sitting right on top of the sand. However, once water completely drains, clams burrow deep into sand-mud ("Sinijil"), making this initial visual gathering window short.
@@ -122,8 +120,6 @@ Because I had work the next morning, I packed enough for two family meals into a
 Hanagae Beach in Muui-do offers a relatively safe mudflat location for family harvesting. Yeongjongdo and Muui-do are experiencing an unprecedented bumper harvest of Hard Clams this year, so planning a trip during spring tides is highly recommended!
 
 ​
-
-🔗 [Domestic Hard Clam Fresh 1kg Store](https://brandconnect.naver.com/affiliates/991605137510752?channelProductNo=13338855213&ac=b_ed)
 
 ​
 

@@ -7,6 +7,7 @@ logNo: 222957476952
 source: "https://m.blog.naver.com/sanjangboarder/222957476952"
 thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyMjEyMTZfNDIg/MDAxNjcxMTY3MDc3MTc0.0JpHhg4S0skK0dFwWzPfKKYKGcKgzOypouSZY5QCtZkg.Je5TfTxJ67lfzxWXuBpprTr4F7rHbVQA8qPSFL5Hlv4g.PNG.seulgi77/image.png"
 description: "안녕하세요 산장보더입니다. 지난 삼성 Pro Plus microSD 카드 리뷰에 이어서 예고한대로 제가 보유하고 있는 모든 MicroSD에 대한 성능 테스트를 진행하였습니다. Pro Plus 제품이 솔직히 좀 실망스런 결과였는데요.. 다른 제품들은 어떨지 포스팅 시작해 보겠습니다. 테스트에 사용한 제품들은 아래 4가지 입니다. 삼성 PRO Plus, Evo Plus, EVO, 샌디스크의 Extreme 인데요. 아래 스펙대시 실성능 테스트도 보여드리겠습니다. 테스트 사용한 리더기는 아래제품입니다. USB3.1을 지원하는 제품이고 본체내 3.0, 3.2 USB port에 둘다 꼽아 봤는데 각각은 비슷한 결과가 나옵니다. 성능테스트는 그간 Storage 리뷰때 했던 크리스털 디스크마크와 HW모니터를 사용하였습니다. 그냥 드라이하게 제품 가격 및 스펙(읽기/쓰기 속도)과 실제 성능을 먼저 한번 사펴 보시기 바랍니다. 정리는 뒤에 해드립니다. 삼성 microSD PRO Plus 256GB 삼성 microSD EVO Plus 2020 128GB 삼성 microSD EVO 2104 128GB Sandisk microSD Extreme 2017 32GB 성능정리 모든 제품이 UHS-1 이였는데요.. 이게 찾아보니 이론상 최대 104..."
+noindex: true
 ---
 
 안녕하세요 산장보더입니다.

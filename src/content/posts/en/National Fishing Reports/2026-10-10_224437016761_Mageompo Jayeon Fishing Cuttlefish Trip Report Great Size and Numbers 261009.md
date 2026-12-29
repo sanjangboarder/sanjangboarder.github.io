@@ -68,14 +68,6 @@ Setup 1, the AOMEX Navigator, is described by the manufacturer as having a 7:3 a
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTBfMjcy/MDAxNzkxNTk2NDU1ODU5.qsXWFWJuKksLBFWNZhuw5Pbvu3WmryQ9wkY31ldFsbkg.GiER4YaUGmVUaK8M77u0vi40RVWwEngOW8N7i6VK5KQg.JPEG/900_20261009_053646.jpg?type=w800)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTBfMTE5/MDAxNzkxNTk2NDYwMDI4.gd3g1mInGQEizHo28OX4J5WIYa79AKZEiLA4fA2f1dIg.uHFSCRW-2xFePt3cXScVWWWJWZf_TC_-3dqt4PG95eEg.JPEG/900_20261009_053658.jpg?type=w800)
 
-[![Delion Deli Rig 2nd Gen Rig Webfoot Octopus Cuttlefish Branch Rig](https://shop-phinf.pstatic.net/20251029_106/1761699240140C7haa_JPEG/95832111283417564_777294507.jpg)
-
-## Delion Deli Rig 2nd Gen Rig Webfoot Octopus Cuttlefish Branch Rig
-
-Yesan Leader Fishing
-
-naver.me](https://brandconnect.naver.com/affiliates/1004756251837344?channelProductNo=12605192932&ac=b_ed)
-
 I rotated a wide variety of cuttlefish egis throughout the day. In the pre-dawn hours right before and after sunrise, I rotated Yo-Zuri Tinsel, YL Military, and Camel Frog. There is an adage among anglers that "Tinsel rules before sunrise," and today that adage proved 100% accurate. While I didn't have much luck with tinsel on my last trip, this morning the Yo-Zuri Tinsel L6 Watermelon color consistently brought up cuttlefish one after another. Haha.
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTBfNjEg/MDAxNzkxNTk2NDUzMzU4.syfWeaT0E5iW-1NEJdBm53rUnP0rTd1B2py47Gdk_9Mg.ljy607-yJFpGho7iV-oosmWNo3lNah7QxIPr7D3klIYg.JPEG/900_20261009_053723.jpg?type=w800)

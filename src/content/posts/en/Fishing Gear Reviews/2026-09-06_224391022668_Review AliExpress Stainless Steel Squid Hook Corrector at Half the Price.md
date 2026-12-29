@@ -147,8 +147,6 @@ Ordering directly via AliExpress lets you pick it up at around half that price (
 
 ​
 
-🔗 [HAUT TON Stainless Steel Squid Hook Corrector - AliExpress Store](https://s.click.aliexpress.com/e/_c37lv1wT)
-
 ​
 
 Thank you!

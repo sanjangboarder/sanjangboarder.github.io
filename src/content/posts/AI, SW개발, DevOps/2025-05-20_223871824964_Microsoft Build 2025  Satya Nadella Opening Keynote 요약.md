@@ -7,6 +7,7 @@ logNo: 223871824964
 source: "https://m.blog.naver.com/sanjangboarder/223871824964"
 thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA1MjBfMTA5/MDAxNzQ3NzIzNzc2Nzg5.-0dAKn4Qks1XcAo1tlYQPwl7c0-6iVnIjkccxgznxXwg.Nd8jA8_dgpCIUSnHGwzxzEaxQqyGxJiEJ83Gj68uWtYg.JPEG/1000000170.jpg"
 description: "안녕하세요 산장보더입니다. 오늘 25년 5월20일 마이크로소프트에서 MS Build 라는 행사가 있었는데요. AI 로 앞서가는 기업답게 예상가능 하지만 놀라운 새로운 것들을 많이 발표했습니다. 저도 AI에 관심을 가지고 많이 들여다 보고 공부하는 터라 내용을 요약해 본김에 여러분들께도 공유드려보겠습니다. 약 2시간 분량의 내용을 Gemini, Grok 등의 도움을 받아서 정리했고 제가 쭉 읽어보면서 이상하거나 잘못된 표현들은 수정을 하면서 작성했습니다. 개발자가 되는 건 어떤 느낌일까요? 🚀 개발자가 된다는 건 정말 마법 같은 일이에요! 어릴 적 컴퓨터에 푹 빠져 코드를 짜면서 나만의 비디오 게임을 만들던 기억이 생생하네요. 그때부터 개발이 주는 즐거움에 푹 빠졌고, 개발자가 되면서 세상이 훨씬 넓어지는 기분이었어요. 특히 AI를 생각하면 가슴이 두근거려요. 처음 개발을 시작했던 이유가 바로 이 놀라움 때문이었거든요. 이렇게 강력한 도구로 우리가 무엇을 만들 수 있을지 정말 기대돼요. AI와 함께 프로그래밍하는 건 마치 제 몸의 일부가 확장되는 것처럼 든든하고, 더 멀리 나아갈 수 있도록 도와준답니다. 어떤 프로젝트든, 어떤 아이..."
+noindex: true
 ---
 
 안녕하세요 산장보더입니다.

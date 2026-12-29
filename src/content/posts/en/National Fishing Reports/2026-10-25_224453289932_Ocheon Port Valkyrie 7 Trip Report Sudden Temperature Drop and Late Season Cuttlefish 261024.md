@@ -78,17 +78,6 @@ Consequently, it was a day characterized by non-stop egi rotations. Carrying aro
 
 I firmly believe there is no such thing as an all-purpose universal egi for every situation. Evaluating the day's conditions: water clarity was somewhat murky, winds were moderate rather than extreme, but heavy overcast skies persisted all day with threatening rain, leaving us without a single minute of direct sunlight.
 
-[
-<div class="single-image">
-<img src="https://shop-phinf.pstatic.net/20250814_36/1755145405551wCfix_JPEG/34720769412431336_564091361.jpg" />
-</div>
-
-## Yo-Zuri Tinsel Egi Cuttlefish & Webfoot Octopus Size 2.5 L6 A1463
-
-About Fishing Goods Store
-
-naver.me](https://brandconnect.naver.com/affiliates/1010173263978720?channelProductNo=9200018099&ac=b_ed)
-
 Among the lures tested, the sole memorable performer was the Yo-Zuri Tinsel L6 in size 3.0. Roughly 80% of my cuttlefish catches came on this specific lure, while other patterns struggled to coax any reaction. While I do not endorse tinsel as an unconditional silver bullet, certain days demand its unique reflective flash—and today was unmistakably one of those days.
 
 <div class="image-grid">
@@ -144,17 +133,6 @@ After about two hours of patience, tidal currents finally aligned, and the egi s
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMTc2/MDAxNzkyOTIwNTYzNDc4.Pva3EZhJbft58GbzoAeub0MdUNz8XRAqBp96QD9h7nMg.C7Ioh__TOM3ugLgxZ3SZhpCNeVRn1-ahEh349ryao_Ag.JPEG/SE-0a24ab35-d012-11f1-8cf5-0b8eebb3c3f2.jpg?type=w800" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMTIg/MDAxNzkyOTIwNTczMjY3.zkTQgC4wg5qG-Db3xeQGMn2ydybSvBZixcvKXhnZ1QUg.qtfSNO_dYTHt8TlEZz1nfwX20QbNWvcUhRuotCfbhKog.JPEG/SE-0a25bca6-d012-11f1-8cf5-33ba0be45689.jpg?type=w800" />
 </div>
-
-[
-<div class="single-image">
-<img src="https://shop-phinf.pstatic.net/20260930_266/1790737173173frUEe_JPEG/13393585499238626_1785832623.jpg" />
-</div>
-
-## C-Nex Silver Scale Anchovy 500 Boat Egi SE530 Laser 5-Pack Set
-
-Chokomi.com
-
-naver.me](https://brandconnect.naver.com/affiliates/1006546324614944?channelProductNo=13781589548&ac=b_ed)
 
 My final catch tally finished at 33 webfoot octopuses and 30 cuttlefish—ranking as my second-lowest haul of this entire season. While counts were humble, late-October individual specimens have grown noticeably hefty, yielding respectable overall biomass. The primary culprit for the slow bite was undoubtedly the midweek gales that churned bottom sediments combined with a sharp dip in water temperatures. As water temperatures approach 15°C, cuttlefish initiate their southward migration, causing hot spots to shift rapidly across the West Coast.
 

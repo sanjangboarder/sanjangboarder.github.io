@@ -145,8 +145,6 @@ While many say webfoot squid are less finicky about lure types than cuttlefish, 
 
 ​
 
-🔗 [C-NEX Chokkomi 500 Squid & Cuttlefish Egi J526 Crystal Fluorescent Green Set](https://brandconnect.naver.com/affiliates/985397818117568?channelProductNo=13636199220&ac=b_ed)
-
 ​
 
 Thank you!

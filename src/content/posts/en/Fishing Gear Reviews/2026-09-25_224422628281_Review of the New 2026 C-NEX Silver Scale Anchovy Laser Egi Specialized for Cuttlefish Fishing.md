@@ -97,11 +97,3 @@ Thank you.
 For the manufacturer's description and purchase options for the existing Silver Scale Anchovy egi, please refer to the link below.
 
 Once the new Silver Scale Anchovy Laser is officially launched, I will update the link as well.
-
-[![C-NEX Silver Scale Anchovy 500 Cuttlefish Webfoot Octopus Boat Fishing Egi SE500 5-Piece Set](https://shop-phinf.pstatic.net/20260617_44/1781684582718yhov9_JPEG/115817453819737131_1454084703.jpg)
-
-## C-NEX Silver Scale Anchovy 500 Cuttlefish Webfoot Octopus Boat Fishing Egi SE500 5-Piece Set
-
-Chokkomi.com
-
-naver.me](https://brandconnect.naver.com/affiliates/945714073253408?channelProductNo=12224098752&ac=b_ed)

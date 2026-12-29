@@ -7,6 +7,7 @@ logNo: 222608622998
 source: "https://m.blog.naver.com/sanjangboarder/222608622998"
 thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyMTEyMzBfNCAg/MDAxNjQwODUwMzc1NTMw.wW_MfWCKjuVIhnqZiUEY9rZ0sOU5X5llt3pL-jY-_Nog.THHIRWomUhzkHdhOFz-VDsyIZQa_CoiZJ3HsduMAAf8g.JPEG.seulgi77/20211229%A3%DF225444%A3%DFHDR.jpg"
 description: "안녕하세요 산장보더입니다. 지난 블랙프라이데이에 11번가 아마존에서 8만원 정도에 구입한 WD 패스포트 GEN3 외장하드가 도착했습니다.. 무려 한달이상 배송기간이 소요되는 바람에 11번가에서는 유실되었다고 판단하고 환불까지 진행해주어서 다시 재주문을 했는데요... 흠 그 유실된걸로 알고 있었던 녀석이 도착했습니다.. 잉.. 몬일이랴. 앞으로 11번가에서 어찌처리할지는 모르겠지만 새로오는 제품은 회수해갈지 지겨봐야 겠네요.. 둘다 줬음 좋겠어요 ㅋ 요 녀석은 올해부터 영상을 찍다보니 HDD가 꽉차서 3T를 하나 추가했었는데... 그걸로 택도 없어서 하나 더 골랐습니다. PC에 더이상 HDD를 꼽을 곳이 없다보니 이번에 오랜만에 외장하드를 골랐네요 3.25인치형 외장하드는 10년만에 구입해본듯 한데 어떨지 궁금했습니다..웬디꺼를 일체형으로 구입했는데 패키징이나 만듬새가 아주 좋네요.. 구성품은 초간단 합니다... 외장하드와 케이블 딸랑 두가지만 들어있구요.. 외장 하드는 pc로는 A타입단자이고 하드로는 B타입 단자로 되어 있습니다.. 요녀석을 PC에 꼽아보니 모 설정이랄것도 없이 바로 자동 인식이 됩니다.. 저는 윈도우 10 프로 ..."
+noindex: true
 ---
 
 안녕하세요 산장보더입니다.

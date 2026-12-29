@@ -84,17 +84,6 @@ Because this wasn't an exclusive cuttlefish trip but a combined webfoot octopus 
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMThfMjkz/MDAxNzkyMjkwNzE1MTY2.YH4WR3DnBwTkdDy7PGRIXBqk0H8mo6ZPW4NKO4N3ZJMg.3v3Tl1EwUAjNpFjr-PFcuHtTT0hOQOIJd6rsQPfO_dMg.JPEG/900_20261017_152717.jpg?type=w800" />
 </div>
 
-[
-<div class="single-image">
-<img src="https://shop-phinf.pstatic.net/20260617_205/1781684617350MrQhS_JPEG/115817551454881965_363757697.jpg" />
-</div>
-
-## C-Nex Silver Scale Anchovy 500 Boat Egi SE504 Dorado Set for Cuttlefish & Webfoot Octopus
-
-Chokomi.com
-
-naver.me](https://brandconnect.naver.com/affiliates/1006550945062688?channelProductNo=13636265211&ac=b_ed)
-
 Throughout the morning, Captain Valkyrie continuously recommended trying C-Nex Green Glow, noting its steady effectiveness. True to his advice, green glow produced solidly in the early hours. Furthermore, I rotated in the C-Nex Silver Scale Anchovy in Blue Glow, and it hit the jackpot. Under the day's conditions—average water clarity, clear skies, bright sunlight, and depths around 10 meters—the blue glow pattern proved irresistible to both webfoot octopus and cuttlefish alike.
 
 <div class="image-grid">
@@ -132,17 +121,6 @@ Memorable colors included the morning standout C-Nex Silver Scale Anchovy Blue G
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMThfMjU1/MDAxNzkyMjkwNzE0NzU5.MEX2QEV4gI8MwShCpsDRM3L30EvFqcZN2j419fyXuBIg.UaDozPMAwV72kkSJ4sS3lAQhaFL1OqgcFfxuKvY2ET0g.JPEG/900_20261017_124734.jpg?type=w800" />
 </div>
 
-[
-<div class="single-image">
-<img src="https://shop-phinf.pstatic.net/20250828_177/17563354242499Vi6M_JPEG/2477087395392913_1509232528.jpg" />
-</div>
-
-## Yo-Zuri Laser Egi Squid & Cuttlefish HRM (S) Full Watermelon
-
-Yesan Leader Fishing
-
-naver.me](https://brandconnect.naver.com/affiliates/1007992067318592?channelProductNo=12311536360&ac=b_ed)
-
 Although the weather during our session was stunning, a severe gale and heavy rain warning had already been issued for the following day. As a result, the Valkyrie—widely known across Ocheon Port for staying out until late dusk—docked unusually early around 5:00 PM. We concluded the day with a solid tally of webfoot octopus and decent-sized cuttlefish.
 
 <div class="image-grid">
@@ -162,17 +140,6 @@ My final count stood at 113 webfoot octopuses and 18 cuttlefish. While I felt a 
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMThfNTcg/MDAxNzkyMjkwNzEzODI2.t3AbXigtWOoRIVcoIWxcn1Fm2RvFBbqQyl-cRx9dycgg.tbsyqeQfbeKjneK5wLR114MpoE4vAB_Gzjr_nxY7M78g.JPEG/900_20261017_163257.jpg?type=w800" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMThfNjkg/MDAxNzkyMjkwNzE3OTMx.klsas3p1kwbCeIObsipsU6LrsYw6xCSeBxxIfzVLTRwg.vIyZZzO-y0adTYd4etoxeU2i-omkQd3jgqLqvCo1kdAg.JPEG/900_20261017_163904.jpg?type=w800" />
 </div>
-
-[
-<div class="single-image">
-<img src="https://shop-phinf.pstatic.net/20250821_12/17557782092419qBPS_JPEG/89911029368436119_1633942095.jpg" />
-</div>
-
-## Poseidon Korea 2.0 Dual Tally Counter Premium Manual Double Counter Clicker
-
-Rare Fishing
-
-naver.me](https://brandconnect.naver.com/affiliates/980728354576960?channelProductNo=12282464682&ac=b_ed)
 
 Although my personal cuttlefish count was modest, several TEAM MJT teammates fishing alongside me landed truly monster-sized cuttlefish. As shown in the photos, their sheer size was breathtaking. Our bow angler 'Ppang-i', who secured top honors on the boat, brought in an astounding catch weighing roughly 15 kg in total.
 

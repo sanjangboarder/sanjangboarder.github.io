@@ -124,5 +124,3 @@ Whether these small differences will significantly impact catch numbers in real 
 Thank you.
 
 For detailed seller specifications on the budget AliExpress direct-import Nude Gochujang egi, please refer to the link below.
-
-[Link: 5pcs/set Horizontal Squid Jig Egi Set,Glow Squid Jig Kit,Wood Shrimp Lures,Artificial Bait for Squid, Octopus, Cuttlefish - AliExpress 18](https://s.click.aliexpress.com/e/_c3I3u21n)

@@ -104,24 +104,31 @@ if (pathname === '/' || pathname === '/en' || pathname === '/en/') {
     let slug = match[1];
     if (slug.endsWith('/')) slug = slug.slice(0, -1);
     const currentPost = allPosts.find(p => p.slug === slug);
-    if (currentPost && currentPost.data.logNo) {
-      const matchTrans = allPosts.find(p => p.data.logNo === currentPost.data.logNo && (p.data.lang || 'ko') !== (currentPost.data.lang || 'ko'));
+    const currentNoIndex = Boolean(noindex || currentPost?.data.noindex);
+    if (!currentNoIndex && currentPost) {
+      const matchTrans = currentPost.data.logNo
+        ? allPosts.find(
+            p =>
+              p.data.logNo === currentPost.data.logNo &&
+              (p.data.lang || 'ko') !== (currentPost.data.lang || 'ko') &&
+              !p.data.noindex
+          )
+        : null;
       if (matchTrans) {
         if (currentPost.data.lang === 'en') {
+          koUrl = `/posts/${matchTrans.slug}/`;
           koAlternate = siteUrl + `/posts/${matchTrans.slug}/`;
           enAlternate = siteUrl + pathname;
         } else {
+          enUrl = `/posts/${matchTrans.slug}/`;
           koAlternate = siteUrl + pathname;
           enAlternate = siteUrl + `/posts/${matchTrans.slug}/`;
         }
+      } else if (isEn) {
+        enAlternate = siteUrl + pathname;
+      } else {
+        koAlternate = siteUrl + pathname;
       }
-    }
-  }
-  if (!koAlternate && !enAlternate) {
-    if (isEn) {
-      enAlternate = siteUrl + pathname;
-    } else {
-      koAlternate = siteUrl + pathname;
     }
   }
 }

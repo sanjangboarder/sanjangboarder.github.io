@@ -133,8 +133,6 @@ The Haedong 37L Karisma cooler shown below is perfect for night mackerel... It h
 <img src="https://shop-phinf.pstatic.net/20260212_47/1770879739166TwwJO_JPEG/105012590285843216_1172674329.jpg" />
 </div>
 
-🔗 [Haedong Karisma 37L Wheel Carrier Fishing Cooler Black](https://brandconnect.naver.com/affiliates/980998560897728?channelProductNo=13365990359&ac=b_ed)
-
 ​
 
 <div class="image-grid">
@@ -152,8 +150,6 @@ Assist hooks, treble hooks, and quad hooks attached to metal jigs combined with 
 
 ​
 
-🔗 [16cm Forceps Hook Remover Fish Pliers](https://brandconnect.naver.com/affiliates/933576023661984?channelProductNo=13105211039&ac=b_ed)
-
 <div class="single-image">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDRfMzAg/MDAxNzg1ODIxMDE1ODQy.Z8ZJlT2bt4n4gjvrS4VMxlvZKHSp1SpJJU0j1FRlEjsg.XWDNS5VTV7ov-efswLyJFe_LEgygvIswAQWPksszrukg.PNG/image.png?type=w800" />
 </div>
@@ -169,8 +165,6 @@ Assist hooks, treble hooks, and quad hooks attached to metal jigs combined with 
 While standard fish grippers can be used, mackerel have thick, round bodies, so using a gripper specifically designed with thicker jaws rather than thin rockfish/cutlassfish grippers is much better.
 
 ​
-
-🔗 [Fish Grip Jaw Pliers for Mackerel and Spanish Mackerel](https://brandconnect.naver.com/affiliates/981101360565120?channelProductNo=10498431828&ac=b_ed)
 
 ​
 

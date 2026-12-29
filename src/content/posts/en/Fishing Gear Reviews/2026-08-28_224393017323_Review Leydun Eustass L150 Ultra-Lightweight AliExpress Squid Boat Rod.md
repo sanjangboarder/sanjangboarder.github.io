@@ -134,8 +134,6 @@ Using AliExpress sale coupons or card discounts allows you to grab this rod righ
 
 ​
 
-🔗 [Leydun Eustass L150 Ultra-Light Rod AliExpress Official Store](https://s.click.aliexpress.com/e/_c3KuY6Ix)
-
 ​
 
 Thank you!

@@ -93,15 +93,4 @@ You can check the manufacturer's detailed description and specifications via the
 
 ​
 
-[
-<div class="single-image">
-<img src="https://shop-phinf.pstatic.net/20250328_254/1743135837278vxHq0_JPEG/77268640392479109_39700663.jpg" />
-</div>
-
-## ZISS Vertical Electronic Stick Float 425 435 Battery Operated Self-Standing Non-Self-Standing
-
-Tentenfishing
-
-naver.me](https://brandconnect.naver.com/affiliates/933575203937664?channelProductNo=11648273548&ac=b_ed)
-
 Thank you.

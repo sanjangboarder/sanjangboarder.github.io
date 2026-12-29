@@ -7,6 +7,7 @@ logNo: 223740691680
 source: "https://m.blog.naver.com/sanjangboarder/223740691680"
 thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTAxMjhfMjg3/MDAxNzM4MDIyMzU5NDQw.t4O9_LQycJONXaWFtldzplBxNNvOlCu6Uq4MpwWvUcsg.65q7DZN8RqtDQQYZC5uBmMw-O3fGlLa7v-D76n0whJ0g.PNG/image.png"
 description: "안녕하세요 산장보더입니다. 제가 심심 풀이로 하루에 1000원씩 사고 있는 NVIDIA 주식이 이상하게 곤두박질 치고 있길래 무슨일인가 싶어서 스윽 한번 IT뉴스들을 살펴보니 ㅎㅎ 큰일이 하나 있었군요.. 중국의 AI 인 딥시크(Deepseek) 때문에 난리가 났네요.. 딥시크라는 중국산 AI는 엄청나게 적은 비용으로 기존 chatGPT보다 좋은 성능을 제공해준다는게 현재 시장에서 이게 가능한거냐 미국 AI는 다 망한거 아니냐로 말이 많더라구요. 예를 들면 오픈AI(chatGPT)가 추론(AI대답해주는것)에 5700원이 든다고 하면 딥시크는 140원이 든다고 합니다. 즉 오픈AI 구독료가 28만원이라면 딥시크는 5천원이라는 이야기로 게임자체가 안된다고 볼 수 있습니다. 근데 이게 왜 Nvidia 에 영향을 주었는가 &quot; 대규모투자, H/W가 곧 고성능 AI S/W로 이어지지 않는다는 사실을 깨닿게 되었다는 순간이 될수도 있다&quot; 라는 이야기 때문인데요.. 이런 말이 나온 이유는 AI 개발할때 빅테크를 Nvidia 반도체 16,000개를 활용했고, 딥시크는 2,000 여개(추정)를 활용했다는 이야기가 있는데 지금 딥시크의 훈련방식이 어땠는지는 모르겠지..."
+noindex: true
 ---
 
 안녕하세요 산장보더입니다.

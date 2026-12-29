@@ -38,8 +38,6 @@ Around lunchtime, our captain moved the vessel toward deeper spots near the Bory
 
 ​
 
-🔗 [C-NEX Chokkomi 500 Squid & Cuttlefish Egi J526 Crystal Fluorescent Green Set](https://brandconnect.naver.com/affiliates/985397818117568?channelProductNo=13636199220&ac=b_ed)
-
 ​
 
 Perhaps because strong winds blew all day, water temperature dropped slightly, keeping all squid caught throughout the morning lively inside live wells.
@@ -111,8 +109,6 @@ My final tally landed at **227 Webfoot Squid + 12 Cuttlefish = 239 Total Cephalo
 </div>
 
 ​
-
-🔗 [Poseidon Korea 2.0 Dual Counter Advanced Manual Tally Counter for Squid](https://brandconnect.naver.com/affiliates/980728354576960?channelProductNo=12282464682&ac=b_ed)
 
 ​
 

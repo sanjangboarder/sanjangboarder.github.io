@@ -46,14 +46,6 @@ The very first dish from the set menu to hit the table was the aged kimchi pork 
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMTk4/MDAxNzk0MTM2MDM1MTgz.0Mi-RaPrPUz8QHTAsZ8e-t4iVlgR0a6_DjSz4qyTf0Ig.DKgF6hCVmq72ess13cSl0Xo_Xc_QutdEo07pYDMsixIg.PNG/image.png?type=w800)
 
-[![Midang Anchovy Aged Kimchi Jjim 500g Shelf-Stable Side Dish Pack of 5](https://shop-phinf.pstatic.net/20250804_86/1754297442130fxNxQ_JPEG/47022560113318031_1920251190.jpg)
-
-## Midang Anchovy Aged Kimchi Jjim 500g Shelf-Stable Side Dish Pack of 5
-
-Midang Mall
-
-naver.me](https://brandconnect.naver.com/affiliates/1015337648785120?channelProductNo=12200956747&ac=b_ed)
-
 Right after the kimchi jjim, the boiled pork bossam arrived as well. Inside a large black bowl, moist slices of boiled pork with a nice touch of fat are served alongside crisp white kimchi and sweet-and-spicy dried radish strips. Putting a piece of tender, odor-free pork together with the crisp white kimchi and dried radish made for a pretty solid pairing.
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMjEw/MDAxNzk0MTM2MDUwNTI1.rA4etKejZxeeQlZQzRk2VACL8ovlTdL9iu5fFzjgQlQg.7DA45_txlUQpk2bwenMNoM5AtjWt1hlS_ehwiEEwqQcg.PNG/image.png?type=w800)
@@ -61,14 +53,6 @@ Right after the kimchi jjim, the boiled pork bossam arrived as well. Inside a la
 As we were picking away at the bossam and kimchi jjim, a huge green onion pancake (pajeon) served on a bamboo tray made its entrance. Made with a thin batter and loaded generously with long-cut green onions pan-fried until golden and crispy on both sides, enjoying it alongside a glass of the complimentary chilled lunchtime makgeolli really brought out both the atmosphere of the hanok dining room and the savory flavor of the pancake.
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMTUx/MDAxNzk0MTM2MDc0MDA0.Fq_wsZP0h6ncVKNIeulO0wTEvf3pg-CTozBgUI0JWkQg.QBMhE5eNyR2MGlPiIsotnvnj7gJG0fuIXiySSQk0IH0g.PNG/image.png?type=w800)
-
-[![[Pudding Factory] Handmade Seafood Pajeon 230g 3-Minute Quick Frozen Pancake](https://shop-phinf.pstatic.net/20250117_58/1737095145820IADfC_JPEG/39028418588595231_1170163542.jpg)
-
-## [Pudding Factory] Handmade Seafood Pajeon 230g 3-Minute Quick Frozen Pancake
-
-Pudding Factory Mall
-
-naver.me](https://brandconnect.naver.com/affiliates/1015337784723168?channelProductNo=11368343677&ac=b_ed)
 
 And it didn't stop there—next came direct-fire stir-fried spicy pork (jeyuk bokkeum) cooked with chunky green onions in a sweet-and-spicy red sauce, followed by a piping-hot fish cake soup with soft silken tofu as a warming palate cleanser at the end. Honestly, when we first ordered the set menu, knowing how pricey Insadong tends to be, I wondered if the portions might come up a little light. But after working through the kimchi jjim, bossam, pajeon, jeyuk bokkeum, and fish cake soup one after another, the portion size for the price was actually quite generous—more than enough for several adults to leave completely full.
 

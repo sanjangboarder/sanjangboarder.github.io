@@ -97,8 +97,6 @@ Toy-grade RC cars from local supermarkets lack the suspension, speed, and durabi
 
 ​
 
-🔗 [WLtoys 144001 1:14 Scale RC Buggy Product Link](https://s.click.aliexpress.com/e/_c393lxC1)
-
 ​
 
 Thank you!

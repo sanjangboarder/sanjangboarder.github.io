@@ -36,8 +36,6 @@ Ahead of the September 1st opening of the autumn cephalopod fishing season, loca
 
 ​
 
-🔗 [2026 New Ultra-Lightweight KF Iidako Black Label Baitcasting Reel 100B](https://brandconnect.naver.com/affiliates/980755143117376?channelProductNo=13684176560&ac=b_ed)
-
 <div class="single-image">
 <img src="https://shop-phinf.pstatic.net/20260617_208/1781679584224wlSHF_JPEG/115812379177727810_1086594338.jpg" />
 </div>
@@ -92,8 +90,6 @@ Webfoot octopus releases took place mainly off Buan, Gunsan, and Gochang. Hopefu
 *June 18 Marine Leisure News*
 
 ​
-
-🔗 [JS Company 2025 Pink Squid Rod Ping-Jju Ultra-Lightweight 160M](https://brandconnect.naver.com/affiliates/985398329028736?channelProductNo=12312383508&ac=b_ed)
 
 <div class="single-image">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfMjUg/MDAxNzg2NzcwODU5Mzg3.kXHu-JCRGqhCfRHK1R7ifIpr7I6HQNA-bdaiD_zDVWgg.pM29wa5OccF9J7bsCurH1PbGN7Jkm-f8Mcgz6ITKmasg.PNG/image.png?type=w800" />
@@ -181,8 +177,6 @@ Spawning habitat construction was carried out evenly across Chungnam and Jeonbuk
 *March 23 Eoeop in Susan*
 
 ​
-
-🔗 [Delion Delli Rig BB-Tune Dropper Rig 3-Pack](https://brandconnect.naver.com/affiliates/985398451072544?channelProductNo=12605103965&ac=b_ed)
 
 ​
 

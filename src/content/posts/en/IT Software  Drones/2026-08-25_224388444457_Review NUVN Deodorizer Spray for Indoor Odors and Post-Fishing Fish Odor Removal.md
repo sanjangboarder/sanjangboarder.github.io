@@ -136,8 +136,6 @@ Whether you want to remove persistent fish odors from your vehicle after fishing
 
 ​
 
-🔗 [NUVN Deodorizer Spray 300ml Official Purchase Link](https://brandconnect.naver.com/affiliates/988143924480352?channelProductNo=11187775371&ac=b_ed)
-
 ​
 
 Thank you!

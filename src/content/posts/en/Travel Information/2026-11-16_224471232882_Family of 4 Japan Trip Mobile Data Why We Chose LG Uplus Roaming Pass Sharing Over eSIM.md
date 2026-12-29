@@ -20,14 +20,6 @@ Especially with two teenage boys at that prime age constantly watching YouTube o
 
 The very first thing to check before buying eSIMs was whether all four of our family's smartphones actually support eSIM. In our household, all four of us use Samsung Galaxy phones and are on LG U+. Specifically, I use a Galaxy Z Fold8, my wife uses a Galaxy S26, our younger son uses a Galaxy S23, and our older high-school son uses a Galaxy S22.
 
-[![Japan eSIM Tokyo Osaka SoftBank Unlimited 1-Day Usimsa Notification](https://shop-phinf.pstatic.net/20260902_216/1788324395644JHzvo_JPEG/44739624767285010_537551867.jpg)
-
-## Japan eSIM Tokyo Osaka SoftBank Unlimited 1-Day Usimsa Notification
-
-Usimsa Store
-
-naver.me](https://brandconnect.naver.com/affiliates/1015678976824704?channelProductNo=12109754098&ac=b_ed)
-
 Right there, I ran into the first surprise ambush. In the Korean domestic Samsung Galaxy lineup, hardware eSIM support only started with the Galaxy Z Flip4 and Z Fold4 released in August 2022 and the Galaxy S23 series onward. So while my Fold8, my wife's S26, and my younger son's S23 have zero issues running an eSIM, our older son's Galaxy S22 lacks eSIM capability completely—meaning he'd have to eject his Korean SIM card and swap in a physical Japanese USIM card.
 
 Still, I ran the calculator to see how much the price difference would be. Since our itinerary flies in at night and departs in the morning for 4 nights and 5 days, I priced out 5-day individual plans first. Popular providers like Dosirak eSIM charge roughly 13,000 KRW per person for a 5-day high-capacity or unlimited 5G Japan plan.
@@ -60,14 +52,6 @@ For Korean domestic Galaxy releases, eSIM first debuted on the Galaxy Z Fold4 / 
 | **2025** | Galaxy A / Quantum | A36 / Quantum 6 (A56) | ⭕ **Yes** | ❌ No | Supported on A3x/A5x *(excludes entry models like A16)* |
 | **2026** | Galaxy S26 / Z8 | Full S26 Series / Z Fold8, Flip8 | ⭕ **Yes** | ❌ No | Full eSIM support across latest flagships |
 
-[![Samsung Official Galaxy S26 256GB Unlocked SM-S942N](https://shop-phinf.pstatic.net/20260226_27/1772087786005Y6jJF_JPEG/22060139111595984_377465996.jpg)
-
-## Samsung Official Galaxy S26 256GB Unlocked SM-S942N
-
-Samsung Official Partner WithMobile
-
-naver.me](https://brandconnect.naver.com/affiliates/1015679121810720?channelProductNo=12990873084&ac=b_ed)
-
 For iPhones, not only models from the last 5 years, but every domestic model released since the 2018 iPhone XS / XR (including budget SE 2nd & 3rd gen) 100% supports both eSIM and Japanese mobile transit cards (Suica, ICOCA, PASMO). (The only exception is gray-market physical dual-SIM models from mainland China, Hong Kong, or Macau.)
 
 | **Release Year** | **Lineup** | **Specific Models** | **Korean Model eSIM** | **Japan Mobile IC Card (ICOCA/Suica)** | **Notes (Key Checkpoints)** |
@@ -79,14 +63,6 @@ For iPhones, not only models from the last 5 years, but every domestic model rel
 | **2024** | iPhone 16 Series | 16 / 16 Plus / 16 Pro / 16 Pro Max | ⭕ **Yes** | ⭕ **Yes** | Full eSIM + Apple Pay Suica/ICOCA support |
 | **2025** | iPhone 16e / 17 | 16e / 17 / 17 Air / 17 Pro / Pro Max | ⭕ **Yes** | ⭕ **Yes** | Full support across all models including budget 16e |
 | **2026** | Latest iPhones | All current models | ⭕ **Yes** | ⭕ **Yes** | *(Note: All models from 2018 iPhone XS/XR & SE 2nd gen onward supported)* |
-
-[![Apple iPhone 17 Unlocked 256GB White](https://shop-phinf.pstatic.net/20260618_95/1781741560247EQtz6_JPEG/115874523368115103_946659503.jpg)
-
-## Apple iPhone 17 Unlocked 256GB White
-
-Apple Official Brand Store
-
-naver.me](https://brandconnect.naver.com/affiliates/1015679180105792?channelProductNo=12379874462&ac=b_ed)
 
 > Dial **\*#06#** on your phone's keypad:
 >

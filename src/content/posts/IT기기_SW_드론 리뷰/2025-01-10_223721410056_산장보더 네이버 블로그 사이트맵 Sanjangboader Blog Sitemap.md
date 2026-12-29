@@ -7,6 +7,7 @@ logNo: 223721410056
 source: "https://m.blog.naver.com/sanjangboarder/223721410056"
 thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTAxMTBfOCAg/MDAxNzM2NDgyNDI3MTc3.QONftwpMgEiBDRH1gpmE2HTcYX1OOXdlXfuNRguCmS4g.1bD57vh1wZAXUWUst1EWkkajwomyPQ1_UU-L86me8o4g.JPEG/1736482391776.jpg"
 description: "안녕하세요 산장보더입니다. 제가 현재는 SNS를 Instagram, Naver Blog 메인으로 운영하고 있지만 Youtube, Tictok도 가뭄에 콩나듯 가끔 활용하고 있고 이전에는 Tisotry도 참 열심히 했엇는데요. 국내 검색엔진 순위를 보면 Google, Naver가 90% 정도 점유율을 가지고 있고 24년 8월 기준 Naver 약 56% Google은 약 34% 입니다. 그런데 네이버 블로그는 Google 검색에 거의 잡히지 않고 있기 때문에 이를 커버하고자 Tistory 를 병행운영 했었는데.. KaKao의 만행으로 Tistory가 개판이 되고 나서 부터는 접어 버렸습니다. Google 검색으로 유입되는 부분을 사실상 포기하게 되었었는데요.. 백링크 방식으로 네이버 블로그를 Google 검색에 우회해서 등록하는 방법이 있긴 한데 정상적인 방법이라고 볼 수 없어서 잘 하지 않아서 지금 상태로 약 300건 정도가 노출되고 있습니다. 즉 제가 예전에 백링크 작업을 해 놓은게 있어서 의외로 구글에 제 네이버블로그 글 검색이 되긴 하는데.. 제가 그간 포스팅한게 약 1500건 중 약 20% 정도만 노출이 되고 있습니다. 그리고 최근 3달이내 2개 글을 확인해 봤는데 현재 구글 검색에 노출이 되지 않고 있습니..."
+noindex: true
 ---
 
 안녕하세요 산장보더입니다.

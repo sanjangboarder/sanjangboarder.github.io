@@ -69,14 +69,6 @@ These were the egis that participated in the morning rotation. The best combinat
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjBfMjkx/MDAxNzg5ODkzOTAyODk0.ZNaQGr0yOO_FmwVYQ3ZoatlStvT96VYUm2WDLEgbds8g.agmlrqEK8xgnZ1Zit61L-fH6EEof62ziQfk6URLLAnYg.JPEG/900_20260920_062337.jpg?type=w800)
 
-[![C-NEX Chokkomi Webfoot Octopus & Cuttlefish Fishing Egi JP40 23 Horse Mackerel Set (5 pcs)](https://shop-phinf.pstatic.net/20260612_282/1781244950698Uk2JH_JPEG/115377782848815066_287410031.jpg)
-
-## C-NEX Chokkomi Webfoot Octopus & Cuttlefish Fishing Egi JP40 23 Horse Mackerel Set (5 pcs)
-
-Chokkomi.com
-
-naver.me](https://brandconnect.naver.com/affiliates/998835238410720?channelProductNo=13630737842&ac=b_ed)
-
 With a golden tide, slight breezes yet mirror-calm "glass water" surface conditions, and marvelous weather, it was easily the single best set of conditions across all four outings this season for webfoot octopus fishing.
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjFfMjcy/MDAxNzg5OTQ5NzU0NDc3.VtFG1v_nzYrp3KJZRdpvL7jQY8GB-IErvKPyThzDrLQg.I5tXdueSibLSekGA7JAVtS8HQgq_dtlwTVkzu68RlW0g.JPEG/SE-8f90d6cd-b4cf-11f1-b999-13d0a5259bea.jpg?type=w800)
@@ -90,14 +82,6 @@ After targeting mainly webfoot octopuses, seeing cuttlefish bite actively prompt
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjFfMTkw/MDAxNzg5OTQ4NDI0MDYw.awm8-PnBs5hkTnCDtXYR8lcKRDz1iE5mlioJ7LbfwpQg.mPN1p2QQiE3vui8ukN3jZi99DIipBtt5PYOJYxu0x4og.JPEG/SE-8f925d6f-b4cf-11f1-b999-1b1e4f2d2dcf.jpg?type=w800)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjBfMTk5/MDAxNzg5ODkzOTA0NjI3.qZL9UX32AvwtRmX75L8CVns_R_k-PoNFJsEp_uVNFU4g.-QFT75JkkDLvqZqLarTVLbORaVxCKMAomKAHpYanb_0g.JPEG/900_20260920_095405.jpg?type=w800)
-
-[![Poseidon Korea 2.0 Dual Counter Premium Manual Double Counter Webfoot Octopus & Cuttlefish Tally](https://shop-phinf.pstatic.net/20250821_12/17557782092419qBPS_JPEG/89911029368436119_1633942095.jpg)
-
-## Poseidon Korea 2.0 Dual Counter Premium Manual Double Counter Webfoot Octopus & Cuttlefish Tally
-
-Rare Fishing
-
-naver.me](https://brandconnect.naver.com/affiliates/980728354576960?channelProductNo=12282464682&ac=b_ed)
 
 Starting from 10:00 AM, I suddenly entered a personal slump on my own... While rotating egis, lures that didn't work well that day pulled me into a temporary slump, unfortunately.
 
@@ -122,14 +106,6 @@ Just like on my previous trip, I gained complete confidence in the Squid Rush Eg
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjBfNyAg/MDAxNzg5ODkzOTAzMTUx.PWbCPeSwtkn2AlfS7wtLOvobpwWXgNWIkcYXrtPHOKAg.iqChdgF14FUqJsIKvSUBUwbysIbdqhQ1I9zHjBVB3dwg.JPEG/900_20260920_113234.jpg?type=w800)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjBfNDUg/MDAxNzg5ODkzOTEwMDc2.LbEgtj-ns27DoUXo3X4jn6Y4Bfi4p1xrWSjOAKJmQCsg.Imo69egO8mH7uygw13shxLys554FPqYYS0WH3mj57n0g.JPEG/900_20260920_150108.jpg?type=w800)
-
-[![Delion Deli Rig BB Tune Rig Webfoot Octopus Cuttlefish Branch Rig (3 pcs)](https://shop-phinf.pstatic.net/20251029_275/1761697093251jgpdj_JPEG/95830025521743541_291212056.jpg)
-
-## Delion Deli Rig BB Tune Rig Webfoot Octopus Cuttlefish Branch Rig (3 pcs)
-
-Yesan Leader Fishing
-
-naver.me](https://brandconnect.naver.com/affiliates/985398451072544?channelProductNo=12605103965&ac=b_ed)
 
 Boat fishing fleets generally fall into two styles: hard-core combat fishing boats and on-the-dot finish boats, haha. Yeongjinho belongs to the prompt wrap-up style, finishing right at 3:00 PM sharp. Arriving back at port usually takes until about 4:00 PM. Being in the Incheon area and close to home, returning early was so pleasant, haha.
 

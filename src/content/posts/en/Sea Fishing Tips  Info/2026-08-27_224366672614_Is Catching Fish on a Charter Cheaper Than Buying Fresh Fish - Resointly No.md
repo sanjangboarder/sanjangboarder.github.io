@@ -38,8 +38,6 @@ White Croaker is famous for filling coolers with high catch numbers on West Coas
 
 ​
 
-🔗 [Direct Buy Semi-Dried White Croaker 4kg](https://brandconnect.naver.com/affiliates/989502905188352?channelProductNo=13642738743&ac=b_ed)
-
 ---
 
 ​
@@ -53,8 +51,6 @@ Assuming a generous catch of three 40cm+ rockfish or ten 30cm+ rockfish totaling
 * **Result:** **Buying at the market is ~20,000 KRW CHEAPER.**
 
 ​
-
-🔗 [Live Rockfish Fillet 300g Fresh Pack](https://brandconnect.naver.com/affiliates/989502980751360?channelProductNo=11568297779&ac=b_ed)
 
 ---
 
@@ -70,8 +66,6 @@ May to June is peak Large Flounder season on the West Coast. Assuming a monster 
 
 ​
 
-🔗 [Domestic Large Flounder Sashimi Fillet 250g/500g](https://brandconnect.naver.com/affiliates/989503045508640?channelProductNo=675992980&ac=b_ed)
-
 ---
 
 ​
@@ -86,8 +80,6 @@ Assuming a generous average catch of 2 large fish totaling 3kg:
 
 ​
 
-🔗 [Wild Red Seabream Sashimi Fillet 350g](https://brandconnect.naver.com/affiliates/989503164603296?channelProductNo=13557435899&ac=b_ed)
-
 ---
 
 ​
@@ -101,8 +93,6 @@ Targeting jumbo "rugby-ball" cuttlefish from May to July, with an average catch 
 * **Result:** **Buying at the market is ~20,000 KRW CHEAPER.**
 
 ​
-
-🔗 [Fresh Frozen Prepared Cuttlefish 1kg Pack](https://brandconnect.naver.com/affiliates/989503236041536?channelProductNo=4736345968&ac=b_ed)
 
 ---
 

@@ -81,7 +81,6 @@ Boat fishing .
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjZfMTYw/MDAxNzc3MjAxNjk3MDc2.e4oW3jBJEOIU0bkRXiPmyVtvvGhr7wPcPU2iOc2GqE0g.zC7u8vtvQxLh8Clc267RygqsASygmlvagFxv6AsclNog.JPEG/SE-c69d56b2-4138-11f1-83ee-71d5ece1fce6.jpg?type=w800)
 
-
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjZfMTQg/MDAxNzc3MTg0NzczMzEx.98OQ8cxI4If6zWfb64SemMixnpzlEfQg8Yhy2tbRaZcg.waLxdRnBPHQRKDaHkCof9cMNKcgtVyNRtU3tDTLQTqgg.JPEG/900_20260424_142553.jpg?type=w800)
 
 210mm 300mm 280mm swordtip squid .
@@ -121,9 +120,6 @@ Fishing gear ㅎㅎ fishing gear ㅎㅎ . fishing gear fishing gear .
 Fishing gear NEC-03 .
 
 Thank you!.
-
-
-[Link: NEC-03 2 PLUS - / | ](https://link.coupang.com/a/eC1LcY)
 
 1 discount .
 

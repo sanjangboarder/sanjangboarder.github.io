@@ -88,14 +88,6 @@ Over 80% of the catch was landed on the Yeollin Nude Gochujang and Nakta Militar
 
 For the rig, I relied on my go-to Deli Rig BB Custom, which has been my mainstay since last year. It drastically minimizes tangling, and since you can freely adjust the branch line length, adapting quickly to changing currents is remarkably convenient.
 
-[![Delion Deli Rig BB Tune Branch Rig for Webfoot Octopus & Cuttlefish 3-Pack](https://shop-phinf.pstatic.net/20251029_275/1761697093251jgpdj_JPEG/95830025521743541_291212056.jpg)
-
-## Delion Deli Rig BB Tune Branch Rig for Webfoot Octopus & Cuttlefish 3-Pack
-
-Yesan Leader Fishing
-
-naver.me](https://brandconnect.naver.com/affiliates/985398451072544?channelProductNo=12605103965&ac=b_ed)
-
 For the first hour and a half, there was no non-stop feeding frenzy. The water depth was under 10 meters, making the physical fishing straightforward, and both weather and tide were decent, yet it wasn't an easy bite. In that 1.5-hour span, I had landed 31 octopuses. Having set a goal of 100 for the trip, I started feeling slightly uneasy.
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjNfMTIx/MDAxNzkwMTQ5NjkzNTYy.d8q7jM3Zs16locegL2Y4xHJtbChzCY6Ja4cOK2lipLcg.T3BD8IvLG-_pH2ctKX_mman4UciqXfLDJG1PiBhhJS0g.JPEG/900_20260923_090254.jpg?type=w800)
@@ -130,14 +122,6 @@ Incheon Namhang morning charter boats typically dock back at the pier between 11
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjNfMTMz/MDAxNzkwMTQ5NjkwMTQ1.m0enzIFsumqFMUNKSNENPgl8IHQk5TTy4_rv-qF65z0g.JrU1GMXdM5Dw3ot3IlbXuZSqNANB8YQCieive7UWrnwg.JPEG/900_20260923_100818.jpg?type=w800)
 
 The biggest cuttlefish landed beneath Incheon Bridge... On this day, the Nakta Military egi did some heavy lifting. For some reason, among military camouflage colors, the Yeollin and Nakta products consistently seem to produce the best results for me.
-
-[![YL Fishing YL Egi Webfoot Octopus Cuttlefish 75mm Luminous UV Keimura Yeollan Industries Yeollin Egi](https://shop-phinf.pstatic.net/20250923_71/1758615581480tdWCQ_JPEG/8706528490733370_1718261479.jpg)
-
-## YL Fishing YL Egi Webfoot Octopus Cuttlefish 75mm Luminous UV Keimura Yeollan Industries Yeollin Egi
-
-Fishing Mate
-
-naver.me](https://brandconnect.naver.com/affiliates/998812255963712?channelProductNo=12398058589&ac=b_ed)
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjNfMTQ0/MDAxNzkwMTQ5NjkxOTMy.CVjszP4F7KyyuuLt4K65c64l3gO1fGSc2vaXPJss3HYg.Fwvv02pYtidlrJT7H0myhF0WdTvbzOgQwMrxDsyVNMsg.JPEG/900_20260923_103806.jpg?type=w800)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjNfODIg/MDAxNzkwMTQ5Njk2NDcy.NtLpkA_CzDE8Y2yVTr8fS8Nos3FjBHVZ7pfbV58lhY4g.u34gCYtzbCaCda-lPy6Ffs9h88dgCCJKphOKyNQNSWEg.JPEG/900_20260923_095927.jpg?type=w800)

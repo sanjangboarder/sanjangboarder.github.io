@@ -104,8 +104,6 @@ Comparing against previous years, catches were reasonable given tide and freshwa
 
 ​
 
-🔗 [C-NEX Chokkomi 500 Squid & Cuttlefish Egi J526 Crystal Fluorescent Green Set](https://brandconnect.naver.com/affiliates/985397818117568?channelProductNo=13636199220&ac=b_ed)
-
 ​
 
 Valkyrie 7 is known as a hardcore "battle charter", fishing right up to 6:00 PM.
@@ -141,8 +139,6 @@ Top angler on deck landed over 200 fish, with most averaging around 150. My fina
 </div>
 
 ​
-
-🔗 [Poseidon Korea 2.0 Dual Counter Advanced Manual Tally Counter for Squid](https://brandconnect.naver.com/affiliates/980728354576960?channelProductNo=12282464682&ac=b_ed)
 
 ​
 

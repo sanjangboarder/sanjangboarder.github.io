@@ -107,12 +107,4 @@ The ultimate choice rests with the consumer, but the AULA brand has demonstrated
 
 For detailed manufacturer specifications and purchasing options, please refer to the link below.
 
-[![AULA Tarantula SC660 Tri-Mode Wired/Wireless Transparent Gaming Mouse](https://shop-phinf.pstatic.net/20251010_249/1760094486032IpcTe_JPEG/7963979776593528_1840405225.jpg)
-
-## AULA Tarantula SC660 Tri-Mode Wired/Wireless Transparent Gaming Mouse
-
-WatchThis
-
-naver.me](https://brandconnect.naver.com/affiliates/999851247295104?channelProductNo=12522927998&ac=b_ed)
-
 Thank you.

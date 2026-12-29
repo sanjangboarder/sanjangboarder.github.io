@@ -135,8 +135,6 @@ The JS Company 2026 Liberty Ocean B160M-ST delivers outstanding portability, dur
 
 ​
 
-🔗 [JS Company 2026 Liberty Ocean Boat Rod Official Store](https://brandconnect.naver.com/affiliates/948934331193984?channelProductNo=13346508869&ac=b_ed)
-
 ​
 
 Thank you!

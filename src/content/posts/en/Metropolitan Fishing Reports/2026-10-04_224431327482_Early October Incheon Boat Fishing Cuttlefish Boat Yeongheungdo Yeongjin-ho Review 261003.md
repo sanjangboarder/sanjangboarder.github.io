@@ -52,14 +52,6 @@ To target cuttlefish specifically, I formulated a strategy around Cinex Silver S
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfOTEg/MDAxNzkxMDcwNjYzOTM4.dr5ODriSh68dvewCQ3tGb1DXtPTEr6ybqQFGyNxLdQQg.unwmSN5Sby0BFIkTZb242dV3LemLAPz58mtD3WDvJdsg.JPEG/900_20261003_142742.jpg?type=w800)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjkz/MDAxNzkxMDgyNzM0NDcz.3fb2-SSLj7X0ZyaxhpnTdAbkrOlcD8ysMZX2-mN2DKgg.jPgfz2ioduaI9LKP8sr5VynkCMX9TTe-5ayULgzJpwkg.JPEG/SE-6de45edd-bf83-11f1-9454-8b33b41b6352.jpg?type=w800)
 
-[![Delion Deli Rig 2nd Gen BB Tune Cuttlefish Webfoot Octopus Dropper Rig](https://shop-phinf.pstatic.net/20251027_85/1761533850882KPT3A_JPEG/95666742020217752_1024881996.jpg)
-
-## Delion Deli Rig 2nd Gen BB Tune Cuttlefish Webfoot Octopus Dropper Rig
-
-AboutFishing Goods Store
-
-naver.me](https://brandconnect.naver.com/affiliates/991606033531616?channelProductNo=12595771712&ac=b_ed)
-
 For CEO Kim, who was making his sea fishing debut, rather than an ultra-light high-end setup, I configured a beginner-friendly combo featuring a Seahawk cuttlefish rod paired with a lightweight baitcasting reel. Throughout the day, he operated primarily with Yo-Zuri Tinsel #3.0 Watermelon and Gochujang colors, along with YL Military Green egis.
 
 However, although I had scheduled the outing keeping in mind that I was bringing a complete novice, I only realized later that this was a dedicated cuttlefish charter, which caused some anxiety. Most would agree that boarding a dedicated cuttlefish boat on your very first day learning sea fishing is hardly ideal. After all, cuttlefish are trickier and yield far lower numbers than webfoot octopus. Still, since reservations were booked well in advance, we had to forge ahead, setting an initial goal of 10 cuttlefish.
@@ -77,14 +69,6 @@ I was stuck with trickling single catches haha. I tried casting out and dragging
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjg5/MDAxNzkxMDcwNjY5MzE5.GQDgeRq1bWON-4NH-9GAkfte0xxa1XpTLAOba-WG0F8g.8DIKpp6KlHABn8MGoVJ8N5XyVmrpRJKfjked79I1Et4g.JPEG/900_20261003_111510.jpg?type=w800)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMTcw/MDAxNzkxMDcwNjYzODY0.-CJUd-aBxVTV0e1liSVV6is2nq8gZv4BmTK1wfGTXaMg.D2xeir3nf2GyIrE5dMZEg8FeD0gWxYR4uVWTo18DYuAg.JPEG/900_20261003_134204.jpg?type=w800)
-
-[![Cinex Silver Scale Anchovy 500 Cuttlefish Webfoot Octopus Offshore Boat Fishing Egi SE500 5-Piece Set](https://shop-phinf.pstatic.net/20260617_44/1781684582718yhov9_JPEG/115817453819737131_1454084703.jpg)
-
-## Cinex Silver Scale Anchovy 500 Cuttlefish Webfoot Octopus Offshore Boat Fishing Egi SE500 5-Piece Set
-
-Chokomi.com
-
-naver.me](https://brandconnect.naver.com/affiliates/945714073253408?channelProductNo=12224098752&ac=b_ed)
 
 Over the past few days, boats had avoided heading near Jawoldo Island due to poor cuttlefish response caused by strong winds and spring tides, but seeing bites around the Yeongheungdo Power Plant prove lackluster as well, the skipper decided to make a move.
 

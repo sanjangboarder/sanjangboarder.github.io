@@ -124,17 +124,6 @@ December: Winter Flounder [Flounder]
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfNjMg/MDAxNzkyMDYyNzkyOTc0.w5cqmVARvMekjEBET4KyingvrRdtFL7V7i__vK4uhwkg.1YA8dgjYCXkqJinVpiJgeIlC_g6uvDMyDo7sqSm5G9cg.PNG/image.png?type=w800" />
 </div>
 
-[
-<div class="single-image">
-<img src="https://shop-phinf.pstatic.net/20260729_261/17853091587028J1sT_PNG/27669505499559711_1622059385.png" />
-</div>
-
-## KF Idako Titanium Black Label Cuttlefish & Webfoot Octopus Boat Fishing Rod Ultra Lightweight 68g
-
-Outlet Fishing
-
-naver.me](https://brandconnect.naver.com/affiliates/980753047919456?channelProductNo=13686596077&ac=b_ed)
-
 **② 🤿 [Port - Foraging Tides] Calendar**
 
 The coastal foraging calendar concentrates strictly on parameters essential for nocturnal mudflat and reef exploration.
@@ -160,17 +149,6 @@ Traffic Light Index (Mudflat Exposure Ratio):
 ⚪ Acceptable (80%-87%): Adequate for standard ankle-to-knee depth foraging
 
 🔴 Suboptimal (<80%): Insufficient water drainage; not recommended
-
-[
-<div class="single-image">
-<img src="https://shop-phinf.pstatic.net/20221124_1/1669257424472bMDdH_JPEG/70393258247315861_1524029710.jpg" />
-</div>
-
-## Monster Power XHP360 Motion Sensor Headlamp Rechargeable LED for Foraging, Hiking & Fishing
-
-Continental Mistake
-
-naver.me](https://brandconnect.naver.com/affiliates/991604434731616?channelProductNo=7661537435&ac=b_ed)
 
 ---
 

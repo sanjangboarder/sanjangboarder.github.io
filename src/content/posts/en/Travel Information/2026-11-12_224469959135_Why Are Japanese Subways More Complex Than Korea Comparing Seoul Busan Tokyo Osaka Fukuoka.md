@@ -48,14 +48,6 @@ You might think, "Oh, then isn't Tokyo's subway basically like Seoul's?"—yet t
 
 That's because on top of those 282 subway stations, Tokyo has surface-level JR East lines (like the Yamanote Line—similar to Seoul's Line 2—and the Chuo Line) plus dozens of private railway lines (Tokyu, Odakyu, Keio, etc.) layered right over one another. Add up all commuter and rail stations across the capital region and you're looking at over 1,000 stations packed into an area roughly the size of Seoul and its immediate surroundings, giving it one of the highest station densities on earth.
 
-[![Kyoto 1-Day Bus Tour from Osaka: Fushimi Inari, Kiyomizu-dera, Kinkaku-ji, Arashiyama](https://shop-phinf.pstatic.net/20260911_87/1789094135452cVUds_PNG/37649020227475706_1434062683.png)
-
-## Kyoto 1-Day Bus Tour from Osaka: Fushimi Inari, Kiyomizu-dera, Kinkaku-ji, Arashiyama
-
-Entabi Global
-
-naver.me](https://brandconnect.naver.com/affiliates/1015337271793728?channelProductNo=3307523071&ac=b_ed)
-
 **2. Busan vs. Osaka**
 
 **Wait—Osaka City Is Only 1/3 the Size of Seoul and Less Than 1/3 of Busan?!**
@@ -99,14 +91,6 @@ Put simply, each railway company bought its own land, built its own stations, an
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfOTUg/MDAxNzk0MDQyNjgzMjg4.YevmdCTrbUCj9WsGaVzuo4eLVsG0haJJ88RQq0zWNLcg.-Nq2xGWokC1PZQ9C6BhOhGpUdkmNYUuPP-7sZtJQYRgg.PNG/image.png?type=w800)
 
 That's why when you arrive at major Osaka hubs like Umeda (Osaka) Station or Namba Station, even though they appear to be in the exact same neighborhood on a map, you encounter the wild sight of "Osaka Metro Umeda Station," "JR Osaka Station," "Hankyu Osaka-Umeda Station," and "Hanshin Osaka-Umeda Station" all sitting in separate buildings with completely separate ticket gates.
-
-[![Osaka Metro & Osaka City Bus Pass](https://shop-phinf.pstatic.net/20250115_162/1736935284710RTk2w_JPEG/7070905670952992_1540129997.jpg)
-
-## Osaka Metro & Osaka City Bus Pass
-
-Hot Youth Travel
-
-naver.me](https://brandconnect.naver.com/affiliates/1015337441605056?channelProductNo=9453914671&ac=b_ed)
 
 💡 Key Trick to Avoid Getting Lost When Transferring in Osaka! Don't make the mistake of thinking like you would in Korea—"once I'm inside the ticket gate, everything connects"—and tapping into just any gate. Check Google Maps first to see whether your line is Osaka Metro (subway), JR, or a private railway like Hankyu or Nankai, then follow the matching company logo and color-coded signs hanging from the concourse ceiling before tapping through the gate!
 
