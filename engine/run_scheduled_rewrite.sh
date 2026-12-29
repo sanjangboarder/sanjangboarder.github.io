@@ -18,6 +18,9 @@ PAUSE_FILE="${REPO_DIR}/engine/data/PAUSE_REWRITE"
 LOCK_FILE="/tmp/github_blog_rewrite.lock"
 BATCH_LIMIT="${REWRITE_BATCH_LIMIT:-10}"
 MODEL="${REWRITE_MODEL:-gemini-helium-medium}"
+SKIP_DATES="${REWRITE_SKIP_DATES:-2027-01-01}"
+MIN_WEEKLY_QUOTA="${REWRITE_MIN_WEEKLY_QUOTA:-25}"
+MIN_5H_QUOTA="${REWRITE_MIN_5H_QUOTA:-20}"
 DRY_RUN=0
 
 if [ "${1:-}" = "--dry-run" ]; then
@@ -45,6 +48,19 @@ if [ -f "${PAUSE_FILE}" ]; then
     exit 0
 fi
 
+# Holiday / explicit skip-date guard (KST)
+TODAY_KST="$(date '+%Y-%m-%d')"
+for d in ${SKIP_DATES}; do
+    if [ "${TODAY_KST}" = "${d}" ]; then
+        if [ "${DRY_RUN}" -eq 1 ]; then
+            echo "[DRY-RUN] [SKIP_DATE] ${TODAY_KST} is in REWRITE_SKIP_DATES (${SKIP_DATES}); batch paused."
+        else
+            echo "[$(date '+%Y-%m-%d %H:%M:%S KST')] [SKIP_DATE] ${TODAY_KST} is in REWRITE_SKIP_DATES (${SKIP_DATES}); skipping batch." >> "${LOG_FILE}"
+        fi
+        exit 0
+    fi
+done
+
 if [ "${DRY_RUN}" -eq 1 ]; then
     .venv/bin/python engine/rewrite_ko_journal.py \
         --wave auto \
@@ -66,6 +82,8 @@ echo "[${TIMESTAMP}] [START] Hourly batch limit=${BATCH_LIMIT} model=${MODEL}" >
     --model "${MODEL}" \
     --keep-noindex \
     --min-chars 700 \
+    --min-weekly-quota "${MIN_WEEKLY_QUOTA}" \
+    --min-5h-quota "${MIN_5H_QUOTA}" \
     --timeout 180 \
     --retries 2 >> "${LOG_FILE}" 2>&1
 PY_RC=$?

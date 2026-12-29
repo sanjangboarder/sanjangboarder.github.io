@@ -384,6 +384,39 @@ def parse_agy_json(stdout: str) -> Dict:
     raise ValueError(f"failed to parse agy JSON output: {stdout[:300]}")
 
 
+def check_gemini_quota(
+    min_weekly: int,
+    min_5h: int,
+    timeout: int = 20,
+) -> Tuple[bool, Optional[int], Optional[int], str]:
+    """Query `agy usage` and enforce remaining Gemini quota floors."""
+    try:
+        proc = subprocess.run(
+            [AGY_BIN, "usage"],
+            cwd="/tmp",
+            capture_output=True,
+            text=True,
+            timeout=timeout,
+        )
+        raw = (proc.stdout or "") + "\n" + (proc.stderr or "")
+        cleaned = re.sub(r'\x1b\[[0-9;]*[A-Za-z]', '', raw)
+        weekly_m = re.search(r'Gemini Models\s+Weekly Limit Remaining\s+(\d+)%', cleaned, re.IGNORECASE)
+        h5_m = re.search(r'Gemini Models\s+Five Hour Limit Remaining\s+(\d+)%', cleaned, re.IGNORECASE)
+        weekly_pct = int(weekly_m.group(1)) if weekly_m else None
+        h5_pct = int(h5_m.group(1)) if h5_m else None
+        if weekly_pct is None and h5_pct is None:
+            print("  ⚠️ [QUOTA] agy usage 파싱 실패 — 연속 오류 서킷 브레이커로 보호합니다.", flush=True)
+            return True, None, None, "usage_unavailable"
+        if min_weekly > 0 and weekly_pct is not None and weekly_pct <= min_weekly:
+            return False, weekly_pct, h5_pct, f"Gemini 주간 잔여량 {weekly_pct}% <= 기준 {min_weekly}%"
+        if min_5h > 0 and h5_pct is not None and h5_pct <= min_5h:
+            return False, weekly_pct, h5_pct, f"Gemini 5시간 잔여량 {h5_pct}% <= 기준 {min_5h}%"
+        return True, weekly_pct, h5_pct, "ok"
+    except Exception as e:
+        print(f"  ⚠️ [QUOTA] agy usage 호출 실패 ({e}) — 연속 오류 서킷 브레이커로 보호합니다.", flush=True)
+        return True, None, None, "usage_unavailable"
+
+
 def call_helium(prompt: str, model: str, timeout: int) -> Tuple[str, str, Dict, float]:
     cmd = [
         AGY_BIN,
@@ -725,6 +758,8 @@ def main():
     noindex_group.add_argument("--index-rewritten", dest="keep_noindex", action="store_false")
     parser.add_argument("--timeout", type=int, default=180, help="Per-call timeout seconds for agy")
     parser.add_argument("--retries", type=int, default=2, help="Max retries after failure")
+    parser.add_argument("--min-weekly-quota", type=int, default=25, help="Stop batch if Gemini weekly remaining <= this %% (0 disables)")
+    parser.add_argument("--min-5h-quota", type=int, default=20, help="Stop batch if Gemini 5h remaining <= this %% (0 disables)")
     parser.add_argument("--dry-run", action="store_true", help="Preview eligible posts without calling agy")
     parser.add_argument("--force", action="store_true", help="Ignore prior ok entries in progress checkpoint")
     args = parser.parse_args()
@@ -762,6 +797,17 @@ def main():
     consecutive_cli_errors = 0
 
     for idx, path in enumerate(eligible, 1):
+        if args.min_weekly_quota > 0 or args.min_5h_quota > 0:
+            allowed, weekly_pct, h5_pct, reason = check_gemini_quota(args.min_weekly_quota, args.min_5h_quota)
+            if idx == 1 or not allowed:
+                print(f"[QUOTA] Gemini weekly={weekly_pct}%, 5h={h5_pct}%", flush=True)
+            if not allowed:
+                print(
+                    f"⏸️ [QUOTA_GUARD] {reason} — 토큰 보호를 위해 이번 배치를 중단하고 리셋 후 다음 스케줄에서 재개합니다.",
+                    flush=True,
+                )
+                break
+
         rel_str = str(path.relative_to(POSTS_DIR))
         prev_gate_fails = int(progress["items"].get(rel_str, {}).get("gate_fail_count", 0) or 0)
         print(f"\n[{idx}/{len(eligible)}] Processing: {rel_str}", flush=True)
