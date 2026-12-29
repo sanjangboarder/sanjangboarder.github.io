@@ -48,8 +48,6 @@ The standout feature of the UV Squid Rush egi is its Keimura (UV) fluorescence. 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfNDgg/MDAxNzkwMDQ5MTU4MzI0.ITXgaXTgQE2gaRcfpE5D3oBobwrYm3tOisVUwwQPOdcg.Lum19oEmr_jyQH1ObqOL4y11IKbLbXP3F-bD2CynOuQg.JPEG/SE-89ab4fc1-b305-11f1-98b7-e99fad500f91.jpg?type=w800)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfMjkw/MDAxNzkwMDQ5MjE5Nzg5.doRytndkNab0tuJJT28HJZ0UoK_mLKvYOdzXDM-mM5sg.9z0klLW6--I84cu4SOUztXKT9YGEiJ6rjbGda_S_Ojog.JPEG/SE-89c03758-b305-11f1-98b7-818d0631d4bd.jpg?type=w800)
 
-I also captured it on video, so feel free to check it out.
-
 In boat fishing for webfoot octopus and cuttlefish, phosphorescent glow is just as vital as Keimura UV fluorescence, especially during dawn hours or overcast skies. As you can see, vivid phosphorescent glow emanates from the snout, eyes, and tail base.
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfMTg5/MDAxNzkwMDQ5MTk5NzU1.qkp4YZF8zDW7YYw0254H4dmVbKIQ4wmz3aKb9oNzUOUg.zZ8Tuf6aQsXbADlgQ0z_HXQg1dCsDQ-v1C2ME6FULrMg.JPEG/SE-89be89a4-b305-11f1-98b7-23904861d525.jpg?type=w800)

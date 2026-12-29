@@ -144,7 +144,7 @@ def get_post_content(blog_id, log_no, title=""):
             src = img.get('src', '')
             if src: img['src'] = re.sub(r'\?type=\w+', '?type=w800', src)
 
-        for tag in content_div.select('.se-placesMap, .se-sticker'): tag.decompose()
+        for tag in content_div.select('.se-placesMap, .se-sticker, .se-module-video, .se-video, .se-component-video'): tag.decompose()
         md = markdownify.markdownify(str(content_div), heading_style="ATX")
         return clean_markdown(md, title)
     except Exception as e:

@@ -84,17 +84,6 @@ Running navigation apps on the unfolded Fold8 alongside Santa Fe's built-in disp
 
 ​
 
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Available to watch in high quality on Naver Blog app/web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224390703021" target="_blank" class="v-link-btn">Watch Video</a>
-</div>
-
 ---
 
 ​

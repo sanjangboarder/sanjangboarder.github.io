@@ -50,3 +50,5 @@ Whenever working on content updates, translations, bug fixes, or feature additio
    - 한 줄에 사진 2장을 나란히 배치할 때 동일 폭 기준 세로 비율(`naturalHeight / naturalWidth`) 차이가 **4배 이상**이면 나란히 묶지 않고 2줄로 1장씩 단독 배치합니다. (`<div class="single-image">` 2개로 분리 권장; 기존·동기화 포스트는 `src/pages/posts/[...slug].astro` 런타임 스크립트가 이미지 로드 시 자동 감지하여 `image-grid--stacked` 1열 레이아웃으로 전환합니다.)
 3. **2장·3장 한 줄 배치 시 동일 세로 높이 정렬 (비율 기반 가로 폭 자동 조정)**:
    - 한 줄에 2장(세로 차이 4배 미만) 또는 3장이 나란히 표시될 때는 모든 사진의 세로 길이를 동일하게 맞추고, 각 사진의 가로 폭은 원본 종횡비(`naturalWidth / naturalHeight`)에 비례하여 `minmax(0, <w/h>fr)`로 자동 조정합니다(`src/pages/posts/[...slug].astro` `image-grid--justified`, 크롭·왜곡 없음).
+4. **네이버 영상 링크 카드 및 영상 유도 문구 제외**:
+   - GitHub 블로그 포스트에는 네이버 블로그로 이동하는 `.video-link-card`를 포함하지 않으며, 본문 내 "아래 영상 참고"·"영상으로 확인" 등 영상 유도 문구도 함께 제거합니다(`engine/sync_naver.py`, `engine/incremental_update.py`에서 `.se-module-video` 원천 제거; 추후 독립 재생 가능한 유튜브 임베드만 필요 시 예외 허용).

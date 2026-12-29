@@ -28,3 +28,4 @@
    - **문단 사이 사진 3장 → 1줄 3열 배치**: 문단과 문단 사이에 연속되는 사진이 3장인 경우 2+1(2줄)로 분할하지 않고 1줄에 3장이 나란히 표시되도록 구성합니다. (`<div class="image-grid">` 단일 블록 또는 빈 줄 없는 연속 마크다운 이미지, `astro.config.mjs`의 `rehypeImageLayout`이 자동 정규화)
    - **1줄 2장 세로 길이 차이 4배 이상 → 2줄 단독 배치**: 한 줄에 사진 2장을 배치할 때 동일 폭 기준 세로 비율(`naturalHeight / naturalWidth`) 차이가 **4배 이상**이면 1줄 나란히 배치 대신 2줄로 1장씩 단독 배치합니다. (`<div class="single-image">` 2개 분리 권장 + `src/pages/posts/[...slug].astro` 런타임 자동 전환)
    - **2장·3장 한 줄 배치 시 동일 세로 높이 정렬 (비율 기반 가로 폭 자동 조정)**: 한 줄에 2장(세로 차이 4배 미만) 또는 3장이 나란히 표시될 때는 모든 사진의 세로 길이를 동일하게 맞추고, 가로 폭은 원본 종횡비(`naturalWidth / naturalHeight`)에 비례하여 `minmax(0, <w/h>fr)`로 자동 조정합니다(`src/pages/posts/[...slug].astro` `image-grid--justified`, 크롭·왜곡 없음).
+   - **네이버 영상 링크 카드 및 영상 유도 문구 제외**: GitHub 블로그 포스트에는 네이버 블로그로 이동하는 `.video-link-card`와 본문 내 "아래 영상 참고"·"영상으로 확인" 등 영상 유도 문구를 포함하지 않습니다(`engine/sync_naver.py`, `engine/incremental_update.py`에서 `.se-module-video` 원천 제거; 독립 재생 가능한 유튜브 임베드만 예외 허용).

@@ -24,14 +24,12 @@ Recently, I had the opportunity to try out the newly released high-end gaming mo
 
 When the shipping package first arrived, I was surprised by how large the box was for a single mouse pad. Upon opening it, the package was packed securely with substantial bubble wrap cushioning to prevent any denting or creasing of the retail box. Such thoughtful packaging right away speaks volumes about product care.
 
-
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMjMz/MDAxNzkyOTI5NzQ5MzM0.hvH5QeZL_t84naOKTmsnPYOW7C_F4OyM81upREBaOxIg.KDkT7f8IX4y8CbHv4G3S9hYoS2XY3GcJ9dt_fNpuGDEg.JPEG/SE-c16fa38f-d061-11f1-8c4e-f92d80e2b1d8.jpg?type=w800" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMTA2/MDAxNzkyOTI5NzQ4NTgy.Fxf5oGMwRw8QjwpRSZe99esAhPVa-VLW8Hy56CN9gp8g.VYL1kv0MhWdPgJJ2q_zsi0unE5cgheEAIT-iOpoGFfQg.JPEG/SE-c170b500-d061-11f1-8c4e-6f8e558e94c9.jpg?type=w800" />
 </div>
 
 The retail packaging showcases Razer's signature black and toxic green styling. Across the front, beneath the "FOR THE PRO" slogan, the logos and signatures of elite global esports players and organizations—including Faker, Hanwha Life Esports (HLE), NiKo, Karmine Corp, MOUZ, and Sentinels—are prominently featured.
-
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfODkg/MDAxNzkyOTI1NDIxOTQy.KjgLmN4ImlNJuu9YchLIquimKezRU8y-RHPZtHHXLnog.ItxsFjLZENL7_ZD4Eu0oL3fxJ8pxbAeCHFIkvxbbp0Ig.JPEG/900_20261011_192025.jpg?type=w800" />
@@ -40,20 +38,17 @@ The retail packaging showcases Razer's signature black and toxic green styling. 
 
 A very clever touch is found on the side of the box: a tactile cutout featuring a real fabric swatch, allowing prospective buyers to physically touch and experience the actual surface texture without tearing open the seal.
 
-
 <div class="single-image">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMjk1/MDAxNzkyOTI1NDIwNTY1.LHHWE_XzjgVNOycMhksKI7LbTqLDvb5ScgZnCUYzohUg.POoxiW0Iu5NCsSeddXTrxlUxuozTV_uPb5pw-zVNb_Qg.JPEG/900_20261011_192041.jpg?type=w800" />
 </div>
 
 What makes this lineup particularly appealing is that the surface friction and gliding tendencies are categorized to suit distinct gamer preferences:
 
-
 <div class="single-image">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfOCAg/MDAxNzkyOTI5NjAwMjky.SSpM-bgWIyrMf0keyRyxxG7onrWbo6uJOw5J849_SE0g.a43k1otjRsF8h1T38u5e29pM7H9TSAHF5r6IKoypDPsg.PNG/image.png?type=w800" />
 </div>
 
 Unboxing reveals the rolled mouse pad neatly encased in eco-friendly protective wrapping, accompanied by Razer's triple-headed snake sticker and a product overview pamphlet.
-
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMjkx/MDAxNzkyOTI1NDE5ODA2.nT9CZDB8PtsfKR7TUoHpxo42fYI16Ni8V4TxN7X5EtMg.8MyhDZxJiDXvKdRKkUbnCZc1qzGE0EGNbsN0OWFo4ewg.JPEG/900_20261011_192138.jpg?type=w800" />
@@ -65,7 +60,6 @@ The variant I selected is the **MAX CONTROL** model, marked by its purple accent
 
 Even through the wrapping, the purple GT V2 PRO MAX CONTROL label is visible at the top-right corner. Looking at the rolled cross-section reveals the iconic green base foam and dense border stitching.
 
-
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMjA4/MDAxNzkyOTI1NDE5ODE3.fqkXS4Y_3WDmtl1vviCY_3VgGTjiFnW4wRfNt3_UFOYg.8TkLdG2jOGtVCaHLuFEKwv9U04A67912136swrVEZhEg.JPEG/900_20261011_192228.jpg?type=w800" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMTIg/MDAxNzkyOTI1NDIyMjc5.o73ydQ8L1VDimj3UhphsAktC2G5QfW2rOB9WhoNQ8Pog.-ceTl8HzSZAriJ3gU4N2_frCQI0yz0Ox__kXMyPNfFcg.JPEG/900_20261011_192231.jpg?type=w800" />
@@ -75,7 +69,6 @@ Rolled cloth pads often curl persistently at the outer edges upon unboxing, refu
 
 The top surface features understated black cloth with a subtle Razer logo accent in the lower right, backed by vibrant Razer Green underneath. The purple corner tab lends a tailored, high-end look.
 
-
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfODgg/MDAxNzkyOTI5OTAyNDIz.VfUYHUkaT7SeJQVYL0FWWP6OHAshmYSPobsriq0YDFIg.W69CN3418CtyJd6712vt3NIJK4AEUqTjzbhkX7T3KmMg.JPEG/SE-c1768169-d061-11f1-8c4e-23b5ba22eed2.jpg?type=w800" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMTYw/MDAxNzkyOTI5OTAxODIx.R4V1n2hDuSo8TIG1zCnHKnlxYeEyPoOxa252m33x7Hgg.5FtPyvV3zvU8clu6vNlIQRnQsZjMy8yDop5YW22D4jcg.JPEG/SE-c17744ba-d061-11f1-8c4e-a7034ae8e8c8.jpg?type=w800" />
@@ -84,7 +77,6 @@ The top surface features understated black cloth with a subtle Razer logo accent
 Examining the underside and border close up: this pad features proprietary **RAZER GLIDECORE™ Foam**. By tuning internal air pocket distribution, it delivers uniform cushioning and tactile consistency during mouse clicks and rapid flicks. The dense textured hexagonal rubber pattern on the base anchors the pad firmly, preventing any unwanted sliding even during intense gaming sessions.
 
 Notice also the **low-profile anti-fray stitched edges**: on standard stitched pads, raised thread edges often scrape against wrists and forearms, causing unpleasant chafing during play. Here, the stitching sits flush with or slightly below the cloth surface, eliminating wrist irritation while preventing edge fraying over time.
-
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMTM4/MDAxNzkyOTI1NDE5ODMw.iQhJSoUdTS0b1ZPiw4UZ7Ounxv81TfHVolkdbyY04p8g.DOiU5GlV25Rxqbi9BXdMIgrPfcQEP2J-8m4pqXKw3Pcg.JPEG/900_20261011_192314.jpg?type=w800" />
@@ -97,7 +89,6 @@ According to manufacturer specs, it measures an expansive **500 mm x 480 mm**—
 
 The width measured exactly 50.0 cm and the height measured 48.0 cm with zero deviation. At 48 cm tall (much deeper than standard 30-40 cm desk mats), it provides a near-square, immense operational area. Caliper measurement showed 3.859 mm, confirming the rated 4 mm spec once minor foam compression is accounted for.
 
-
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMzEg/MDAxNzkyOTI5NTYwMTE1.DUnetmUw_0_3QqptnrgsvKoWOYi1i3klATsHAnTtanMg.pwjg-CJgFLgFlP-_aspjmtYg2u7bbcSqeoVid1C_zLIg.JPEG/SE-c147d036-d061-11f1-8c4e-eb6d1ceff76a.jpg?type=w800" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMTY0/MDAxNzkyOTI5NTcxMTgz.5PtRJARKicR2AwKHNnb7PtOj9T6xdyR4dKivHoHbQgMg.Xwlbmfo7VbCo1sfM6hG0SjmM7Bj44kVh4GvKO6y9aj4g.JPEG/SE-c148e1a7-d061-11f1-8c4e-0feab78a23e1.jpg?type=w800" />
@@ -106,7 +97,6 @@ The width measured exactly 50.0 cm and the height measured 48.0 cm with zero dev
 
 Here is how it looks arranged on my desk alongside an ultrawide monitor and keyboard. Thanks to the 500x480 mm dimensions, the mouse glide radius feels virtually limitless.
 
-
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfODUg/MDAxNzkyOTI1NDE4ODYx.r4sjvQp2MFWoyhHNgVEYybawemn1eQT3M7PaejXRz1og.TnmASszUxlxsZBXm3Vxaook3qlq-IGTmB5I6E7uZ0eMg.JPEG/900_20261011_192710.jpg?type=w800" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMjUz/MDAxNzkyOTI1NDIyMTAz.FPqf4dMZfDQ7AXfinx52Vs0sw0gYF-0egLkIIlllYdcg.dspRWyfYQf-AFMOLkjQYyTsBamI8d2GVJsSe5BhweT0g.JPEG/900_20261011_192717.jpg?type=w800" />
@@ -114,24 +104,11 @@ Here is how it looks arranged on my desk alongside an ultrawide monitor and keyb
 
 During daily productivity, coding, and web browsing, the plush yet resilient 4 mm GLIDECORE foam supports the wrist comfortably, significantly reducing strain over long sessions.
 
-
 <div class="single-image">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMjM1/MDAxNzkyOTI1NDIwNTI1._swpeHABifU4vHEAUV06Axka7YXG7w56OIlSQvJ6rLkg.uE1OXBBCpnh9HDJrEA2Xl3L6nbPAJCJkxhH34x2lUDAg.JPEG/900_20261011_192723.jpg?type=w800" />
 </div>
 
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Watch in high definition on the Naver Blog app or web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224453780960" target="\_blank" class="v-link-btn">Watch Video</a>
-</div>
-
 The pad truly shone during **PUBG** matches. In games like PUBG, spotting an opponent demands an instant swipe followed by immediate braking to lock your reticle onto the target and control weapon recoil. Razer claims a control consistency variance of only 3 to 5% between horizontal and vertical swipes, and in practice, pulling down to manage vertical spray felt just as smooth and predictable as horizontal crosshair tracking.
-
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMjM1/MDAxNzkyOTI1NDIyNDEw.zlqX3GCIZfeAtmBJlDxegIkKmbDk16ZHjhcExuAsBzAg.BbJ15blLQddg8Gozb92qg0hOAUcpwLCevWBk8-sNM3Eg.JPEG/900_20261025_193310.jpg?type=w800" />
@@ -139,7 +116,6 @@ The pad truly shone during **PUBG** matches. In games like PUBG, spotting an opp
 </div>
 
 With the massive 500x480 mm footprint, even low-DPI sweeping arm motions never threatened to run off the pad edge. The Max Control surface glides smoothly yet brakes precisely where desired. I thought gear advantages were limited to fishing, but seeing my in-game aim stabilize this noticeably suggests more chicken dinners in the near future haha. When I let my middle school son try it out, he let out an immediate "whoa!"
-
 
 <div class="single-image">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMjM1/MDAxNzkyOTI1NDIxNTUz.CDZ9S_PCJIYuFpECjR_71eEd9zlwXaoubhDTJ3RRpqEg.rcRgtynXYY7KPxqzsg216CdrDoI9B0bu5TK0NY6EKHgg.JPEG/900_20261025_193316.jpg?type=w800" />

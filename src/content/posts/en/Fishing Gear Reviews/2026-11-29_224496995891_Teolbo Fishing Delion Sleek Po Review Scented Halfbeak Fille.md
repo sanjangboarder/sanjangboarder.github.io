@@ -33,17 +33,6 @@ Sleek Po comes in a total of 6 colors. Based on online retail prices, it appears
 
 The color lineup consists of 6 options based on the package labels: #01 Gochujang, #02 Purple, #03 Watermelon, #04 Clear (Silver Pearl), #05 Pink, and #06 Red Yellow. You can think of this as a lineup curated strictly from the most proven, popular colors for cephalopod fishing on the West and South Coasts.
 
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Watch in high quality on Naver Blog app or web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224496995891" target="\_blank" class="v-link-btn">Watch Video</a>
-</div>
-
 I first checked the front and back of the flagship color, #01 Gochujang. The front clearly displays the 7.5cm 8PCS spec along with an intuitive image showing how it looks wrapped onto an egi, while the back has a transparent window so you can immediately check the worm's shape and leg condition without opening the pack. Since the top is a resealable zip-lock bag, it also looks very convenient for storing leftover worms after a trip.
 
 <div class="image-grid">
@@ -60,17 +49,6 @@ When I opened the package, there was none of that harsh fishy stench typical of 
 </div>
 
 I took out all 6 colors one by one and lined them up side by side. From left to right, they are Gochujang, Purple, Clear (Silver Pearl), Watermelon, Pink, and Red Yellow. As you can see in the photos, they aren't just molded in flat solid colors—Gochujang, Watermelon, and Red Yellow feature natural gradients across the head and body, while Purple, Clear, Pink, and Watermelon are densely packed with subtle pearl and glitter.
-
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Watch in high quality on Naver Blog app or web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224496995891" target="\_blank" class="v-link-btn">Watch Video</a>
-</div>
 
 Next, I tested the Keimura (UV) reaction and glow (luminescent) performance, which you can never skip when evaluating cephalopod lures. I turned off the lights and photographed them under a UV light and immediately after turning the light off. Under the UV light, #06 Red Yellow reacts intensely with a fluorescent chartreuse-green glow, #05 Pink pops with a deep purplish-pink tone, and #04 Clear (Silver Pearl) comes alive with a bright bluish Keimura hue. The white body section of #01 Gochujang also picks up the UV light subtly.
 

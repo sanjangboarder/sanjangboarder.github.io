@@ -68,19 +68,6 @@ The broth was deeply satisfying. Most impressively, **there was ZERO mud or sand
 
 ​
 
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Available to watch in high quality on Naver Blog app/web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224387539302" target="_blank" class="v-link-btn">Watch Video</a>
-</div>
-
-​
-
 Ordering a small portion yields enough broth and clam meat for one person to enjoy three full bowls.
 
 ​

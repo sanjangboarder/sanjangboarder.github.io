@@ -228,21 +228,6 @@ I fished using Delion's Deli Rig Lux hooks. They maintain a horizontal profile a
 
 ​
 
-I also captured a video of our total catch:
-
-​
-
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Watch in high quality on the Naver Blog app/web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224295113218" target="_blank" class="v-link-btn">Watch Video</a>
-</div>
-
 ​
 
 After returning safely to port, TEAM MJT distributed raffle prizes sponsored by Tulbo Fishing, including inflatable life jackets and baitcasting reels. The prizes were generous this year.

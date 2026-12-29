@@ -51,19 +51,6 @@ Perhaps because strong winds blew all day, water temperature dropped slightly, k
 
 ​
 
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Available to watch in high quality on Naver Blog app/web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224402484522" target="_blank" class="v-link-btn">Watch Video</a>
-</div>
-
-​
-
 Lunch was identical to opening day... On opening day, struggling through rain and wind made lunch taste phenomenal. Today, facing only wind without rain drained less physical stamina, so I didn't devour it quite as frantically, haha.
 
 ​

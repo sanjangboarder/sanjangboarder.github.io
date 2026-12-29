@@ -28,20 +28,7 @@ Today, I am sharing a visit report on the trial operation period of the newly bu
 
 ​
 
-I walked around the track course to film a video layout. It would have been great if I brought an RC car along, haha, but honestly, in this extreme heatwave, I couldn't gather the courage to run around outside.
-
-​
-
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Available to watch in high quality on Naver Blog app/web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224388387918" target="_blank" class="v-link-btn">Watch Video</a>
-</div>
+I walked all the way around the track course to take a close look at the layout. It would have been great if I brought an RC car along, haha, but honestly, in this extreme heatwave, I couldn't gather the courage to run around outside.
 
 ​
 

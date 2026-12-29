@@ -204,8 +204,6 @@ Sourcing the UV light from the bottom right (below) shows a stronger Keimura res
 
 ​
 
-The video below shows how the profile changes based on the light position:
-
 ​
 
 In spear squid and cuttlefish fishing, a bright glow is not always the best choice. In spear squid fishing, boat lights emit UV rays, which trigger the Keimura response under the water to attract squid. Because squid often show a stronger preference for Keimura over standard phosphorescent glow, many squid-specific lures include Keimura coatings.

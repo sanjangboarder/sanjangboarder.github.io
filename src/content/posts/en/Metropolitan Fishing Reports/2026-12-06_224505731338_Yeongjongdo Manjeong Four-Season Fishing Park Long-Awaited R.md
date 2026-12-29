@@ -109,17 +109,6 @@ In the afternoon, the sky cleared up and the sunshine made it feel much cozier. 
 
 Around 3:00 PM, another stocking took place, and with the paddlewheel aerators churning up bubbles, I hoped the surface current would pick up a bit. Still, during the daytime hours, rockfish activity never really picked up much.
 
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Watch in high quality on Naver Blog app or web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224505731338" target="\_blank" class="v-link-btn">Watch Video</a>
-</div>
-
 Around 4:30 PM, I lifted my keepnet for a mid-session check, and it was still looking a bit sparse for a full-day session. Still, with the sunset feeding time ahead, I decided not to give up and kept my eyes locked on the float until the end.
 
 <div class="single-image">
@@ -128,32 +117,10 @@ Around 4:30 PM, I lifted my keepnet for a mid-session check, and it was still lo
 
 Sure enough, in clear winter water, waiting for dusk turned out to be the right answer. Past 5:00 PM, as the sun set and the bungalow lights flickered on one by one, the hiding rockfish must have finally started cruising, because the bites I had been waiting for began coming in. Pulling out a few more rockfish during the evening hours let me at least get some decent fight in. Rockfish were pretty tough to catch, and their size was a bit underwhelming too—most were around 500g. I heard rockfish prices are quite high this year, though it would be nice if bigger ones were stocked.
 
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Watch in high quality on Naver Blog app or web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224505731338" target="\_blank" class="v-link-btn">Watch Video</a>
-</div>
-
 Here is my final catch placed in a basket while packing up around 7:00 PM. I wrapped up the day with a total of 7 fish—4 rockfish and 3 flounder. Considering I put in a full 12 hours, the count fell short of what I had hoped for, so honestly it was a bit disappointing.
 
 <div class="single-image">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEyMDZfNDMg/MDAxNzk2NTEzNjExMTIx.ry6PdjZRJ-irn5J0XEtaXu5kUdzfV1s1DP2IXBtRbUog.9TXl6SmrHpk0spKf6wnWFXXI8yAMtTyfYe38D73o3ZUg.PNG/image.png?type=w800" />
-</div>
-
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Watch in high quality on Naver Blog app or web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224505731338" target="\_blank" class="v-link-btn">Watch Video</a>
 </div>
 
 Looking back as I left, the night view of Manjeong Four-Season Fishing Park was really gorgeous. Checking on the way out, net cages 2, 3, and 4 were all primarily stocked with rockfish and flounder.

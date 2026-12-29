@@ -120,19 +120,6 @@ Top angler on deck landed over 200 fish, with most averaging around 150. My fina
 
 ​
 
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Available to watch in high quality on Naver Blog app/web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224398208442" target="_blank" class="v-link-btn">Watch Video</a>
-</div>
-
-​
-
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDJfMjU1/MDAxNzg8MzA4NjY0MDE2.is8nieS_gZ5Dpx6qaC327j17g6Qxs7HO5tCdmyv0z54g.LPHIg3WLai-muBLnEJX8WWCL2-b-M6AKg4WzxSlIi0Ag.JPEG/900_20260901_181501.jpg?type=w800" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDJfMTI3/MDAxNzg4MzExMTc3Mzgx.HVNXCD9-aN89HChzYzDdeeftOcg-6b72pAqgUTOfCVcg.KJmcndXPFB75MtgZ8rzCyFpkqZ9NaCmmHvFMCWwn3w4g.JPEG/SE-9a4c7b98-a664-11f1-a1d8-9f590a7a7dc5.jpg?type=w800" />

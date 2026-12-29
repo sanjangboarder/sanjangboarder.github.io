@@ -64,8 +64,6 @@ For standard operation, screw the air hose into the top port as shown below. Hol
 
 Pressing the light button illuminates the LED, providing handy visibility during roadside emergencies or night use.
 
-Please refer to the demonstration video for basic operation and switching between preset modes.
-
 The Carple Smart Corded/Cordless Tire Inflator provides 5 preset modes. Target pressures are automatically pre-configured for each category, and custom pressure adjustments can be made with a quick tap.
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDFfMjYw/MDAxNzkwODUzODY0MjQz.ydNqH5bUKcuxGNnuoy51DZ7gIWFKU2_E-BueR3jKxpog.Chjt8CjdE3i11i82Ps5-CNYWI9PLJQk1wr80XfgDhrMg.JPEG/900_20260929_210122.jpg?type=w800)
@@ -109,8 +107,6 @@ I repeated the process on the front tire, and the one-touch quick connector prov
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTFfMjQ1/MDAxNzkxNjg4Nzg2NTg5.vhGLxTn9YWZOif7bTRZPJuqgpdejIAzXJpIxXFfXhlAg.tld14RqyrP_Dz-POtWfToCzMgaR8-Kd6KoOr8zXRp7gg.JPEG/900_20261011_115224.jpg?type=w800)
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTFfMTcg/MDAxNzkxNjg4Nzc4MDg0.B3MPXaHRb4aGw4D4M-ad4fx0ul3bB03NOmntO5n_s_Yg.0ILuCqe_ZCvU0xeP450pZtww3V28Qdkx89SmxB00n_Ug.JPEG/900_20261011_115246.jpg?type=w800)
-
-I also recorded a short video clip showing the tire inflation in real time for your reference.
 
 I tested whether bicycle tires could be easily inflated as well. Compared to manual hand pumps, having real-time pressure monitoring and reliable automatic inflation provides tremendous peace of mind.
 

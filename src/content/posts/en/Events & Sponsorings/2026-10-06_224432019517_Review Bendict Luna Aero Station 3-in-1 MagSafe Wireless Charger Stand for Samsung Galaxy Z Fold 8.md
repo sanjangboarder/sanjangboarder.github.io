@@ -82,8 +82,6 @@ When I weighed it, the stand measured about 338g. The base diameter is approxima
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDVfMTI4/MDAxNzkxMTgzNTU0MTQ5.GqYbAwuYiCN2Z3K2vxE149GFDR5eX0H_3aDMhfTBSIog.T52i1IRqLFyEhNew53N_PwI5CJ-N3HkaqyNuqZ5XTv0g.JPEG/SE-810e2978-bfe9-11f1-8edd-331a6a5db282.jpg?type=w800)
 
-I have included a short video clip showing the Bendict Luna Aero Station on my desk charging all three devices simultaneously for your reference.
-
 My initial plan was to place this Samsung Fold 8 MagSafe wireless charger right beside my PC monitor, and it fits that role perfectly. Whether the Fold 8 is folded or unfolded in portrait orientation, the screen remains large and clearly visible while working on my computer.
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjA0/MDAxNzkxMTE0NTM0Mzkz.dbobqLFPbqAgNjka-iTzkL4QjXO39pE1wDf4j54x34kg.KdoTse4_2_zPzr9HHpV8Iiupho4WYaLEbTTC33bZ9QAg.JPEG/900_20261004_190330.jpg?type=w800)

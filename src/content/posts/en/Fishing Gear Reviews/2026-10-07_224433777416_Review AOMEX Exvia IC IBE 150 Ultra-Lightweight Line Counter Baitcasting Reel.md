@@ -125,7 +125,7 @@ When I personally weighed the AOMEX Exvia IC baitcasting reel on a scale, it clo
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDZfMTc4/MDAxNzkxMjc4NzIzNzY0.jU211QfgCPNqKWZpV6DNyDbqhjYNnIY2CM1Qz5SMAGsg.shyUAwnKNFGWvNtuJF7iSwayISi21cuckGy_9ZLJSrog.JPEG/900_20261001_212906.jpg?type=w800)
 
-Naturally, it features a drag clicker that produces a crisp, pleasing audible sound. Rotating the star drag and mechanical brake knob also yields satisfying micro-clicks, showing refinement distinctly superior to entry-level baitcasters. You can check it out in the clip.
+Naturally, it features a drag clicker that produces a crisp, pleasing audible sound. Rotating the star drag and mechanical brake knob also yields satisfying micro-clicks, showing refinement distinctly superior to entry-level baitcasters.
 
 I paired it with an ultra-lightweight octopus rod purchased from AliExpress, and the reel's dark-toned colorway matched the rod very nicely. Having the depth counter was handy because it let me monitor water depth as the boat shifted across octopus spots. While depth in typical webfoot octopus or cuttlefish fishing isn't overly deep and knowing exact figures isn't strictly mandatory, having precise real-time depth measurements will prove extraordinarily useful for fisheries like spear squid (ika metal) or red sea bream tie rubber.
 

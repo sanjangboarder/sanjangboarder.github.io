@@ -169,8 +169,6 @@ You can set it horizontally at wide angles for video viewing, or adjust it verti
 
 ​
 
-I also captured a short video demonstrating various standing positions for your reference.
-
 ​
 
 And there is one more unique capability: the outer face of the grip tok is magnetized as well, allowing direct mounting onto metallic surfaces! As shown below, anywhere there is a ferrous steel surface, the phone can be docked directly. This opens up convenient use cases in the kitchen, home gym, workshop, or office.

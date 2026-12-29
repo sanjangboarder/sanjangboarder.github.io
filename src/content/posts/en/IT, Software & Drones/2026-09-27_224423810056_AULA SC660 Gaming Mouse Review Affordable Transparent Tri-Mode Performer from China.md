@@ -87,14 +87,10 @@ Another unique feature is that while the mouse is transparent, it comes with gri
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTNfMjMy/MDAxNzY1NjMzMjAyNTQz.gxXwBFPpuBJ8_tYUuL7qqmGCkRkOtH731uKT38QX5w8g.gTsMabmIAuVTN_EMVUrioKiCUqyjNq9HH3VZRm9wQ6sg.JPEG/900%EF%BC%BF20251213%EF%BC%BF220242.jpg?type=w800)
 
-I recorded video footage of the operation, so please take a look for reference.
-
 One hallmark of AULA products is their dazzling LED lighting support... This mouse also shows off a distinct presence with vibrant, dynamic RGB lighting.
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMjU4/MDAxNzY1NzAzMTg2MjUw.-BnQV6dbIFEm5Vk-NrNIoKNCdE2lS9HnVnjJuZdq5Lcg.0HnWIf8uEs1G8tPH3cFR_7BkUjNlgJvWNvpMKGTPRukg.JPEG/SE-3075a417-d829-11f0-a625-778dc4322f69.jpg?type=w800)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfNTkg/MDAxNzY1NzAzMTk0NzU1.v4z849ibJ49g3tztPDthDWa2HZ4jxfQ6uvELzuzVaF8g.7fopeMvnJiEUoL88SUIG7Rz5ruGX7t9BaXiJntuD81gg.JPEG/SE-3069bd35-d829-11f0-a625-f99e41f8680d.jpg?type=w800)
-
-Check out the video clip as well to see how it looks in action.
 
 The mouse I used previously was a Glorious model, which is also a high-end gaming mouse... Comparing the two side by side, the AULA doesn't fall behind in design, and in terms of actual performance, I honestly couldn't feel any significant difference.
 

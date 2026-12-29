@@ -117,20 +117,7 @@ Usually, other brands' fish grips open wide to nearly 78–80 degrees at the han
 
 Here is how it looks when I hold and open it with one hand. Even in the fully opened position, my index, middle, and ring fingers rest naturally on the handle. In particular, there is a trigger-style protrusion near the top of the green handle that supports your index finger, so even when a fish thrashes and you squeeze hard, your hand doesn't slide forward and the grip feels remarkably stable.
 
-Check out the actual one-handed opening and closing action in this short video.
-
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Watch in high quality on Naver Blog app or web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224507697198" target="\_blank" class="v-link-btn">Watch Video</a>
-</div>
-
-As you can see in the video, the spring tension isn't overly stiff—it's just right, making it super easy to snap open and shut with one hand. The crisp, tactile feel when the tips lock together is also quite satisfying, haha.
+In actual one-handed operation, the spring tension isn't overly stiff—it's just right, making it super easy to snap open and shut with one hand. The crisp, tactile feel when the tips lock together is also quite satisfying, haha.
 
 Next, I'll show you the actual measured length and weight results, which are a must in my reviews.
 

@@ -30,7 +30,6 @@ For these reasons, I decided to test the STICO NEC-A52 PLUS Comfort Kitchen Shoe
 
 When the package arrived and I opened the shipping box, I was greeted by STICO's distinctive black and orange branded packaging. The bold "Slip Resistant STICO" lettering across the top instantly conveyed the confidence of a specialized anti-slip footwear maker.
 
-
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfNDAg/MDAxNzkzNzU1NTExMjMy.IZ4QH7p1KFojdXnii6C791QLuMxJ7TXkrjD4A_tlhz0g.HGDeJziwgHJfKgK0qos6Rofis5wAILlzUL2vcew-mDkg.JPEG/SE-7a78a93d-d78b-11f1-ab1e-014963ff2d98.jpg?type=w800" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfMjI5/MDAxNzkzNzU1NTIyNjQy.lTi4JophUJsqqegzPazAV7mmN3e7LCgQpAg0ANLaVTYg.rS5JdCv_Vh3l7Z33bI3b8Hk8Cc0tRedIqMW9cWxV_xIg.JPEG/SE-7a7a7dfe-d78b-11f1-ab1e-919bdf12000d.jpg?type=w800" />
@@ -38,14 +37,12 @@ When the package arrived and I opened the shipping box, I was greeted by STICO's
 
 The model I selected is the STICO NEC-A52 PLUS in Black, sized at 280 mm to match my regular sneaker size. Lifting the lid revealed a clean, understated black silhouette contrasted with vibrant orange insoles inside.
 
-
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfMTYw/MDAxNzkzNzU1NTc4MTg1.m0PnDpLoMlGlfFNUySWZF9WEHlAQ7a__gz1Zm64_XHAg.KdhHKCWUTZnKmES2FUIs94T5SbNawqNWjfOKHppy_rEg.JPEG/SE-7a7c2baf-d78b-11f1-ab1e-adaacd5708c6.jpg?type=w800" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfMTAz/MDAxNzkzNzU1NTc3MDg2.mdg8_ddgm0IpuHuboIdQPBaOHDqX4eQ_mOVU8MnduRgg.1YI8UmTPXya_RQLM-lDrhe6PslY5e-PbJkBB84jTw00g.JPEG/SE-7a7d6430-d78b-11f1-ab1e-59dd059e8ab0.jpg?type=w800" />
 </div>
 
 Historically, most traditional kitchen clogs or industrial work boots were so bulky and unattractive that workers only put them on during shifts, feeling compelled to switch into ordinary sneakers immediately after work.
-
 
 <div class="single-image">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMTg4/MDAxNzkzNzEyOTU0NjY4.wDkUGhuuSK2JaW_oCf0_JBcSwqI5r32kpo9M9MBSIv0g.NgcTmWLLBJavx8GqfxnowKBwBlw2vwc0GalLqa6dF3wg.JPEG/900_20261025_181157.jpg?type=w800" />
@@ -61,7 +58,6 @@ In contrast, as you can see, this product is designed with a sleek, minimalist b
 
 Before heading out, I examined the internal construction closely. Holding one shoe in hand, its featherweight quality was instantly striking: built from high-grade molded EVA, a pair weighs merely 500g (approximately 250g per shoe).
 
-
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMTE4/MDAxNzkzNzEyOTUzMzk5.RYMtZ-wKMPBdYYs3yi9-hmc6ZiwqSPpuR2-FT411Sqsg.NrYYQ1pNPVUmsu_QPwupS0i9LQGLCl0nCy7lgB1datgg.JPEG/900_20261025_181205.jpg?type=w800" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMjA3/MDAxNzkzNzEyOTUwNjk1.2ITz2zgxKleHeIId_nKwU3IE-ZTrxNHj465TyALhWdgg.1s9Cjf4OZ8QmX4by1lFg9tfdblTLchcVRqCGAzNS0XQg.JPEG/900_20261025_181208.jpg?type=w800" />
@@ -69,7 +65,6 @@ Before heading out, I examined the internal construction closely. Holding one sh
 </div>
 
 For commercial kitchen workers and boat anglers alike who must stand on their feet for 8 to 10 hours continuously, shoe weight correlates directly with cumulative physical fatigue. Holding such a featherweight build was immediately satisfying.
-
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfMjMx/MDAxNzkzNzU1NjgyMTUw.-6VvwvdtFVekBqijUm88rkiGJI9lwcECKx9bww4TORkg.7EuQMfgBmdkBMQTv4MPUjx5r2QnyRw6366PDZqaGRmMg.JPEG/SE-7a824635-d78b-11f1-ab1e-ab0b9437c8fc.jpg?type=w800" />
@@ -79,7 +74,6 @@ For commercial kitchen workers and boat anglers alike who must stand on their fe
 Pulling out the removable insole makes it immediately apparent why this shoe receives acclaim for long-standing comfort.
 
 Unlike basic one-piece molded foam clogs, this shoe incorporates an advanced 3-layer functional ventilated insole. The footbed surface features fine orange mesh fabric, while perforated air holes under the forefoot and metatarsal zones facilitate active air circulation.
-
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfNDYg/MDAxNzkzNzEyOTQ5OTA4.VJEFREF_ZokmX8QeYWFotYXqipOhVKoYM-9uF3v4pJsg.yyu5Q4dLFQ09juPRFGnraZBH_eywmiwZvdafJLw24OQg.JPEG/900_20261025_181225.jpg?type=w800" />
@@ -99,13 +93,11 @@ Now it is time to examine the outsole—the true core and lifeblood of any anti-
 
 Flipping over the STICO NEC-A52 PLUS reveals vivid orange hexagonal honeycomb outsoles integrally molded across the forefoot and heel zones. This is the globally patented anti-slip outsole technology.
 
-
 <div class="single-image">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMzkg/MDAxNzkzNzEyOTUzNjg0.bDfPqhb9HeQw9dbabKGuMKQs3XrnzxbWRxivzlUX08kg.a84WlNtB0OfJclIwj-vAWsC-DbNoT3QwlcpyWzWLuB8g.JPEG/900_20261025_181247.jpg?type=w800" />
 </div>
 
 Under macro close-up inspection, the surface texture is fundamentally different from generic rubber soles. By compounding microscopic ceramic particles throughout the specialized rubber matrix, this patented compound delivers immense traction not just across water and detergent foam, but critically across cooking oil and grease—the most treacherous kitchen hazards.
-
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMjUz/MDAxNzkzNzEyOTUzNTc3.P-I_fviUMYCtWL6KltVnrK7TdNG03RNeRyujalgWDUcg.YS7A3HtPYrJ-Fgz5BggHBlWOpFTo-71EwnoqqzIQqqog.JPEG/900_20261025_181251.jpg?type=w800" />
@@ -119,7 +111,6 @@ Furthermore, a feature worthy of immense praise is its "Long-Lasting" durability
 **4. Indoor Fit and Everyday Styling: Daily Slip-On Wearable Straight from Home**
 
 Before heading offshore, I test-wore the shoes casually around home. The instep profile is streamlined yet roomy enough for standard Korean foot shapes, with size 280 providing a relaxed, secure fit without pinching.
-
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMjcz/MDAxNzkzNzEyOTU0NjA1.GvDjEdhX_4GSfcSpgTKsVu-cfCSFhYPxGg7tlTJXt7wg.pC5E0rewUUZZ-DX7AsQ0VpGg_bxVKf42jJeSVFkkKGIg.JPEG/900_20261025_181333.jpg?type=w800" />
@@ -136,7 +127,6 @@ You can wear them as protective work shoes on duty, and step directly out into t
 
 Now for the real reason I had my eye on this footwear: an offshore boat fishing trial at dawn.
 
-
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMjY1/MDAxNzkzNzEyOTUwMjI2.leB-4t-hMTyKNguNKgs2TJ3p2BYzZBRrsxZ5IRHQ_sgg.nZrb4PedA2Yv2eHVyrb53LcPiKCSPPBD0M9UXk41PXMg.JPEG/900_20261030_053051.jpg?type=w800" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfNzQg/MDAxNzkzNzEyOTQ5NzEz.yQoXLRH1tPgbnfp6a52HjwA--1DF1ZvL82XCeSvPix0g.dpy2nxOqZBSrcJr3VDWLvPMOxNAXNa5rdPyADkc2N7Ag.JPEG/900_20261030_052337.jpg?type=w800" />
@@ -145,7 +135,6 @@ Now for the real reason I had my eye on this footwear: an offshore boat fishing 
 I drove straight from home wearing the STICO shoes instead of sneakers, arriving at the port and stepping right onto the deck. Around 5:30 AM during departure prep, the wooden deck was slick with overnight dew and washdown seawater. Water beaded cleanly off the exterior EVA surface, providing complete waterproof assurance without soaked socks.
 
 Once full daylight broke and cuttlefish action began in earnest, I fished dressed comfortably in black joggers and a windbreaker. Looking closely around my feet on the wooden deck in the photos, you can see dark black splatters: sticky, thick cuttlefish ink.
-
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMjg2/MDAxNzkzNzEyOTU0ODk2.bq0X_4Xrp5NKHUbefhNT_oHUalpsxBctLQOTJxrSIiAg.OZAylPi29wiIumH_0FhWFuXB-AMicZyVpqMcwSctPckg.JPEG/900_20261030_124652.jpg?type=w800" />
@@ -160,21 +149,9 @@ Yet, stepping firmly into ink-soaked zones to set the hook and move across stati
 
 **6. Field Test 2: Conquering Slippery Decks on a Rainy Day Sea Fishing Trip!**
 
-A single outing wasn't enough, so a few days later when rain was forecast, I wore the STICO shoes to sea once more. As seen in the video clip, steady morning drizzle required full waterproof rain gear, finished off with the STICO shoes.
-
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Watch in high definition on the Naver Blog app or web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224464431695" target="\_blank" class="v-link-btn">Watch Video</a>
-</div>
+A single outing wasn't enough, so a few days later when rain was forecast, I wore the STICO shoes to sea once more. Steady morning drizzle required full waterproof rain gear, finished off with the STICO shoes.
 
 On a rainy day, rolling ocean swells rock the boat while rainwater, seawater, and fish debris blend into an intimidatingly slick deck. In the photos below, sheets of rainwater continuously wash over the coated wood decking and red painted sections.
-
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMTM1/MDAxNzkzNzEyOTUzODgy.HHjDWPl5eOYstYDI3vTskpSGsgl5xEMY7jxoxEsdgFIg.FCsEtPY-zTPpP10mXwKkaQxVvvlEZeGiueVLH5Gn3cwg.JPEG/900_20261101_093447.jpg?type=w800" />
@@ -182,7 +159,6 @@ On a rainy day, rolling ocean swells rock the boat while rainwater, seawater, an
 </div>
 
 Normally, maintaining balance without specialized deck shoes or felt boots is tough, but thanks to the anti-slip outsoles on the NEC-A52 PLUS, walking across the drenched boat deck felt as stable and secure as strolling across dry pavement.
-
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMjIx/MDAxNzkzNzEyOTUxMzU0.MDAaZcsTZ2_thFt_P0uYucQZUEN-dF1h_uHZBOqQi5Qg.D8JyWEto3u3rgSmXnX6BIb1vO91DBvUohF1fIUWbYbog.JPEG/900_20261101_093629.jpg?type=w800" />

@@ -119,17 +119,6 @@ Here is the final catch of webfoot octopus, cuttlefish, and long-arm octopus abo
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMTdfMjU1/MDAxNzk0ODg3MzkzNzAx.vEewmaFKw5HP6rhQ4T-6YKn8YhqjSxG-DOZUvrFR4FMg.1WgiwnTHoakx3YDpqzJZ4MeLjxreayYCK8HIGnjmMpwg.JPEG/900_1794887346044.jpg?type=w800" />
 </div>
 
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Watch in high quality on Naver Blog app or web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224480137313" target="\_blank" class="v-link-btn">Watch Video</a>
-</div>
-
 It's a shame I couldn't take many photos since it rained nonstop on this trip, but of course we still had to get a group shot with the TEAM MJT members. I also handed out the prizes I prepared through a "Beat Sanjangboarder" rock-paper-scissors game. It was a tough day out, so I'm glad almost everyone went home happy with their results.
 
 <div class="image-grid">

@@ -144,30 +144,9 @@ def get_post_content(blog_id, log_no):
                 map_html = f'\n\n<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">{name_txt}</div><div class="map-addr">{addr_txt}</div></div></div><a href="{map_link}" target="_blank" class="map-btn">지도 보기</a></div>\n\n'
                 map_div.replace_with(soup.new_string(map_html))
 
-        # 2. 동영상 처리 (영상 링크 카드 형태로 변경)
+        # 2. 동영상 위젯 제거 (네이버 블로그 외부 이동 카드 생성 금지)
         for video_div in content_div.select('.se-module-video, .se-video, .se-component-video'):
-            video_data_tag = video_div.select_one('script.__se_video_data')
-            title_txt = "네이버 블로그 원본 영상"
-            if video_data_tag:
-                try:
-                    data = json.loads(video_data_tag.string)
-                    title_txt = data.get('title', title_txt)
-                except: pass
-            
-            video_link = f"https://blog.naver.com/{blog_id}/{log_no}"
-            video_html = f'''
-<div class="video-link-card glass">
-    <div class="v-link-info">
-        <span class="v-link-icon">🎬</span>
-        <div class="v-link-text">
-            <div class="v-link-title">{title_txt}</div>
-            <div class="v-link-desc">네이버 블로그 앱/웹에서 고화질로 시청 가능합니다.</div>
-        </div>
-    </div>
-    <a href="{video_link}" target="_blank" class="v-link-btn">영상 확인하기</a>
-</div>
-'''
-            video_div.replace_with(soup.new_string(video_html))
+            video_div.decompose()
 
         # 3. 링크 카드 처리
         for og in content_div.select('.se-oglink, .se-module-oglink'):

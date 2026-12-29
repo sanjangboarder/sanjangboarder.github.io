@@ -109,19 +109,6 @@ Even when completely frozen, the partitioned design allows it to conform smoothl
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MjdfMjIg/MDAxNzgyNTI0MzU3MzUy.YVCT8K4N2bZ_kj5eYgGgwIIRzBnau3kv4FHg6feFKW8g.tuGjklx1EEvyt2j-VdORQWwXiyM3f35wOvyqtqQvbUwg.JPEG/900_20260623_143417.jpg?type=w800" />
 </div>
 
-Watch the video below to see what the product looks like and how it's worn.
-
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Naver Blog Original Video</div>
-<div class="v-link-desc">High quality view available on Naver Blog app/web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224330392666" target="\_blank" class="v-link-btn">Watch Video</a>
-</div>
-
 Since I often go fishing outdoors, this has become a must-have item for hot weather, especially recently. Just last weekend, I took this with me and used it myself.
 
 I packed only the neck cooler body in a small cooler bag, keeping the plastic frame separate.

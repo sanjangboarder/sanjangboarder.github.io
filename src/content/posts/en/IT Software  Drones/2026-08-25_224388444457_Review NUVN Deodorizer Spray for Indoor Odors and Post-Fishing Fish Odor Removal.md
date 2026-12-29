@@ -68,17 +68,6 @@ Instead of spraying into thin air, spray NUVN directly and thoroughly inside fis
 
 ​
 
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Available to watch in high quality on Naver Blog app/web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224388444457" target="_blank" class="v-link-btn">Watch Video</a>
-</div>
-
 ---
 
 ​
@@ -88,19 +77,6 @@ Instead of spraying into thin air, spray NUVN directly and thoroughly inside fis
 Beyond outdoor use, NUVN excels at indoor home deodorization. Fabric sofas, curtains, and bedding naturally absorb body sweat and stale room odors over time.
 
 NUVN uses a premium **fine-mist spray nozzle** with wide coverage angles, preventing large water droplets from soaking fabrics wet. A light, uniform mist covers large sofa areas evenly with minimal sprays.
-
-​
-
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Available to watch in high quality on Naver Blog app/web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224388444457" target="_blank" class="v-link-btn">Watch Video</a>
-</div>
 
 ​
 
@@ -114,17 +90,6 @@ Rather than acting like an artificial air freshener that masks smells with heavy
 </div>
 
 ​
-
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Available to watch in high quality on Naver Blog app/web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224388444457" target="_blank" class="v-link-btn">Watch Video</a>
-</div>
 
 ---
 

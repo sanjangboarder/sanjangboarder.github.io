@@ -153,19 +153,6 @@ My wife prepared her bowl as a cold dongchimi noodle dish according to the instr
 
 ​
 
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Watch in high quality on the Naver Blog app or web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224319497060" target="\_blank" class="v-link-btn">Watch Video</a>
-</div>
-
-​
-
 Because the dongchimi broth is served as a slush, following the instructions exactly yields a slightly dry result. There is plenty of broth provided, so adding extra is recommended. The quality of the dongchimi broth kept the dish tasty.
 
 ​
@@ -191,19 +178,6 @@ My Hoe Makguksu was identical to the standard bowl, but topped with seasoned raw
 ​
 
 I mixed it according to the guide.
-
-​
-
-<div class="video-link-card glass">
-<div class="v-link-info">
-<span class="v-link-icon">🎬</span>
-<div class="v-link-text">
-<div class="v-link-title">Original Naver Blog Video</div>
-<div class="v-link-desc">Watch in high quality on the Naver Blog app or web.</div>
-</div>
-</div>
-<a href="https://blog.naver.com/sanjangboarder/224319497060" target="\_blank" class="v-link-btn">Watch Video</a>
-</div>
 
 ​
 
