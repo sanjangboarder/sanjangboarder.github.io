@@ -20,7 +20,7 @@ Last weekend, right after wrapping up a morning half-day boat fishing trip for w
 
 Please refer to the map below for exact location:
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Songdo Bean Sprout Haejangguk</div><div class="map-addr">15 Cheongnyang-ro 113beon-gil, Yeonsu-gu, Incheon</div></div></div><a href="https://map.naver.com/p/search/송도콩나물해장국" target="\_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Songdo Bean Sprout Haejangguk</div><div class="map-addr">15 Cheongnyang-ro 113beon-gil, Yeonsu-gu, Incheon</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Songdo+Bean+Sprout+Haejangguk+15+Cheongnyang-ro+113beon-gil%2C+Yeonsu-gu%2C+Incheon" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 Equipped with parking spaces in front, directly across the street, and a dedicated lot just a brief walk away, it turns out this was a beloved local institution that perhaps only I was unfamiliar with. We arrived around 11:30 AM on Sunday; luckily, there were open parking spots and, perhaps owing to the rainy weather, we were seated immediately without waiting in line.
 

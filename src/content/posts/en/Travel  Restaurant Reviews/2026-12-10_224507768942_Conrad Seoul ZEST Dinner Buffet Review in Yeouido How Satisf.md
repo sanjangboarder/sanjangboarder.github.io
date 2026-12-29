@@ -14,7 +14,7 @@ Hello, this is Sanjangboarder.
 
 For the first time in a long while, I visited ZEST for dinner—the premium buffet located on the 2nd floor of Conrad Seoul Hotel in Yeouido. Please check the map below for its location, reservations, and operating hours.
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Conrad Seoul ZEST</div><div class="map-addr">2F, Conrad Seoul, 10 Gukjegeumyung-ro, Yeongdeungpo-gu, Seoul</div></div></div><a href="https://map.naver.com/p/search/콘래드+서울+제스트" target="\_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Conrad Seoul ZEST</div><div class="map-addr">2F, Conrad Seoul, 10 Gukjegeumyung-ro, Yeongdeungpo-gu, Seoul</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Conrad+Seoul+ZEST+2F%2C+Conrad+Seoul%2C+10+Gukjegeumyung-ro%2C+Yeongdeungpo-gu%2C+Seoul" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 Actually, I had been here once about three years ago. Back then, maybe because so many guests rushed in all at once, it was as crowded and chaotic as a bustling street market, leaving me with a honestly somewhat dissatisfied impression.
 

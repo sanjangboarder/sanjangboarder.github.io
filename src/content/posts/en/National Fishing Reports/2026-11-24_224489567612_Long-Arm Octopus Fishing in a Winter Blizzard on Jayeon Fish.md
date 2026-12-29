@@ -16,7 +16,7 @@ Hello, this is Sanjangboarder.
 
 Last Saturday, I went out to board the Jayeon Fishing-ho from Mageompo. It was TEAM MJT's final regular outing of the year, and personally, my graduation trip for West Sea cephalopod fishing. Of all days, the weather happened to be brutally cold.
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Mageompo Breakwater</div><div class="map-addr">Sinon-ri, Nam-myeon, Taean-gun, Chungcheongnam-do</div></div></div><a href="https://map.naver.com/p/search/마검포방파제" target="\_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Mageompo Breakwater</div><div class="map-addr">Sinon-ri, Nam-myeon, Taean-gun, Chungcheongnam-do</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Mageompo+Breakwater+Sinon-ri%2C+Nam-myeon%2C+Taean-gun%2C+Chungcheongnam-do" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 Not only were temperatures below freezing, but strong winds and a high seas advisory had been in effect for three days, making conditions pretty tough—yet it's hard to stop a passion for fishing, right? Many charter boats sailed out as scheduled.
 

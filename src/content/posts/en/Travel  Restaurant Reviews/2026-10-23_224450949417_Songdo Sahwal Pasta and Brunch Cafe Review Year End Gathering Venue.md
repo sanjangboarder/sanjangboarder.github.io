@@ -16,7 +16,7 @@ Hello, this is SanjangBorder.
 
 Craving pasta, I took my wife and kids to a pasta place located behind the Songdo Coast Guard Headquarters. The restaurant's name is **Sahwal Pasta & Brunch Cafe**. Please refer to the map below for its location and operating hours.
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Sahwal Pasta & Brunch Cafe</div><div class="map-addr">Rooms 201-202, 2F, Building A, Eunha Plaza, 19 Harmony-ro 36beon-gil, Yeonsu-gu, Incheon</div></div></div><a href="https://map.naver.com/p/search/사생활+파스타&브런치카페" target="\_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Sahwal Pasta & Brunch Cafe</div><div class="map-addr">Rooms 201-202, 2F, Building A, Eunha Plaza, 19 Harmony-ro 36beon-gil, Yeonsu-gu, Incheon</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Sahwal+Pasta+%26+Brunch+Cafe+Rooms+201-202%2C+2F%2C+Building+A%2C+Eunha+Plaza%2C+19+Harmony-ro+36beon-gil%2C+Yeonsu-gu%2C+Incheon" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 Parking is available in the building's basement, but there are only 6 spaces, and driving in and out is quite tricky. It should be fine for compact cars up to the Avante (Elantra) size, but if you drive an SUV or large sedan like a Santa Fe or Grandeur, you will face quite a few headaches when going down or coming up the parking ramp. If you are very confident in your driving skills, you can bring your car, but if you're hesitant, it would be much wiser to park elsewhere.
 

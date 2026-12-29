@@ -16,7 +16,7 @@ Hello, this is Sanjangboarder.
 
 I work in Magok, and since I had a dinner gathering with some colleagues, we headed over to the Balsan Station area, which isn't far from the office. Four grown men got together debating what to eat, and since everyone likes sashimi and tuna, we ended up visiting a place called Shin Gyeongseop's Insaeng Tuna near Balsan Station.
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Shin Gyeongseop's Insaeng Tuna</div><div class="map-addr">2F Unit 202, 23 Magokdong-ro 4-gil, Gangseo-gu, Seoul</div></div></div><a href="https://map.naver.com/p/search/신경섭의인생참치" target="\_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Shin Gyeongseop's Insaeng Tuna</div><div class="map-addr">2F Unit 202, 23 Magokdong-ro 4-gil, Gangseo-gu, Seoul</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Shin+Gyeongseop%27s+Insaeng+Tuna+2F+Unit+202%2C+23+Magokdong-ro+4-gil%2C+Gangseo-gu%2C+Seoul" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 It's located on the 2nd floor of the Hotel Luce Bridge building, not far from Exit 1 of Balsan Station on Subway Line 5. Their business hours are from 2:00 PM to 12:00 AM, and they are closed on Sundays, so keep that in mind. You can also use the building's underground parking lot, which makes it pretty convenient if you're driving.
 

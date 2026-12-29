@@ -16,7 +16,7 @@ Hello, this is Sanjangboarder.
 
 Back in early October, I embarked on three consecutive trips to introduce complete beginners to Incheon webfoot octopus (jjukkumi) fishing. Following up on that, the newcomers enjoyed it so much that they asked for a second round, so I once again took them out to Namhang Wharf, the renowned sanctuary for beginner boat fishing experiences in Incheon.
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Namhang Passenger Pier</div><div class="map-addr">142 Chukhang-daero, Jemulpo-gu, Incheon</div></div></div><a href="https://map.naver.com/p/search/남항유어선부두" target="\_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Namhang Passenger Pier</div><div class="map-addr">142 Chukhang-daero, Jemulpo-gu, Incheon</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Namhang+Passenger+Pier+142+Chukhang-daero%2C+Jemulpo-gu%2C+Incheon" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 Taking a morning half-day boat lets you park conveniently within the pier's dedicated lot, and because morning vessels return to dock around 11:00 AM, it is an accessible, low-pressure way for novice anglers to experience squid fishing. Honestly, taking beginners straight onto high-speed planning hulls can be overwhelming, so this style is truly ideal. At Incheon Namhang, there are about 10 large 40-to-60-passenger steel vessels registered as excursion fishing cruisers. An overwhelming majority run half-day morning schedules, which is why this port has naturally evolved into a beginner paradise.
 

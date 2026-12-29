@@ -16,7 +16,7 @@ Hello, this is Sanjangboarder.
 
 Earlier this year, there was a charter vessel fleet I had really been looking forward to boarding: the Rise out of Yeongjongdo. I had reserved this trip back at the beginning of the year, and finally got to head out. This season, anglers park in front of the Fishing School office and take a shuttle bus; we gathered at the office at 4:00 AM, and took a roughly 10-minute shuttle ride down to Jamjindo Wharf.
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Jamjindo Wharf</div><div class="map-addr">Yeongjong-gu, Incheon</div></div></div><a href="https://map.naver.com/p/search/잠진도선착장" target="\_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Jamjindo Wharf</div><div class="map-addr">Yeongjong-gu, Incheon</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Jamjindo+Wharf+Yeongjong-gu%2C+Incheon" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 Jamjindo Wharf was teeming with an astonishing crowd—I honestly hadn't realized there were so many charter boats departing from here. It felt quite similar to waiting for boarding at Yeonan Pier. Because of the tidal dock height, only about two boats can dock simultaneously at the landing, so vessels must take turns pulling in. Despite arriving at 4:00 AM, parking directly at Jamjindo is virtually impossible, so shuttling in and waiting for turns meant we boarded the Rise around 5:00 AM. To top it off, a sudden passing shower drenched us haha, so the day began with quite an ordeal.
 

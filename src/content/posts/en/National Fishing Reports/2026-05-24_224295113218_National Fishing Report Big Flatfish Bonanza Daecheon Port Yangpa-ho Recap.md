@@ -28,7 +28,7 @@ We stopped by Daecheon Port's Hi Fishing shop to fill out the Yangpa-ho boarding
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMTk5/MDAxNzc5NTk4OTIwMjIy.w6wraUhleT0uSNjzviUNoFwVC0zp0my6GXgGZgF2WAUg.IdibXeB4ZjusnBkZ9Rf1wrpT1g-yHc4LcZRpD6Gj92Eg.JPEG/SE-567ee5f1-5716-11f1-b0e7-fb22c6a70be3.jpg?type=w800" />
 </div>
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Hi Fishing</div><div class="map-addr">330 Daecheonhang-ro, Boryeong-si, Chungcheongnam-do</div></div></div><a href="https://map.naver.com/p/search/%ED%95%98%EC%9D%B4%ED%94%BC%EC%8B%B1" target="_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Hi Fishing</div><div class="map-addr">330 Daecheonhang-ro, Boryeong-si, Chungcheongnam-do</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Hi+Fishing+330+Daecheonhang-ro%2C+Boryeong-si%2C+Chungcheongnam-do" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 ​
 
@@ -40,7 +40,7 @@ Since the shop is a short distance from the slips, we parked at the public lot a
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfNjkg/MDAxNzc5NTg4ODk5MzA5.A1em7i7Idzj9ad14ON4_oKVvn8q7P0FVlFN_9VPeCKUg.Z99u0CbZEsagmoyj76-4N0VRZoB5ZmVo8zqs_vTRnskg.JPEG/900_20260523_041318.jpg?type=w800" />
 </div>
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Daecheon Port</div><div class="map-addr">1250 Sinheung-dong, Boryeong-si, Chungcheongnam-do</div></div></div><a href="https://map.naver.com/p/search/%EB%8C%80%EC%B2%9C%ED%95%AD" target="_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Daecheon Port</div><div class="map-addr">1250 Sinheung-dong, Boryeong-si, Chungcheongnam-do</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Daecheon+Port+1250+Sinheung-dong%2C+Boryeong-si%2C+Chungcheongnam-do" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 ​
 

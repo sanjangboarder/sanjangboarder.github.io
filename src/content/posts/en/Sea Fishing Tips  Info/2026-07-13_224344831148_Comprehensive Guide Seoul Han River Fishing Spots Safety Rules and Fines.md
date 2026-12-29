@@ -80,7 +80,7 @@ The most famous official platforms are located in the **Mangwon District** and o
 
 *   **Mangwon District Official Platform**: You can easily navigate there by setting your GPS to the Mangwon Han River Park Information Center.
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Mangwon District Office, Han River Citizen's Park</div><div class="map-addr">Mapo-gu, Seoul</div></div></div><a href="https://map.naver.com/p/search/%ED%95%9C%EA%B0%95%EC%8B%9C%EB%AF%BC%EA%B3%B5%EC%9B%90%EC%82%AC%EC%97%85%EC%86%8C%2B%EB%A7%9D%EC%9B%90%EC%A7%80%EA%B5%AC%EC%82%AC%EB%AC%B4%EC%86%8C" target="_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Mangwon District Office, Han River Citizen's Park</div><div class="map-addr">Mapo-gu, Seoul</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Mangwon+District+Office%2C+Han+River+Citizen%27s+Park+Mapo-gu%2C+Seoul" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 It is free to use and accommodates about 20 anglers. It is a floating pontoon-style facility directly managed by the city, making it the safest option for families and beginners. You can fish comfortably within the boundaries without complex setup issues.
 
@@ -95,7 +95,7 @@ It is free to use and accommodates about 20 anglers. It is a floating pontoon-st
 
 *   **Banpo Seoraeseom Island Spot**: You can navigate to Banpo Han River Park Parking Lot 3.
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Seoraeseom Island Fishing Spot</div><div class="map-addr">1335-1 Banpo-dong, Seocho-gu, Seoul</div></div></div><a href="https://map.naver.com/p/search/%EC%84%9C%EB%9E%98%EC%84%AC%EB%82%9A%EC%8B%9C%ED%84%B0" target="_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Seoraeseom Island Fishing Spot</div><div class="map-addr">1335-1 Banpo-dong, Seocho-gu, Seoul</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Seoraeseom+Island+Fishing+Spot+1335-1+Banpo-dong%2C+Seocho-gu%2C+Seoul" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 The area is optimized for freshwater float fishing setups, though you are limited to a maximum of 3 rods per person. You can catch crucian carp, common carp, catfish, and mudfish. Having a scenic, free fishing spot in the middle of Seoul's bustling Gangnam area is a true blessing for local anglers. To protect water quality, dough/powder baits (tteokbap) are strictly prohibited here.
 
@@ -118,7 +118,7 @@ For the Seoraeseom spot, timing is key. Tide times at Incheon/Ganghwa impact thi
 
 *   **Jamsil E-Cruise Wild Spot**: Set your GPS to the Jamsil E-Cruise Parking Lot.
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Jamsil E-Cruise Parking Lot</div><div class="map-addr">65 Hangaram-ro, Songpa-gu, Seoul (Jamsil Han River Park Center)</div></div></div><a href="https://map.naver.com/p/search/%EC%9E%A0%EC%8B%A4%2B%EC%9D%B4%ED%81%AC%EB%A3%A8%EC%A6%88%EC%A3%BC%EC%B0%A8%EC%9E%A5" target="_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Jamsil E-Cruise Parking Lot</div><div class="map-addr">65 Hangaram-ro, Songpa-gu, Seoul (Jamsil Han River Park Center)</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Jamsil+E-Cruise+Parking+Lot+65+Hangaram-ro%2C+Songpa-gu%2C+Seoul+%28Jamsil+Han+River+Park+Center%29" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 Walk toward the Tancheon River junction (Cheongdam Bridge direction); a 1km stretch of shoreline is a continuous fishing spot. You can expect bass or mandarin fish here, and lure fishing is highly recommended.
 
@@ -132,7 +132,7 @@ Walk toward the Tancheon River junction (Cheongdam Bridge direction); a 1km stre
 
 *   **Ichon Geobukseon (Turtle Ship) Pier**: Another highly visited spot for lure anglers.
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Turtle Ship Pier (Geobukseon)</div><div class="map-addr">Yongsan-gu, Seoul</div></div></div><a href="https://map.naver.com/p/search/%EA%B1%B0%EB%B6%81%EC%84%A0%EB%82%98%EB%A3%A8%ED%84%B0" target="_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Turtle Ship Pier (Geobukseon)</div><div class="map-addr">Yongsan-gu, Seoul</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Turtle+Ship+Pier+%28Geobukseon%29+Yongsan-gu%2C+Seoul" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 The area stretching from the pier toward Dongjak Bridge is the permitted fishing zone. The terrain features stone structures and cobbles that create excellent underwater cover. Focus your casts near shoreline weeds or drainage outlets. The area below the Seobinggo embankment is wide, making it a great place to fish alongside others.
 
@@ -146,7 +146,7 @@ The area stretching from the pier toward Dongjak Bridge is the permitted fishing
 
 *   **Yongsan Seobinggo Embankment**: Set your GPS to Ichon Han River Park Parking Lot 1. The entire stretch heading east toward Hannam Bridge is a massive fishing zone.
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Ichon Han River Park Parking Lot 1</div><div class="map-addr">287-4 Seobinggo-dong, Yongsan-gu, Seoul</div></div></div><a href="https://map.naver.com/p/search/%EC%9D%B4%EC%B4%8C%2B%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%901%EC%A3%BC%EC%B0%A8%EC%9E%A5" target="_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Ichon Han River Park Parking Lot 1</div><div class="map-addr">287-4 Seobinggo-dong, Yongsan-gu, Seoul</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Ichon+Han+River+Park+Parking+Lot+1+287-4+Seobinggo-dong%2C+Yongsan-gu%2C+Seoul" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 Because this stretch is so long, you can fish comfortably without crowding. Large predatory carp (skyagers) are frequently caught here, making it a fun spot for targetting large species. While skyagers are often overlooked in Korea, catching them on lightweight lure setups is incredibly thrilling.
 

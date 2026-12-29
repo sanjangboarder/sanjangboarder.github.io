@@ -22,7 +22,7 @@ As a frequent angler visiting Daebudo, Yeongheungdo, and Seonjaedo, one landmark
 
 ​
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Barba Coffee Tower 360</div><div class="map-addr">16 Narseulmi-gil, Danwon-gu, Ansan-si, Gyeonggi-do</div></div></div><a href="https://map.naver.com/p/search/ + 360" target="_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Barba Coffee Tower 360</div><div class="map-addr">16 Narseulmi-gil, Danwon-gu, Ansan-si, Gyeonggi-do</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Barba+Coffee+Tower+360+16+Narseulmi-gil%2C+Danwon-gu%2C+Ansan-si%2C+Gyeonggi-do" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 ​
 

@@ -16,7 +16,7 @@ A new Thai restaurant recently opened right in front of my home, so I dropped by
 
 The restaurant is situated on the 1st floor of the commercial arcade at Hoban Summit Songdo in Songdo District 8. Please refer to the map below.
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Thaiming Songdo</div><div class="map-addr">Room 118, Bldg 111, 20 Landmark-ro, Yeonsu-gu, Incheon</div></div></div><a href="https://map.naver.com/p/search/타이밍+송도" target="_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Thaiming Songdo</div><div class="map-addr">Room 118, Bldg 111, 20 Landmark-ro, Yeonsu-gu, Incheon</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Thaiming+Songdo+Room+118%2C+Bldg+111%2C+20+Landmark-ro%2C+Yeonsu-gu%2C+Incheon" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 Occupying a single commercial unit, the restaurant is cozy and modest in size. The menu primarily centers on classic Thai staples.
 

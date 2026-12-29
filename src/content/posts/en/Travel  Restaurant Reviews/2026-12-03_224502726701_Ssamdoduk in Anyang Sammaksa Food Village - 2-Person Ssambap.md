@@ -16,7 +16,7 @@ Whenever I want to dine out somewhere with easy parking, I often head over to th
 
 This time, I was craving a clean, well-rounded ssambap (rice wraps) spread for dinner, so I visited a fairly well-known spot in the Sammaksa area called 'Ssamdoduk.' Please check the map below for the exact location.
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Ssamdoduk</div><div class="map-addr">2F, 67 Sammak-ro, Manan-gu, Anyang-si, Gyeonggi-do</div></div></div><a href="https://map.naver.com/p/search/쌈도둑" target="\_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Ssamdoduk</div><div class="map-addr">2F, 67 Sammak-ro, Manan-gu, Anyang-si, Gyeonggi-do</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Ssamdoduk+2F%2C+67+Sammak-ro%2C+Manan-gu%2C+Anyang-si%2C+Gyeonggi-do" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 When I arrived, the building was quite large. On the 1st floor, there is a cafe called 'Dalbit Jeongwon' (Moonlight Garden) operated by the same owners, and the Ssamdoduk restaurant is located on the 2nd floor. Best of all, true to the Sammaksa restaurant district, there is a spacious dedicated parking lot right in front of the building, so driving here and parking without any stress was really convenient.
 

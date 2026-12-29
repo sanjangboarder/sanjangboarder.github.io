@@ -52,3 +52,5 @@ Whenever working on content updates, translations, bug fixes, or feature additio
    - 한 줄에 2장(세로 차이 4배 미만) 또는 3장이 나란히 표시될 때는 모든 사진의 세로 길이를 동일하게 맞추고, 각 사진의 가로 폭은 원본 종횡비(`naturalWidth / naturalHeight`)에 비례하여 `minmax(0, <w/h>fr)`로 자동 조정합니다(`src/pages/posts/[...slug].astro` `image-grid--justified`, 크롭·왜곡 없음).
 4. **네이버 영상 링크 카드 및 영상 유도 문구 제외**:
    - GitHub 블로그 포스트에는 네이버 블로그로 이동하는 `.video-link-card`를 포함하지 않으며, 본문 내 "아래 영상 참고"·"영상으로 확인" 등 영상 유도 문구도 함께 제거합니다(`engine/sync_naver.py`, `engine/incremental_update.py`에서 `.se-module-video` 원천 제거; 추후 독립 재생 가능한 유튜브 임베드만 필요 시 예외 허용).
+5. **지도 카드 구글 지도(Google Maps) 단일 통일**:
+   - GitHub 블로그 포스트의 `.map-card`는 네이버 지도(`map.naver.com`) 대신 구글 지도 공식 검색 URL(`https://www.google.com/maps/search/?api=1&query=<장소명+주소>`, `target="_blank" rel="noopener noreferrer"`, 국문 `구글 지도로 보기` / 영문 `View on Google Maps`)을 사용합니다(`engine/sync_naver.py` 자동 생성).

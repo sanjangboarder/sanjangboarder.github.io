@@ -14,7 +14,7 @@ Hello, this is Sanjangboarder.
 
 As we move into mid-November, the West Sea webfoot octopus and cuttlefish season is nearing its end. After taking a rare break last week, I headed back to Ocheon Port for a TEAM MJT regular outing aboard the Valkyrie.
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Ocheon Port</div><div class="map-addr">Ocheon-myeon, Boryeong-si, Chungcheongnam-do</div></div></div><a href="https://map.naver.com/p/search/오천항" target="\_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Ocheon Port</div><div class="map-addr">Ocheon-myeon, Boryeong-si, Chungcheongnam-do</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Ocheon+Port+Ocheon-myeon%2C+Boryeong-si%2C+Chungcheongnam-do" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 Since all-day rain had been in the forecast starting a week ahead of this trip, the first thing I packed before heading down was rain gear. It was also the second outing for CEO Kim, whom I introduced to webfoot octopus and cuttlefish boat fishing this year, so I packed enough for two.
 

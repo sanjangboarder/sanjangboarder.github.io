@@ -26,7 +26,7 @@ Located under 30 minutes from my home in Songdo, Sammok Port is an extremely con
 
 ​
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Sammok Dock</div><div class="map-addr">Unseo-dong, Yeongjong-gu, Incheon</div></div></div><a href="https://map.naver.com/p/search/ " target="_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Sammok Dock</div><div class="map-addr">Unseo-dong, Yeongjong-gu, Incheon</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Sammok+Dock+Unseo-dong%2C+Yeongjong-gu%2C+Incheon" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 ​
 

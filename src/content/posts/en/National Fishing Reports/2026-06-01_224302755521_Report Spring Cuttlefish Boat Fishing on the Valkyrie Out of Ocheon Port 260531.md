@@ -46,7 +46,7 @@ Ocheon Port is a major hub for West Sea boat charters, and the Valkyrie is well 
 
 ​
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Ocheon Lure School</div><div class="map-addr">1F, 839-2 Chungcheongsuyeong-ro, Ocheon-myeon, Boryeong-si, Chungcheongnam-do</div></div></div><a href="https://map.naver.com/p/search/%EC%98%A4%EC%B2%9C%EB%A3%A8%EC%96%B4%EC%8A%A4%EC%BF%A8" target="\_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Ocheon Lure School</div><div class="map-addr">1F, 839-2 Chungcheongsuyeong-ro, Ocheon-myeon, Boryeong-si, Chungcheongnam-do</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Ocheon+Lure+School+1F%2C+839-2+Chungcheongsuyeong-ro%2C+Ocheon-myeon%2C+Boryeong-si%2C+Chungcheongnam-do" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 ​
 

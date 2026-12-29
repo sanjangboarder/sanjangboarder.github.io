@@ -50,7 +50,7 @@ Right now, the only financing perk available for Tesla is Samsung Card Direct Au
 
 Before finalizing this purchase decision, I visited the Tesla store in Songdo, Incheon in person... Let me share a bit about my trip to the Incheon Tesla store as well. First off, it's located right across from Central Park. Parking isn't validated, but if you park in the commercial building's garage, the first 30 minutes are free as a grace period, so if you're just dropping by for a quick look, you can pull right into the garage.
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Tesla Incheon Store</div><div class="map-addr">1F, Building B, 11 Incheontower-daero 180beon-gil, Yeonsu-gu, Incheon</div></div></div><a href="https://map.naver.com/p/search/Tesla+인천+스토어" target="\_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Tesla Incheon Store</div><div class="map-addr">1F, Building B, 11 Incheontower-daero 180beon-gil, Yeonsu-gu, Incheon</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Tesla+Incheon+Store+1F%2C+Building+B%2C+11+Incheontower-daero+180beon-gil%2C+Yeonsu-gu%2C+Incheon" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 It's right along the main avenue in Incheon... Inside the showroom, there are only four vehicles on display: two Model 3s, a Model Y RWD, and a Model Y L. Songdo has plenty of Hyundai and Kia dealerships as well as imported car showrooms like Mercedes-Benz, BYD, and Porsche, but this is the first time I've seen a car showroom this crowded.
 

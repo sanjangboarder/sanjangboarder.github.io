@@ -10,6 +10,7 @@ import os
 import re
 import time
 import json
+import urllib.parse
 import requests
 from bs4 import BeautifulSoup
 import markdownify
@@ -30,15 +31,16 @@ def get_post_content(blog_id, log_no):
         content_div = (soup.select_one('div.se-main-container') or soup.select_one('div#postViewArea'))
         if not content_div: return None
 
-        # 1. 지도 처리 (네이버 맵 카드 생성)
+        # 1. 지도 처리 (구글 지도 카드 생성)
         for map_div in content_div.select('.se-module-placesMap, .se-placesMap'):
             name = map_div.select_one('strong')
             address = map_div.select_one('p')
             if name:
                 name_txt = name.get_text(strip=True)
                 addr_txt = address.get_text(strip=True) if address else ""
-                map_link = f"https://map.naver.com/p/search/{name_txt.replace(' ', '+')}"
-                map_html = f'\n\n<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">{name_txt}</div><div class="map-addr">{addr_txt}</div></div></div><a href="{map_link}" target="_blank" class="map-btn">지도 보기</a></div>\n\n'
+                query = f"{name_txt} {addr_txt}".strip() if (addr_txt and name_txt.lower() not in addr_txt.lower()) else (addr_txt or name_txt)
+                map_link = f"https://www.google.com/maps/search/?api=1&amp;query={urllib.parse.quote_plus(query)}"
+                map_html = f'\n\n<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">{name_txt}</div><div class="map-addr">{addr_txt}</div></div></div><a href="{map_link}" target="_blank" rel="noopener noreferrer" class="map-btn">구글 지도로 보기</a></div>\n\n'
                 map_div.replace_with(soup.new_string(map_html))
 
         # 2. 동영상 처리 (영상 링크 카드 형태로 변경)

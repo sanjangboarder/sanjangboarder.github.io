@@ -32,7 +32,7 @@ The restaurant is named **Samgyori Dongchimi Makguksu**. Seeing that it is the I
 
 ​
 
-<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Samgyori Dongchimi Makguksu - Incheon Songdo Branch</div><div class="map-addr">Rooms M01-M02, Songdo Convensia, 123 Central-ro, Yeonsu-gu, Incheon</div></div></div><a href="https://map.naver.com/p/search/%EC%82%BC%EA%B5%90%EB%A6%AC%EB%8F%99%EC%B9%98%EB%AF%B8%EB%A7%89%EA%B5%AD%EC%88%98+%EC%9D%B8%EC%B2%9C%EC%86%A1%EB%8F%84%EC%A0%90" target="\_blank" class="map-btn">View Map</a></div>
+<div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Samgyori Dongchimi Makguksu - Incheon Songdo Branch</div><div class="map-addr">Rooms M01-M02, Songdo Convensia, 123 Central-ro, Yeonsu-gu, Incheon</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Samgyori+Dongchimi+Makguksu+-+Incheon+Songdo+Branch+Rooms+M01-M02%2C+Songdo+Convensia%2C+123+Central-ro%2C+Yeonsu-gu%2C+Incheon" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
 
 ​
 
