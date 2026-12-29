@@ -758,7 +758,7 @@ def main():
     noindex_group.add_argument("--index-rewritten", dest="keep_noindex", action="store_false")
     parser.add_argument("--timeout", type=int, default=180, help="Per-call timeout seconds for agy")
     parser.add_argument("--retries", type=int, default=2, help="Max retries after failure")
-    parser.add_argument("--min-weekly-quota", type=int, default=25, help="Stop batch if Gemini weekly remaining <= this %% (0 disables)")
+    parser.add_argument("--min-weekly-quota", type=int, default=50, help="Stop batch if Gemini weekly remaining <= this %% (0 disables)")
     parser.add_argument("--min-5h-quota", type=int, default=20, help="Stop batch if Gemini 5h remaining <= this %% (0 disables)")
     parser.add_argument("--dry-run", action="store_true", help="Preview eligible posts without calling agy")
     parser.add_argument("--force", action="store_true", help="Ignore prior ok entries in progress checkpoint")
