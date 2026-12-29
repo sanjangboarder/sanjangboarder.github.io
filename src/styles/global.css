@@ -935,6 +935,11 @@ h1, h2, h3, h4 {
   border: 1px solid var(--p-border);
 }
 
+.image-grid.image-grid--justified img {
+  border: 0;
+  box-shadow: 0 0 0 1px var(--p-border);
+}
+
 .image-grid[data-cols="1"] img,
 .image-grid.image-grid--stacked img {
   max-width: 900px;

@@ -241,6 +241,12 @@ if (!postDescription || postDescription.length < 30) {
     margin: 0;
   }
 
+  .post-body :global(.image-grid.image-grid--justified img),
+  .post-body :global(p:has(img + img).image-grid--justified img) {
+    border: 0;
+    box-shadow: 0 0 0 1px var(--p-border);
+  }
+
   .post-body :global(.image-grid[data-cols="1"] img),
   .post-body :global(.image-grid.image-grid--stacked img) {
     max-width: 900px;
@@ -340,31 +346,40 @@ if (!postDescription || postDescription.length < 30) {
 
 <script is:inline>
   (() => {
-    const applyTallPairSplit = () => {
+    const applyImageRowLayout = () => {
       const containers = document.querySelectorAll('.post-body .image-grid, .post-body p');
       containers.forEach((container) => {
         const isGrid = container.classList.contains('image-grid');
         if (!isGrid && (container.textContent || '').trim() !== '') return;
         const imgs = Array.from(container.querySelectorAll('img'));
-        if (imgs.length !== 2) return;
+        if (imgs.length !== 2 && imgs.length !== 3) return;
 
         const evaluate = () => {
-          const [img1, img2] = imgs;
-          if (
-            !img1.complete || !img2.complete ||
-            img1.naturalWidth <= 0 || img1.naturalHeight <= 0 ||
-            img2.naturalWidth <= 0 || img2.naturalHeight <= 0
-          ) {
-            return;
+          const ready = imgs.every(
+            (img) => img.complete && img.naturalWidth > 0 && img.naturalHeight > 0
+          );
+          if (!ready) return;
+
+          const aspects = imgs.map((img) => img.naturalWidth / img.naturalHeight);
+
+          if (imgs.length === 2) {
+            const diff = Math.max(aspects[0], aspects[1]) / Math.min(aspects[0], aspects[1]);
+            if (diff >= 4) {
+              container.style.removeProperty('grid-template-columns');
+              container.classList.remove('image-grid--justified');
+              container.classList.add('image-grid--stacked');
+              container.dataset.cols = '1';
+              container.dataset.layoutReason = 'height-ratio-4x';
+              return;
+            }
           }
-          const r1 = img1.naturalHeight / img1.naturalWidth;
-          const r2 = img2.naturalHeight / img2.naturalWidth;
-          const diff = Math.max(r1, r2) / Math.min(r1, r2);
-          if (diff >= 4) {
-            container.classList.add('image-grid--stacked');
-            container.dataset.cols = '1';
-            container.dataset.layoutReason = 'height-ratio-4x';
-          }
+
+          container.style.gridTemplateColumns = aspects
+            .map((a) => `minmax(0, ${a.toFixed(4)}fr)`)
+            .join(' ');
+          container.classList.remove('image-grid--stacked');
+          container.classList.add('image-grid--justified');
+          container.dataset.justified = 'true';
         };
 
         imgs.forEach((img) => {
@@ -377,9 +392,9 @@ if (!postDescription || postDescription.length < 30) {
     };
 
     if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', applyTallPairSplit, { once: true });
+      document.addEventListener('DOMContentLoaded', applyImageRowLayout, { once: true });
     } else {
-      applyTallPairSplit();
+      applyImageRowLayout();
     }
   })();
 </script>

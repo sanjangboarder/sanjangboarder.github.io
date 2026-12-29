@@ -48,3 +48,5 @@ Whenever working on content updates, translations, bug fixes, or feature additio
    - 문단과 문단 사이에 사진이 3장 연속되는 경우 2+1(2줄)로 나누지 않고 반드시 1줄에 3장이 나란히 표시되도록 `<div class="image-grid">` 1개 블록 또는 빈 줄 없는 연속 마크다운 이미지로 작성합니다. (`astro.config.mjs`의 `rehypeImageLayout` 플러그인이 빌드 시 `data-img-count="3" data-cols="3"`으로 자동 정규화합니다.)
 2. **1줄 2장 세로 길이 차이 4배 이상 → 2줄 단독 배치**:
    - 한 줄에 사진 2장을 나란히 배치할 때 동일 폭 기준 세로 비율(`naturalHeight / naturalWidth`) 차이가 **4배 이상**이면 나란히 묶지 않고 2줄로 1장씩 단독 배치합니다. (`<div class="single-image">` 2개로 분리 권장; 기존·동기화 포스트는 `src/pages/posts/[...slug].astro` 런타임 스크립트가 이미지 로드 시 자동 감지하여 `image-grid--stacked` 1열 레이아웃으로 전환합니다.)
+3. **2장·3장 한 줄 배치 시 동일 세로 높이 정렬 (비율 기반 가로 폭 자동 조정)**:
+   - 한 줄에 2장(세로 차이 4배 미만) 또는 3장이 나란히 표시될 때는 모든 사진의 세로 길이를 동일하게 맞추고, 각 사진의 가로 폭은 원본 종횡비(`naturalWidth / naturalHeight`)에 비례하여 `minmax(0, <w/h>fr)`로 자동 조정합니다(`src/pages/posts/[...slug].astro` `image-grid--justified`, 크롭·왜곡 없음).
