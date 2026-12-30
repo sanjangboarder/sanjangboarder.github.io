@@ -9,7 +9,7 @@ from pathlib import Path
 if sys.stdout.encoding != 'utf-8':
     sys.stdout.reconfigure(encoding='utf-8')
 
-HOST = os.getenv("BLOG_HOST", "sanjangboarder.github.io")
+HOST = os.getenv("BLOG_HOST", "sanjangboarder.com")
 KEY = "b0d7426bd0eb4753914b62c418457275"
 KEY_LOCATION = f"https://{HOST}/{KEY}.txt"
 INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow"

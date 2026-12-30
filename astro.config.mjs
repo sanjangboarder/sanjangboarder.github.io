@@ -160,7 +160,7 @@ function readHeadSnippet(filePath, maxBytes = 4096) {
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://sanjangboarder.github.io',
+  site: 'https://sanjangboarder.com',
   trailingSlash: 'always',
   markdown: {
     rehypePlugins: [rehypeImageLayout, rehypeNoReferrerImages],

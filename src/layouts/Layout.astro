@@ -85,8 +85,8 @@ if (pathname === '/posts' || pathname === '/posts/' || pathname === '/en/posts' 
 
 const isAllPostsActive = decodedPath === '/posts/' || decodedPath === '/posts' || decodedPath === '/en/posts/' || decodedPath === '/en/posts';
 
-const siteUrl = Astro.site ? Astro.site.origin : 'https://sanjangboarder.github.io';
-const siteHost = Astro.site ? Astro.site.host : 'sanjangboarder.github.io';
+const siteUrl = Astro.site ? Astro.site.origin : 'https://sanjangboarder.com';
+const siteHost = Astro.site ? Astro.site.host : 'sanjangboarder.com';
 const canonicalUrl = new URL(pathname, siteUrl).toString();
 
 let koAlternate = null;

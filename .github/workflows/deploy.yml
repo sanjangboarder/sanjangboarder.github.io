@@ -129,7 +129,7 @@ jobs:
     steps:
       - name: Smoke test - Verify live site & core endpoints
         run: |
-          BASE_URL="https://sanjangboarder.github.io"
+          BASE_URL="https://sanjangboarder.com"
           ENDPOINTS=(
             "/"
             "/en/"
@@ -175,7 +175,7 @@ jobs:
             echo "## Deployment Summary"
             echo "- **Repository**: \`sanjangboarder/sanjangboarder.github.io\`"
             echo "- **Branch**: \`main\`"
-            echo "- **Site URL**: https://sanjangboarder.github.io"
+            echo "- **Site URL**: https://sanjangboarder.com"
             echo "- **Verified**: \`/\`, \`/en/\`, \`/sitemap.xml\`, \`/pagefind/pagefind.js\`"
             echo "- **Timestamp (UTC)**: $(date -u)"
           } >> "$GITHUB_STEP_SUMMARY"
