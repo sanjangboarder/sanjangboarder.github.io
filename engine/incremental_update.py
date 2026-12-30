@@ -6,6 +6,7 @@
 """
 import os
 import re
+import subprocess
 import time
 import sys
 import requests
@@ -222,6 +223,22 @@ description: "{sanitize_yaml(item.get('briefContents', ''))}"
             f.write(frontmatter)
 
         print(f"    [저장완료] {os.path.basename(fpath)}")
+        try:
+            r2_script = os.path.join(os.path.dirname(__file__), "migrate_images_to_r2.py")
+            if os.path.isfile(r2_script):
+                py_bin = "/usr/bin/python3" if os.path.isfile("/usr/bin/python3") else sys.executable
+                res_r2 = subprocess.run(
+                    [py_bin, r2_script, "--files", fpath, "--workers", "4"],
+                    capture_output=True,
+                    text=True,
+                    timeout=120,
+                )
+                if res_r2.returncode == 0:
+                    print(f"    [R2] 이미지 WebP 이관 완료")
+                else:
+                    print(f"    [R2 경고] rc={res_r2.returncode}: {(res_r2.stderr or res_r2.stdout).strip()[:160]}")
+        except Exception as e:
+            print(f"    [R2 경고] 자동 이관 건너뜀: {e}")
         saved += 1
         time.sleep(1.0)
 

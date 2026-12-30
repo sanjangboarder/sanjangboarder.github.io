@@ -706,6 +706,20 @@ def process_one(
             new_fm = update_frontmatter(fm, final_desc, keep_noindex=keep_noindex)
             new_content = new_fm + restored_body
             atomic_write(path, new_content)
+            try:
+                r2_script = Path(__file__).resolve().parent / "migrate_images_to_r2.py"
+                if r2_script.is_file():
+                    py_bin = "/usr/bin/python3" if os.path.isfile("/usr/bin/python3") else sys.executable
+                    r2_res = subprocess.run(
+                        [py_bin, str(r2_script), "--files", str(path), "--workers", "4"],
+                        capture_output=True,
+                        text=True,
+                        timeout=120,
+                    )
+                    if r2_res.returncode != 0:
+                        print(f"    [R2 경고] rc={r2_res.returncode}: {(r2_res.stderr or r2_res.stdout).strip()[:160]}", flush=True)
+            except Exception as exc:
+                print(f"    [R2 경고] 자동 이관 건너뜀: {exc}", flush=True)
             new_len = clean_prose_length(restored_body)
             return {
                 "file": rel_str,

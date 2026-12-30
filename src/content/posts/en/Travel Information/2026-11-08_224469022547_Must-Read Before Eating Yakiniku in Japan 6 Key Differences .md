@@ -5,7 +5,7 @@ category: "Travel Information"
 categoryNo: 57
 logNo: 224469022547
 source: "https://m.blog.naver.com/sanjangboarder/224469022547"
-thumbnail: "https://blogthumb.pstatic.net/MjAyNjExMDdfMjQw/MDAxNzk0MDQyNzczMDI2.GYKVd1NBLDGc5Of2_JQC3vrTR46-Wk-O3M_-Z9HYqosg.74hndzCCM4qtVEcyDlkjdA8Vp-0Bw_R4FldDtxVYG4og.PNG/image.png?type=w2"
+thumbnail: "https://img.sanjangboarder.com/posts/e6/e66f2dde528c6fe1c1e69081.webp"
 description: "Before visiting yakiniku in Japan, learn 6 key differences from Korean BBQ: paid lettuce and kimchi, smaller cuts, tare sauce, gyutan, and tabehodai tips."
 lang: "en"
 ---
@@ -21,7 +21,7 @@ However, once you actually step into a local yakiniku restaurant in Japan, you'l
 **1. Lettuce Wraps, Grilling Veggies, Mushrooms, and Kimchi Are All Paid Items!**
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMjg1/MDAxNzk0MDQwNzg5OTM4.QZyDEXnBPTCQiyBD9X1uCTGJKsFwT2xqKhf-5UXLiTwg.nIQyiosDP1g4rQsbWgglmbsze-KH8YWTeO9dhNZaWRgg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/de/dea0dac1b2691ab6dff078d2.webp" />
 </div>
 
 At a Korean BBQ restaurant, even if you only order meat, it's a given that lettuce, perilla leaves, chili peppers, garlic, and ssamjang come out as free side dishes—along with white kimchi, seasoned green onions, pickled onions, and even mushrooms, onions, and potatoes to throw on the grill. And if you run out, you can freely grab unlimited refills from the self-serve bar without feeling awkward.
@@ -35,7 +35,7 @@ A single plate of lettuce usually costs 400–600 yen (approx. 4,000–6,000 KRW
 **2. Different Portion Weights (g) and No Scissors at the Table**
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfNjYg/MDAxNzk0MDQwODAzMzQ4.G8NBr5Lu6f4zSi6n5UuGRJ4Fw8tP-cbPIzLt2WAEnGcg.ZDeom6PSAECHKIJMysT1hz3EeYEjIYBpodDktVkn3V4g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/40/40aae838e7531716cb311f55.webp" />
 </div>
 
 The second major difference you'll notice right away is the portion size and how the meat is prepped.
@@ -51,7 +51,7 @@ Rather than ordering 3–4 servings of one cut all at once and filling up the en
 **3. Instead of Unseasoned Meat + Ssamjang, It's "Tare" (Marinade), "Shio" (Salt), and Lemon Juice!**
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMjc2/MDAxNzk0MDQwODE0MjIx.FsVIB5uMzajWCTyuin1x0z1K5tNyL46CiIBkHLB075Ug.la2VNnV5J_wTqRbIKzhO9U2yGQZwCnN3vp0_KWNk2Fwg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/26/26105bc7a24dbcb6fac7e6bd.webp" />
 </div>
 
 In Korea, the golden rule is grilling fresh, unseasoned meat until golden brown and eating it with coarse salt, sesame oil with salt, or ssamjang topped with garlic.
@@ -63,7 +63,7 @@ The dipping sauces set on the table for after the meat is cooked aren't sesame o
 **4. Always Start with Beef Tongue (Gyutan)! A Different Order of Popular Cuts**
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMjQ5/MDAxNzk0MDQwODI1MDM1.dBqBzD9ac4UlWkbvDOahP41DOeA0PwwBtt_-do7E3TIg.xg2QQKa_WxM8xO3tYpRHWdCYQ5o2t1zQYSl0BGoqN28g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c7/c73f643b93e3617510eb2485.webp" />
 </div>
 
 At Korean beef restaurants, we usually start by ordering sirloin, rib meat, chuck flap, or brisket, but Japanese yakiniku has an unspoken ordering sequence that locals follow.
@@ -81,7 +81,7 @@ Step 3 - Horumon (ホルモン, offal): Osaka in particular has a hugely develop
 **5. Meat Isn't Followed by a Meal—It's a Side Dish for Rice! ("One-Bound" Culture)**
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfNzUg/MDAxNzk0MDQwODM2MTgw.sae1v-2DNOfX8TXP0_YhyHO_JRhEWuz5pf-9fMTZlQUg.V21TRH0XaxjX9bADl72_-aG2Vwe07p7bcNtPAySvaHgg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/29/297e09a3e7039ab48962ca30.webp" />
 </div>
 
 In Korea, we usually grill and eat meat until we're full, then finish off with soybean paste stew and a bowl of rice, or cold noodles (mul-naengmyeon / bibim-naengmyeon) to cleanse the palate.
@@ -93,7 +93,7 @@ Dipping meat generously in sweet-and-savory tare sauce, bouncing it once onto wh
 **6. Want to Eat Your Fill of Veggies Too? Take Advantage of "Tabehodai" (All-You-Can-Eat)!**
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfNTcg/MDAxNzk0MDQwODQ3NjYx.N8VphH1jld5srFfE9i8cR_aE09_3Xi_A_Yi2gOAzklQg.Hj_1j5y82-kIVPNfh1wK50up60Gm-eZ9rGGhlTWEtCog.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/5a/5aa8f69f7fe376326f0e9078.webp" />
 </div>
 
 As mentioned earlier, if you go to an à la carte yakiniku restaurant in Japan and order Korean-style—adding meat, lettuce, kimchi, mushrooms, onions, cold noodles, and draft beer one by one—the bill for just two people can easily shoot past 10,000 to 15,000 yen.
@@ -138,7 +138,7 @@ That wraps up my second Osaka travel guide, taking a thorough look at the differ
 Just like the saying "When in Rome, do as the Romans do," when you visit a Japanese yakiniku restaurant, instead of endlessly adding pricey lettuce, try whetting your appetite first with thin, chewy beef tongue (gyutan) and a cold draft beer, then placing sweet-and-savory tare-marinated harami and karubi right onto steaming white rice—you'll truly experience the unique charm of Japanese yakiniku haha. (Of course, if you want to eat your fill of lettuce wraps and kimchi, just head for a tabehodai all-you-can-eat spot!)
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMjQw/MDAxNzk0MDQyNzczMDI2.GYKVd1NBLDGc5Of2_JQC3vrTR46-Wk-O3M_-Z9HYqosg.74hndzCCM4qtVEcyDlkjdA8Vp-0Bw_R4FldDtxVYG4og.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/63/63b71f18177481a71a53c83e.webp" />
 </div>
 
 I'll be back in the next post with more practical tips I've put together while planning a trip to Osaka, Japan.

@@ -5,7 +5,7 @@ category: "Travel & Restaurant Reviews"
 categoryNo: 35
 logNo: 224008368590
 source: "https://m.blog.naver.com/sanjangboarder/224008368590"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjRfMjMx/MDAxNzU1OTk5NTQ1Nzc1.3za738gPudpmSp47Xr0ba4Ocg2gj0juF_9xn7aKOiEog.thT_VT4HYP7Zvwa5oTzZTM_lo5nS_cgouZFlBfqZLIQg.JPEG/900%A3%DF20250823%A3%DF170924.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/70/70ad830698a334251ec5b5a8.webp"
 description: "Hello, this is SanjangBorder. Today, I review Ihan Gimbap near Mokpo Bukhang Port, highlighting its exceptional spicy pork bulgogi."
 lang: "en"
 ---
@@ -41,8 +41,8 @@ The menu lists classic snack options and gimbap alongside several meal entrees. 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjRfNjkg/MDAxNzU1OTk5NTQ0NzUw.syTvn3rZVdfB9sRZ6CcSYsA3F1HzoLB0feBwhbN48C8g.y0gPvF3rwxHAWXX5cKvOOwOaSRzyUSZ7ZR2RcgFYN3Mg.JPEG/900%EF%BC%BF20250823%EF%BC%BF172422.jpg?type=w800" alt="Diner interior seating layout" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjRfMTU4/MDAxNzU1OTk5NTQ0MTE1.wqLyQL06NuikD7akdsplHSuscMyO69F1e3nJZDbbXpEg.v3LpjL1ycwYvlZm-Efb7XsRlAvLp1a_Y6aWmXq5oHt0g.JPEG/900%EF%BC%BF20250823%EF%BC%BF170934.jpg?type=w800" alt="Diner menu board" />
+<img src="https://img.sanjangboarder.com/posts/a0/a0a74745ea2ba6b0821fbed1.webp" alt="Diner interior seating layout" />
+<img src="https://img.sanjangboarder.com/posts/91/91661acb90715ce6e926ed96.webp" alt="Diner menu board" />
 </div>
 
 ​
@@ -52,7 +52,7 @@ When the spicy pork bulgogi was served, I noted its presentation. While standard
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjRfMjMz/MDAxNzU1OTk5NTQ0MDgz.N4dfrK2h61qfeK0TMRFwjAWYNI3W1eCa9fFXFVBCr1Ag.l2TUqHMygj60VKx8xglic2HWguBYoYSZ0D8GUcmCMwQg.JPEG/900%EF%BC%BF20250823%EF%BC%BF170927.jpg?type=w800" alt="Spicy pork bulgogi platter" />
+<img src="https://img.sanjangboarder.com/posts/92/92ab785dc002a38fd4b859d5.webp" alt="Spicy pork bulgogi platter" />
 </div>
 
 ​
@@ -62,7 +62,7 @@ The dish was accompanied by lettuce, sesame leaves, hot peppers, raw garlic, and
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MTVfMjc2/MDAxNzU3ODk2OTI2MTA4.RwZPbgflLRrBL3p2GQoNLdFhTx21dho2BzAJSGZJQn8g.fDmz2uFVA9XfHZKFWNIllPMS9kJympyGiUnD-Eimb4gg.JPEG/SE-1d93f2f7-808b-11f0-90a9-93dfc8a400db.jpg?type=w800" alt="Vegetable wrap platter" />
+<img src="https://img.sanjangboarder.com/posts/0b/0b3f63ddc8127143dd6e33af.webp" alt="Vegetable wrap platter" />
 </div>
 
 ​
@@ -86,7 +86,7 @@ The cut utilized pork belly (samgyeopsal/ogyeopsal) rather than cheaper hind leg
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjRfMjMx/MDAxNzU1OTk5NTQ1Nzc1.3za738gPudpmSp47Xr0ba4Ocg2gj0juF_9xn7aKOiEog.thT_VT4HYP7Zvwa5oTzZTM_lo5nS_cgouZFlBfqZLIQg.JPEG/900%EF%BC%BF20250823%EF%BC%BF170924.jpg?type=w800" alt="Pork belly fat balance" /> (Wait! raw is `MjAyNTA4MjRfMjMx` -> yes, check line 43)
+<img src="https://img.sanjangboarder.com/posts/9f/9fc1805e1a69828d7a2af3a3.webp" alt="Pork belly fat balance" /> (Wait! raw is `MjAyNTA4MjRfMjMx` -> yes, check line 43)
 </div>
 
 ​
@@ -96,7 +96,7 @@ The side dishes were simple, but they were secondary to the main pork dish and w
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjRfMzgg/MDAxNzU1OTk5NTQ1OTc3.PvfUjdYZyXyBjx2q29rg3pq0pes9KAgE5AufaY3PiWgg.CvOjGYLqEiQqaOgPlaaw_ahASqn9Uiz6xLgA1V04w8sg.JPEG/900%EF%BC%BF20250823%EF%BC%BF170923.jpg?type=w800" alt="Pork dish sizzling" /> (Wait! raw is `MjAyNTA4MjRfMzgg` -> yes, check line 47)
+<img src="https://img.sanjangboarder.com/posts/e2/e2cd5b380ab160c5f22be7ca.webp" alt="Pork dish sizzling" /> (Wait! raw is `MjAyNTA4MjRfMzgg` -> yes, check line 47)
 </div>
 
 ​
@@ -111,7 +111,7 @@ This is one of the more satisfying spicy pork bulgogi preparations I have evalua
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjFfMTIz/MDAxNzU1OTk5NTQ1MjAw`... Wait, line 51 in raw has `MjAyNTA4MjRfMTIz/MDAxNzU1OTk5NTQ1MjAw` -> yes)
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjRfMTUx/MDAxNzU1OTk5NTQ1NDgz.leSUnu5JgDwHZmy4YGS8ejBUoW0V_vBwdJwIvh6ahIUg.a3UZ7-qz1dshX9ywuqzB8vgW1vb-G7iEC-_BXfpE2aIg.JPEG/900%EF%BC%BF20250823%EF%BC%BF171003.jpg?type=w800" alt="Bean sprouts side dish" />
+<img src="https://img.sanjangboarder.com/posts/90/902c3215594630a42931af8c.webp" alt="Bean sprouts side dish" />
 </div>
 
 ​
@@ -121,8 +121,8 @@ The entree includes a bowl of rice and a side of soybean paste soup. The portion
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjRfMTI4/MDAxNzU1OTk5NTQ0MDc0.KYB1_T4aLiOBaIfFn24OZzyIuyVSa05tLQDAyau6HeEg.t8IXtsDRoRKof606jb5uqU_0RNJhM6kNRvOu1IXP8_0g.JPEG/900%EF%BC%BF20250823%EF%BC%BF171054.jpg?type=w800" alt="Pork wrap bite size" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjRfMjE5/MDAxNzU1OTk5NTQ0Nzgw.7G05W4P5uV-CASLznbZwYeEyCVGmra5UF8_sq6TRkbgg.8Sak2Qe1Ru8SWA9pGhnjQBhhWlqIknVoat_XDBeABVgg.JPEG/900%EF%BC%BF20250823%EF%BC%BF171320.jpg?type=w800" alt="Wrapping with sesame leaf" />
+<img src="https://img.sanjangboarder.com/posts/c1/c142d1b956bd96397de36ec5.webp" alt="Pork wrap bite size" />
+<img src="https://img.sanjangboarder.com/posts/40/40479fbdfd782c2e4ac456f2.webp" alt="Wrapping with sesame leaf" />
 </div>
 
 ​
@@ -132,7 +132,7 @@ If you visit Mokpo Bukhang Port and need a meal, this diner represents a functio
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjRfMTYg/MDAxNzU1OTk5NTQ1OTU0.H9aqnlh8GeZME9ChEGRLOaGwnfMvXFXh_ev-NpqP49kg.Ff4tMJL-Ut0s7gWF3bTtYItT4JBNbmbIWAhiHkhSxnUg.JPEG/900%EF%BC%BF20250823%EF%BC%BF171154.jpg?type=w800" alt="Soybean paste soup bowl" />
+<img src="https://img.sanjangboarder.com/posts/4a/4adab81b01e25f4751d12ca7.webp" alt="Soybean paste soup bowl" />
 </div>
 
 ​

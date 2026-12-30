@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 223985085701
 source: "https://m.blog.naver.com/sanjangboarder/223985085701"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjZfMjIg/MDAxNzU2MTc2MTE2MTY5.QygRexx6go1Z-ZNC7bcaew_hgveQ1GjNp6vdlVhOvD8g.9HYvz_84BIDVmOdbpL9jFN0oumSNTbQG1XCGd3lXQGsg.JPEG/900%A3%DF20250824%A3%DF185107.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/91/91cd7f6d7fd6c4d4fc22a0d5.webp"
 description: "A detailed review of the EGI-TEC Season 2 horizontal floating egi lure, featuring perfect horizontal balance tests, sharp hook designs, and field results."
 lang: "en"
 ---

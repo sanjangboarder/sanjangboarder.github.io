@@ -5,7 +5,7 @@ category: "Travel & Restaurant Reviews"
 categoryNo: 39
 logNo: 224326795625
 source: "https://m.blog.naver.com/sanjangboarder/224326795625"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTVfMjQ0/MDAxNzgxNTA0MTk3Nzgw.5QM65qMqlX8gnEreCNGAq_CvDm1LzCE8vr5cmtRzqD4g.v_O2cPze738eV_PLSriCTwrveUUmiwuvMF00UB_WUvMg.JPEG/900_20260613_202030.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/37/3750fc0b0d230f9a8d9b0b42.webp"
 description: "A personal expense dining review of Ddungbo-jib in Songdo 8th District, featuring thick pre-seared grilled pork rinds, specialty pork cuts, and mel-jeot sauce."
 lang: "en"
 ---

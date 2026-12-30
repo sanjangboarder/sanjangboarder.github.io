@@ -5,7 +5,7 @@ category: "National Fishing Reports"
 categoryNo: 17
 logNo: 224302755521
 source: "https://m.blog.naver.com/sanjangboarder/224302755521"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA2MDFfMjI4/MDAxNzgwMjczMzE0MDQx.A6w_RGXwgODKwZbwEqenCdPjzLFDig0-rXuEPrn-66kg.aYBs4MhJvQhU-HhMFRY7iKvgaOX1VxcA1HM--P4AVQgg.JPEG/900_20260531_171427.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/35/353f3de57cb55f62f6f0ca6e.webp"
 description: "Hello, this is SanjangBorder. Today, I share my experience targeting spring cuttlefish on the Valkyrie, a premier cephalopod charter boat out of Ocheon Port. I detail my gear configurations (including the Creman Little Giant reel), egi selections like the C-Nex Eongttungi, and the day's movement patterns."
 lang: "en"
 ---
@@ -23,7 +23,7 @@ Catches from the Valkyrie and sibling ship Val-7-i on the preceding days showed 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MDFfNzMg/MDAxNzgwMzEzNjY4ODk4.foxyfELr_ZtM_810MTbBiM1TrCseO9dkLo8kiRBagGsg.RV9HKkmosUeOrqwHv6VfQ92A4M5O-G7dqkDmMykHAPQg.JPEG/1780313604489.jpg?type=w800" alt="Valkyrie at Dock" />
+<img src="https://img.sanjangboarder.com/posts/fb/fb0cb38fbc2569831cef8914.webp" alt="Valkyrie at Dock" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA6MDFfNiAg/MDAxNzgwMzEzNjY5MDY1.u6JSn1YYttcuHWElyMOHHAchbW3sYdyYHGDnwc_IBEQg.EJzFhWv2yhM-owHmiRN_tS76lfDUGiWI-VOJs9hNXJEg.JPEG/900_1780313604636.jpg?type=w800" alt="MJT Members" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA6MDFfMTM2/MDAxNzgwMzEzNjY5MDYz.zDRAFDCa8puImFoUG-w7JGIeHoXdGTX547hPL7-Mdvgg.WcmqrkePLNuSPFQcDLTBFpv1xC7ovaFsva06BgrvnBwg.JPEG/900_1780313604535.jpg?type=w800" alt="Ocheon Port Sunrise" />
 </div>

@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224370195114
 source: "https://m.blog.naver.com/sanjangboarder/224370195114"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDJfMTQ5/MDAxNzg1NjU3NzMzMTA5._s59WePYnAqxLcDh7ZoEHEV5nBe-iPlLcNoQ-QfXB3Eg.sOU4hpyLruiq4E00Kt6UxIVx5dIbz5TTcKxsWn8CPL4g.JPEG/SE-9f933358-8e09-11f1-98a8-e9275508f35e.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/20/206df801949d0d73a12fd0d9.webp"
 description: "A detailed review of the SeaWolf HS-X06 waist-belt inflatable life jacket certified by the Ministry of Oceans and Fisheries, featuring a water-pressure sensor inflator."
 lang: "en"
 ---

@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 224126828820
 source: "https://m.blog.naver.com/sanjangboarder/224126828820"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMjhfMTEz/MDAxNzY2OTE4MjM0MjMy.gaJ12Sy0RRmIvr63xmbiuNLQaV13fd3ynWZZn5soEBYg.NIcVKseZ4c1NagFr5Z9RVO9Kg0U-bYvfJbIuDYbGLjMg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/1a/1ae882ac654f4b6af47686b3.webp"
 description: "Hello, this is SanjangBorder. Today, I share my tentative 2026 West Sea boat fishing plans and schedule based on the tide tables, coordinating with the TEAM MJT community."
 lang: "en"
 ---
@@ -27,7 +27,7 @@ From late spring to late autumn, I focus on shore lure fishing and charter boat 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMjhfMTEz/MDAxNzY2OTE4MjM0MjMy.gaJ12Sy0RRmIvr63xmbiuNLQaV13fd3ynWZZn5soEBYg.NIcVKseZ4c1NagFr5Z9RVO9Kg0U-bYvfJbIuDYbGLjMg.PNG/SE-dabdb0ef-591f-495f-8959-2f164d57c5d6.png?type=w800" alt="2026 fishing schedule calendar" />
+<img src="https://img.sanjangboarder.com/posts/4a/4ac5cba2264dc01e6e9fa779.webp" alt="2026 fishing schedule calendar" />
 </div>
 
 ​

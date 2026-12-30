@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 223986995783
 source: "https://m.blog.naver.com/sanjangboarder/223986995783"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjhfMTU4/MDAxNzU2Mzc0MzY4MTI0.BnqlgpuAWyPwYO3XocdX_xWEhAr4Vj652jTYiayZ7JYg.9_utrt3mmZsYriKXz84fXpLkHkeEBgVgNjnQWjeB9d0g.JPEG/900%A3%DFScreenshot%A3%DF20250827%A3%DF161122.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/7d/7d7463d38720edbe9b6ae436.webp"
 description: "A guide on using the Aing plugin for charter booking apps to quickly check seat availability and secure prime spots for octopus boat fishing."
 lang: "en"
 ---

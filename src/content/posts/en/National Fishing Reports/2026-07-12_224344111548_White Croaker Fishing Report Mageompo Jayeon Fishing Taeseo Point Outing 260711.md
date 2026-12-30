@@ -5,7 +5,7 @@ category: "National Fishing Reports"
 categoryNo: 33
 logNo: 224344111548
 source: "https://m.blog.naver.com/sanjangboarder/224344111548"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTk5/MDAxNzgzODI1NzMzMDMz.Gdwn59jLgTXSjgbPFIxyrjPTLGrCJjA244UrU5Nrle8g.6Miab9UZ6gDoc4uo0fAEJPcEtC0buCnznIil9zzi8P8g.JPEG/SE-d13d787c-7d9d-11f1-9c03-554a8e8220a5.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/da/dad6c99477caf4972b5434f5.webp"
 description: "A summer boat fishing outing report targeting giant white croaker (백조기) off Mageompo Port aboard Jayeon Fishing at Taeseo rock island point."
 lang: "en"
 ---
@@ -22,7 +22,7 @@ On July 11, 2026, I embarked on a summer boat fishing session targeting giant Wh
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTk5/MDAxNzgzODI1NzMzMDMz.Gdwn59jLgTXSjgbPFIxyrjPTLGrCJjA244UrU5Nrle8g.6Miab9UZ6gDoc4uo0fAEJPcEtC0buCnznIil9zzi8P8g.JPEG/SE-d13d787c-7d9d-11f1-9c03-554a8e8220a5.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/da/dad6c99477caf4972b5434f5.webp)
 
 ​
 
@@ -39,11 +39,11 @@ Weather conditions featured light winds under a heatwave warning. However, swell
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTI2/MDAxNzgzODI1ODI0NzQ1.3YpS6ZD5cKSzhKN8M9XYMsskSwc8bgY1NZfRvVrmfEAg.s8m6M4wLrjRY7jWpBiPmWfKrO4x7zO3o-Um9zFLUb00g.JPEG/SE-d13e62dd-7d9d-11f1-9c03-612735ff55f8.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTUx/MDAxNzgzODI1ODE1Mzcw.V8K9kqYvWMWli8pWbskzIloJluCOmp0ZL7aWUtvHy7gg.YibXzP3lp9uMkVGUfcVuLYmcXBRupPj5XxsQC7Ilt5gg.JPEG/SE-d140108e-7d9d-11f1-9c03-410de8f88423.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/f6/f6f2b5ae75ddb9f26c15857f.webp)
+![](https://img.sanjangboarder.com/posts/e2/e2f2f0c17479f745eaaaa32f.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTU0/MDAxNzgzODI1MjIzNzMw.ZTmXOLEvV9yFy7OqmGBDRSz8JHPM0kiPAlBtzjiHKUcg.mgOKIFEY3u6BxEM1vs3EI_xPvbWV3C_QCrgEmbCFkigg.JPEG/900_20260711_111525.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMjU4/MDAxNzgzODI1MjIzMTU0.5mzOD2qkCVx91xvHcYJYNPyow6BCklIyI_PcFES-ecwg.QRp8J2SfVyjdGlM1PyNVa_yAEwpL5huSaXaYkk7WXT0g.JPEG/900_20260711_111528.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/5f/5f3cd12a6055ebd97d80f7b5.webp)
+![](https://img.sanjangboarder.com/posts/eb/eb5fd84758406c453ebb44cb.webp)
 
 ​
 
@@ -59,11 +59,11 @@ Later in the afternoon, the captain moved the boat closer inshore to the Mageomp
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMjQ3/MDAxNzgzODI1ODA1ODg0.Ls0B3_lwUe96VUs0NEvs50D4HfAX4VnCOV9pMcN0kTAg.sQUcIzDxVSWqnEtHXtUKEEPdRr_Nk8wx1rEYeVsc4AYg.JPEG/SE-d143ba11-7d9d-11f1-9c03-5baed6522a74.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMjQ3/MDAxNzgzODI1MjIxMDM3.5uW7latLbUW4HEeQl8CJPhwkL6Fr9N2dkPEh4-lP8fAg.L1trbC4dXeHt0lM-bY2n7k6DTwRKjh5qdF4SN6e9KUog.JPEG/900_20260711_114826.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/34/342a53327eabefcb3f999b95.webp)
+![](https://img.sanjangboarder.com/posts/e8/e8b78ecfa57c8cef275fc450.webp)
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTg5/MDAxNzgzODI1MjI0MjM4.Q9pb14NO6llg0S9nstwhHcbPAun3Ro3abmZPe5lLVgQg.XtYgEa4jJ2A7gHlmn8MyLQHLccgEYwZS5xndSDX6KHwg.JPEG/900_20260711_120257.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfNzYg/MDAxNzgzODI1MjIyMzk3.4WhAxd7R_IoaYTjsV9MVH-5-EgF8hQF_yc38dweApKwg.iZoFZcvKQ_5w-DwOdBwHqhsOw4mZQ8PF2oPYtdiMNHQg.JPEG/900_20260711_162530.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/df/dff43ffa505737adcf4db765.webp)
 
 ​
 
@@ -76,7 +76,7 @@ By the end of the session, my total haul reached approximately **5kg (around 30 
 ​
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTE3/MDAxNzgzODI1MjIwODg8.QRk_wQnRMND3r9XovOYSeI3qQXI5zCGSMAN36GUx1MMg.3IHajmaCo8FDl-RAroqYNYtCIA6ICgenSegL69rtPyQg.JPEG/900_20260711_162647.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTQz/MDAxNzgzODI1MjIxNjUz.uzTHnuGThSJmdd6yOnoYYA0zj0oJtZSVlU2wQsp4IxIg.yERVHVrWj6JCDLEvYWlceL-7CzYNcSDxAYaNCXtR3Yog.JPEG/900_20260711_163100.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/ce/ce05b2bceb084d36c996d262.webp)
 
 ​
 
@@ -89,7 +89,7 @@ Furthermore, *Jayeon Fishing* provides descaling mesh nets and coarse sea salt o
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMzAw/MDAxNzgzODI1MjIyODkx.rF2sRx0L0FUR533PFfWQOOoG4EgrN_09YiK9NWSWZcUg.hD5l8efwfO_74sZKz682FbICFVnUV53nylPtxMzFHw0g.JPEG/900_20260704_164045.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/03/032276cacad66e0098771c85.webp)
 
 ​
 

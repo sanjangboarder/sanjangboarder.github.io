@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 223395520145
 source: "https://m.blog.naver.com/sanjangboarder/223395520145"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfMTgg/MDAxNzExNDEyNTE4Njg3.j_Od9i2SyFFmuyHNPAtWgs0zki6wdyz5wjgn0y9hoMQg.t22TbjRVwrHt9MSl4Ia_Ln7S0d7Qt4wxRY07-BJQhyAg.JPEG/Screenshot%A3%DF20240326%A3%DF091132%A3%DFNaver_Cafe.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/cb/cb54aafef3c6038154a2bbd1.webp"
 description: "A comprehensive guide on recommended fishing rods, spinning reels, braided lines, and tackle configurations for saltwater fishing at Seonjae Fishing Park in Incheon."
 lang: "en"
 ---
@@ -34,9 +34,9 @@ Seonjae Fishing Park spans a massive artificial saltwater pond divided into zone
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfNjEg/MDAxNzExNDEyNTUxNjE0.LSJIG-DvccSYMiHsPgNqVwWXs1JcjtoxZVp1tX36zeUg.liDBlI9FSZtPECkgo6yFpR6JifoYXQDE-k-LNunLR5Mg.JPEG/SE-bb613e39-eb05-11ee-b6c5-7b6b3c149171.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/ee/ee943a9fd05aaed413e8140d.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfMzAg/MDAxNzExNDEyNTYzMTg3.zs15R-PSOZ6BLSqjOB6zuPR1pqqW53if1xHy5H9CEK4g.3kZ3y-7eqZgPenDVVJn0ejwA76nP5wWbKiprsJsPbMkg.JPEG/SE-bb6312fa-eb05-11ee-b6c5-fb2b959d5326.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/84/841ad36bc174e8b19b6e7229.webp)
 
 ​
 
@@ -48,7 +48,7 @@ Key target species currently stocked include:
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfMjAy/MDAxNzExNDI2NTQxNjY2.582dRgWISWx-RWvM4VDejVSkxsuvPzt9HMGu8Sp7Lj0g.mtXqZxYrwRkJ1tOmx0BVFStM2kpFn_qvVK1mNNb1jqUg.JPEG/1711426520390.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/8c/8cd00ddb5f0a9be1fa97ee89.webp)
 
 ​
 
@@ -67,10 +67,10 @@ Saltwater fishing parks enforce specific rod length limits to ensure safety and 
 ​
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfMTM9/MDAxNzExNDEyNTg0MjAz.qCoJrpnvKHjlDLO4tudercZ4BeEtzTCbfImvDxu7j4sg.e4bzjYRVIrn-IRcg5e7ljwClyiaP0fPLj-KiEXqT6WIg.JPEG/SE-bb64728b-eb05-11ee-b6c5-0bc176623650.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfMTYw/MDAxNzExNDEyNjAwMTEx.WEIVwUTT1z5CRAmEfi0it77nRmtqEeGFCF-vL0I-b38g.G0WkS3IHmCsSDxj1BvYDVeGAzN4Wpl4Fx7yCIujAPfog.JPEG/SE-bb65ab0c-eb05-11ee-b6c5-5faa2c5276fa.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/f0/f08f07798264423d545c7902.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfNjQg/MDAxNzExNDEyNjE2ODM2.3UbiigJFtCJ8yCkBRqxwZgktFOMnf8m0ejmzqtDNwSUg.PmitKyPIKUihcuos7dMvss7eKlM3EJrEantIxWDAf_Ig.JPEG/SE-bb670a9d-eb05-11ee-b6c5-03a105da39ad.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfMTE3/MDAxNzExNDEyNjMzNzUx.x-utbi3tnVxoQor9nT5SqwiONdfqZvZ0KZZqmepk2Zgg.H_7wwakWhcu4C7EUN0-jOYYQmEeYrE3j3YkPCYK1Rnwg.JPEG/SE-bb697b9e-eb05-11ee-b6c5-ef2f8dfdeb19.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/17/175dc688bce44b4267b13345.webp)
+![](https://img.sanjangboarder.com/posts/2c/2ca02537ccf21651fa9038e4.webp)
 
 ​
 
@@ -89,11 +89,11 @@ A Medium-Light (ML) rod strikes the ideal balance between casting light float ri
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfMTEy/MDAxNzExNDEyNjY2NTU4.ggRX1hq9m_xEd4Trbj0DbyONffXGs_dQJ-9aQIA9cVEg.rSKnVfXCrqyeR3Vs4fVtRpAkr6Vf62PnydGQw_kjagEg.JPEG/SE-bb6beca0-eb05-11ee-b6c5-c56bde1abc8e.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfMTc3/MDAxNzExNDEyNjg0NzQw.7JJlVu7-zJCyyJxolJVSaBjFsLdxPc-87jTCAvamvWcg.taQU5sVYfb0C6PrM8Bqi5ycQSr53NS8bjl7ulaULtusg.JPEG/SE-bb6d2521-eb05-11ee-b6c5-c50b1b7c45ef.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/0f/0faa96205a3ec03aecd99b6a.webp)
+![](https://img.sanjangboarder.com/posts/8f/8f2caade7fa5b168e41ca257.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfOTgg/MDAxNzExNDEyNjk5NzA0.x8dn9x-r3tuaxa18rxa9lxRmEXtPwVDxCLd3R9LXl4Mg.lUT3HVTiAG85GLn21H-6dpOz-fiAeM-2hCnAD-h7PDcg.JPEG/SE-bb6e84b2-eb05-11ee-b6c5-5587a0833c77.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfMTIx/MDAxNzExNDEyNzE1ODA4.H299fxoyN95XHdGSioFNLHK9K4cUXD02MhRimVPJKoQg.mULbxHMoyaGnADhz2LWl8c8X2dYN5EId7uzqGleVmBAg.JPEG/SE-bb6fe443-eb05-11ee-b6c5-43f020773a29.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/5c/5ccaa333477eb0df2875aeb8.webp)
+![](https://img.sanjangboarder.com/posts/e1/e18c7e8a0691d9e8b7012541.webp)
 
 ​
 
@@ -107,13 +107,13 @@ A Medium-Light (ML) rod strikes the ideal balance between casting light float ri
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfMTgg/MDAxNzExNDEyNTE4Njg3.j_Od9i2SyFFmuyHNPAtWgs0zki6wdyz5wjgn0y9hoMQg.t22TbjRVwrHt9MSl4Ia_Ln7S0d7Qt4wxRY07-BJQhyAg.JPEG/SE-bb5d94b8-eb05-11ee-b6c5-51cd104fac25.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfMzAw/MDAxNzExNDEyMzAwNjE0.I7WQzkvotzfHUENRMIdFtOtJc_2O3f5QDRdWKjPrhSog.6b9GggUtDpAo4SRTSKZC2XQ10vN0HgCaIlLjQBz5eFMg.JPEG/20230430%EF%BC%BF053702.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/62/62fa9bd73949dc98a915cd1a.webp)
+![](https://img.sanjangboarder.com/posts/ea/eaad8eedac778d81c839cc28.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfNCAg/MDAxNzExNDEyMzAxMDg4.RLz0pyt8BqT4vLqsgBUu9CpmVBldwJRGYRe4eLyKo2wg.8Q3rlgsaVZcFibQDG6_-JHznomLUtp3ZubOw8xRxRa4g.JPEG/20230430%EF%BC%BF055957.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfMTQ1/MDAxNzExNDEyMzAxODc5.DlhHgd6hGlY1l-pTYK5JcSLTGHsTzcPYlBuv7X2yC8gg.ZJsVSYDTXllWaWQEGUeQRmJZ5NG-yd37J7gCN20Wj98g.JPEG/20230430%EF%BC%BF111359.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/a9/a956a9d8c631840d3e444032.webp)
+![](https://img.sanjangboarder.com/posts/de/deb9b6533a4f0ccb6e98de15.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfMjUw/MDAxNzExNDEyODY3MDk2.lCHuqWJ_r_ZdbuIN1G-o-uT2am5WvvZxxbBHZPSwuOYg.4nHPNccyyOlpnacMYefT-Jj5plsHq5TmEqS_snlhrq0g.JPEG/SE-56a5517b-eb06-11ee-b6c5-4dab687f5906.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/93/9379a608709d45984e200f5e.webp)
 
 ​
 

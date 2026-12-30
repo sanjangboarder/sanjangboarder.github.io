@@ -5,7 +5,7 @@ category: "Metropolitan Fishing Reports"
 categoryNo: 3
 logNo: 224216945525
 source: "https://m.blog.naver.com/sanjangboarder/224216945525"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMTM1/MDAxNzczNTM3OTczNDUx.6XHn-U-0xHI-jnNfpyVa5TaupsfFuqehVmYbS0AZE-4g.SkRroj1wXzUEm-Y-_np9TAn1qK-TZkP-Fbh0I6bGrL8g.JPEG/900%A3%DF20260314%A3%DF120807.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/3b/3bfccd33834dac859e10feb1.webp"
 description: "Hello, this is SanjangBorder. Today, I share our TEAM MJT regular outing report at Seonjae Fishing Park Mini Float Zone. We targeted stocked rockfish under cage nets using dyed squid and live loach baits."
 lang: "en"
 ---
@@ -31,7 +31,7 @@ We paid our admission fees at the office and headed to the pond.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTRfODMg/MDAxNzczNDc2ODY1Nzg5.k29ktftUYMiAb5ruRNuNJbZ7jv_iiduoS9Ot-R5dwl8g.tTLuREVLhKzrxD2L_FPT4C1F7BCGCEMH_QFK27ykw_Ig.JPEG/900%EF%BC%BF20260314%EF%BC%BF062207.jpg?type=w800" alt="Ticket office front" />
+<img src="https://img.sanjangboarder.com/posts/69/6956b3f813be58bdb7431064.webp" alt="Ticket office front" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTRfMTkw/MDAxNzczNDc2ODY1NExx.jAckLAP4OIvu0vfXBv2ZIchehLhKZGsSA7rhbp08a4wg.nGCnkk5UuKpYWQ6pzK0r_XERyVU3lTLiiDtWoRezfX8g.JPEG/900%EF%BC%BF20260314%EF%BC%BF062235.jpg?type=w800" alt="Entering the walkway" />
 </div>
 
@@ -42,7 +42,7 @@ We started around 7:00 AM. I arrived early to run test casts to check activity l
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTRfMjA1/MDAxNzczNDc2ODYzNTQ3.u_3VL439fHZFdstsbWv-dWUPvbHZcZGIxAK8nQgYX1cg.aJTlnKGBDhsI-MiXLhfrEYekKg8iormfCtr27DULMkEg.JPEG/900%EF%BC%BF20260314%EF%BC%BF063519.jpg?type=w800" alt="Bridge cove view 1" />
+<img src="https://img.sanjangboarder.com/posts/1c/1c53d36ac2928ded6b667a84.webp" alt="Bridge cove view 1" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAcMTRfMjgx/MDAxNzczNDc2ODY0NjU1.dYdfHVtgUeeedrwrM9lEMLQGtvp0MQRfgmXFN0TM6lQg.NpnF29tBwsmfOyTDamYBJHfuWcnxKPKB-pP-uHK5dAMg.JPEG/900%EF%BC%BF20260314%EF%BC%BF063518.jpg?type=w800" alt="Bridge cove view 2" />
 </div>
 
@@ -53,7 +53,7 @@ On the first cast, I hooked a rockfish (*Urok*) weighing over 1kg.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMTkw/MDAxNzczNTM1ODEzNzY1.geKO3YQzLYjwWpZxl_eSdUUUcy6PmFz85immDM292iYg.-o5Apx3w5pdizJ36V1iO_3-DyiVECW_s-jUglQ8nLwwg.JPEG/SE-a9501005-1f7f-11f1-90a7-3d675a04ae1f.jpg?type=w800" alt="Large rockfish catch" />
+<img src="https://img.sanjangboarder.com/posts/65/65b2f0a9ed2f1c2c06da07d4.webp" alt="Large rockfish catch" />
 </div>
 
 ​
@@ -89,8 +89,8 @@ Heavy bullet floats (*Daepo-jji*) are banned for safety because the opposite ban
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMjM3/MDAxNzczNTM2MDY2MDA5.FFcSomwF7IYy60Ma9unkXOXgCOSs8ah1oq6SajXn87Eg.16100Yj-PxfabxT84JRQJ8utsuw4TVg9Ljtc8zprL4og.JPEG/SE-a95b33a0-1f7f-11f1-90a7-73294fca06b5.jpg?type=w800" alt="Baited hook rigs 1" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMTcz/MDAxNzczNTM2MDc1MzM5.SHKrVmn5Keps9XM1yQHJTnDWomN7-3wyYYfMgSoxH3gg.6ejgImMfrPBalf4FO7Hl9D7l46fCK54Tf5T5PWvKKOAg.JPEG/SE-a959fb1f-1f7f-11f1-90a7-87ba2f199d67.jpg?type=w800" alt="Baited hook rigs 2" />
+<img src="https://img.sanjangboarder.com/posts/3d/3db09178f9385b7b2d1964c1.webp" alt="Baited hook rigs 1" />
+<img src="https://img.sanjangboarder.com/posts/82/828646523649fa783a127d45.webp" alt="Baited hook rigs 2" />
 </div>
 
 ​
@@ -100,8 +100,8 @@ The photo below shows Cage 1 on the left and Cage 2 on the right. During the mor
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTRfOTAg/MDAxNzczNDc2ODYyMzQy.kR5rz-PRW9zvxZOQf1WF4Eg03YQmESldkVc8yPdQoNwg.1EBoeZIw9b12EZKZ1UgECg_ddw-7wfY4_3Jqg7F_OnAg.JPEG/900%EF%BC%BF20260314%EF%BC%BF093055.jpg?type=w800" alt="Cage 1 view" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTRfODcg/MDAxNzczNDc2ODY1NTA4.tT-YmjeAbygkdbvLRXIOA7TPnHuAaHgNxVTdqIBKLIog.w25RrvXW5QoEO97n5QHxS32DAIH4k5GMMORy1g_OhCMg.JPEG/900%EF%BC%BF20260314%EF%BC%BF093053.jpg?type=w800" alt="Cage 2 view" />
+<img src="https://img.sanjangboarder.com/posts/e8/e8c6354be537c51fb6b54b8c.webp" alt="Cage 1 view" />
+<img src="https://img.sanjangboarder.com/posts/62/628d27ff91f912204abab120.webp" alt="Cage 2 view" />
 </div>
 
 ​
@@ -111,8 +111,8 @@ At 10:00 AM, the facility began stocking fish. During this promotion period, the
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTRfNTMg/MDAxNzczNDc2ODYxNDMx.NnqJ6cCrifdv0u1eF5WfObHfM4vYdlwR8tfZW4LuXAwg.J8P1QwbcJsT2bAKhTxuB5MyELoCRSLmoYab0xE3Clw4g.JPEG/900%EF%BC%BF20260314%EF%BC%BF100343.jpg?type=w800" alt="Stocking boat 1" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTRfNjYg/MDAxNzczNDc2ODY2MzQw.2f2bXUldtGwTPRMqnh1a2co66w58nlM_eP34gZRYelQg.kk3NG3M4lelT5rgrmjVsMrDB0dTZoUMKRIN0OFMmHuAg.JPEG/900%EF%BC%BF20260314%EF%BC%BF100427.jpg?type=w800" alt="Stocking boat 2" />
+<img src="https://img.sanjangboarder.com/posts/d7/d7910f0b16dc67b9d05dcf5a.webp" alt="Stocking boat 1" />
+<img src="https://img.sanjangboarder.com/posts/a0/a0295a07772196a4afbff25c.webp" alt="Stocking boat 2" />
 </div>
 
 ​
@@ -122,7 +122,7 @@ They also stocked rockfish near Cage 1. On this day, there were approximately 7 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTRfMTMy/MDAxNzczNDc2ODYyMzk3.IgY5UGk7sGjc7Cu9v13uKFG8-EYB0-PJCVLvrkqlW84g.czsl0LgUUodH_1rrkBFrsF0oDth4pJLnKkJaHx0Ozqsg.JPEG/900%EF%BC%BF20260314%EF%BC%BF100738.jpg?type=w800" alt="Releasing rockfish" />
+<img src="https://img.sanjangboarder.com/posts/f1/f16ba418f21152b6bc6cf2e1.webp" alt="Releasing rockfish" />
 </div>
 
 ​
@@ -132,8 +132,8 @@ Following the stocking, rockfish strikes occurred around Cage 1. I landed two, a
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMzMg/MDAxNzczNTM1OTA4MTc3.jcgAx9LT3WnJN9vL_GanxofZPwrVjBnGg46yfEkS56Mg.0p53GsutdDBEQgSoTSh32LX6PJYNj5PBbyX21d0j3PUg.JPEG/SE-a9584d6d-1f7f-11f1-90a7-0f20b6c5d7b7.jpg?type=w800" alt="Angler holding catch 1" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMjI1/MDAxNzczNTM2MDkyMDE0.ydh-FbZbj2Nf8LMJgS6CX5_ZG-nKEZzu6Mb9asGfzNog.5u9sOe1wdxXSVzIflth0WzsRcOT29rRFllbBrdLNF0Ug.JPEG/SE-a95910be-1f7f-11f1-90a7-1ba5dcfeb73a.jpg?type=w800" alt="Angler holding catch 2" />
+<img src="https://img.sanjangboarder.com/posts/7d/7d6ad28f5e90d0f3bc763801.webp" alt="Angler holding catch 1" />
+<img src="https://img.sanjangboarder.com/posts/82/82d71bd5e1871b7c627feb3c.webp" alt="Angler holding catch 2" />
 </div>
 
 ​
@@ -143,7 +143,7 @@ Successful patterns required casting adjacent to the rope nets and buoys of Cage
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTRfMjMw/MDAxNzczNDc2ODYyOTAx.dejt8A_c3nVR06ZC9905hds9hs6oc-mmeUWY1izUli4g.t4pFPew0vscLWYPxdhqfQCo7yjd-IEk1d9R3Yy87l_cg.JPEG/900%EF%BC%BF20260314%EF%BC%BF114648.jpg?type=w800" alt="Float sitting on water" />
+<img src="https://img.sanjangboarder.com/posts/b0/b0b789e6b8ec7b6a64f6578c.webp" alt="Float sitting on water" />
 </div>
 
 ​
@@ -157,7 +157,7 @@ Our team landed 9 rockfish in the float zone, but 3 escaped through a hole in th
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMTM1/MDAxNzczNTM3OTczNDUx.6XHn-U-0xHI-jnNfpyVa5TaupsfFuqehVmYbS0AZE-4g.SkRroj1wXzUEm-Y-_np9TAn1qK-TZkP-Fbh0I6bGrL8g.JPEG/SE-a95d2f72-1f7f-11f1-90a7-1f9cd23b0663.jpg?type=w800" alt="Catch pool on ground" />
+<img src="https://img.sanjangboarder.com/posts/e9/e9f70e8eac5b2226124e2614.webp" alt="Catch pool on ground" />
 </div>
 
 ​
@@ -167,7 +167,7 @@ We took the combined catch, including fish landed by Mankul Fishing in the Lure 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTRfNTQg/MDAxNzczNDc2ODY2OTA3.SxSabcSe08_J4V9eG7NvWHgEVVEfZ2y1_rnO5Eaj84og.G5HT9wWpg8bk_bN7tFlyTHGKDX1orPKuru1attlNNH8g.JPEG/900%EF%BC%BF20260314%EF%BC%BF131345.jpg?type=w800" alt="Sashimi and stew table" />
+<img src="https://img.sanjangboarder.com/posts/cf/cfca6e95cd264ac2c5e0a204.webp" alt="Sashimi and stew table" />
 </div>
 
 ​
@@ -187,7 +187,7 @@ The restaurant prepares the sweet-and-sour crispy rockfish for a processing fee 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTRfMjU0/MDAxNzczNDc2ODYxNTA3.ZeCWzIye_7qirt1wghjehSq_70PZiB3cKGHnUG_A3l4g.WUg4KsgOvZtCR5z2Ut1q-frBEdMjP2abUgdsDPnF6QMg.JPEG/900%EF%BC%BF20260314%EF%BC%BF131029.jpg?type=w800" alt="Sweet and sour rockfish" />
+<img src="https://img.sanjangboarder.com/posts/42/4266a66bf17f76ceb3bc0d8a.webp" alt="Sweet and sour rockfish" />
 </div>
 
 ​
@@ -197,7 +197,7 @@ The spicy stew was prepared with a clean, savory broth.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTRfMjkx/MDAxNzczNDc2ODYxNDAy.vJWSyeBNvJWrsGYrFKCu3r1ln3um5mufKbbNIzjspIkg.eAwurD-Kn8cvH4C-6Gv26BroCapBHlDx7ed-EisK0icg.JPEG/900%EF%BC%BF20260314%EF%BC%BF131031.jpg?type=w800" alt="Spicy Maeuntang pot" />
+<img src="https://img.sanjangboarder.com/posts/49/49a48c1d4c9585da4ca193dc.webp" alt="Spicy Maeuntang pot" />
 </div>
 
 ​
@@ -211,7 +211,7 @@ Thanks to Cyberant, Ramg, and Labagi for joining this TEAM MJT flash outing. I h
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfNjUg/MDAxNzczNTM4OTg0ODky.jr_Pcfw840u0Y6RGCeegcTDg65oCeKyM0CaimSvwed4g.Husy2Y2ZVPlS75ooPAFufjki3F9r7L_xDl0fB2OHUsgg.PNG/image.png?type=w800" alt="TEAM MJT Cafe graphic" />
+<img src="https://img.sanjangboarder.com/posts/3c/3c3b1cf33e25d270ea2325c9.webp" alt="TEAM MJT Cafe graphic" />
 </div>
 
 ​

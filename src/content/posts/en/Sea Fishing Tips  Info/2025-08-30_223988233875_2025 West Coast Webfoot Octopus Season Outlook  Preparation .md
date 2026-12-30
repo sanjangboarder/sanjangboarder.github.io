@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 223988233875
 source: "https://m.blog.naver.com/sanjangboarder/223988233875"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjlfMTA3/MDAxNzU2NDY5MzQxMzkz.Kxb7x-FJFUMQ0gkEyIw0-v-7iqykNKQG_3xJNOo5-TUg.W-zjLs68lRXkB_KZWuK_GNwbo9F0D2kfn0sKBZCNPlwg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/ba/baa3a05e5af6faf6134129ae.webp"
 description: "An official analysis and preparation guide for the 2025 West Coast webfoot octopus boat fishing season, featuring tide charts, spot forecasts, and gear checklists."
 lang: "en"
 ---

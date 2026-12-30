@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 36
 logNo: 224369701421
 source: "https://m.blog.naver.com/sanjangboarder/224369701421"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDVfNDUg/MDAxNzg1ODg0NDE0MTE0.C6ffdKyNTnPXKNOXTB9SGZW5J55wsUMozh_Zlj2lqnQg.TMi2-t6Iap8fxkrhFioym2mFCegcYozapAMgZ_q0zewg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/fb/fb5abb2e678d29dafc88e88d.webp"
 description: "A comprehensive 2026 buyer guide for saltwater fish gathering lights (집어등), technical battery specs, and an in-depth comparison of top 7 Korean manufacturers."
 lang: "en"
 ---

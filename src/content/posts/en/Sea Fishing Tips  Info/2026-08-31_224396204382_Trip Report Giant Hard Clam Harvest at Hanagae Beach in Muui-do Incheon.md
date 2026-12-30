@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 36
 logNo: 224396204382
 source: "https://m.blog.naver.com/sanjangboarder/224396204382"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MzFfMjE0/MDAxNzg4MTU4MjQxMjc4.iOwPBwsaWc5vneBzPw4OS-V5ABocWobjYgv7i3A5s44g.JtMOZfILEQLXELQI5cfXtecOoESSvF_9JI4quJjooM4g.JPEG/900_1788158225765.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/aa/aa7e3202fbd99f0f6fa7b962.webp"
 description: "A detailed night mudflat clam harvesting trip report at Hanagae Beach in Muui-do, Incheon, landing giant monster-sized Hard Clams using specialized harvesting tools."
 lang: "en"
 ---
@@ -31,7 +31,7 @@ Arriving at low tide, we hurried out onto the mudflats.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MzFfMjIz/MDAxNzg4MTYwMDI0Nzkz.7u9O779i3e7reYdEz-4QWfg7_7frTfS_6ko-bw1t0f8g.xv0qpTJyxQ9CSCjJsNoZX7vhpl0pFnf9kNj3hKXdSLIg.JPEG/SE-1cb49722-a506-11f1-885f-d544f3a45aaa.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d1/d1aef8bf8e6bb9011e14a35b.webp" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MzFfNSAg/MDAxNzg8MTYwMDY6OTYy.dgzuFV3G3X0R3S4E18ue5APoKr44qfuCwQJ3uNWvg2cg.As65eUuYHz7E9pOmyjaasqbua7dnFNBW6JLd8l1czjkg.JPEG/SE-1cb3acc1-a506-11f1-885f-ebfa5509a4fc.jpg?type=w800" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MzFfNDIg/MDAxNzg8MTYwMDM1Mjc4.-Djr2z2xPmScQp4Xg9KQWQBUR9D9dBH1V-ZMbQGkKhog.aMrBrcdvcruLrSp-AmYr7VvLiG8H1lk62GGoQEzixIwg.JPEG/SE-1cb55a73-a506-11f1-885f-1dded7c66e94.jpg?type=w800" />
 </div>

@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 36
 logNo: 224402484522
 source: "https://m.blog.naver.com/sanjangboarder/224402484522"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDZfMjc3/MDAxNzg4NjU4MzExMjY4.Z3lrZrKR2_-fh7TWRNM7gMVcDUN1ruDY8lSys6x3LAkg.PVhsObIxi0UrLixN4L0ShsWN91e05N428zjVGm_eZoYg.JPEG/900_1788658300380.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/50/506e9e0cc3abe068d85925bc.webp"
 description: "A detailed trip report of the 2026 opening weekend webfoot squid charter aboard Valkyrie 7 out of Ocheon Port, landing 227 squid and 12 cuttlefish despite heavy wind."
 lang: "en"
 ---
@@ -31,7 +31,7 @@ Around lunchtime, our captain moved the vessel toward deeper spots near the Bory
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDZfMjY4/MDAxNzg4NjU4MTgxNDQw.NVYYTD8Wpw6R1oMuJr5436WwvV3miqiBT5L8NXXNSrkg.F2OOsKc1ErHGV5zDcXrvbSr3zxoTWxFQku4Rj__JAYog.JPEG/900_20260905_120325.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/72/72bda937c785835267d7b5a7.webp" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDZfMjQy/MDAxNzg8NjU4MTc5NzIz.BsFO9sjlLwjEwF3UNyMAI9csIPmr530zKTRuK0leP-Ug.vFQdCXjFGBP88p1P-QnG11rJi0k2CV5GHcuH4xsRvb4g.JPEG/900_20260905_121106.jpg?type=w800" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDZfMjQz/MDAxNzg8NjU4MTc5MTk1.pHAcoBB_7B5OKQh4OrUm-neD6feNJlSK3FpOUfo37hMg.G6s1PI72ixe3MZE7JIkaVA3bzFD21uSn-7pgKxZHNZsg.JPEG/900_20260905_095445.jpg?type=w800" />
 </div>

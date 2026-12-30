@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224469211704
 source: "https://m.blog.naver.com/sanjangboarder/224469211704"
-thumbnail: "https://blogthumb.pstatic.net/MjAyNjExMDhfMTIw/MDAxNzk0MTA2MjA5MDk2.EMeLW-ZMck1qXmBI5i4DpG6IjnXmptKeyxRDM7zg1Vwg.ZCANCQxkrT1cGcCSty1swwG1mHHfxoTH3BfmIwgqi4Yg.PNG/image.png?type=w2"
+thumbnail: "https://img.sanjangboarder.com/posts/fd/fdbb823e891b996913f48cba.webp"
 description: "Hands-on review of 7 new Teolbo Fishing DELLION Sambong Egis for deep-sea cuttlefish, featuring a 10x stronger single hook, UV glow plates, and bait wire."
 lang: "en"
 ---
@@ -21,14 +21,14 @@ From the patent-pending cuttlefish-exclusive single hook to the dazzling side gl
 First, here is the full color lineup of the DELLION Sambong Egi we are reviewing today. As stated at the bottom of the packaging, all colors feature both 'UV Glow' and 'Keimura' simultaneously. From left to right, the lineup is packed with proven, essential colors ideal for rotating based on water clarity and sunlight out on the field: #01 Green Tiger, #02 Pink Tiger, #03 Dorado, #04 Red Purple, #05 Natural Gray, #06 Gochujang, and #07 Watermelon.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMjIy/MDAxNzk0MTA1ODEyNDE1.otZ2hbHuC7vhZnUihurCH401jwweJ96UJO1gAu0Z7B4g.f8IgEph1B9naZaknvlvtmiszV7G3UHo9ic2gJLdRd28g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/50/50165ea56a061e5cc332847e.webp" />
 </div>
 
 If you flip the package over, you can see at a glance what technologies have been packed into this new release.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMjQ3/MDAxNzk0MTA1ODM4OTUy._rl78tog6a3dliOu7vonv4CeJzbck6oTX6c0LYqDiVUg.7bpVePV-WJkmoTWmHX-J5XO8Wm0wYVN6LpSjtrsPEPQg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMTIg/MDAxNzk0MTA1ODUwOTc5.EXZE7V179NqBQTrHYm93FOtIcRharbrrjqn0Z1taR4sg.ydzc0MM5MFzd3yhsEk4fLeQ3TWYqUPTyUtzSuskwfkog.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/20/20139dfaec4bf9191fee26d2.webp" />
+<img src="https://img.sanjangboarder.com/posts/21/21158ee5acc7ad3f70ac42f3.webp" />
 </div>
 
 Exclusive for Korean Cuttlefish Fields: Patent-pending hook design dedicated to cuttlefish
@@ -48,34 +48,34 @@ It's impressive that this isn't just a sambong egi mimicking the shape, but one 
 I took all the egis out of their packages and lined them up side by side.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMTY3/MDAxNzk0MTA1ODk5ODQx.JxeDhoXICEMubrfc9hV7Gd2rh7VufnIkPEWvJ8Lfk_4g.cdGh5O5S9ZPxA1LKIe42gQIH5GD85k3mGP4pdcpN4I0g.PNG/SE-235ed087-7b0e-4c5c-b29b-e7e6f66fe061.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/00/00c1a77616e4791ddada369d.webp" />
 </div>
 
 The very first thing you notice in your first impression is that the overall build and finish quality is remarkably good. With budget sambong egis, you often see loose cloth wrapping or sloppy sinker joints, but on the DELLION Sambong Egi, everything from the weave of the fabric wrapping the body and the paintwork to the eyes and feather finishing is super clean, tight, and refined with no gaps.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMjM4/MDAxNzk0MTA1OTYyMzMy.ZV8LeE7O3swQvdgdjzus_vQtLNLiBbHJCTxs5gbYmjYg.F17IMAXZ7fgXaeePBCJs-uA_7ULzCaL3w2txPUT3fOgg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMzMg/MDAxNzk0MTA1OTcwMzUz.80fN7pQQTrK6zPs6RbrPM_V_BGfTCSM2tqPoUQ_rXo4g.vKwtc82TG5jFBQz6Qmx7260HunCDIUIT-fPO926rcjcg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/6d/6d19eee50638858148944d7e.webp" />
+<img src="https://img.sanjangboarder.com/posts/66/66a4a87448bf17157d7008f9.webp" />
 </div>
 
 I placed one in my palm and examined it closely starting from the head. It has a sleek yet stout deep-sea cuttlefish egi silhouette that is distinctly different from previous DELLION egis.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfNjUg/MDAxNzk0MTA1OTk2Njk1.LGqb6PaNgMqyvkWlGiVD2q4ycfT-WR6m5-nY3QNKAV8g.1D1nfT2JQGFpJ5yKuECiordyZJTdgFY4hM1mvAS3-h8g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/4c/4c41f9809a2c1aedf58d1005.webp" />
 </div>
 
 The front swivel (line eye) where you tie your line also spins smoothly and is firmly embedded, so it looks like it will do a great job preventing line twist when dropping and retrieving your rig in deep water. Under the head, a hefty sinker that keeps the horizontal balance sits squarely in the center.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMjIg/MDAxNzk0MTA2MDA4Nzk3.G1cJiqXoUK1k99VXgNCfafmxEX2I9sENyiiEGkLmY5Yg.cTmS_MqwuRthQyIMIwbyRDQYvXB_9evoSHV2UIA8oRsg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfNTkg/MDAxNzk0MTA2MTMwNDE0.qQsoaRQZreBLTodfc2g25TxfzIR6Xzeo0eP4XzURsfEg.nQx1WzwxZxo_21NperWvE-KYZAyazVlnLTW7p_7LV1Qg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/db/db3a0fad353d9575eb2db90d.webp" />
+<img src="https://img.sanjangboarder.com/posts/49/49eda55834b4541fdfac201a.webp" />
 </div>
 
 The first key differentiating point I paid the closest attention to after receiving the product is the 'cuttlefish-exclusive hook' mounted on the rear. Most ordinary egis we commonly use have a double-hook setup with thin needles arranged in two tiers, upper and lower. However, this DELLION Sambong Egi adopts a single-tier 'single hook' structure rather than a double hook.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMjkg/MDAxNzk0MTA2MDQ2ODI1.PrMAo9SDW62xmk2voETyVrHXnV6VvrSfFVFFYgJH2JYg.rIcUpdrxVLzl9S_w5QD6dwQrb-xLKbG48uqwmNs9NTkg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfNjQg/MDAxNzk0MTA2MDU4ODQx.FZWeowGka8ITNth1usjF80cYJgIIWgcGkuSMZvjTHcEg.CzZt-Zpr2Hos7d8vmTMU6Zt2IOyomRq4oXzgNuGbDNog.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/af/af7223800b4e1755242bea9b.webp" />
+<img src="https://img.sanjangboarder.com/posts/9e/9e63359a3fb068576f498953.webp" />
 </div>
 
 When you touch the hook with your fingertips, you immediately feel how thick and tremendously strong it is—incomparable to standard egi hooks. In fact, it's a proprietary spec, patent-pending hook made from high-strength carbon material that is 10 times stronger than conventional hooks. Looking at the hook arrangement and angle from the front, you immediately understand why this hook is specialized for deep-sea trophy cuttlefish.
@@ -83,7 +83,7 @@ When you touch the hook with your fingertips, you immediately feel how thick and
 Eight tough steel-wire prongs flare out at the optimal hooking angle so that when a cuttlefish pounces on the egi, the hooks dig deep into its hard beak and thick tentacles without slipping. When hooking a giant, shoe-sized or cushion-sized cuttlefish in deep water over 50–80m and winching it up to the surface, you can think of this structure as completely preventing the misfortune of thin two-tier hooks straightening out or pulling free from a shallow set.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMjk1/MDAxNzk0MTA2MDc5MDM0.2KM-lZSAQFHEBRF75WWP2mQv_kpIh2L6sV0EBv3p_u0g.hYAyzclN6gn16wBZUVzt6n2B06Uc2QE3UobNVU1ukogg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/99/99f54b824ff6f420f79b8757.webp" />
 </div>
 
 Plus, because it's a heavy-duty single-tier hook instead of a two-tier hook, it offers practical advantages on the water: less chance of snagging on the bottom when bouncing along the seabed, and much easier hook removal once you land the cuttlefish haha. The thoughtful touch of thick luminous paint applied right at the center core of the hook also stands out.
@@ -92,13 +92,13 @@ And some of you might be wondering why it's called a 'Sambong Egi'.
 If you look at the front of the belly sinker on the egi, as shown in the photo, you can see a sharp bait-retention pin (front spike) sticking right out.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMjQg/MDAxNzk0MTA2MTA2NzMw.Kb6wjP_TQQkcgY6Shij5Gs9BSnRr9MycLTof1MGaaKEg.JdDeyjY7Wb_Wd1gQb3_0QzXGlyIGEk7eBXHr9fxyybEg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/67/6797a213f8f5cc1b18235d68.webp" />
 </div>
 
 And at the tail, a stainless steel wire is pre-fitted so you can wrap it round and round the egi's body to secure bait, while small ridges run along the back of the egi to keep the bait from slipping off.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfNTQg/MDAxNzk0MTA2MTQ5OTUw.yLkQ6WbsM0NPe8jrVTXk5sjtEP0o6Go13uXvawoDcHsg.oPZJQ8bVc34gEsTOewr5c9AVuC19twWu6uSIAEhgALcg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/0a/0a8924e767e65e0a10769ad1.webp" />
 </div>
 
 Of course, the egi's horizontal balance and color finish are so good on their own that it performs wonderfully even when used solo like a regular egi, but the true value of the sambong egi structure explodes when you strap 'fresh bait' onto its back!
@@ -110,7 +110,7 @@ Especially on days when the bite is finicky, cuttlefish often tap an egi lightly
 Next up are the 'proprietary side glow plates' and 'Keimura effect'—the points Teolbo Fishing emphasized with the most confidence and the ones that amazed me when I tested them. After charging them briefly with a UV light and dimming the room lights, even under ambient lighting, you can clearly see with the naked eye an intense fluorescent green glow radiating from the sides of the egi and the center core of the hook.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMjQ1/MDAxNzk0MTA2MTg2ODE0.s7caMCWKn-GQFdbPtSsmfTMpOQuQ8Kx-wq-RfaLoHc0g.Kh7ag81X0YITFKPzx6LLE6LrE0qmTnY7skJHbN5S-FEg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/14/1405118dcd83b42cd57c0187.webp" />
 </div>
 
 Here is a photo taken in total darkness with all the room lights turned completely off. Even though it was shot straight on a smartphone with zero photo editing, the glow output is truly phenomenal haha.
@@ -118,22 +118,22 @@ Here is a photo taken in total darkness with all the room lights turned complete
 Conventional glow egis often have the whole body glowing dimly or losing their charge quickly, but the DELLION Sambong Egi houses wide, uniquely engineered side glow plates on both flanks, putting its brightness and longevity on a whole different level. Furthermore, contrasting against the striped pattern makes the silhouette pop sharply, which looks more than capable of instantly grabbing a cuttlefish's attention on pitch-black deep-sea bottoms where sunlight never reaches, or on days when the water is murky.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMTIw/MDAxNzk0MTA2MjA5MDk2.EMeLW-ZMck1qXmBI5i4DpG6IjnXmptKeyxRDM7zg1Vwg.ZCANCQxkrT1cGcCSty1swwG1mHHfxoTH3BfmIwgqi4Yg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMTEg/MDAxNzk0MTA2MjMwOTI4.4O9Mq5266-JXHUwnbGpG_d8UZyp0nq7qg8DLkpmaZQ0g.izGVRyXNDgAN3tsNsM1HHeGPkCPXryy35p8JAsjd7iAg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/2f/2f9289d8c11dfdfe93a0eede.webp" />
+<img src="https://img.sanjangboarder.com/posts/ba/ba5b000c3d2191d5842f6c4b.webp" />
 </div>
 
 I also shined a UV flashlight directly on them to check the Keimura (UV) effect. The moment the UV light hits, the Keimura coating hidden in the body fabric and paint comes alive in vivid violet and fluorescent hues, creating fantastic synergy with the side glow plates. Because Keimura reacts to UV rays that penetrate deep underwater while the powerful side glow works simultaneously, you can consider these specs an all-weather setup ready for day or night, clear water or murky water.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfNDcg/MDAxNzk0MTA2MjU4MjAx.6k1DY3vw5ScWgrG7NjGXBWkZi6iNVpLiIAPGPMvEk8kg.brZd0dd9u4CnvztiEpQ5LZ_XZ40g71VVllp9e2R3Ft4g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/1a/1a75796d179eb6ea80d6aa0e.webp" />
 </div>
 
 Finally, I checked the actual measured size and weight so you can reference them when building your rigs out on the water.
 From the line eye to the tip of the hook, the overall length is about 11.5cm (about 10cm for the body alone), giving it a chunky, substantial profile that trophy cuttlefish love to pounce on. On a digital scale, the actual weight including the bait-retention wire comes out to 14.8g.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfOTkg/MDAxNzk0MTA2Mjk0ODAw.cR-zYbiuBaMQTVWqYKyfeC27iFSw9CBM6GB1E-Hgwp0g.FSM-mO9P6ZkaOj4Y7_XGQ8iuei4HX84IAYq96AKdEoUg.PNG/SE-b85a79e5-ebc2-4d93-b904-0edf2a5cfeb9.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDhfMTcz/MDAxNzk0MTA2MzExNjk2.HaQA172qrgHSEFjy_bSLU300S5K_72IgsF_bPweuUssg.9k0DU560bRQYoZ44rUqNY3lLzYX6kswDjIWS2XY4F0kg.PNG/SE-00db048f-8526-4bd9-9a69-50f3d013bed1.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/98/9875586c81970bc79969339c.webp" />
+<img src="https://img.sanjangboarder.com/posts/2d/2db73030fe43b4fb0f4a9801.webp" />
 </div>
 
 Designed with super slow sinking action and horizontal balance, it has the ideal weight to ride the current and swim naturally in a level posture when rigged on a dropper rig (dancha) or branch rig (gaji).

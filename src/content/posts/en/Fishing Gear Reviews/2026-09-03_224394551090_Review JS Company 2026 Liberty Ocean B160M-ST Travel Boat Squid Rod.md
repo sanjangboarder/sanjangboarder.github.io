@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224394551090
 source: "https://m.blog.naver.com/sanjangboarder/224394551090"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfMTQ1/MDAxNzg4MDA2Nzc3MDI2.5YHu_R15ohSE7GP65k1j8EnGYjPt4HqRHWLvGpOwb8Mg.l99SeM-mqHmxngS_E2F3ObGZHJJkb5l3el2OryNnHscg.JPEG/SE-75d67aa0-a374-11f1-ba69-f9ed3ee1e495.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/31/312a07da06e2a774ff7ffba5.webp"
 description: "An authentic hands-on review and digital scale measurement test of the JS Company Liberty Ocean B160M-ST squid rod, featuring a 75.9g ultra-lightweight glass solid tip design."
 lang: "en"
 ---
@@ -31,7 +31,7 @@ Measuring each section on a digital scale: Section 1 (Glass Tip) came out to **9
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfMTQ1/MDAxNzg4MDA2Nzc3MDI2.5YHu_R15ohSE7GP65k1j8EnGYjPt4HqRHWLvGpOwb8Mg.l99SeM-mqHmxngS_E2F3ObGZHJJkb5l3el2OryNnHscg.JPEG/SE-75d67aa0-a374-11f1-ba69-f9ed3ee1e495.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/31/312a07da06e2a774ff7ffba5.webp" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfNzUg/MDAxNzg8MDA2NzgyODQx.jzs3t2qYPBEsOff7ZkP1kcKSDmOL8nggmvNiCwrIBTcg.cx_GlxdpVWUM9MP61KxWSvpw0b5MCkz7lPL-5vNZyy0g.JPEG/SE-75d6056f-a374-11f1-ba69-e72541cb0dda.jpg?type=w800" />
 </div>
 
@@ -120,7 +120,7 @@ During the entire morning session, the glass solid tip's high sensitivity shone 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDRfMjY3/MDAxNzg4NDgyMDU2NzIy.FcaBFDKctZU1s3Na5yXNal7s9-Yuc_lIK2WknWHhDyAg.GiWC9nK-cyKj9S-i68m00vps6dIOCVkcNLyuuTlH3lQg.JPEG/900_20260901_160515.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/12/12bec9c410c98ae19bc42387.webp" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDRfMTgw/MDAxNzg8NDgyMDU2ODQ4.OFfhT9fNHooVXZJhbslusvAhcjhzI9RESp6EzhmCPeUg.l6ofhH744x1Ywm0rF6H9tKblkeRTnpDmMoP223Qn0pAg.JPEG/900_20260901_160445.jpg?type=w800" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDRfMTgw/MDAxNzg8NDgyMDk3MDc0.9S3Yuo2wsgYzMexIRM4LsFcTZD-CUA5EAe1Xa-t24R0g.PrBKLx5FzuFqZac_8YoHRYDjb0jNVUPSAKUauQisk8og.JPEG/SE-5a804650-a7f8-11f1-8e1c-b74a00081d02.jpg?type=w800" />
 </div>

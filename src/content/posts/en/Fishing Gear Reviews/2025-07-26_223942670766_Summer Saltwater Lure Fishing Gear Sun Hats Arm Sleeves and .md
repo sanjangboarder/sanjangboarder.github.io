@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 223942670766
 source: "https://m.blog.naver.com/sanjangboarder/223942670766"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA3MjJfMjA4/MDAxNzUzMTUyMzY4MjY0.QWIUIKj78e1mhHnsMtl44zo5DrrWB7WsP8FhRfmAHHIg.XtLv_JxvVPoY-BDjjZ8VwtFRXZFn0Q_Gsnq0DGrwHr4g.JPEG/900%A3%DF20250719%A3%DF141453.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/f7/f763de02f35a2fac337658d5.webp"
 description: "A product overview of essential summer sun protection apparel for anglers, including UV hats, cooling arm sleeves, and phase-change ice neck gaiters."
 lang: "en"
 ---

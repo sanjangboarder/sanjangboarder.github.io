@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 224122181148
 source: "https://m.blog.naver.com/sanjangboarder/224122181148"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMjNfMTgg/MDAxNzY2NDUyMDYxNjI1.9XLIrkHZHTRM7M6tMGGzPYkFjACBFAm23q35s9xFezog.9TQOP_aTBBnQmUgNRqE4wdD5mRr2DWiBhiZjx5HFv4Yg.JPEG/900%A3%DF1766408345436.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/af/afe63de2e5ea4473ea7cc481.webp"
 description: "Hello, this is SanjangBorder. Today, I share reference maps detailing the hot water pipes and artificial fish reefs at Seonjae Fishing Park Lure Zone for winter rockfish fishing."
 lang: "en"
 ---
@@ -39,7 +39,7 @@ Mankul Fishing noted that my previous map made the underwater reefs difficult to
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMjNfMTgg/MDAxNzY2NDUyMDYxNjI1.9XLIrkHZHTRM7M6tMGGzPYkFjACBFAm23q35s9xFezog.9TQOP_aTBBnQmUgNRqE4wdD5mRr2DWiBhiZjx5HFv4Yg.JPEG/900%EF%BC%BF1766408345436.jpg?type=w800" alt="Numbered fish reef map of Seonjae Fishing Park" />
+<img src="https://img.sanjangboarder.com/posts/0f/0f7579ec1ca899be6d3c8213.webp" alt="Numbered fish reef map of Seonjae Fishing Park" />
 </div>
 
 ​
@@ -49,7 +49,7 @@ To improve visibility further, I added a second version that highlights the reef
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMjNfMTU5/MDAxNzY2NDUyMDYxNjI3.XZb1S4jmRe18DqEQeqsg3FLb5bEUtGFn2jqOKKq_Z9Yg.zIsOwQBCxvKr0Q9aBXrEcCO6MEoX_tSZ7A_BWmkYTkEg.JPEG/900%EF%BC%BF1766452005783.jpg?type=w800" alt="Highlighted fish reef map" />
+<img src="https://img.sanjangboarder.com/posts/6d/6dc703d10b64fa95ea953df8.webp" alt="Highlighted fish reef map" />
 </div>
 
 ​
@@ -70,7 +70,7 @@ I also prepared detailed sections for lines A and E, scaled up using Gemini Nano
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMjVfMTc2/MDAxNzY2NjMyOTI5MjQw.kMUVSqf_LBk6rU1DYDPsY2GkqDm_Y6I5D0Pnl8HQA9wg.35RObUULZ64Dw5p6_1z5ihq_ByrDX7OkTEkGI0ODTv0g.PNG/image.png?type=w800" alt="Detailed view of lines A and E" />
+<img src="https://img.sanjangboarder.com/posts/12/120f2960a8d771e5df2e7375.webp" alt="Detailed view of lines A and E" />
 </div>
 
 ​
@@ -86,7 +86,7 @@ The detailed views for lines B, C, and D are included below.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMjVfODAg/MDAxNzY2NjMzMTQ4NTYy.I0yvW2wUM9qJ_Hdu4r7CwfWAO5oJFM-Yh9zyXO5l2Hkg.f0wdsa_BpWXnVjEQixqel-j6UxvLk-78pqo9Cj4rg7Qg.PNG/image.png?type=w800" alt="Detailed view of lines B, C, and D" />
+<img src="https://img.sanjangboarder.com/posts/cc/cce80e0c335c133ee9b62732.webp" alt="Detailed view of lines B, C, and D" />
 </div>
 
 ​

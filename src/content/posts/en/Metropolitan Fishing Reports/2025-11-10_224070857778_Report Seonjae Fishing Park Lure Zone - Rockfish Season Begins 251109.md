@@ -5,7 +5,7 @@ category: "Metropolitan Fishing Reports"
 categoryNo: 3
 logNo: 224070857778
 source: "https://m.blog.naver.com/sanjangboarder/224070857778"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMjM4/MDAxNzYyNzM5NTc1OTk0.AM64DJBd2gOW67oduBGB2E7gqoPNFa-QCNI24CbRFJgg.bXEgXtCUUsFCbBj_TjJv7J60GRm8OuSG8R7oLtYY-0kg.JPEG/900%A3%DF20251109%A3%DF084048.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/07/07edc13dc80f9728850a58e8.webp"
 description: "Hello, this is SanjangBorder. Today, I share my report of a weekend night lure fishing trip targeting rockfish and sea bass at Seonjae Fishing Park Lure Zone."
 lang: "en"
 ---
@@ -23,8 +23,8 @@ I wanted to do some night fishing before the colder winter weather made overnigh
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMjUy/MDAxNzYyNzM5NTc2MzA2.G_a_4Ijw5et_3JOQMjIiWIXfGgkgknhzdvicAA0MYo8g.uxVJjl6MjFvFpauAv4tuMzpf0FeBLo1Ssw5IQVRYV3wg.JPEG/900%EF%BC%BF20251108%EF%BC%BF224848.jpg?type=w800" alt="Seonjae Fishing Park office counter" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMjQy/MDAxNzYyNzM5NTc3ODA3.MMww6omnkm1NkNTM0MwokyWRKkYO3WDRJsCWZfzMPLkg.keIV1dlmQjDvQGjtCD5vDqHEX61dPNbSeiozdhWYa5Ug.JPEG/900%EF%BC%BF20251108%EF%BC%BF224851.jpg?type=w800" alt="Bungalow key and ticket tag" />
+<img src="https://img.sanjangboarder.com/posts/d2/d209846e93132f7db23ac2bf.webp" alt="Seonjae Fishing Park office counter" />
+<img src="https://img.sanjangboarder.com/posts/a2/a24115aaed1f1cdd56da13a5.webp" alt="Bungalow key and ticket tag" />
 </div>
 
 ​
@@ -53,8 +53,8 @@ I entered the facility around 11:00 PM on Saturday. The reports from the precedi
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMTMy/MDAxNzYyNzM5NTc2MDcw.n_J5v7B8K0c2Jg-7J_2JeeFpPW_aIH-cbfYlUa54bhQg.OM0uzLQm8p6FKiiEASmlm2zFhhPpGwKJyNcZsNIL2QMg.JPEG/900%EF%BC%BF20251108%EF%BC%BF234903.jpg?type=w800" alt="Two rods resting against bungalow" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMjk1/MDAxNzYyNzM5NTc2ODUx.KyZydd5jYL7rVtSogYJZABK-zip1gt42bHwNsaJHZoQg.4d8Fm-mpplMBiTEJ4ttmE_wXTAxeaaCZ3vk4CAWjU5Ug.JPEG/900%EF%BC%BF20251109%EF%BC%BF000640.jpg?type=w800" alt="Jig heads and Yamadesu worms" />
+<img src="https://img.sanjangboarder.com/posts/4d/4d6933f492c356e086b75518.webp" alt="Two rods resting against bungalow" />
+<img src="https://img.sanjangboarder.com/posts/59/5969e1352bf33d094707954b.webp" alt="Jig heads and Yamadesu worms" />
 </div>
 
 ​
@@ -64,8 +64,8 @@ While customer volume was low in September and October, more anglers are visitin
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfNzIg/MDAxNzYyNzM5NTc1NTA2.l18T8hi93yySXXmYWsusCr6NzLP-b_0BugQLpEE-23Ig.fNmFXAGxfqX6R3ckNQBOb_UGRUUxUb29-g3xcMerDfYg.JPEG/900%EF%BC%BF20251109%EF%BC%BF002423.jpg?type=w800" alt="Night view of the fishing pond" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfNDEg/MDAxNzYyNzM5NTc1Mzkx.jwPssDl39bbHVr2Q58rClQgHcM1CmK_vR_9jKFfn_cYg.GVQM0eJxf5GwiWWFA-DuObBlG-9u7TqCMN3-hneHtQYg.JPEG/900%EF%BC%BF20251109%EF%BC%BF002426.jpg?type=w800" alt="Anglers casting near bungalows" />
+<img src="https://img.sanjangboarder.com/posts/2f/2f33c534b1b695daabd21174.webp" alt="Night view of the fishing pond" />
+<img src="https://img.sanjangboarder.com/posts/c0/c06bf6eecdf7dfeb742c3649.webp" alt="Anglers casting near bungalows" />
 </div>
 
 ​
@@ -75,8 +75,8 @@ Walking from Line A to Line E, I saw about ten anglers. Many were casting toward
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMTQx/MDAxNzYyNzM5NTc5NjY0.mD49zYX6b1AWyzU2Prdd1UbjwdDQdgzW8bPrlAAr-lUg.abdoR2T8P5BltTooZvXKpSZANgMrrtZpxoSQa-WoWs8g.JPEG/900%EF%BC%BF20251109%EF%BC%BF000627.jpg?type=w800" alt="Line A net cages view" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMTI1/MDAxNzYyNzM5NTc3MDMz.WYH5qdebMjIgIrKkRdwIj44LZsb2jjE2rr0OZTwINwAg.s0unlk1qFP4Ocqfm-zS8LtMjsRt0HRBnVh7hU9EpIrYg.JPEG/900%EF%BC%BF20251109%EF%BC%BF000630.jpg?type=w800" alt="Zone B cage casting view" />
+<img src="https://img.sanjangboarder.com/posts/60/6075abe1d915bcc4a0c26774.webp" alt="Line A net cages view" />
+<img src="https://img.sanjangboarder.com/posts/85/851a2704f3a4fcc4798ffe55.webp" alt="Zone B cage casting view" />
 </div>
 
 ​
@@ -87,7 +87,7 @@ I fished from Line A to Line C but did not receive any bites early on. I focused
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfNzln/MDAxNzYyNzM5NTc3MTA2.gsr8c-fCq7fY134-pmhknbjGbMUUYk_l0_olVY6DaYIg.sGx_8rgDrmW8WgWw-4KeaGcQiO4Fc1wbdIBTUKyVCDsg.JPEG/900%EF%BC%BF20251108%EF%BC%BF234853.jpg?type=w800" alt="Casting toward Line C structures" /> (Wait! raw is `MjAyNTExMTBfNzkg` -> yes)
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMTkx/MDAxNzYyNzM5NTc0NTEw.Q9j6fGQNMdeD_W866zjlbFY4cg9Aa-m6T8az_0kwN7gg.9JJsUFujpCaVEbUarfd4xQalIhbp0vj7LRmmH7TNw_wg.JPEG/900%EF%BC%BF20251108%EF%BC%BF234858.jpg?type=w800" alt="Line C corner pocket view" />
+<img src="https://img.sanjangboarder.com/posts/18/18bc71e54d4045a2aff5c80c.webp" alt="Line C corner pocket view" />
 </div>
 
 ​
@@ -101,7 +101,7 @@ After returning from a walk around the pond, I cast close to the forward net cag
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMjM2/MDAxNzYyNzQzMjkyMjYw.nE5rgMNtM-2IwblvMJID1yKikTo0M3GfEE1U6QsII_Ug.xAeYuyaPP06QS1kfALnEstd_-O7k1mDSYEqyLpDEuSog.JPEG/SE-f693b976-bdd7-11f0-9fff-e1e5987688d8.jpg?type=w800" alt="First rockfish landed on deck" />
+<img src="https://img.sanjangboarder.com/posts/d5/d5dc670673b35605fcffa36f.webp" alt="First rockfish landed on deck" />
 </div>
 
 ​
@@ -111,8 +111,8 @@ I walked the pond twice more but did not receive additional bites. When I shone 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMzIg/MDAxNzYyNzM5NTgwMDQz.b40yMsk4c63iSz5TqM61KW-KTEER3kXJ6xZN8Gmiltsg.b2QfJNIiZk0DW4vB43xE880wiEfg5pQvPiWgMdc0jtAg.JPEG/900%EF%BC%BF20251109%EF%BC%BF031531.jpg?type=w800" alt="Night view of Line D bridge" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMTc5/MDAxNzYyNzM5NTc0NDk0.go1jkW75GpRHWwgsHQ-_V6RzRnW_A3JfTbNY6wWs7Kkg.XdxSCR3KbRovWJ2rB-jpa20BeLTwL7ecUWOLHSbrqMEg.JPEG/900%EF%BC%BF20251109%EF%BC%BF031533.jpg?type=w800" alt="Quiet pond path at 3 AM" />
+<img src="https://img.sanjangboarder.com/posts/d6/d6b5f21b45c5b1962801f986.webp" alt="Night view of Line D bridge" />
+<img src="https://img.sanjangboarder.com/posts/d0/d04a3f8391b60826d202a1b7.webp" alt="Quiet pond path at 3 AM" />
 </div>
 
 ​
@@ -130,7 +130,7 @@ The sunrise over the pond provided a scenic view.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfODYg/MDAxNzYyNzQzMzE2ODE5.l0SF5FWwxtZhMY6jc6zGZt-t3fzpFnlE9i5Ek1tsPs4g.nUpoU9xHtn4LZRAi2xiIC6InM0MrTDfTG8ZXeBaNzDQg.JPEG/SE-f696c6b9-bdd7-11f0-9fff-33d88e813464.jpg?type=w800" alt="Sunrise view over Seonjae Fishing Park" />
+<img src="https://img.sanjangboarder.com/posts/47/479643f5492adeac38d3e9a0.webp" alt="Sunrise view over Seonjae Fishing Park" />
 </div>
 
 ​
@@ -140,7 +140,7 @@ However, the sunrise did not yield a feeding spike, contrary to my expectations.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfNTMg/MDAxNzYyNzM5NTc5NDY0.uqAEVYHxq1QWDR9HQkDUz64x9D-yK7-lUQH6pBuvJWkg.NOVqL3CCGk-dOmxZqGeX9TVihEB6xvWs93vfsYdz3icg.JPEG/900%EF%BC%BF20251109%EF%BC%BF070000.jpg?type=w800" alt="Morning view of Line C path" />
+<img src="https://img.sanjangboarder.com/posts/d8/d888953b8a2de1dec396b357.webp" alt="Morning view of Line C path" />
 </div>
 
 ​
@@ -151,7 +151,7 @@ During the 7:00 AM stocking session, there were fewer than ten anglers present, 
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMjI5/MDAxNzYyNzM5NTc05Mx.tO_d80l8Kc2Q8Ki3NlVgf0mmWP2Op0hMzjKyd1aJeU4g.PW_BFW-RUjB-HjoY7Vl9y-MBw30_B3y4y5BD5tgSErcg.JPEG/900%EF%BC%BF20251109%EF%BC%BF070006.jpg?type=w800" alt="Stocking boat deploying rockfish" /> (Wait! raw is `MDAxNzYyNzM5NTc0NTMx` -> yes)
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMTk1/MDAxNzYyNzM5NTc4NzU1.scjV_d3iYMTrRJ3r_eRGW_MuyveeN-MMcH-KHNTTAVYg.LeWdswJb_dfRJceAK0Q_Y0oEAcN8MOTwygqmdi6K-eQg.JPEG/900%EF%BC%BF20251109%EF%BC%BF070014.jpg?type=w800" alt="Water splash from stocking boat" />
+<img src="https://img.sanjangboarder.com/posts/7c/7c24bf02229985ff80b3136e.webp" alt="Water splash from stocking boat" />
 </div>
 
 ​
@@ -161,8 +161,8 @@ I continued casting after the stocking session, focusing on Line C, but did not 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMTYg/MDAxNzYyNzM5NTc3ODQ0.I5dpC9Uqz-J2xScXXz6ABQ5uhIuiJWwkuRWOJ6cp3YYg.-aezYQjWWA7IBWYsyZ8T2KIQgTPDo1OHqPror4XnIacg.JPEG/900%EF%BC%BF20251109%EF%BC%BF072819.jpg?type=w800" alt="Line C morning casting view" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMjMy/MDAxNzYyNzM5NTc1MzE5.EsPC9GdRjkkVTrbQXrtk7XRysUqL8MtEGHaCkJVy6NMg.OOxbON-4Gws4qk4WXC0xMzi-DfkmTtn7HTTLcS-ohMog.JPEG/900%EF%BC%BF20251109%EF%BC%BF072817.jpg?type=w800" alt="Looking toward Line D bridge" />
+<img src="https://img.sanjangboarder.com/posts/a4/a41384b11c8943d32a6b08d5.webp" alt="Line C morning casting view" />
+<img src="https://img.sanjangboarder.com/posts/79/79587ffbb2d7488009c2ea11.webp" alt="Looking toward Line D bridge" />
 </div>
 
 ​
@@ -180,8 +180,8 @@ The net had also been removed from the Line E cage, and that area showed some fi
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMjc5/MDAxNzYyNzM5NTc4Nzg0.2l_W9os0h7Gytii8_4oKJ-Pc7NvX2wpMUZvZgW7pD2Eg.2mTIbAkIYN6OW2b0hHOuf4IHD1zhJEDtbHDLfe_Lfj8g.JPEG/900%EF%BC%BF20251109%EF%BC%BF081024.jpg?type=w800" alt="Line E corner pocket path" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMTc3/MDAxNzYyNzM5NTc3Nzcy.KILicgUfLzOlrj7TIPQ891Wn7Xa_2infQOALLR4zoGgg.CSaurEfaYqTVXMYGKYoPDkI6_dns7wzZK98IysaotwQg.JPEG/900%EF%BC%BF20251109%EF%BC%BF081026.jpg?type=w800" alt="Line E cage casting view" />
+<img src="https://img.sanjangboarder.com/posts/ef/efa1591f44a33310cee6b0e7.webp" alt="Line E corner pocket path" />
+<img src="https://img.sanjangboarder.com/posts/8e/8e8299ee601f9aa5577332ba.webp" alt="Line E cage casting view" />
 </div>
 
 ​
@@ -191,8 +191,8 @@ I also tried the steel bridge at the entrance of Line A, which is a common rockf
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfNTkg/MDAxNzYyNzM5NTc5NTA1.sp6C-ndZ9ZwV7ikfCve02g_8qWbCWT24I6uMfgOKILkg._nE-1HyPUTpYQPEceSqtqP4uXt_kdH6n6ewpCdxFoFEg.JPEG/900%EF%BC%BF20251109%EF%BC%BF082425.jpg?type=w800" alt="Line A entrance steel bridge" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMjk1/MDAxNzYyNzM5NTc4ODE1.y50Vcgq7r-M4pKSKZn4np28KCu2K92wmZ__HZ9tQpjUg.vtKa80cpMfHRkkNaQNtJa77lV_iH3trfB-u0EbxxI6kg.JPEG/900%EF%BC%BF20251109%EF%BC%BF082427.jpg?type=w800" alt="Angler casting near Line A bridge" />
+<img src="https://img.sanjangboarder.com/posts/54/54d0c5bbf04fc02f27e891bd.webp" alt="Line A entrance steel bridge" />
+<img src="https://img.sanjangboarder.com/posts/79/79c87f5d68ab5e4e0bb775bc.webp" alt="Angler casting near Line A bridge" />
 </div>
 
 ​
@@ -202,7 +202,7 @@ Finally, while targeting the bottom structure near the Line A net cage steel bri
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMjM4/MDAxNzYyNzM5NTc1OTk0.AM64DJBd2gOW67oduBGB2E7gqoPNFa-QCNI24CbRFJgg.bXEgXtCUUsFCbBj_TjJv7J60GRm8OuSG8R7oLtYY-0kg.JPEG/900%EF%BC%BF20251109%EF%BC%BF084048.jpg?type=w800" alt="Second rockfish caught near bridge" />
+<img src="https://img.sanjangboarder.com/posts/ec/ecb646f307cfa3daad83a0c6.webp" alt="Second rockfish caught near bridge" />
 </div>
 
 ​

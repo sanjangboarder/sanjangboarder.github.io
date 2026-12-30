@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 36
 logNo: 224366672614
 source: "https://m.blog.naver.com/sanjangboarder/224366672614"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MzFfMjEw/MDAxNzg1NDg5Mjk2NjQz.AixYHoGNB_MNFOzkE583pexz9WAjZnK8ihOqjbZ32a0g.PgRaWbxy6Ke4S2d1KTnf0Pn0OFuIf1sDI4oj16qRy9Yg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/39/39d88cc2014b961848786fd9.webp"
 description: "A detailed cost comparison calculating charter fees, gas money, and filleting costs versus fish market prices across White Croaker, Rockfish, Large Flounder, Red Seabream, Spring Cuttlefish, and Mackerel."
 lang: "en"
 ---
@@ -106,7 +106,7 @@ Targeting jumbo "rugby-ball" cuttlefish from May to July, with an average catch 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MzFfMiAg/MDAxNzg1NDg5MjA5MTgz.A5cFflCHW53pJN2v7c-vY1CFP84zJz7tfaNtpYS20P4g.QRWdqjtvpjnoChbnHc0PNru3dwyMWigcE1pDuCzR9oAg.PNG/image.png?type=w800)
+<img src="https://img.sanjangboarder.com/posts/37/37c4886d8d43a06440bf5dd5.webp)
 </div>
 
 ​
@@ -116,9 +116,9 @@ Targeting jumbo "rugby-ball" cuttlefish from May to July, with an average catch 
 ### 📊 Species-by-Species Charter vs. Market Price Comparison Table
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MzFfMjM2/MDAxNzg1NDg5MjU2OTQ0.MeHdfH2YDVuqvUGU9eRkEDeBT7UT6qpGqtA1-0d02qAg.2BdWmg_wMZUC3DZ8eU_OOWQiBaBn9j5G2iRu-2_qtU8g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/35/35f3909cafb6a8e6da9b1935.webp" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA7MzFfMjE3/MDAxNzg1NDg5MjY1ODk5.RdgXMi5m1hL_HS0AwNTnsWMVTEkmYhcq_d6wcmYN7xYg.uiRoq5O9rGoeg2nmyOVHmr53XDNdAaDqPwpE10uG1zMg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MzFfMTAy/MDAxNzg1NDg5Mjc2MDg3.hXM1eDe3aQMtkjPBxUG1RfMFzxqika5mJnUjs1rBU1kg.cnKZFQHCzOMUJ-wC1w9M24ekOd3DK-08CYmT7WyDF9og.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c0/c04710841b9935ffcdb69835.webp" />
 </div>
 
 ​
@@ -143,7 +143,7 @@ While I ran these numbers purely for fun, explaining why we go fishing strictly 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MzFfMjEw/MDAxNzg1NDg5Mjk2NjQz.AixYHoGNB_MNFOzkE583pexz9WAjZnK8ihOqjbZ32a0g.PgRaWbxy6Ke4S2d1KTnf0Pn0OFuIf1sDI4oj16qRy9Yg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/39/39d88cc2014b961848786fd9.webp" />
 </div>
 
 ​

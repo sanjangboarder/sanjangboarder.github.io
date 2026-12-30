@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224235583387
 source: "https://m.blog.naver.com/sanjangboarder/224235583387"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMjI2/MDAxNzc0ODMzNDk1OTUy.TnSeo3meRNh_VJSDcjzTFSJXP5CvBACvpeWKTdRDiyIg.vx6bq56ZNXtt6Q3C-LLSxIeZa1XRssaS8X6KX2fwycMg.JPEG/900%A3%DF20260327%A3%DF144806.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/f2/f202d00e68ff1478bc8d3cfd.webp"
 description: "Hello, this is SanjangBorder. To comply with the strict 3m length limits at Seonjae Fishing Park's Lure Zone Mini-Float Pond, I sourced a 3.0m telescopic float rod from AliExpress. Today, I review this 'FISHKING 3-300' 30T carbon rod, detailing its large guides, screw reel seat, rod balance, and field test results."
 lang: "en"
 ---
@@ -52,7 +52,7 @@ AliExpress rods typically arrive wrapped as shown below. Having purchased dozens
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMjM2/MDAxNzc0ODMzMjE4NTkz.bcCCIcf589wokGqphhmdb1BESDyuJLGw_mxdA3Aj5ecg.axNlCWFkDlzBWrGZB8uk0hFbY4GqlkgqAvjj3x6oDV0g.JPEG/SE-d47a2bf8-29bd-11f1-87ec-d5a8ad1c3dbb.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/64/649a412fc4f2b45b54a22c8e.webp)
 
 ​
 
@@ -60,7 +60,7 @@ Unboxing the rod reveals the included cloth rod bag. While imported rod bags are
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMjgw/MDAxNzc0ODMzMjE3NDU4._muxFid9fpwcvhlN_ZgTk7asKEngd5NpVs2AhYj5HEIg.CtgnC4Ngj2IXm49SWFup-cMAIMYoRKMLKR660G1enmkg.JPEG/SE-d47ac839-29bd-11f1-87ec-ebe81e21217a.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/85/85fbb61cd72016a81e6cdf42.webp)
 
 ​
 
@@ -69,7 +69,7 @@ The bag displays a "300" indicator representing its 3m length. The stitching is 
 ​
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMTQ8/MDAxNzc0ODMzMjQ2MjUw.w9Z5L6wEg0irldkMWk1c66Y95k_dW9aEH5elH632Ifwg.J1RtEtclF4rW3Dt0oz1Trjc1MuIEG74bgE6Po7VbLmgg.JPEG/SE-d47b647a-29bd-11f1-87ec-4f0e71e11f98.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMTI2/MDAxNzc0ODMzMjQ1MzE0.0ze3j0IWg_C_-LP9JZkxhMvuNGobeWdDsO06qnh2TZYg.1UdfIbrNL3kt375ROHjr68EMP_ywOcryAsEvhCQU1pkg.JPEG/SE-d47c27cb-29bd-11f1-87ec-13a077bb6495.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/7d/7d5da7ddce5d321ca8204fc6.webp)
 
 ​
 
@@ -77,7 +77,7 @@ The rod inside the cloth bag is wrapped in protective film. Unpeel it carefully 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfNiAg/MDAxNzc0ODMzMjc3MzI2.pcQLYR6h5lIQqIlvR1Ix5dK94L2onavbgfrD3EeSOxsg.jUwg60sfezF8MpnUTglKI65xt1cI31LFKzEDu5Fuw7Ug.JPEG/SE-d47e239d-29bd-11f1-87ec-e348a1fc1c97.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/79/7959a428de567948b8448456.webp)
 
 ​
 
@@ -85,7 +85,7 @@ The package includes the cloth bag, the telescopic rod, and a plastic guide cap.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMTE1/MDAxNzc0ODMzMzEyMzE3.9AaQFcvyEJXhoDe9xrFvm4W7zIvVNzfbUssXqWl-us8g.aHCeV0g__MGNkKl5JV5iU_-RTfGfxIxaTI_Y6CEb5hog.JPEG/SE-d47f0dfe-29bd-11f1-87ec-5363b9c22a8e.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/62/628ced9826264a0715eb8eee.webp)
 
 ​
 
@@ -93,7 +93,7 @@ The guide cap is made of durable plastic and holds the guides securely.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMjcx/MDAxNzc0ODMzNjc3MDAy.ETXEkDsdbUepm50fBQpL9yAe0rpUMcOugQS-W1GexLQg.-cl4DY-TB4xpaoKItH3QU8XktgyIY5HipXr95GVSfuUg.JPEG/SE-d48f87d2-29bd-11f1-87ec-e59a1832a1df.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/b6/b61e88db62a0491943967362.webp)
 
 ​
 
@@ -101,7 +101,7 @@ Next is the guide train. Anglers familiar with surfcasting will recognize the gu
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMjI2/MDAxNzc0ODMzNDk1OTUy.TnSeo3meRNh_VJSDcjzTFSJXP5CvBACvpeWKTdRDiyIg.vx6bq56ZNXtt6Q3C-LLSxIeZa1XRssaS8X6KX2fwycMg.JPEG/SE-d48e7660-29bd-11f1-87ec-5bfb15b9c37a.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/71/71639e4167370e6db31ceb2e.webp)
 
 ​
 
@@ -113,12 +113,12 @@ Importantly, the tip guide does not permit a Size M float-stop bead to pass thro
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfNzYg/MDAxNzc0ODMzMzg4ODMx.aJBQAtW_481P60u6dkeijo5qQJdLWR0p25JPxmHG_zIg.osPMta-XamfqPlE-sWLzcbD-PyR56EuW0gHrR3T4DY0g.JPEG/SE-d485ebd7-29bd-11f1-87ec-8d234266cd47.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfNzcg/MDAxNzc0ODMzNTE0MDI1.pZLaGl14FnIgHEWIJzmSfMGxUOOLEVJzseoDT5XgI9Ag.O7t5bRasMDctgugv3TjIdJG3NvApm5c0a2cOBPJOBAcg.JPEG/SE-d48f12a1-29bd-11f1-87ec-6792d3b1a03d.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/9b/9b7dc981a157df11bfa18209.webp)
+![](https://img.sanjangboarder.com/posts/71/713acfd5d79669b42d05a226.webp)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfNTkg/MDAxNzc0ODMzNDY5MTg0.ULEJgibi97ssXB4_ZA28BahixnMT2UsUD_-guIa9Kq0g.ufz5M0rw13_vAonkcZeISZmfgkZQCADUYHzw9VhDJvEg.JPEG/SE-d48b430c-29bd-11f1-87ec-1bc974b31e6d.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/60/6094c62672713763b87a97f2.webp)
 
 ​
 
@@ -130,8 +130,8 @@ A 3-power rating is robust, capable of landing large rockfish and yellowtail. Th
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMTEw/MDAxNzc0ODMzMzY1MjE5.tlZaV3Yd0BsPV06q1w_Hr1Yz0m6rGYGDeTXaIzu9_Zgg.t73SIXZQLgxuLez4AzxkMPqHci5WYsZUDZ0fApxbJb8g.JPEG/SE-d484b355-29bd-11f1-87ec-f120d8d81599.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMjEw/MDAxNzc0ODMzNTkxNDgx.h5PbKfo9H5CcZgWwiE14BGdCvjLdpu3GGCD5QeMOdb4g.K_cRJEb2BmJC9liEGxcFwm-ZAIilBMIgpF0SWBEyFGIg.JPEG/SE-d491f8d6-29bd-11f1-87ec-cd54cad6f0d8.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/30/30ed2c2f522d36e8eaa2c3b4.webp)
+![](https://img.sanjangboarder.com/posts/21/21d0bea19393123724a9e8bf.webp)
 
 ​
 
@@ -148,8 +148,8 @@ The seat design is clean. It includes a hook keeper positioned in front of the s
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjdfMzkg/MDAxNzc0NjAzMDg2NTY4.fQkwX8XqDn9wGw4pQINy3fBlx-518xy2tQjDHnHjx8og.7ocLM3JR6iJsaq3N0gGu0ON2Q8sV6_gNXfhpTJpu-jMg.JPEG/900%EF%BC%BF20260327%EF%BC%BF144330.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjdfNzYg/MDAxNzc0NjAzMDkwMjY5.tUtzgo8C7PIBPCcCdESZbveL0t7us-0WFAqtOTk_BLAg.dLkGF4XDRoaRtiA4ujuhlnuNBwwREDXBch-z4X9svrYg.JPEG/900%EF%BC%BF20260327%EF%BC%BF144327.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/c9/c942b59f43b310d7613670a6.webp)
+![](https://img.sanjangboarder.com/posts/6a/6ab4852409633c7c52a72111.webp)
 
 ​
 
@@ -157,8 +157,8 @@ The butt grip and cap are finished in basic black with an anti-slip texture, giv
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMTMg/MDAxNzc0ODMzMzM2MzMz.8rlRNp5-iEPUk6CLz5BVW1s-00lt_ylcNGLAamh2xhwg.TbAU3NRG9lxMteIy9JsCTnF5pqQ0uFnlvH2pZsjdGx4g.JPEG/SE-d47faa3f-29bd-11f1-87ec-77e527d769a4.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMjcy/MDAxNzc0ODMzMzI1Mjk5.P3SyzbH-X1SY_93p0m8TQiTmDX1DgucEfzT3nD8kx28g.KhAI9DXZqpED7KOn1fwYzTKDhlp9WBPu0R1xS936Sncg.JPEG/SE-d4806d90-29bd-11f1-87ec-8f4e5cb4b3fa.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/9d/9ddf974946aa8095d0b9ae2f.webp)
+![](https://img.sanjangboarder.com/posts/45/45db244f9da99624db746f25.webp)
 
 ​
 
@@ -166,12 +166,12 @@ Looking at the physical measurements: the actual rod length is slightly under 3.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMTAw/MDAxNzc0ODMzNjQ4Mzk5.mFCn9S3cL3WVsmGSDbYZySXEJHw5a0LKjDqlhTvr6Mwg.aC2hDK2c-ZXHnzQD2ZVHtaQq5gQ1dAsIliJV2VNEugsg.JPEG/SE-d4874b68-29bd-11f1-87ec-87d585152ec6.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMjc0/MDAxNzc0ODMzNjIxNTU1.tCSYApK4FgdYBPz2tycfED-KDDoB8dVl48-_caDBGiAg.xNh0ML8AQo1s6i9UlX9DS6Iofv22JRsMkUJPzMLciV4g.JPEG/SE-d4915c95-29bd-11f1-87ec-71744af50d7f.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/ba/baad462cd09dd021f9923f7c.webp)
+![](https://img.sanjangboarder.com/posts/bb/bbf279f0e7012e4d292b653c.webp)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfNTQg/MDAxNzc0ODMzNjM5Mzg5.77HxUQiz_0oXlM4QRXCIxr_3ABKxaBwzK0e1s6Kw2wwg.DYlle-zpnb1aOSrG6IRHpKoSTrcay6KBCYZMgXcDO48g.JPEG/SE-d489e37a-29bd-11f1-87ec-43270b3d617c.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/cb/cb15edc0738af5b8d7164de0.webp)
 
 ​
 
@@ -183,8 +183,8 @@ This means that while the guides are styled after surfcasting gear, the blank ac
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMjIz/MDAxNzc0ODMzNTQ4MTc2.a7HRnorrPFC5MMjP69Hg2ptvHIwolV8WsBREDQVZ1p4g.qda9SqHq2MleKGbQifbZtXlenPDrSQe1IzlTOTwDawog.JPEG/SE-d4902413-29bd-11f1-87ec-25e832fefcf2.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMTQz/MDAxNzc0ODMzNTU5MzY0.xCtGxRRyWw-_mZEL6Vr1m4Km05UXHs5UQ9wweb5JmsYg.Y5SuWa2xcrnYFA5TBlFg9xmecSpKm21LLbKkbS3fCa4g.JPEG/SE-d490c054-29bd-11f1-87ec-658c728a4642.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/3c/3c2b9f2ce756142025f3ef36.webp)
+![](https://img.sanjangboarder.com/posts/6b/6bb6d416545285cdc2faf632.webp)
 
 ​
 
@@ -204,7 +204,7 @@ This imbalance likely stems from the heavy guides. Using smaller, lighter rock-f
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMTQx/MDAxNzc0ODMzNDQzMzMx.eGmVIUeSUuDKYt-shm2VSCRolZfUEBieiBAkYjC8x1og.J7rp-O0yw0XnHuCDu1o3lzBaVnXkHfp1l0M8UnX_qXsg.JPEG/SE-d48a7fbb-29bd-11f1-87ec-f912f7f19538.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/f0/f0672c14db3abd74819fcc0f.webp)
 
 ​
 
@@ -212,12 +212,12 @@ However, when casting and holding the rod, the tip-heaviness did not cause exces
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjdfMjAz/MDAxNzc0NjAzMDg4NzM4.U5WEY9uLkZ-bZEzc0O7bUQK4w-eROi59tkVkwB_eKcEg.PK7Zy7L9S10bIVE0yPaa3LCqimI6qvJjyTzh3rQ1JJEg.JPEG/900%EF%BC%BF20260327%EF%BC%BF144754.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjdfMjUx/MDAxNzc0NjAzMDg5MzM0.tyjl8AtjykLT_tkzFz1fBxoXRtyDx67i8FVBsJCp9vAg.o0GtID_4xul-3VdWXdIpXee8OXNBNSC9mGYwBYXSCN8g.JPEG/900%EF%BC%BF20260327%EF%BC%BF144756.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/7c/7c5f9b2370b1555c6ca0c80b.webp)
+![](https://img.sanjangboarder.com/posts/36/36ed11c76580157b948c96d9.webp)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjdfMTk4/MDAxNzc0NjAzMDg1MTAx.8VLu93Qbl_t668acjvblYEWGMGj9tZboLrj8qV_mByMg.uSkfMraCRer0s5UwboqcRu8bnp4NxDYF_YM10zHHbe0g.JPEG/900%EF%BC%BF20260327%EF%BC%BF144758.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/38/384a16ff60dd66c4691251c5.webp)
 
 ​
 

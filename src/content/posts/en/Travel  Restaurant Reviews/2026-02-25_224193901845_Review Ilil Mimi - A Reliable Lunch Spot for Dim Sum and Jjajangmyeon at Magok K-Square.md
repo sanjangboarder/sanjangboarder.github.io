@@ -5,7 +5,7 @@ category: "Travel & Restaurant Reviews"
 categoryNo: 35
 logNo: 224193901845
 source: "https://m.blog.naver.com/sanjangboarder/224193901845"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjAyMDlfMjcg/MDAxNzcwNjA2NjAxNDM3.x3Zeo07_9JzcSUu-1-QnOvDU9EsCdcM6kymzVwTrMTAg.UN1-PtKknHH1VX6eulpML2_WHuXEFZ5rHom-vn5uJsAg.JPEG/900%A3%DF20260206%A3%DF114126.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/86/860ca036f0e4dc1fb8a6db23.webp"
 description: "Hello, this is SanjangBorder. Today, I review Ilil Mimi, a Chinese restaurant recently opened in the underground connection at Magok K-Square. I cover their dim sum platter, jjajangmyeon, and sweet and sour pork."
 lang: "en"
 ---
@@ -27,7 +27,7 @@ The storefront is clean, reflecting its recent opening. The name of the restaura
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMDlfMjEw/MDAxNzcwNjA2NTk4MDIx.O87okRwnx3lP5rwpvzEd6kD7FAJYCtxNJpmI1Aam2Log.8Rw23KVtA27T9JEvb0RuriHn8nkZOzq_OgaQW5AJH34g.JPEG/900%EF%BC%BF20260206%EF%BC%BF112809.jpg?type=w800" alt="Ilil Mimi clean storefront facade" />
+<img src="https://img.sanjangboarder.com/posts/57/57bd06fe4401dbcdbfbc31a5.webp" alt="Ilil Mimi clean storefront facade" />
 </div>
 
 ​
@@ -37,8 +37,8 @@ I arrived around 11:30 AM, entering right before the waiting queue began to form
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMDlfMTYg/MDAxNzcwNjA2NTk4MDM1.U3lZsNjMsB2BaxWafXSULykBj6SgVjqbjMXcrWHyY-4g.OoTJXIHFbVqFRHgJt-XABXrYyBkcrFqkGcNRA0OOeeIg.JPEG/900%EF%BC%BF20260206%EF%BC%BF112840.jpg?type=w800" alt="Restaurant interior seating view" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMDlfMTM5/MDAxNzcwNjA2NTk5MTI0.C9Xd9qovucrQyMPwWRleiljjY5YVzGNe8I0TRjAT7gIg.5jXpbaLd218FLrTjSjvCxndK0zuV5kIA7LAdC_-lXtEg.JPEG/900%EF%BC%BF20260206%EF%BC%BF112842.jpg?type=w800" alt="Main hall dining tables" />
+<img src="https://img.sanjangboarder.com/posts/2e/2e125ccae0cb1af684093da6.webp" alt="Restaurant interior seating view" />
+<img src="https://img.sanjangboarder.com/posts/c4/c41a84ca9341745f85399820.webp" alt="Main hall dining tables" />
 </div>
 
 ​
@@ -48,7 +48,7 @@ Because the main dining area was occupied, my friend and I were directed to a pr
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMDlfODQg/MDAxNzcwNjA2NTk5MDgw.KQTnFHbsO2siDD-ySVuw7KAmD7oqv8HePKsY6ybIpEYg.WrWl1jfigPpdjcHoA42fVo9Uslive6RKjEO7qihEDGYg.JPEG/900%EF%BC%BF20260206%EF%BC%BF112913.jpg?type=w800" alt="Private room table setup" />
+<img src="https://img.sanjangboarder.com/posts/75/750eae200b7c955ab73a7de6.webp" alt="Private room table setup" />
 </div>
 
 ​
@@ -58,8 +58,8 @@ The side dishes include danmuji (yellow pickled radish) and za cai (pickled vege
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMDlfMjc3/MDAxNzcwNjA2NTk4MDIy.koDOhoWxKDOnFc6sx6G4lgTdDFEgOJseTXbuHyhe5o4g._Ks5fDHlGfMG-m7CAOi9Nl7gAG4HIDreUZ3Fpm1g5oEg.JPEG/900%EF%BC%BF20260206%EF%BC%BF113107.jpg?type=w800" alt="Pickled radish and za cai sides" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMDlfNTMg/MDAxNzcwNjA2NjAwMTE3.YYCoZuA353pxeRCqD9lTpmJ2DlEs7HLGc86f0QGsgnUg.cArAPmifv5gpPhWuXXCOe-6_5F7Jd_yeyzrDofq1iG4g.JPEG/900%EF%BC%BF20260206%EF%BC%BF113114.jpg?type=w800" alt="Table condiments shelf" />
+<img src="https://img.sanjangboarder.com/posts/b9/b9a3a248c2ff3b5c897c71f9.webp" alt="Pickled radish and za cai sides" />
+<img src="https://img.sanjangboarder.com/posts/4a/4a29053fb3950f2a69d969e8.webp" alt="Table condiments shelf" />
 </div>
 
 ​
@@ -83,7 +83,7 @@ Despite the high density of guests, service was prompt. The dim sum and Jjajangm
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMDlfMTg2/MDAxNzcwNjA2NTk5MTIz.MppLz4M1ZH8YnkWhahNjzKHej1SWlSdKcMUlytHN_Z8g.8B1G0lNlIW8LK7do7dOVkt9SZHMhzvLU_ySpvOQzYEwg.JPEG/900%EF%BC%BF20260206%EF%BC%BF114147.jpg?type=w800" alt="Dim sum steam pots stacked" />
+<img src="https://img.sanjangboarder.com/posts/db/db13106b5c91f17943159856.webp" alt="Dim sum steam pots stacked" />
 </div>
 
 ​
@@ -93,8 +93,8 @@ The dim sum is served in a three-tier bamboo steamer. It was served hot, with st
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMjRfMTk3/MDAxNzcxOTAzOTI0NDU5.dpBxeTLOMteiDtdp8FuWOwRPt4adAvkfclwgqO66D8sg._4fbV0CJV4TOJ6xKmiW8gQstY4daLmGVkTBkksIcge4g.JPEG/SE-cf345dd7-0564-11f1-b5d8-aba044b74d6f.jpg?type=w800" alt="Dim sum platter overview" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMDlfMjcg/MDAxNzcwNjA2NjAxNDM3.x3Zeo07_9JzcSUu-1-QnOvDU9EsCdcM6kymzVwTrMTAg.UN1-PtKknHH1VX6eulpML2_WHuXEFZ5rHom-vn5uJsAg.JPEG/900%EF%BC%BF20260206%EF%BC%BF114126.jpg?type=w800" alt="Steamer top tier close up" />
+<img src="https://img.sanjangboarder.com/posts/99/9987f8e2f677501d62880b97.webp" alt="Dim sum platter overview" />
+<img src="https://img.sanjangboarder.com/posts/6d/6d68273d9a96b8d4bad00429.webp" alt="Steamer top tier close up" />
 </div>
 
 ​
@@ -104,7 +104,7 @@ The top tier contained chive dumplings and Har Gow (shrimp dumplings). The flavo
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMjRfMTQy/MDAxNzcxOTAzODYxMDEy.eePWkQON0KLntMSeWvbv7Lr07xge0-zYoXlXU3X1jXQg.6oQPorbroGjnDuWgLJajg47f7C7L-MJmSWQcja_8atEg.JPEG/SE-cf359658-0564-11f1-b5d8-f390b4f57f99.jpg?type=w800" alt="Steamer second tier close up" />
+<img src="https://img.sanjangboarder.com/posts/69/698c8a19be84d4e09e771ebe.webp" alt="Steamer second tier close up" />
 </div>
 
 ​
@@ -114,7 +114,7 @@ The second tier contained Xiao Long Bao (soup dumplings) with a hot broth fillin
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMjRfMTYx/MDAxNzcxOTAzODUxMjgz.g8rd0KHouAwOCErMJbfa3oB0p5H6NQplG5gpUf-BqDYg.PcI1R94nl4CU9wVsOB91uXbunks8wh_L7sGkF9p443Ag.JPEG/SE-cf3659a9-0564-11f1-b5d8-b15dbaea9a03.jpg?type=w800" alt="Steamer bottom tier close up" />
+<img src="https://img.sanjangboarder.com/posts/a8/a80b4db74cfa0414268ad1c3.webp" alt="Steamer bottom tier close up" />
 </div>
 
 ​
@@ -124,7 +124,7 @@ The bottom tier housed sweet red bean steamed buns. Personally, I do not favor s
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMjRfOTYg/MDAxNzcxOTAzOTA2NTg5.Xw9ojyXTLfIUyt0Amr2pKsz0qdHXbIDzOFu5GmVqvQ0g.3v-zRfffQCqcuSFDUGKjZ_aqD2gBxqAzvjh_h736V_gg.JPEG/SE-cf37440a-0564-11f1-b5d8-a1231d5e5562.jpg?type=w800" alt="Close up sweet red bean bun" />
+<img src="https://img.sanjangboarder.com/posts/63/630c53dac5208840e61e598c.webp" alt="Close up sweet red bean bun" />
 </div>
 
 ​
@@ -134,14 +134,14 @@ The Shumai, featuring a firm pork and shrimp filling, was the most successful du
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMDlfMTMx/MDAxNzcwNjA2NjAwNTI4.QTt1S7O_URNBDUJE40SbMss-44lf6CmN5a8aUElFpyMg._lm2NaNQHgYNYW3lPH5tSuIXR42e1I8nuEsvcQWXMG4g.JPEG/900%EF%BC%BF20260206%EF%BC%BF114223.jpg?type=w800" alt="Har Gow shrimp dumpling close up" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMDlfMTg3/MDAxNzcwNjA2NjAwNTM3.sW6wjylsoxa7RZ34iFcY5zOR0fv3dK7imjyXhLQP1UUg.wZchqF3DM26aB6hzJfeXTRefHuIpncnTQQda43PbBHQg.JPEG/900%EF%BC%BF20260206%EF%BC%BF114313.jpg?type=w800" alt="Xiao Long Bao juice check" />
+<img src="https://img.sanjangboarder.com/posts/7d/7dca45246f8c5e96e080f3e6.webp" alt="Har Gow shrimp dumpling close up" />
+<img src="https://img.sanjangboarder.com/posts/ef/efac25c738155ad1f24904e7.webp" alt="Xiao Long Bao juice check" />
 </div>
 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMDlfMTIy/MDAxNzcwNjA2NjAyMjMz.beM5Y89aM6q_lQ3dhoFhPwX5Trfmlno6U4wqkP-PJWkg.NXFrvPAm4uFYv3tvKRCrC3iEgKb5X6uATsAQHgbxrJ0g.JPEG/900%EF%BC%BF20260206%EF%BC%BF114429.jpg?type=w800" alt="Freshly cooked Jjajangmyeon noodles" />
+<img src="https://img.sanjangboarder.com/posts/eb/ebcad18ecb3054846119a3a6.webp" alt="Freshly cooked Jjajangmyeon noodles" />
 </div>
 
 ​
@@ -151,7 +151,7 @@ The Jjajangmyeon is served topped with a fried egg, a preparation style I apprec
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMDlfMjM1/MDAxNzcwNjA2NjAwMTEw.MlQ0oeyv_bMZVdyjf3QkHYcw_ssTH3aOz1l0tzoD0SQg.-xNBogKlD3EQkKWwTbw4rB8wBxNKvVXuhWoS8zKFc-sg.JPEG/900%EF%BC%BF20260206%EF%BC%BF114146.jpg?type=w800" alt="Pouring the black bean sauce" />
+<img src="https://img.sanjangboarder.com/posts/f3/f3ccc0ef3e4b2bd83ee452ab.webp" alt="Pouring the black bean sauce" />
 </div>
 
 ​
@@ -165,7 +165,7 @@ The exterior coating was crispy, but the interior pork was somewhat dry. However
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMDlfMTEx/MDAxNzcwNjA2NjAxMTAy.igrZC_zpKqJv7S48SL3W5lzCl1QQqus6eqpdRBgutKsg.kLqh1NOJ8xJQT8MKpbWPdjaPJhth0nvLTSXULiKoOTkg.JPEG/900%EF%BC%BF20260206%EF%BC%BF114726.jpg?type=w800" alt="Sauce poured Tangsuyuk plate" />
+<img src="https://img.sanjangboarder.com/posts/80/8079b5ca85d5f7310c4f861a.webp" alt="Sauce poured Tangsuyuk plate" />
 </div>
 
 ​

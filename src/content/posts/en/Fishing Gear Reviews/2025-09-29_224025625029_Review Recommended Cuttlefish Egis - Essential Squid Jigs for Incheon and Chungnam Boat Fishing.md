@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224025625029
 source: "https://m.blog.naver.com/sanjangboarder/224025625029"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfMTE1/MDAxNzU5MDYwODA4NDc2.G8KJQ3n4OoQG6gNYYYsYDVhYOnn9FfnQqTXbyqudZnIg.pTsWFC8JC9xvmFeIJU_xlhZmtNj5VU1M0erTLVym3rIg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/31/31f84afefd5106d549d03e6b.webp"
 description: "Hello, this is SanjangBorder. Today, I review the recommended cuttlefish egis (squid jigs) that are essential for boat fishing in Incheon and Chungnam."
 lang: "en"
 ---
@@ -35,8 +35,8 @@ In this post, I will introduce jigs that have consistently performed during West
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfNDMg/MDAxNzU5MDYwNzY3OTgw.Wx85ruCmdPBXYMTlB5Qa31wVC-wdkO9byYajufDLFCAg.31Oopi83iDl265__eBvK8eAQNAgpA31lo9WWFoyScu0g.PNG/image.png?type=w800" alt="Various cuttlefish jigs sorted in box" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfMTE1/MDAxNzU5MDYwODA4NDc2.G8KJQ3n4OoQG6gNYYYsYDVhYOnn9FfnQqTXbyqudZnIg.pTsWFC8JC9xvmFeIJU_xlhZmtNj5VU1M0erTLVym3rIg.PNG/image.png?type=w800" alt="Jig colors selection display" />
+<img src="https://img.sanjangboarder.com/posts/ea/eacfa0a190ef358182e7ea8f.webp" alt="Various cuttlefish jigs sorted in box" />
+<img src="https://img.sanjangboarder.com/posts/31/31f84afefd5106d549d03e6b.webp" alt="Jig colors selection display" />
 </div>
 
 ​
@@ -70,8 +70,8 @@ You do not need to stock large numbers of this model; one or two units are suffi
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfODkg/MDAxNzU5MDYxMzA5MzQ0.pRtovtIUJqOczsu8BvKdPN_cLLq3CpmsnhGggqhT0Ksg.wQkuKeI8mDKFR4WP_hz3JFLNGKHa1BUiA_Vtwt49Zucg.PNG/image.png?type=w800" alt="Yamashita Toto Sutte AJ package" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfNjQg/MDAxNzU5MDYxNDg2NDcx.CedS4Jsy58flrEPxhBqTmJ55Twc0XDIaF5loR3rUAZAg.XCKjjow8Yj2aboafYA__kIeLXtBiwURUzxxK1CHf_nUg.PNG/image.png?type=w800" alt="Toto Sutte AJ jig detail" />
+<img src="https://img.sanjangboarder.com/posts/2a/2a01099c565cf0fc6521ce80.webp" alt="Yamashita Toto Sutte AJ package" />
+<img src="https://img.sanjangboarder.com/posts/b0/b069135969e4049508dbf544.webp" alt="Toto Sutte AJ jig detail" />
 </div>
 
 ​
@@ -97,7 +97,7 @@ It occupies the third spot in my standard rotation.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfMTA3/MDAxNzU5MDYxMDgzNDg1.s01YQYsU9X8S_Iw9g_zGu1BxebNXtuunPxioKxroEVIg.te9C1jquvAsXHmUNH7KVIJ66PvXMS9E3UfnBXGlSgtUg.PNG/image.png?type=w800" alt="Yo-Zuri Ultra Laser HRM package" />
+<img src="https://img.sanjangboarder.com/posts/88/88101ba0da359381b285e29c.webp" alt="Yo-Zuri Ultra Laser HRM package" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDZfMTgw/MDAxNzU5MDYxMjY3Njc4.ACOHxpYkRR1ur-185hj_BVnMHDl4YHLtMvo9dXKerdog.imMVekL7d4BNUC_ZxFHreFIi6eV9T4YjU_XckB_cWcQg.PNG/image.png?type=w800" alt="HRM green laser jig detail" /> (Wait! raw is `MjAyNTA5MjhfMTgw` -> yes, check line 57. Let's write `MjAyNTA5MjhfMTgw`)
 </div>
 
@@ -128,8 +128,8 @@ The tinsel model performs best when the current is moving, particularly when the
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfOTEg/MDAxNzU5MDYxNDM1NTQ1.bj2QFpbfgttXHfCCHcXaVNqLtLP3CioyjnOYl23WfbAg.CUb7-mZ75d_xt-LsM9z2DKD2v7eV45eMij7rnIZr_DUg.PNG/image.png?type=w800" alt="Yo-Zuri Tinsel L6 package" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfMjkz/MDAxNzU5MDYxOTU1NTA0.VmDJvK79v1LEFOiOdac7r2Iabe1PVPAqlykcpt2fNJkg.sjIS1E-21me7Dp2cEZ6CqCgXwCtRdvP2auy46_gEADUg.PNG/image.png?type=w800" alt="L6 tinsel jig detail" />
+<img src="https://img.sanjangboarder.com/posts/97/9752ac045fb4081dc38d4f71.webp" alt="Yo-Zuri Tinsel L6 package" />
+<img src="https://img.sanjangboarder.com/posts/5e/5e803a5ef3a5f9575f8e6985.webp" alt="L6 tinsel jig detail" />
 </div>
 
 ​
@@ -159,14 +159,14 @@ While various purple patterns are available with similar response rates, the KVP
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfMTU5/MDAxNzU5MDYxNzIyODk4.Iz3HPn_P3vkzJnyTHW-R9TZACG5GJ87OCTyzL7XHlpwg.BVaKHYQAjCBUvztmDBJtM5izoFLUyP2x0Lzay1W6ZEsg.PNG/image.png?type=w800" alt="Yo-Zuri Sam-bong Purple KVPU package" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfMTYx/MDAxNzU5MDYxNjIxNTY3.3xfiirYfkdlLHmvCeHVMk7xt4p_zJ_hYS98ecJeuKisg.TERzY9Kn3rzvw0t0xasN8i2UUqKF4a9AdZzwQdKeKBMg.PNG/image.png?type=w800" alt="Sam-bong bait mounting wire detail" />
+<img src="https://img.sanjangboarder.com/posts/0a/0a1f3f8cc695609b24677e2e.webp" alt="Yo-Zuri Sam-bong Purple KVPU package" />
+<img src="https://img.sanjangboarder.com/posts/11/11b4a80e3c794c6b6a78c7c0.webp" alt="Sam-bong bait mounting wire detail" />
 </div>
 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfMTQ4/MDAxNzU5MDYxNTkwMDYx.-5HP4giddCUL0ilJy0rNTSI0WIgooY8A_0eGfX0-cBwg.2kBqaTH7lJ6UY18BYnCKAOh00EyiK49dTrWoHukkpz4g.PNG/image.png?type=w800" alt="Cuttlefish holding onto bait jig" />
+<img src="https://img.sanjangboarder.com/posts/45/45ba10a5bc4abb3c479e7fa9.webp" alt="Cuttlefish holding onto bait jig" />
 </div>
 
 ​
@@ -196,14 +196,14 @@ These alternatives show comparable performance levels. The army green and target
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfODQg/MDAxNzU5MDYxNTA2MjEz.4EXfwpxOHJh4qgYm6bpeRrrKif8cws_z9md1y30mc24g.61PjLeZ2oWi1MeJ7JRG3gMLRcu9yQVBTL851JlMu_RAg.PNG/image.png?type=w800" alt="Army green color jig profile" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfNyAg/MDAxNzU5MDYyMDM0MDE3.j2iOubvyo0FDmZjHhkxvkiuT1TIY0GMh7oBsSFskCAog._E7tGfrj5hEPHlOeJR3IorUjQ7Hc1qHWB7G1Z1PLUQog.PNG/image.png?type=w800" alt="Target shrimp color jig profile" /> (Wait! raw is `MjAyNTA5MjhfNyAg` -> yes)
+<img src="https://img.sanjangboarder.com/posts/2a/2ae30f51a6dd0269813cb035.webp" alt="Army green color jig profile" />
+<img src="https://img.sanjangboarder.com/posts/1b/1bb306dc227d7d886285cc2b.webp" alt="Target shrimp color jig profile" /> (Wait! raw is `MjAyNTA5MjhfNyAg` -> yes)
 </div>
 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfNDEg/MDAxNzU5MDYxNTU5Mzcy.FtTK3r-SAx_qSwcfBNqGq3eNc3aUCGF3t4NORW-kIhQg.f0c66LDa20r1caXtDmsjgODCTqtCYNuRRemT8Foku10g.PNG/image.png?type=w800" alt="Local brand packaging display" />
+<img src="https://img.sanjangboarder.com/posts/1d/1d84b955facf39f8eb3a81ac.webp" alt="Local brand packaging display" />
 </div>
 
 ​
@@ -229,7 +229,7 @@ These jigs have gained popularity over the last two seasons. The original Toyopu
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfMjU3/MDAxNzU5MDYwOTQ2NzMy.d3r2vkIfPyb7AkZqHjaOtNg6KwYPJMB4Pi07pNfXjkgg.qO3M_WQKK2BUUTYxbSR5dRdQy1v2wwJt8zUqAT5aPwsg.PNG/image.png?type=w800" alt="Real shrimp pattern purple jig" />
+<img src="https://img.sanjangboarder.com/posts/b5/b5a612e0f77b20be2ccf9a14.webp" alt="Real shrimp pattern purple jig" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfNDZg/MDAxNzU5MDYwOTE0Njk0.QutrkwMrewcEdeeiKx4gSBy9orGw2c3XzZFNxRQb1Pwg.p7ViRWjFFPbL1L8FeEGoULByajAuERhX2tiKkBNM49og.PNG/image.png?type=w800" alt="Real shrimp pattern watermelon jig" /> (Wait! raw is `MjAyNTA5MjhfNDZg` -> yes)
 </div>
 

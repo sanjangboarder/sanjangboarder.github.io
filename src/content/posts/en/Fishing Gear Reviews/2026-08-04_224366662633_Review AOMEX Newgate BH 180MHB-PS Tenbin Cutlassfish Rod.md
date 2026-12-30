@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224366662633
 source: "https://m.blog.naver.com/sanjangboarder/224366662633"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDJfMjM2/MDAxNzg1NjUyNjM5MzA0.M6iXevTwmLzuEERkAs0qlLg8A6N0iziRCdT52OAFipAg.hut-7kdHXD-M4UkN-PrTy8cE2_q0gM6WCeYimFyJZw8g.JPEG/SE-f179d7aa-8e09-11f1-98a8-853ff08cbc3a.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/e8/e86ea00a9fe875518a6044b4.webp"
 description: "A hands-on review of the AOMEX Newgate BH 180MHB-PS Tenbin Cutlassfish boat rod, featuring 67.4g ultra-lightweight design and Fuji Alconite K-guides."
 lang: "en"
 ---

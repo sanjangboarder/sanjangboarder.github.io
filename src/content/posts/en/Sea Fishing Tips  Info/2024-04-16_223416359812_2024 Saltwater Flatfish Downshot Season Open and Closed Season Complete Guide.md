@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 223416359812
 source: "https://m.blog.naver.com/sanjangboarder/223416359812"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNDA0MTVfMzYg/MDAxNzEzMTU2Mzg1MDE4.HZaKhUzvSiWssNrhyob9mllbR595gh5G50AGAuz2K2Qg.stIUB_1X9gLKkSUwiwqLl9RACC32bFnO4W16ShVj3p8g.JPEG/20240413214909.133.eBdSuZ0fqvxEd9R.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/c6/c6c4de32e1e6720a70dacc85.webp"
 description: "A comprehensive guide on the 2024 saltwater flatfish downshot boat fishing season, featuring early April charter catch reports from Valkyrie-ho and Ilryu-ho, closed season regulations, and tackle tips."
 lang: "en"
 ---
@@ -22,7 +22,7 @@ As spring arrives on the West Coast of Korea, saltwater boat anglers are eagerly
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDA0MTVfMjcx/MDAxNzEzMTU1MDkwMDQ3.E2TAAy6vqW741akj52mfHP3m3tA9Z_ZhFZigmEA6OjQg.tUZSLWA3hkuLW2_oADHeHMHm9q2fbRENDl9dAFZu3Icg.JPEG/20190628185511.133.was3sBrInfgk2wv.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/8c/8c26babb9eaf40e081997224.webp)
 
 [Link: Ocheon Port Valkyrie-ho Official Reservation Site](https://xn--2s2b21pgpc0m80y16e.com/index.php?mid=index)
 
@@ -52,8 +52,8 @@ Many anglers assume April is too early for flatfish downshot due to cold water t
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDA0MTVfMjYy/MDAxNzEzMTU2Mzk0Mjk0.EZmQDWD7zeroHYPUP7f_qw0ACAT3olDyaVN8-0NdjLEg.l9saYQlo1lzU-jwbL-BnGsAdLLjImTLTl9NDBQVK74Mg.JPEG/SE-ebc633d2-fadf-11ee-807c-bdf65e34eb0c.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDA0MTVfMzMg/MDAxNzEzMTU2MjQ1NzE1.hBN4zGBJPO10ZipR1neZbE-wWPenE3rx0nfbMq7OEjQg.a0xJb6-c0WP2AOS3O3ytFmW7BpRC4fMM0s9e78ezp1kg.JPEG/SE-ebc76c53-fadf-11ee-807c-c9bda7b346d4.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/0a/0a65433d75e47cf20929efa6.webp)
+![](https://img.sanjangboarder.com/posts/d9/d93cc106a9d7fd20b7e131ce.webp)
 
 ​
 
@@ -61,8 +61,8 @@ During the April 10th exploratory trip, Valkyrie-ho landed 25 large flatfish acr
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDA0MTVfMzYg/MDAxNzEzMTU2Mzg1MDE4.HZaKhUzvSiWssNrhyob9mllbR595gh5G50AGAuz2K2Qg.stIUB_1X9gLKkSUwiwqLl9RACC32bFnO4W16ShVj3p8g.JPEG/SE-ebc43800-fadf-11ee-807c-a15d0640824c.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDA0MTVfNDMg/MDAxNzEzMTU2MjMyODY2.hDLDY8m2hOvi6D0INdpPxr7hQnwGs_3DEHPRCiwVRPcg.kXTyuJqXe7CpFroRxX7UXhxKHrcngNI_eVEefQ11gvsg.JPEG/SE-ebc57081-fadf-11ee-807c-c173c9b2f12d.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/8a/8a8a49285ee18b1f386c1564.webp)
+![](https://img.sanjangboarder.com/posts/e7/e757ec446b9fc89331172ec7.webp)
 
 ​
 
@@ -76,7 +76,7 @@ Down in the South Chungnam region, **Ilryu-ho (서천 중동항 일류호)** als
 
 [Link: Seocheon Jungdong Port Ilryu-ho Reservation Site](http://www.fishingi.net/index.php?mid=il)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDA0MTVfMjcw/MDAxNzEzMTU1MDkwMDI1.EB1q4P84rg20S15c8f1yWKaAfqrq0F7Ca8qhrepSZCog.iMn4wWpWTP38Xh6LbIMtT5tiUgR0_DBlZMHmlnuNqUsg.JPEG/20200313110045.123.GtpnKEDV6UX9ajQ.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/45/45715efb6420fd5b7587dfa5.webp)
 
 ​
 
@@ -84,10 +84,10 @@ On April 7th and 10th, Ilryu-ho recorded over 20 flatfish per trip along with si
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDA0MTVfMjU4/MDAxNzEzMTU2MjY3MzYz.Gv4YPWb3UE0jLJxvW735rJHUZDcPSyEsx8Y6jPKEk7Ug.Zo-w6uQ5lVyj8UGnkltbrw7evSaWF5Gtm3RfFj-O0T0g.JPEG/SE-f2c67f47-fadf-11ee-807c-3580debdc494.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/d1/d1408a3fccfe9c76913eb004.webp)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNDA0MTVfMjQ3/MDAxNzEzMTU2Mjg8MDI1.SN4JXiYdxg-qOJaBiRAI_9joPKZS0M0glFiSRZ4Zzewg.NDKBUc798oHI98rHPs27u2EmmE8rZch22gYF5GfB6lIg.JPEG/SE-f2c82cf8-fadf-11ee-807c-0d53701b9a72.jpg?type=w800)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDA0MTVfMTY2/MDAxNzEzMTU2MzQ3NDI3.NjFBk_eP_JzEK_dQBbhaPVGykm_jNQT-Bw8D4xKUjIog.1hqaIdKiZLz8dPk-yyWjqjfP0fU1nhnSNNFRkPDWes0g.JPEG/SE-f2c91759-fadf-11ee-807c-ef4a9d3b8450.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/38/387130e70783866ecfa71f18.webp)
 
 ​
 

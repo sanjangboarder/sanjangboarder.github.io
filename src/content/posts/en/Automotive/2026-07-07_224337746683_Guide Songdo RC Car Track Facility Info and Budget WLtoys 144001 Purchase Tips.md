@@ -5,7 +5,7 @@ category: "Automotive"
 categoryNo: 43
 logNo: 224337746683
 source: "https://m.blog.naver.com/sanjangboarder/224337746683"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDVfMjk5/MDAxNzgzMjM3NzA2MDk5.wRmQnCmX8LI6Em05mzZZ_m88pCdsALR0VhR0VgiNwsEg._ACp4wBDyFguL3IEIZ73jgx-YOr0LkUB0-7qsqelUVIg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/45/45709ae18e715d3bb67885d9.webp"
 description: "A complete overview of the newly opened Songdo RC Car Track in Incheon, featuring facility layouts, pilot cabins, and buying tips for the budget-friendly WLtoys 144001."
 lang: "en"
 ---
@@ -22,7 +22,7 @@ A dedicated, state-of-the-art **RC Car Racing Facility** has officially opened n
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDVfMjk5/MDAxNzgzMjM3NzA2MDk5.wRmQnCmX8LI6Em05mzZZ_m88pCdsALR0VhR0VgiNwsEg._ACp4wBDyFguL3IEIZ73jgx-YOr0LkUB0-7qsqelUVIg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/45/45709ae18e715d3bb67885d9.webp)
 
 ​
 
@@ -83,11 +83,11 @@ Toy-grade RC cars from local supermarkets lack the suspension, speed, and durabi
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDZfMjIw/MDAxNzgzMzAwMTI4NjAw.IMhFxzUOY3ricbh_3F2QddCG4AD2cSVKw9hUOdE5xKYg.-PR9N_EVc8T3gpvGfcbSLvKl7HY9VErP2_s1oR6J5Kcg.PNG/SE-ce49613c-f68b-46ea-96a0-d8b7f80b9106.png?type=w800)
+![](https://img.sanjangboarder.com/posts/df/df7443a1c7b1a9a147ce1119.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDVfNTMg/MDAxNzgzMjM5ODU2MDUw.xhcF0-ubz_qDdgRqRJH4qiqpCkfHfwNAial7EbvIj9Ag.T3t5AZZLxcc1rgA66XN5tsn0UMeFnh-dpNAbnS9kyOAg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/a3/a3411d657faf5f198da15057.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDVfMTE5/MDAxNzgzMjM5ODA3Nzgx.f6IDfS25J-aOyT8qZKQaBt75aXPBTntNF5VvxNkfJd4g.EUpCCGlmbQ4XS7whICCE6FdMUyUMbHO3LsB736z1Q84g.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/a2/a287d51a9b9c9651d922acaf.webp)
 
 ​
 

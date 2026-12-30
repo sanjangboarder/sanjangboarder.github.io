@@ -5,7 +5,7 @@ category: "Metropolitan Fishing Reports"
 categoryNo: 3
 logNo: 224109163652
 source: "https://m.blog.naver.com/sanjangboarder/224109163652"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMTM5/MDAxNzY1Njc5MDg0Njk5.9EcXwneojj95h2F7DN4EA3qlw0V2BxHjQ-1Qv4_BfIMg.pzgbPwoqZbuptYzVR7ClKvXT-yVKJJgD_JAhoUxxiEEg.JPEG/900%A3%DF1765633756781.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/b5/b5a0ea2435aa959d73e14a86.webp"
 description: "Hello, this is SanjangBorder. Today, I share the year-end party report for the TEAM MJT sea fishing community, held at the Guro Digital Complex in Seoul on December 13, 2025."
 lang: "en"
 ---
@@ -27,7 +27,7 @@ While our past year-end parties were typically held in Bupyeong, Incheon, we dec
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMjU3/MDAxNzY1Njc5MDgzNTgx.TYlv0F59QHuatMr3ZvmBQfZ-IhnDq5xS0CPST-uc_eIg.GwJ8cIYwzvVY61uFjqff5qR7NY-w3Ekg7EKlE70llbog.JPEG/900%EF%BC%BF20251213%EF%BC%BF163619.jpg?type=w800" alt="Restaurant venue table setup" />
+<img src="https://img.sanjangboarder.com/posts/ad/ad970b709099319614a0756d.webp" alt="Restaurant venue table setup" />
 </div>
 
 ​
@@ -37,7 +37,7 @@ Our year-end events always feature a variety of giveaway prizes. For this party,
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMjEx/MDAxNzY1Njc5MDg1MTY3.J6Pvit7oUziCrlNmyD5eF2SNa7X3nu5MX0dkHNQferQg.2rCc6RDpowpkX2BphZh4Ec1VIKH_05EC9uyQL76the4g.JPEG/900%EF%BC%BF20251213%EF%BC%BF170329.jpg?type=w800" alt="Sponsor prize table layout" />
+<img src="https://img.sanjangboarder.com/posts/10/1040481f7d7e43fd1658b6a7.webp" alt="Sponsor prize table layout" />
 </div>
 
 ​
@@ -47,8 +47,8 @@ Lure gear and high-value rods from Abu Garcia were available, alongside tackle u
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMTky/MDAxNzY1Njc5MDgyMTIz.m5TD9czLUmtH3oF0CwIg7aKccgeoCYbbIsBQwnAZd1Eg.HGq4qy7lSRQ4lKCmV-GjhMc1N9ql31mxs9tvcxGQPIwg.JPEG/900%EF%BC%BF20251213%EF%BC%BF163956.jpg?type=w800" alt="Abu Garcia tackle bag prize" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMTIz/MDAxNzY1Njc5MDg2Mjg3.2Uezu71qfafY7gTaoYCCYFw-He-4iwSexJzjuF_6qqYg.V0-AHBcayJxr3goChI3p36JDgk58AzBF9Y0yY44WC1Ag.JPEG/900%EF%BC%BF20251213%EF%BC%BF163959.jpg?type=w800" alt="Startec fishing gloves packaging" />
+<img src="https://img.sanjangboarder.com/posts/47/47d25be56e9c2e95b23d04ac.webp" alt="Abu Garcia tackle bag prize" />
+<img src="https://img.sanjangboarder.com/posts/e8/e85107f45f2a8818f50f40b3.webp" alt="Startec fishing gloves packaging" />
 </div>
 
 ​
@@ -58,8 +58,8 @@ We also had four Abu Garcia rods for flatfish downshotting and cephalopod (webfo
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMjkw/MDAxNzY1Njc5MDgzOTcw.8FjyGPB-cIad9Kbar2D4gfE3TJVMaRA7ocNgPXBMBj8g.ZbaowjBW62-6oe7xbZKROO5zOVQQCSNQOa_VuqaHooog.JPEG/900%EF%BC%BF20251213%EF%BC%BF164001.jpg?type=w800" alt="Fishing rods and cooler prizes" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMTIw/MDAxNzY1Njc5MDgyOTIy.zUZiGBbczVK1Dq4pGELCnP8m-2w24rnXSLG4GRxbzEwg.hTVu-JEN8lxKzaZh0RqlmjdqIlqv0m_6J6luYmBTzCgg.JPEG/900%EF%BC%BF20251213%EF%BC%BF164008.jpg?type=w800" alt="Squid jig sets and small cases" />
+<img src="https://img.sanjangboarder.com/posts/da/dafc7da086bc6bb0ee2d3095.webp" alt="Fishing rods and cooler prizes" />
+<img src="https://img.sanjangboarder.com/posts/4e/4e623ddef566719f460d5095.webp" alt="Squid jig sets and small cases" />
 </div>
 
 ​
@@ -69,8 +69,8 @@ Arriving early, Bradley and I set up the venue, mounted the custom banner, and w
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMTgz/MDAxNzY1Njc5MDg1OTA1.5AQr95A-xqVrgOTMjP4AwRG8KDRjZN7Wz-Wi5KY51j4g.UVjBTTXXdK-l_P1aNrmscXkBL9TimgoXAYszFWMSj6sg.JPEG/900%EF%BC%BF20251213%EF%BC%BF164048.jpg?type=w800" alt="Bradley preparing banner mount" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMjk4/MDAxNzY1Njc5MDg1NDM3.JrUo456B0KS9LPaxYPhpqLVWVVCJq4qif6eNPZszO6Ug.JoYN-87zazswJS4VlqNwn99i-fLdX3N0Vy3UP0cpOAUg.JPEG/900%EF%BC%BF20251213%EF%BC%BF164055.jpg?type=w800" alt="Completed custom club banner" />
+<img src="https://img.sanjangboarder.com/posts/69/6983d1ab06b8e60c0f178966.webp" alt="Bradley preparing banner mount" />
+<img src="https://img.sanjangboarder.com/posts/4b/4b4889c7c2052e9c796d11e8.webp" alt="Completed custom club banner" />
 </div>
 
 ​
@@ -80,7 +80,7 @@ A total of 17 members attended the dinner. While our previous parties drew 40 to
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMjk2/MDAxNzY1Njc5MDgzMTA0.WWKpHB2dTkT_2gCe2ERccBI7E1npnZYFIfAn_ys-y6cg.iXcgJ4kl8-ZIJodsuTA7jRk2THypXS81PlNLKYyZsdQg.JPEG/900%EF%BC%BF20251213%EF%BC%BF183209.jpg?type=w800" alt="Self introduction round at table" /> (Wait! raw is `MDAxNzY1Njc5MDgzMTA0` -> yes)
+<img src="https://img.sanjangboarder.com/posts/69/69334694323fdc006f2afcbd.webp" alt="Self introduction round at table" /> (Wait! raw is `MDAxNzY1Njc5MDgzMTA0` -> yes)
 </div>
 
 ​
@@ -90,7 +90,7 @@ I also shared our tentative 2026 outing schedule. This calendar serves as a refe
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfODIg/MDAxNzY1Njc5MDg2NjA1.-olapI1GL6sTK1nPLe2oehXIvur0daD3sE9l9EQFN6Mg.qy-H-bi3NGQco9BrfWNXX1ohiv9qsNNk105wTieFdrYg.JPEG/900%EF%BC%BFScreenshot%EF%BC%BF20251213%EF%BC%BF171610%EF%BC%BFSheets.jpg?type=w800" alt="2026 spreadsheet schedule display" />
+<img src="https://img.sanjangboarder.com/posts/2f/2f5830801ba39f189d5cb401.webp" alt="2026 spreadsheet schedule display" />
 </div>
 
 ​
@@ -100,8 +100,8 @@ During the dinner, we distributed awards, including the "Most Outings Award" and
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMTEw/MDAxNzY1Njc5MDgyMTAx.5rjBb56QBFtTIpjX9Wy3cmDGZoIbc9qRle6zjZeKLSwg.jlHbLydAc-ToDu2yzcbGWXjzzBtaKXXzWPloh2UxI2Eg.JPEG/900%EF%BC%BF20251213%EF%BC%BF182045.jpg?type=w800" alt="Delivering awards to members" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMTEg/MDAxNzY1Njc5MDgzMTYx.bkQROzn9G45lLje4GXyC9DFLmT0vvu7gs5nbCPllqWQg.RPEvmK5pbIDetrYN3qDvSgKH5iV-8dkBARgF9R4s2YUg.JPEG/900%EF%BC%BF20251213%EF%BC%BF182109.jpg?type=w800" alt="Acclaiming award winners" />
+<img src="https://img.sanjangboarder.com/posts/1f/1fb0b12658a00440b45ff616.webp" alt="Delivering awards to members" />
+<img src="https://img.sanjangboarder.com/posts/1e/1ee41cf14e634c5cd9abfebe.webp" alt="Acclaiming award winners" />
 </div>
 
 ​
@@ -111,8 +111,8 @@ Congratulations to Bokdae-dong Eel and Bbang-i!
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMjM4/MDAxNzY1Njc5MDg0MzI3.eUfp9BxnKFYTgfY_Ea93oQsrNtcU4dvZI0Me3K6_WOog.rOpAbC0pWK2gyxE09qMtn2nl_lAGnUSQG7snjTZE9bEg.JPEG/900%EF%BC%BF20251213%EF%BC%BF182202.jpg?type=w800" alt="Bokdae-dong Eel receiving prize" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMjAz/MDAxNzY1Njc5MDg1MTEz.Yh7_YEXLIXJdttjrU39UgW8EZ1lbDrGyi4bQcZOKcmgg.I2i-mBrRlchBAsGol8ic-g-P-gWprD6DlEWydtTL_FMg.JPEG/900%EF%BC%BF20251213%EF%BC%BF182513.jpg?type=w800" alt="Bbang-i receiving prize" />
+<img src="https://img.sanjangboarder.com/posts/be/be163cd3fd453a341fed4954.webp" alt="Bokdae-dong Eel receiving prize" />
+<img src="https://img.sanjangboarder.com/posts/a1/a1409530a504802a342abea8.webp" alt="Bbang-i receiving prize" />
 </div>
 
 ​
@@ -122,7 +122,7 @@ Congratulations to Hun-i and Free-i!
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMjc2/MDAxNzY1Njc5MDgzOTEy.cwmNJ2mev5T0OSEpH__U3MVUwZNu_fC-aiPHX3GoPZMg.tzLXCPbIYbbjFE-svYz_yqHcp7FHaOHlB3tXPDXVixwg.JPEG/900%EF%BC%BF20251213%EF%BC%BF182550.jpg?type=w800" alt="Hun-i receiving prize" />
+<img src="https://img.sanjangboarder.com/posts/9f/9f4c441806dd10673dbb1710.webp" alt="Hun-i receiving prize" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfODkg/MDAxNzY1Njc5MDgyMTI5.kuRpQ81Wr6kQmwo6V3f7UM8amx7qFel77WgTBH2ja1Yg._tOD47YS4YAUNUSBYT2HLYvkYXoKD1GroKZnq-BXuAIg.JPEG/900%EF%BC%BF20251213%EF%BC%BF182641.jpg?type=w800" alt="Free-i receiving prize" /> (Wait! raw is `MDAxNzY1Njc5MDgyMTI1` -> yes, check stdout)
 </div>
 
@@ -133,8 +133,8 @@ Congratulations to Hyun-jin and Drunken Lee!
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMjIw/MDAxNzY1Njc5MDgzNzc4.YJwQchQSvDJuZs-GFlW3nL3AvXyhgfY5f29eAyEbSkIg.UQWq_VrZALpaHcjC-QKnVBKUAOKadSaU4aHiJrH-N84g.JPEG/900%EF%BC%BF20251213%EF%BC%BF182734.jpg?type=w800" alt="Hyun-jin receiving prize" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMTMy/MDAxNzY1Njc5MDg1NTIz.d-H2p5HL-yRG5_E7NpWgScktvYeoZIe8hHyx4-GANXUg.qFtr_dIH6cdaBIAla34b8JnjbNf4_5bwGMDQbbC-d4Ag.JPEG/900%EF%BC%BF20251213%EF%BC%BF182855.jpg?type=w800" alt="Drunken Lee receiving prize" />
+<img src="https://img.sanjangboarder.com/posts/0a/0a159b6bd45d6ace9e2250e7.webp" alt="Hyun-jin receiving prize" />
+<img src="https://img.sanjangboarder.com/posts/04/048b48e3163c747daa4050e8.webp" alt="Drunken Lee receiving prize" />
 </div>
 
 ​
@@ -144,8 +144,8 @@ Congratulations to Peppermint Fish and Ramji!
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfOTkg/MDAxNzY1Njc5MDg1OTM0.5QZ4OSgDAkkAZtniUtXvEgEy_O6raYk0RWIX4gnKJq0g.r3eyZ7VTLwMDx1epvyBezfASkgxNbW3GC3AnLeehUJEg.JPEG/900%EF%BC%BF20251213%EF%BC%BF183549.jpg?type=w800" alt="Peppermint Fish receiving prize" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMjMw/MDAxNzY1Njc5MDgyMTEy.tmziqcxlybqqfIbGwHUBptJOzqoxaAsF96imG1pBo-sg.xPuhVzFvIAE1o0VKqqJhkHatUuF7bEurmkfprwgbMcMg.JPEG/900%EF%BC%BF20251213%EF%BC%BF183010.jpg?type=w800" alt="Ramji receiving prize" />
+<img src="https://img.sanjangboarder.com/posts/b1/b1935d12a4a74066b339e303.webp" alt="Peppermint Fish receiving prize" />
+<img src="https://img.sanjangboarder.com/posts/44/445f8bde3cff6bed49779743.webp" alt="Ramji receiving prize" />
 </div>
 
 ​
@@ -155,7 +155,7 @@ Congratulations to Guk-il and Handsome Potato!
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMTc0/MDAxNzY1Njc5MDg0NTEx.wW5ru6G7zWVdUubckFMkY6zazS4SJo6XcX5i0oZF9NQg.CYsSmBIexpCWrCoB6af3MLLB7_3tG7q1Pnxv8TP1E0og.JPEG/900%EF%BC%BF20251213%EF%BC%BF183610.jpg?type=w800" alt="Guk-il receiving prize" />
+<img src="https://img.sanjangboarder.com/posts/74/74da7e05b50f8f5019893f41.webp" alt="Guk-il receiving prize" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfNTUz/MDAxNzY1Njc5MDg2MDgz.D7HYg5AH5A7P2DsCja6EHsqx5m3jcRh2Nc8iXxwfUEsg.k6uSSLjdF7pGdZA8K2C0tW3VCWQGNhTG_EYdxZ2uvaAg.JPEG/900%EF%BC%BF20251213%EF%BC%BF183709.jpg?type=w800" alt="Handsome Potato receiving prize" /> (Wait! raw is `MDAxNzY1Njc5MDg2MDgz` -> yes, check stdout)
 </div>
 
@@ -174,7 +174,7 @@ Including Iseya Yusuke, who arrived slightly later, we captured a group photo to
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfMTM5/MDAxNzY1Njc5MDg0Njk5.9EcXwneojj95h2F7DN4EA3qlw0V2BxHjQ-1Qv4_BfIMg.pzgbPwoqZbuptYzVR7ClKvXT-yVKJJgD_JAhoUxxiEEg.JPEG/900%EF%BC%BF1765633756781.jpg?type=w800" alt="TEAM MJT members group photo" />
+<img src="https://img.sanjangboarder.com/posts/ce/ce9bb0f473b2be6c692fd67a.webp" alt="TEAM MJT members group photo" />
 </div>
 
 ​

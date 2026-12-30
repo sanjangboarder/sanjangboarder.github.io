@@ -5,7 +5,7 @@ category: "National Fishing Reports"
 categoryNo: 33
 logNo: 224365477393
 source: "https://m.blog.naver.com/sanjangboarder/224365477393"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDJfNzUg/MDAxNzg1NjI2NjM0NTU5.CmdvjObNFY50DbTt-JstJsTKUx1IU8t9BTanMDyxR1sg.WBe8AqxfIVmTPhPHK-NE-ABmncRSHmEGMfDUW6NPv-wg.JPEG/900_20260801_054858.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/0d/0d84870fa0e196873ea31f30.webp"
 description: "A summer boat fishing report targeting giant white croakers off Mageompo Port aboard Jayeon Fishing during the August TEAM MJT club outing."
 lang: "en"
 ---
@@ -22,7 +22,7 @@ On August 1, 2026, I joined our **TEAM MJT Fishing Club** for an official monthl
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDJfNzUg/MDAxNzg1NjI2NjM0NTU5.CmdvjObNFY50DbTt-JstJsTKUx1IU8t9BTanMDyxR1sg.WBe8AqxfIVmTPhPHK-NE-ABmncRSHmEGMfDUW6NPv-wg.JPEG/900_20260801_054858.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/0d/0d84870fa0e196873ea31f30.webp)
 
 ​
 
@@ -36,7 +36,7 @@ On August 1, 2026, I joined our **TEAM MJT Fishing Club** for an official monthl
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDJfODEg/MDAxNzg1NjI2NjM3MDcw.Qd_lvT3sHPzJzMIf8UpO38K73b5jNvfgIvyD-duhDQEg.gTufqwF5CGwFL-Yt9UDcIKHREnldAmJ0UJo-S6PFUgwg.JPEG/900_20260801_054832.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/09/091ba2d8293a95fe8352ffb4.webp)
 
 ​
 

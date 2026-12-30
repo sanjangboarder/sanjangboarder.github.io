@@ -5,7 +5,7 @@ category: "Metropolitan Fishing Reports"
 categoryNo: 3
 logNo: 224280536553
 source: "https://m.blog.naver.com/sanjangboarder/224280536553"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMjMg/MDAxNzc4Mzc0MzY3NDYw.HIvtBq1dHBwzVBccPWl3xBxGxYlBhuF1nDg8cYoYMXcg.LkxRyLCjT6MKxAc6Roa411hH7svV977uOakINlUo2egg.JPEG/900_20260509_103157.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/fb/fb71813d3a67d245f5baeb7d.webp"
 description: "Hello, this is SanjangBorder. I booked a quick half-day boat fishing trip at Incheon South Port on the Kukje Yuseon Happy-ho. Living in Songdo, South Port is very close and easily accessible from Seoul via the 2nd Gyeongin Expressway. Today, I share my experience catching rockfish, flathead, and witnessing a massive 80cm sea bass catch."
 lang: "en"
 ---
@@ -26,7 +26,7 @@ Here is the South Port Amusement Pier, a highly popular harbor for Incheon boat 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMjQy/MDAxNzc4MzcwMDgzMDg0.uyxIx5HgyKTI2c1VVmaWzn1DCO692579dEcaBvc534Qg.yD-9XTW5oW9he5SoaxpM3MkfRpc9t0Mn__lsKHdH5-Qg.JPEG/900_20260509_051208.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/bb/bbce31eed74323cbfcfaa349.webp)
 
 ​
 
@@ -34,8 +34,8 @@ For those taking half-day charters at Incheon South Port, the harbor staff opens
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTY5/MDAxNzc4MzcwMDc3MDQw.zs1s84Xs7QewGhleFLM9XNITcnLVr_joxopABjpPfI0g.M0g4SaZ63Ir_eUkhgwA9wwJsml47zakYJuahBsmDoicg.JPEG/900_20260509_051231.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMjk4/MDAxNzc4MzcwMDgwMjU3.VQ1VEgf3EcwBM-cxYXtVsLoYi2tz5GJPMmDMuX4Wzt8g.LbPLPR0PBjihX2vxamvNaG-f1Jr-VsFC0CbQ50hZZt0g.JPEG/900_20260509_051206.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/d9/d9dd3a86cefa2edc93383218.webp)
+![](https://img.sanjangboarder.com/posts/e3/e3767e9ccc76e3365c04c935.webp)
 
 ​
 
@@ -43,7 +43,7 @@ The first step upon arrival is filling out the boarding manifest. Stop by the Ku
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTcw/MDAxNzc4MzcwMDc4MDI4.ssRFls_aq3nJkBR2CbGQrGsnubvBc2J6ONkvqj8Vbtkg.VJhytYfqjWNaw_g-A526KknB1TuPPDDh4t02EvCDqvMg.JPEG/900_20260509_051324.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/45/4513dcc458ebe5e244cd36c5.webp)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTIg/MDAxNzc8MzcwMDgzODI1.dFaQmH1p0XilBMIrvvsKTkLYt4tj4F-UMqblRCX2U4cg.OaRQP5MiFsH5N4w4Smzx_sQJKPhqDNGjPp72fJ-kQRog.JPEG/900_20260509_051428.jpg?type=w800)
 
 ​
@@ -52,7 +52,7 @@ For beginners or first-time anglers, Kukje Yuseon's experience courses are well-
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMjQg/MDAxNzc4MzcwMDgyNTMy.tevKwZDyaJ4AhupeSj8OGs7X4pvEQgRVQxFCM_eFzYgg.iXmWVP471L-d3mqrYCyDLiX5JoXwkDZdg0u5oebiTWEg.JPEG/900_20260509_051421.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/87/8769f4f7dae7d2af355b1f21.webp)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTgg/MDAxNzc8MzcwMDgwMjA2.RwPk_F82auyLCcxUg7znsuOMKKUsgkMX2C2A_VSXCwAg.uU8LpRAHHEP2SzMeQ0oASaPZIZqC6BYe2rbYmsVopXsg.JPEG/900_20260509_051435.jpg?type=w800)
 
 ​
@@ -83,8 +83,8 @@ The boat I boarded is the Happy-ho. It is a large, stable vessel.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMjk4/MDAxNzc4MzcwMDgyMjg4.GLAnDudQQlXB9IBMCJWgMDLxAUVkrRnqMFmYU8OAgzYg.z0Gun5MIEbQsdU1JaGa3Ei3Uyz96Lpi6-jRMTaDOEzQg.JPEG/900_20260509_051705.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfNzMg/MDAxNzc4MzcwMDgwMDg2.jUzvGMSNLfuyMuGLB7I54WvtrQUmCOThdO6hL8U6t_Yg.IVT208jxA7j5YZyoyscVGwPwWyJ0a53LHKQ4xdg-7_Qg.JPEG/900_20260509_051735.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/5a/5ac45ea5b19b3d2176310566.webp)
+![](https://img.sanjangboarder.com/posts/f7/f7834cc55900ad820f11572a.webp)
 
 ​
 
@@ -92,7 +92,7 @@ The gangways are wide, and the cabins are kept clean and well-ventilated. Since 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTIy/MDAxNzc4MzcwMDgzOTM1.hyoQiEvMinJN-fSsOFwth_xFeLGEeDEjpqIpVmRk7n0g.4frJEpXX11c56MYpQDGzry-q63xKLr3wy2Bf2O22dTUg.JPEG/900_20260509_052207.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/69/694184347aaa6d9fe9aa6e8a.webp)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMjE1/MDAxNzc8MzcwMDgyODk3.0XW_KiZmFsy7p5umxKhOlKYHFUqbiQSKyR2NAWZbVTkg.LHCcW1GuUD1GF8oF0xPWJMFl967wg2N4zFBZMCvZnf8g.JPEG/900_20260509_052142.jpg?type=w800)
 
 ​
@@ -105,8 +105,8 @@ The bow pulpit has 4 rod holders and stairs leading up to the wheelhouse.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMjgz/MDAxNzc4MzcwMDc4ODgx.q2Ob9yevqfVznL2rkEAXBXKHj8Syg5Lz5xYOdOEwclYg.injv6fUQZSB3cr0hAj5XBrdvmR378wK6LveMmIZHoDMg.JPEG/900_20260509_052215.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTY3/MDAxNzc4MzcwMDc3NDcz.0pYrwFtfA778R2MUN1RjYZAOr2VbC-jYxWR8j9GQh8sg.zTk3Y2ul8EnKSgv0h6tc85Ozn00FCZYz-xW4jGaTVQ8g.JPEG/900_20260509_052219.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/7e/7eda8d252e3614a5c26959ab.webp)
+![](https://img.sanjangboarder.com/posts/bf/bf126cc009c6443be46b3489.webp)
 
 ​
 
@@ -115,7 +115,7 @@ The starboard side has stairs leading to the upper deck. The second floor featur
 ​
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTA0/MDAxNzc8MzcwMDc4Mjk2.s2uYN5055ll4vXTD6xM89pq6JQrBtI8fmYTyhyoZ5DQg.K5Ga95bLme7pqEmXK9WF6f0hc41EBqDx3fRZE6Kzcfog.JPEG/900_20260509_054517.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTc4/MDAxNzc4MzcwMDgxNzI2.t0YOXMkVyoylyF6Q2iPiHL8EVgIvuVb-VzQmG2JZJnwg.paq0Q0DfbqAXGfDEuhw-6JxICuP2HcnuEfbiIbRd7TEg.JPEG/900_20260509_054526.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/53/53fa55c0a53b26921999dcc3.webp)
 
 ​
 
@@ -123,7 +123,7 @@ Seating on the Happy-ho is determined on a first-come, first-served basis by pla
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMzAw/MDAxNzc4MzcwMDgwMzE5.Y0KVxCKe7Gv9hmuLXGeWdc8RaW0ABqiVi8H-uJWV3zwg.TGNk6uUcgc7cDhpgPzPgiYrOEWql1OezIgnwZicI7gEg.JPEG/900_20260509_052139.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/da/da25de957560e8ad7298ecee.webp)
 
 ​
 
@@ -157,7 +157,7 @@ After setting up, I enjoyed a hot bowl of ramen prepared by the galley chef. It 
 ​
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTM4/MDAxNzc8MzcwMDc2NTI0.ALGJgGrw8grk7-IqU8rS9UaxZfS9YIe5pZuGnQ730c0g.3a4a5CJnNcJYP_UUXWjSzLz37ZZHdUWoIHbQDcAeHf0g.JPEG/900_20260509_053336.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMjc4/MDAxNzc4MzcwMDgzMTI0.7kzgzPfDDrMNFETs6xL1gb7gHFJn5qYSYhlghynh5cIg.zJ9_MJSSc8hqfI9bnFeI7p4_VvmyGiYq9YRRRxwF-eog.JPEG/900_20260509_053338.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/ab/aba6a20f55f274ca51f5af42.webp)
 
 ​
 
@@ -181,8 +181,8 @@ Having prepared my gear, I dropped my rig to the bottom as soon as the captain s
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDlfMjc4/MDAxNzc4Mjk0ODIyMDY0.621RoQcm2RSF5989AcOClf6VW7nFGmk3XdLsfs9dsw0g.NLazGXozNQq2IbvbFDlxR8RPkZvXWBcbnqv9BTMyn-sg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDlfNjMg/MDAxNzc4Mjk0Njc4Mzg1.k3MUfUkzxeGQL8z8oBVHRY2A2vbxH7lMhVV51L_WIEQg.OzrqFtY0w4ubea43Q57SGNHBUG8Q8jKIBsSHmwISHLIg.PNG/SE-b0bc24f2-1334-48d5-9b54-50b757fb9b07.png?type=w800)
+![](https://img.sanjangboarder.com/posts/f8/f888c6fabd0d48d5cbfa1cfd.webp)
+![](https://img.sanjangboarder.com/posts/a0/a0d73ea2bdcb8853ad6868a9.webp)
 
 ​
 

@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 223971397137
 source: "https://m.blog.naver.com/sanjangboarder/223971397137"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA4MTVfMTQ3/MDAxNzU1MjMyMDY4MTU3.ev1IaoV--QWeJ6wbO-knJNpAy6KGaQaFRO-urNCTRbog.8Mm2SnsTd9QJarQ7XF59NA6xiGcMVTQZVXtTvPRalwgg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/ee/ee7f441f82d0c05901057fe4.webp"
 description: "A buyer's guide comparing entry-level vs. high-end professional cutlassfish lure rods, reels, and lines for the 2025 season."
 lang: "en"
 ---

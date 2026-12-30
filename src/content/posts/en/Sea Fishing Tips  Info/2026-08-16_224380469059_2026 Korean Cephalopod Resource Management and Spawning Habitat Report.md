@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 36
 logNo: 224380469059
 source: "https://m.blog.naver.com/sanjangboarder/224380469059"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfMjUg/MDAxNzg2NzcwODU5Mzg3.kXHu-JCRGqhCfRHK1R7ifIpr7I6HQNA-bdaiD_zDVWgg.pM29wa5OccF9J7bsCurH1PbGN7Jkm-f8Mcgz6ITKmasg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/31/31e892ffa6b252bba1bb01cc.webp"
 description: "A comprehensive, detailed report examining 2026 restocking release numbers and spawning habitat shelter construction projects for Webfoot Octopus and Cuttlefish across Korean West and South Coast regions."
 lang: "en"
 ---
@@ -17,8 +17,8 @@ lang: "en"
 Hello, this is SanjangBorder.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfMTQ5/MDAxNzg2NzcwMDI2NDI0.rF-rhpnd6WLG4FAiLjl0nU02nkWPCuZy3pGhL48YDWgg.28fPeFf7xjE7X1k1TYpiBOH6xDafKlY2WaVX0XQ-HjUg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfMTU1/MDAxNzg2NzcwMTE3NjU1.PWhIUKvsAGhzYa6P5uhMVlHuPdcoa6Jg0wyLdL1iC_gg.1NE-Kid7GhvWc3KJboWwOAyrkBQBZAa-fb_KIz0gywYg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/81/815d3868afb58b5f0a9a960f.webp" />
+<img src="https://img.sanjangboarder.com/posts/30/30f87f9812c37a954dd70cd5.webp" />
 </div>
 
 ​
@@ -28,8 +28,8 @@ Ahead of the September 1st opening of the autumn cephalopod fishing season, loca
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfODIg/MDAxNzg2NzcwNTY2ODAx.5GF8q7bv5PZjcACnRKEChYNSNy8kRZYNjLu_a9nQsfwg.ucfVRO9KD2vlZUr6r9xeWjyti03REJ1a7ZJz4tQEG38g.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfMTk5/MDAxNzg2NzcwNTk2Nzcw.mksgulhMXDTNxq631XJ_g2D53lojSisn2xE5vW0yilwg.YlAInmMmkl1H1QHrnsbzriL1guW6eX26kE6yt9d7angg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/34/34f96438e3e70c9a46ce819f.webp" />
+<img src="https://img.sanjangboarder.com/posts/d9/d919f3290e4a9c3195205883.webp" />
 </div>
 
 *June 24 Herald Economy*
@@ -37,7 +37,7 @@ Ahead of the September 1st opening of the autumn cephalopod fishing season, loca
 ​
 
 <div class="single-image">
-<img src="https://shop-phinf.pstatic.net/20260617_208/1781679584224wlSHF_JPEG/115812379177727810_1086594338.jpg" />
+<img src="https://img.sanjangboarder.com/posts/37/37d36d86b61127665317c743.webp" />
 </div>
 
 ​
@@ -47,7 +47,7 @@ Ahead of the September 1st opening of the autumn cephalopod fishing season, loca
 **Jeonbuk / Gunsan Sector**
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfMTI0/MDAxNzg2NzcwMTA3MDYy.iWXpMqgl6-IIdV139tpd9KGB32h4hoAJkftOxre3lTkg.lTuGWKdY499P4Em9cpeNsI1pMePGF7baPbF_0uJ3x8kg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/01/0187f81bd2751766933ca9e1.webp" />
 </div>
 
 Jeonbuk cephalopod points are practically centered around Gunsan, so I focus mainly on this sector. Overall, both octopus and cuttlefish release quantities have increased. Following a terrible yield two years ago and a mediocre season last year, Gunsan's appeal as a top squid destination had somewhat dropped. This year, local organizations protested to protect natural octopus spawning grounds and made efforts to establish additional breeding grounds.
@@ -62,8 +62,8 @@ Jeonbuk cephalopod points are practically centered around Gunsan, so I focus mai
 | **23년** | 70,000 | - |
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfMTQz/MDAxNzg2NzcwMjM4OTEw.2DAWrZVetIcFsFJyltbIXwEQTRGg3Wqwwiuz2BWuVPcg.lbfyBSxg1i2P6HkFwRo4sxZ1zWG9lbaDnrddvrwVN4kg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfMSAg/MDAxNzg2NzcxMTIzNzI3.tog_s9nSPqRs_KYSjX8CUlZGUBuzAmRGYQUN27F0DRgg.p6pDgTmybS4aT8ZM85pNTFFVyDDahTN69W2C1CpFFx0g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d7/d7cd707631bdefced3123df6.webp" />
+<img src="https://img.sanjangboarder.com/posts/33/3327fce5a44f6e9fcc6c925f.webp" />
 </div>
 
 ​
@@ -73,7 +73,7 @@ The standout figure is that cuttlefish were released in massively increased numb
 ​
 
 <div class="single-image">
-<img src="https://shop-phinf.pstatic.net/20260805_14/1785897474294CUPTI_PNG/40519212254241722_661831044.png" />
+<img src="https://img.sanjangboarder.com/posts/68/68709197258be7debe9d8fa9.webp" />
 </div>
 
 ​
@@ -83,8 +83,8 @@ Webfoot octopus releases took place mainly off Buan, Gunsan, and Gochang. Hopefu
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfMjEw/MDAxNzg2NzcwMDcxOTc1.5sRIWYGz1SMZOdX9at4q4MCWC0lrvlG7O0t5FJs8ESsg.bpBdXp1x7cXnclkvpfl6kNDjexV0q8_emPSSv55NCzog.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfNTYg/MDAxNzg2NzcwMDkxNTUx.xdlapahu194DJ7zzHzEe8Kk1TzgP_gpyC199kumDgW0g.OTDoEwe4IH4pBYWUAHNShAEvBuo3IKQ02JWYzEKne5Ug.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d5/d576eb3953f03f9ed76d0dd8.webp" />
+<img src="https://img.sanjangboarder.com/posts/53/530648098673718c52de5f88.webp" />
 </div>
 
 *June 18 Marine Leisure News*
@@ -92,7 +92,7 @@ Webfoot octopus releases took place mainly off Buan, Gunsan, and Gochang. Hopefu
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfMjUg/MDAxNzg2NzcwODU5Mzg3.kXHu-JCRGqhCfRHK1R7ifIpr7I6HQNA-bdaiD_zDVWgg.pM29wa5OccF9J7bsCurH1PbGN7Jkm-f8Mcgz6ITKmasg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/31/31e892ffa6b252bba1bb01cc.webp" />
 </div>
 
 ​
@@ -102,7 +102,7 @@ Webfoot octopus releases took place mainly off Buan, Gunsan, and Gochang. Hopefu
 **Jeonnam Sector**
 
 <div class="single-image">
-<img src="https://shop-phinf.pstatic.net/20250923_67/1758615488726RmT4e_JPEG/33177422856803797_1867523548.jpg" />
+<img src="https://img.sanjangboarder.com/posts/41/41605f538cde8f0fcc4e22e3.webp" />
 </div>
 
 In the Jeonnam sector, octopus release quantities increased compared to previous years, while cuttlefish dropped slightly.
@@ -117,9 +117,9 @@ In the Jeonnam sector, octopus release quantities increased compared to previous
 | **2023** | 200,000 | 60,000 |
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfODkg/MDAxNzg2NzcwMjk2NTM3.tYShDhwBCoHL_ggL7SO-j3agu2B0XTfYM26dmPtX7cEg.tPacw3St7XEE5iFqVv2_270UO0NUVjPoNMA8myC8DSsg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfMjIz/MDAxNzg2NzcxMTUwMTE3._h6hb35ZZVehdvjSfeaVbOMF4p9v3Z20d2DlrORBXo4g.x-Y-Ts80rNwwp8nUCX6YVBMXz7e1PwjjWtXkrkbe_zkg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTZfMjQ4/MDAxNzg2ODc1MjI0Nzg0.hwOI2jGg52DtTMutzOytd7qhmux7XdE0zR0xtwminE8g.V5qq2HH3eN7y_PUhyZmc1FgBTykKTI1xFH4ma2dBrJ4g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/06/06c20eb8dd642d8435be432a.webp" />
+<img src="https://img.sanjangboarder.com/posts/18/1836aa6593368e64f0a3814b.webp" />
+<img src="https://img.sanjangboarder.com/posts/7c/7c2748fd2d5ac40b8f82ee15.webp" />
 </div>
 
 ​
@@ -129,8 +129,8 @@ The Jeonnam sector sees the lowest percentage of visiting recreational anglers c
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfMjYw/MDAxNzg2NzcxMzcwNTMy.oXxex8MObfHGScdGdLPJstdLraDjFRnHrarcsg9aNt0g.OlqwAr4HfrjtHnEkxfkAogKpLF7pkxRuHQz4gJ9U-WIg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfMjM1/MDAxNzg2NzcxNjE4NzAz.p_RzhbXXNJl23y-54AoQ2t0tm_x4RDO9jgEesqcHRgkg.FgPHRJr8eSmfz2vlShYmC5tXByx88smRL_squCRlpJgg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/2a/2abf8d6de6a7ecec7bd9f103.webp" />
+<img src="https://img.sanjangboarder.com/posts/e3/e3ab638412533df0b6b2eb16.webp" />
 </div>
 
 *June 23 Nanum Ilbo, Sports Seoul*
@@ -140,7 +140,7 @@ The Jeonnam sector sees the lowest percentage of visiting recreational anglers c
 ---
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfMTIx/MDAxNzg2NzcxNDA4ODYz.KcK5b90kOrPZaDrvkmYZYJjL3pUEaGfBeX1gPSshqjIg.dfBt_DdxuiC07lxqUlCp50yUvNdLZc8EHVkPl9I9ZhQg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/bc/bc1d9aa035e0c2873600e3b8.webp" />
 </div>
 
 Overall, the 2026 cuttlefish and octopus fry release projects stayed at similar levels to previous years, so there are no massive anomalies. Instead, I am paying close attention to the fact that **spawning habitat shelter projects expanded drastically this year**.
@@ -150,7 +150,7 @@ Overall, the 2026 cuttlefish and octopus fry release projects stayed at similar 
 I summarized the data in the table below. Combining Incheon and Gyeonggi province, approximately **620,000 spawning shelter units** were installed. Personally, I hold higher expectations for these spawning shelter projects than for simple fry releases. If Incheon outpaces Chungnam waters in total catches this year or next, the impact of spawning shelter projects will be a factor that cannot be ignored.
 
 <div class="single-image">
-<img src="https://shop-phinf.pstatic.net/20251029_275/1761697093251jgpdj_JPEG/95830025521743541_291212056.jpg" />
+<img src="https://img.sanjangboarder.com/posts/09/09765e4f66624c4663699526.webp" />
 </div>
 
 ​

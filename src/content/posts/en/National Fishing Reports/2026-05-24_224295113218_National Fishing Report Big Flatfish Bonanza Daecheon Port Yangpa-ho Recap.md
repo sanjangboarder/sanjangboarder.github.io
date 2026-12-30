@@ -5,7 +5,7 @@ category: "National Fishing Reports"
 categoryNo: 17
 logNo: 224295113218
 source: "https://m.blog.naver.com/sanjangboarder/224295113218"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjkw/MDAxNzc5NTk5MDYzNDE2.xAiaHVEGlH9SL_yzVr8sG6iYeOadY0tQyQg_-j8nRYYg.BAr7ZiwGO9Sud7As4lU-fg3yAumowfrKwFKerseaqgsg.JPEG/900_20260523_142031.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/90/90c9b6af1ada4d206bba8caf.webp"
 description: "Hello, this is SanjangBorder. After landing two big flatfish last week, my spirits were high. I headed back to Daecheon Port to ride the Yangpa-ho with fellow TEAM MJT members. Cephalopods and big flatfish involve high elements of luck, so I kept expectations low. In this post, I share my recap landing a personal record of 5 flatfish."
 lang: "en"
 ---
@@ -23,9 +23,9 @@ We stopped by Daecheon Port's Hi Fishing shop to fill out the Yangpa-ho boarding
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjIx/MDAxNzc5NTk4OTMxMzgz.VLJfzWbydZiDuNsakBTz6EA2Ai5-ASJ4yh1r8bn8HPog.k7PuIA8hkKWI522gharWusU48FhiKurygvprAAVo2V0g.JPEG/SE-567d112f-5716-11f1-b0e7-53ed09714036.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/6b/6bfaf47da4172b177c4116eb.webp" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjEy/MDAxNzc5NTk4OTIwODk6.vmRuJoJ9Z9nUZCYAAjkfL6pbkRhyLceZ5bQ8uzMiogwg.rw3CI-CJKIt8Q_JLwfvuOjzWeRERlFGdU_9OUmfJVbgg.JPEG/SE-567e49b0-5716-11f1-b0e7-efb39a00d744.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMTk5/MDAxNzc5NTk4OTIwMjIy.w6wraUhleT0uSNjzviUNoFwVC0zp0my6GXgGZgF2WAUg.IdibXeB4ZjusnBkZ9Rf1wrpT1g-yHc4LcZRpD6Gj92Eg.JPEG/SE-567ee5f1-5716-11f1-b0e7-fb22c6a70be3.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/28/282bd23033e61dbcfc96b69f.webp" />
 </div>
 
 <div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Hi Fishing</div><div class="map-addr">330 Daecheonhang-ro, Boryeong-si, Chungcheongnam-do</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Hi+Fishing+330+Daecheonhang-ro%2C+Boryeong-si%2C+Chungcheongnam-do" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
@@ -37,7 +37,7 @@ Since the shop is a short distance from the slips, we parked at the public lot a
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfNjkg/MDAxNzc5NTg4ODk5MzA5.A1em7i7Idzj9ad14ON4_oKVvn8q7P0FVlFN_9VPeCKUg.Z99u0CbZEsagmoyj76-4N0VRZoB5ZmVo8zqs_vTRnskg.JPEG/900_20260523_041318.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/28/28624e5b8526ff781f7c7c28.webp" />
 </div>
 
 <div class="map-card glass"><div class="map-info"><span class="map-icon">📍</span><div class="map-text"><div class="map-name">Daecheon Port</div><div class="map-addr">1250 Sinheung-dong, Boryeong-si, Chungcheongnam-do</div></div></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Daecheon+Port+1250+Sinheung-dong%2C+Boryeong-si%2C+Chungcheongnam-do" target="_blank" rel="noopener noreferrer" class="map-btn">View on Google Maps</a></div>
@@ -49,7 +49,7 @@ The captain ran the boat roughly an hour and a half to reach our first spot, sit
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfNjQg/MDAxNzc5NTk5MDQ3NDY4.O3wB0p1hrZKnVuuUyaxl7j-R4TtPj4XSnSFYJw8eJSUg.noJpLqwiTTFZDbYfmil_YAZvWAFR2b_AzTd8PMoeC-Ig.JPEG/SE-568fd5ef-5716-11f1-b0e7-714a1f23700a.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/2e/2e7e468713ef78ff8494595f.webp" />
 </div>
 
 I brought two tackle setups. Since the tide was moderate (tide 13) and currents were manageable, I fished with my sensitive JS Company B61-3 rod all day. The 3-power blank provides excellent sensitivity to bites and manages sinkers without dragging, making operations comfortable.
@@ -76,9 +76,9 @@ For my reel, I fished with the Creman Little Giant LG. I spotted it at the fishi
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjI3/MDAxNzc5NjAwMzkwMzE5.L9jGSAJtnoVadupJ1gppujSXTFJVM_kh7QKwku3pnfgg.cvcOAIzfsYuCQ6_vWKS_l95PZu_IebKQOf27CgtYScEg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMTgy/MDAxNzc5NTg4ODk4MTMz.3BBQF6ItNfJ2tbhJ9crwSnNCKKSC2ZhnuQnaxvtb7aYg.iTn0pwOYYK3WtUFUMtynQILHCZOnGpxcQsn580j74Ocg.JPEG/900_20260523_090135.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMTg3/MDAxNzc5NTg4OTA0MTcy.w0m24BgpA9ODfHOS68OCi-YBarI2KIDbO85kYQ_fbGIg.3AOVAdyNXREx4lTYBNchTSSk1M-8pN2G3Bhu53tFfFcg.JPEG/900_20260523_103533.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ad/ad38d6df581438c8ffa45c95.webp" />
+<img src="https://img.sanjangboarder.com/posts/4c/4cbbe61a00dc58466f91e3d4.webp" />
+<img src="https://img.sanjangboarder.com/posts/0d/0d30028b3a184474b7afb2e3.webp" />
 </div>
 
 ​
@@ -92,7 +92,7 @@ Although the forecast predicted clear skies, the morning was overcast. The color
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjcx/MDAxNzc5NjAwMzUzMjM4.CVn6CJ4j-RVOmiq47KX3qEIG1IZ5KlgeDnOtRH9dtnEg.9GbqQeNt349aR6GAkIqIyleZLgkPSvh555rIpnvuFyIg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b7/b706e94e8834308521302397.webp" />
 </div>
 
 We started fishing before 6:00 AM, and for the next 5 hours, I didn't get a single bite. While the boat wasn't on fire, fellow anglers around me were landing fish. Only myself and another member, who landed 3 large flatfish last week, remained empty-handed.
@@ -104,7 +104,7 @@ My confidence was starting to slide, and I tried to console myself that I had us
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMTU5/MDAxNzc5NTk4OTUwNjAy.Gx7qiBiZQRz-47f8phftZrY-gwFVzMm5e0D3qiI1ojIg.vN7kPwEoqoTzMOEPH5jqb2W4hgiUAcoDciOakXpklsYg.JPEG/SE-5680bab4-5716-11f1-b0e7-c5ffc6f9b03e.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c4/c4399233235c7233614fd6d2.webp" />
 </div>
 
 The fish took a pink Trigger X worm. Up to that point, roughly two-thirds of the flatfish landed on the boat had taken pink. While my previous rotations through mackerel, motor oil, and chartreuse went ignored, switching to the popular color immediately produced results.
@@ -120,8 +120,8 @@ With my confidence restored, I switched to a Berkley Power Jerkshad HD in macker
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfOTQg/MDAxNzc5NTk4OTU5Nzcz.kjXF6r--O1rr9MXt2VnMmwEnCwDlBKqHncnN-GyOlZgg.RdPei3UmnLKNe85ehG5JRxTIPaFfiJ7HzAD3KHJ6t0Eg.JPEG/SE-56804583-5716-11f1-b0e7-8df28c5dd6fe.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjk3/MDAxNzc5NTk4OTk1Njc3.f-jHZ6gpuy-B0r84EtutWsqFGBukhEuAcSHKyuFBI4og.MvzfxamXVu04L15SLpG17yFmZXqH_opcwmSe32rFSc8g.JPEG/SE-56812fe5-5716-11f1-b0e7-29d34cb6aec7.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/69/69bf247a4f9f3a64743d1785.webp" />
+<img src="https://img.sanjangboarder.com/posts/1a/1a1fa4cc60da83c2f74767de.webp" />
 </div>
 
 Rotating worms paid off. The mackerel color worked well for me last week on a Trigger X TB worm, and the rising sun breaking through the clouds near midday likely triggered the response.
@@ -137,7 +137,7 @@ Having landed 3 flatfish before lunch, I was completely satisfied. We enjoyed a 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfNTEg/MDAxNzc5NTg4OTAyMDA1.feXbHlRU09yJ4e-RyLgFBEmGdQHksDZifrHewH-Rdg0g.YgE1ITgNO6B6RPT0bkrjVmAMwnIIbjlppTOnsQHBYl4g.JPEG/900_20260523_114930.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/fb/fb1015256acb7c0d3546c223.webp" />
 </div>
 
 While the Yangpa-ho served pre-packed lunchboxes last year, they switched to a buffet-style setup this year, which was excellent.
@@ -145,9 +145,9 @@ While the Yangpa-ho served pre-packed lunchboxes last year, they switched to a b
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjY2/MDAxNzc5NTg4OTA1NDA3.d9sw34aoNGn5mmI7a-HwfJ6YHpdPhdeLi70bClyz8bAg.TZIsojrgN6yga3EsXZEhaS7-2NLN0s3y-qTYSVYbg2kg.JPEG/900_20260523_114933.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjUx/MDAxNzc5NTg4OTAxMjI1._ITZYYpBrXdMzZBGRZSzlKKSK3TtSglNh3KiWvtJ4qUg.sEaHR3Hr_6QPsSTainukhVv0SbtSPZxaX9ILL9a0uUcg.JPEG/900_20260523_114935.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjMw/MDAxNzc5NTg4OTAzMzcz.A1FtTp4rG4j4UXmypUSkDebohdW_TuJsC0KKCbU1H1sg.sQTWs1DFvQAr3AWWy8vtTQdRtTIKKh__YCDnYvkBzDQg.JPEG/900_20260523_114937.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c9/c9897743b9d0a764c9afe79d.webp" />
+<img src="https://img.sanjangboarder.com/posts/f8/f8ed7ea40a8b329782760c2f.webp" />
+<img src="https://img.sanjangboarder.com/posts/cc/cc0ca135c58c38f6a977f099.webp" />
 </div>
 
 During the afternoon session, I relaxed and focused on keeping the worm horizontal, matching the drift speed set by the captain.
@@ -155,7 +155,7 @@ During the afternoon session, I relaxed and focused on keeping the worm horizont
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjM1/MDAxNzc5NjAwNDM4NTU0.D3ZzQ045BvIxGiGa4Ixd8KmRTqBlBtnlCUf54Pa0G70g.kcifW62rc3iDp-u9J-RpG5CuFonKP2APTHyedgOWXNMg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/19/191ec38f0b222991b8275e20.webp" />
 </div>
 
 My lucky day continued. Another flatfish struck the rig.
@@ -167,8 +167,8 @@ This fish took a purple Trigger X worm, which also landed two flatfish for me la
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjU4/MDAxNzc5NTk5MDI5Njc5.hdkaVLbU2_14VuKYgmtBk-ez41Kr0EwGye-5r-Qn0t8g.nrrZoo0CHFGInPl_VL2K_TtgsnkHU-mZ3xdXIWKq_Fkg.JPEG/SE-568af3ec-5716-11f1-b0e7-a72cd8efa5f4.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMTE4/MDAxNzc5NTk5MDE5NDQ0.q9339IOLYNj-pO91UHyLddjxHsd0EwperNT5CVa_Kp8g.8GoMGHkCDlpJBZghZA-UgDl7Ca7RTMNSv6FSqc1nASYg.JPEG/SE-568d8bfd-5716-11f1-b0e7-01ead8b46101.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/92/92c814df15aa5d2afb83bf64.webp" />
+<img src="https://img.sanjangboarder.com/posts/79/79d71183f46135ba8fd810db.webp" />
 </div>
 
 Under bright sunlight at a depth of 20 meters, the UV-reactive purple worm proved highly reliable.
@@ -184,7 +184,7 @@ I was fishing from the bow pulpit, but having caught my share, I stepped down. I
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMTk0/MDAxNzc5NTg4ODk5MTc3.y0bfhCMiOio4PrabMlzErjiPLCspyXknDz6q8wzEAkEg.MBmZp1u0WMleUd8UBFVHC5iyekkmoIX_vHdaQeztEh4g.JPEG/900_20260523_122907.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/83/83738698590b77f89d355f7b.webp" />
 </div>
 
 The weather became spectacular, and I kept my rig tied with the purple worm.
@@ -192,7 +192,7 @@ The weather became spectacular, and I kept my rig tied with the purple worm.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjM0/MDAxNzc5NTg4OTA0NDE3.Or06kXdfiSGIurvA9iXZE8gH0Fc-KqEg2s0rLnxp5HQg.29riNTBIwDgNLhHjM5xpv71AgtepwRAjdwVRYYXwCXQg.JPEG/900_20260523_162554.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ab/ab63307f273e50e571f3a9cd.webp" />
 </div>
 
 I chatted with my fellow TEAM MJT members and relaxed in the sun.
@@ -200,7 +200,7 @@ I chatted with my fellow TEAM MJT members and relaxed in the sun.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfNzgg/MDAxNzc5NjAwNjEzMDgx.E9MfAh2BuJfBSgsX5Wj_T-lzUcUCFRStEjmtt9hLmDUg.FTmsdOj2mpMnrzodsQ87MEMtJLLeaWtHGA7WsQZIASkg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/69/69b57050b772f79f14766493.webp" />
 </div>
 
 Amazingly, I had one final thump. I landed a total of 5 flatfish on the day.
@@ -208,7 +208,7 @@ Amazingly, I had one final thump. I landed a total of 5 flatfish on the day.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjkw/MDAxNzc5NTk5MDYzNDE2.xAiaHVEGlH9SL_yzVr8sG6iYeOadY0tQyQg_-j8nRYYg.BAr7ZiwGO9Sud7As4lU-fg3yAumowfrKwFKerseaqgsg.JPEG/SE-56926e01-5716-11f1-b0e7-d76a8ccbea86.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/94/94cec51bc334c8aea544bc45.webp" />
 </div>
 
 The captain kept us fishing until 4:30 PM. The photo below shows our collective catch—roughly 40 flatfish in total. While a few members unfortunately missed out, the majority landed fish, making it a highly successful outing.
@@ -216,8 +216,8 @@ The captain kept us fishing until 4:30 PM. The photo below shows our collective 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjQ3/MDAxNzc5NTk5MTEyOTI5.LQ-zUYtkjHDrsMOyvqZekb4ECBm0da7uHs6vNt-W_Bsg.d_f89iSmyFGfjltF5iRkszlLbOOCVdH53QKXJ0tY9M0g.JPEG/SE-56935862-5716-11f1-b0e7-d5b283d8867f.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMyAg/MDAxNzc5NTk5MTMzMTQx.2TinvUmz0G6rDen71rEQw1Ybz1gNfUfiUK3D4l4377sg.F8oK8Gsw_J-u9QnJ3ulwrncYe-h8A8oPBPpnbSH1vT4g.JPEG/SE-56af1dc5-5716-11f1-b0e7-d3119c178aaa.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b1/b162af180733a4c8277dd2dc.webp" />
+<img src="https://img.sanjangboarder.com/posts/4f/4f5a4ce5ad52779b30cc330c.webp" />
 </div>
 
 I fished using Delion's Deli Rig Lux hooks. They maintain a horizontal profile and held up reliably against large flatfish. While I typically replace hooks after landing a fish, I reused this rig to land two flatfish.
@@ -235,7 +235,7 @@ After returning safely to port, TEAM MJT distributed raffle prizes sponsored by 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjgg/MDAxNzc5NTg4OTA0MDEy.XcVEmnxasgwzU05dEXhnITJ2w-6l78WeEMYaUEg2jwEg.4tsu2zQPMsjMmFKl7gX_S6nNe0RuEeAG54PjPoSCfLUg.JPEG/900_20260523_181120.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/e5/e5a61d30f8022f503514a9fc.webp" />
 </div>
 
 Prizes were distributed via rock-paper-scissors matches.
@@ -243,9 +243,9 @@ Prizes were distributed via rock-paper-scissors matches.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjk3/MDAxNzc5NTg4OTAwMzk0.5pdjP5hP1fKxCk8X-zG1e3Nd_RqeWMOvMOph33yZH_Mg.6F12oz6-wtTkhldepaQClUFR4dMX-GYtWJhcUdl2kmIg.JPEG/900_20260523_181203.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfODIg/MDAxNzc5NTg4OTAyNjM0.T8lizziVrmf0oxstDVUCpS4iqlXCmFE4586Je9EIL7Qg.T7bMKQVDbse0-nq8TAa92fzAqPMkQuUNvRqEaiEyOkMg.JPEG/900_1779573627773.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMTM2/MDAxNzc5NTg4OTAzMjUy.5qbyBpgysmS0RlTgjVsf3X8FM0FQyfTh8u0im6UR648g.QW9u-hM4JOxa3UeX5FxPjRbhktcyzhPoxz-4u21Gq_sg.JPEG/900_1779573627606.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/41/41c0bb2f487dacb0f35e8102.webp" />
+<img src="https://img.sanjangboarder.com/posts/a4/a4f3eb1831b569816737a910.webp" />
+<img src="https://img.sanjangboarder.com/posts/bd/bdc3b2361679df362a079b22.webp" />
 </div>
 
 Everyone enjoyed the raffle, and their efforts paid off.
@@ -253,9 +253,9 @@ Everyone enjoyed the raffle, and their efforts paid off.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMTE3/MDAxNzc5NTg4OTAxMTI2.F-6g7p2SKwVmUcIAaWY3sRnhjqyKDfrSIgfE3_-Bkr8g.6GknUbLW5rlIQtjZTwXLfAnB_V4m3SgfeGu7VrPZ81Eg.JPEG/900_1779583421983.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/58/58a858093aeb695804753461.webp" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfNiAg/MDAxNzc5NTg4OTAwMain.9IlO-niCZgFCqXb5_m0H5ouP_E6HP-c04DoWK0EJWNsg.mdEYo1JI1nW3uNTU3sxUaIZZCBQY6VUHdESn4IU2hDcg.JPEG/900_1779583421647.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMTkz/MDAxNzc5NTg4OTAyMTUx.AwIpWVkQwJA0BQM0aeiGZIXlc9gilBapjsliFaBNNFsg.-vXrGaCTXCrZJDm77imV6dY12hW5-NYnDAyFUUKPzFIg.JPEG/900_1779583421824.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/4c/4c73550e6c05627091a0597f.webp" />
 </div>
 
 We wrapped up with a group photo. Regardless of the catch, documenting these trips is always worthwhile. Having a great time with fellow members is what matters most.
@@ -263,7 +263,7 @@ We wrapped up with a group photo. Regardless of the catch, documenting these tri
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjUx/MDAxNzc5NTk5MTg0NTU2.745XvWfF_AOU4S7E74pT31SSEwLfZXEt2RWjNFSdyvQg.fjNVKNkXx3f7H-fZSqDKl5AjOmlXOhNRM4kgf6SRZBQg.JPEG/SE-56b7d060-5716-11f1-b0e7-fbaedc920a62.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/37/37ff36eeb1f7c4fc415ea879.webp" />
 </div>
 
 We completed a safe and successful trip on the Yangpa-ho out of Daecheon Port. I have another downshot trip planned for next week, and hope my luck continues.

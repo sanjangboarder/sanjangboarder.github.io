@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 224357712723
 source: "https://m.blog.naver.com/sanjangboarder/224357712723"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMTAy/MDAxNzg0Mzc2MDQzMjc2.xQE433CDNATTMh-WCoAjckDQpx5C_9-cni0lwA1xYoQg.28IZwgNp53YzfFXkn1RGGu8wl_xmOmQCZy3YLYUg2Zkg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/34/34221ccf3700fafe0f7b1260.webp"
 description: "A complete guide to summer sea bass Oesujil (live bait drifting) boat fishing on Korea's West Coast, covering rods, reels, drag settings, live shrimp rigging, and field etiquette."
 lang: "en"
 ---
@@ -22,7 +22,7 @@ From early summer until the fall webfoot octopus season begins, sea bass (*Lateo
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMjQ3/MDAxNzg0Mzc2MDgzODIy.SdAOiz6KP8knS85PnWmxKhFa-zD0ZimMbnwdRwyrPkwg.in13tvfsVL2JSTbbllIQFg7Eza_w39Xrpp6Twg79KeMg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c9/c9084888269d7b96166e763f.webp" />
 </div>
 
 Adapted from traditional commercial handline fishing, *Oesujil* involves drifting aboard a boat along tidal currents using live shrimp bait to induce powerful strikes from sea bass. As I prepare for my upcoming trip, I have put together a comprehensive guide on essential gear, rigging setups, and field tips for a successful outing.

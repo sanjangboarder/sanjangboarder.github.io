@@ -5,7 +5,7 @@ category: "Metropolitan Fishing Reports"
 categoryNo: 3
 logNo: 224038415960
 source: "https://m.blog.naver.com/sanjangboarder/224038415960"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTJfOTUg/MDAxNzYwMjM4MTEzNjI1.5epD_hBDPoM7i-F0jeJw_7Y-cfFpnu8Lk1ttZhltZFEg.VEXE0vFlYly3PxTKhZWu64a5_myc-xBIz_ngEN-QMR0g.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/d7/d7a0fe25733b15cc1d3ad306.webp"
 description: "Hello, this is SanjangBorder. Today, I share my report from Seonjae Fishing Park Lure Zone, landing a welcome rockfish during the autumn turnover season."
 lang: "en"
 ---
@@ -23,8 +23,8 @@ After registering at the office, I entered the pond area. Despite it being a mon
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMjUw/MDAxNzYwMTg2OTEzNjE0.0gDfHzL0Z1NgssqyAmf-eoh0cpcAZs5JWBUG-CqxfIYg.6oZSC3xUDH2GasOlKfecuNz_d2302RZ6rpBL7x70lKUg.JPEG/900%EF%BC%BF20251010%EF%BC%BF072536.jpg?type=w800" alt="Empty pathways around Lure Zone" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMzcg/MDAxNzYwMTg2OTE1NzMy.DBkw1179kh3t3OaKtAWXl0fFYYmtkFscLt25iKhs3fIg.CgZn0fc8TboNXyYjcM5yzIu5P_LlpKjB8lpLnXczJugg.JPEG/900%EF%BC%BF20251010%EF%BC%BF072539.jpg?type=w800" alt="Quiet pond view from bank" />
+<img src="https://img.sanjangboarder.com/posts/7b/7b9a84500587398d897f1821.webp" alt="Empty pathways around Lure Zone" />
+<img src="https://img.sanjangboarder.com/posts/cb/cb854a85c424f94106b3724e.webp" alt="Quiet pond view from bank" />
 </div>
 
 ​
@@ -34,8 +34,8 @@ I took a spot on the left side of the A-Line cage and noted only two other angle
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMjQ4/MDAxNzYwMTg2OTExNzI1.k9VehxCqGInsE5Ih0arS0ImXmwBsvabHz6qDO78cRkYg.DEDOBq7zafHKcQvYCSHxzbahoUkbvEl-0_EdLOshelQg.JPEG/900%EF%BC%BF20251010%EF%BC%BF073240.jpg?type=w800" alt="Water surface view near A-Line" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMTMz/MDAxNzYwMTg2OTEzMTU2.gcbCRI3GkaGRMn9Q0IaFR4EG_p_VT3aExWotSDuDFjAg.tuNOqKVartWAfAttoKVYYosp2QltjNhRheQt6p0RYj0g.JPEG/900%EF%BC%BF20251010%EF%BC%BF073238.jpg?type=w800" alt="Casting towards empty cages" />
+<img src="https://img.sanjangboarder.com/posts/82/82aab73b81a574a0a43e0e42.webp" alt="Water surface view near A-Line" />
+<img src="https://img.sanjangboarder.com/posts/50/50a6c6f65d27cf130e7d2e72.webp" alt="Casting towards empty cages" />
 </div>
 
 ​
@@ -66,7 +66,7 @@ The A cage housed red seabream. I observed them swimming close to the surface an
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTJfMjE3/MDAxNzYwMjM3MzgwMDIy.x4ZvtmyMsSOIFs8sCxRcO2vuWvJuU4RfguDHwIWt8y4g.n33V9WAzBF98aJ0UWT0P1RsKHDxtpRoUqnDGXsZjCJUg.JPEG/SE-96db2e09-a6a0-11f0-86db-abdd8b47928b.jpg?type=w800" alt="Small shrimp gathered under gangway" />
+<img src="https://img.sanjangboarder.com/posts/f9/f9a866d0a00ea37e19061988.webp" alt="Small shrimp gathered under gangway" />
 </div>
 
 ​
@@ -76,7 +76,7 @@ Intermittent rain fell throughout the session. Because bites were scarce, I relo
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMTQ3/MDAxNzYwMTg2OTExNjgy.ldYTRD4rs2KQk_oyDctOqiasX_2Y3YyReo8y9kCATpgg.1qcBYgAqF77AJUEskuT6VbfakapXYxUpO4tVF5bO470g.JPEG/900%EF%BC%BF20251010%EF%BC%BF075726.jpg?type=w800" alt="Casting area along bank" />
+<img src="https://img.sanjangboarder.com/posts/8e/8e507c9d9976468ea5ef0036.webp" alt="Casting area along bank" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMjgx/MDAxNzYwMTg2OTE0ODI3.O3WB7ddbBxe7A_BrUwmI9-3VR53cnQqChZymff3yXpEg.fxEW6IcfroPx27JKRWyRJGtO83sEUrJqZF0nBgdlc64g.JPEG/900%EF%BC%BF20251010%EF%BC%BF075728.jpg?type=w800" alt="Lure box detailing worms" />
 </div>
 
@@ -87,8 +87,8 @@ Walking from the E-Line entrance to the middle gangway, the water was clear. Inc
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMTcy/MDAxNzYwMTg2OTEyMjk2.S3-PIRS4iirJbxSC6WYL-cPW5PLf-P7OCwPBievOY3Ig.ejLCd8zvJlj5AmH1cGaAbs5_mYAI8yqTuEI1E4eIRaog.JPEG/900%EF%BC%BF20251010%EF%BC%BF075815.jpg?type=w800" alt="Clear water visibility view" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfNTkg/MDAxNzYwMTg2OTEyOTAx.CJcCpE3veN4gU34o6KfdZvMogSYSFI8txalJk8h0p5Qg.iv-xIfgrO03YJD0Yw3MaKybPOEUB87r526HApAKPpKAg.JPEG/900%EF%BC%BF20251010%EF%BC%BF075816.jpg?type=w800" alt="Clear water next to gangway" />
+<img src="https://img.sanjangboarder.com/posts/f7/f747f0480dbeb6d284ca83fe.webp" alt="Clear water visibility view" />
+<img src="https://img.sanjangboarder.com/posts/48/48a9c7eab7e9957a11c6870b.webp" alt="Clear water next to gangway" />
 </div>
 
 ​
@@ -102,8 +102,8 @@ The net systems were not yet installed on the cages. As water temperatures drop 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMTE2/MDAxNzYwMTg2OTEzNzc1.vWYpuZBm4YL3jlR2pdNC3KrtQw2ISGanS_O_nuUWG94g.f-wVsnZiVWbDADAv85jA699YzloCB36fVxDYXqhDWTgg.JPEG/900%EF%BC%BF20251010%EF%BC%BF080735.jpg?type=w800" alt="Cages in the goose zone" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMjkw/MDAxNzYwMTg2OTEzMjE0.UvKkitFjbTQ22Isc8eHnd5sZToRHtzz-aCVtKqV_heUg.ZuSztp8XnoGSI6SkHiRnzyxlgdY-hBn-2ESQHxwO-osg.JPEG/900%EF%BC%BF20251010%EF%BC%BF080737.jpg?type=w800" alt="Water view near D-Line cages" />
+<img src="https://img.sanjangboarder.com/posts/c1/c18153375b94559a975d979d.webp" alt="Cages in the goose zone" />
+<img src="https://img.sanjangboarder.com/posts/da/da637abe7dfc593cb594966d.webp" alt="Water view near D-Line cages" />
 </div>
 
 ​
@@ -113,14 +113,14 @@ At the C-Line cove, both rockfish and red seabream were visible. The fish appear
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMTI0/MDAxNzYwMTg2OTE1NTE1.1bLhMY8e0BWVM6p7-SI0R_476YvfMeIhq6JVOFhkeTkg.J2GVdjAORSn3oTEdFPMKjtSgFtuoWNFl6LTWzzthQWwg.JPEG/900%EF%BC%BF20251010%EF%BC%BF085344.jpg?type=w800" alt="Cruising red seabream visible" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMTI2/MDAxNzYwMTg2OTEyNTY1.XOlgZkgge0hLQ2DArivHiWsdv8QHzptMYraO-RqkOEgg.z9PKAe4BUrr3ZGQy8KaEeRnjs7NENZwu9kM8UT9-IxUg.JPEG/900%EF%BC%BF20251010%EF%BC%BF081712.jpg?type=w800" alt="Water view near mountain cove" />
+<img src="https://img.sanjangboarder.com/posts/21/2129cb17f727472409b1d860.webp" alt="Cruising red seabream visible" />
+<img src="https://img.sanjangboarder.com/posts/15/1540f2206590213de2056914.webp" alt="Water view near mountain cove" />
 </div>
 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMTUz/MDAxNzYwMTg2OTE2NTg4.cski08a68o2xet2SdMXQn9EGMZsGNLy_7ROlgd0F8lUg.WniOFH1aKGpuzAEjODnPPCXzmpMgBUvh6cr1czBdxCQg.JPEG/900%EF%BC%BF20251010%EF%BC%BF081714.jpg?type=w800" alt="Cove point layout" />
+<img src="https://img.sanjangboarder.com/posts/fc/fc4ffbb8d14a8c445108c0fd.webp" alt="Cove point layout" />
 </div>
 
 ​
@@ -130,8 +130,8 @@ I targeted the bottom with the Swimming Mullet, then switched to mid-water retri
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMjgx/MDAxNzYwMTg2OTE1Mzk0.4YKtYgrbUaJQiqB6LP-LbsG1coQNyCvjqCK5T3p7mbIg.SkDbucepa_C8YC89wBpGsCQqnip2uJVlpmgPJMqHrOwg.JPEG/900%EF%BC%BF20251010%EF%BC%BF084136.jpg?type=w800" alt="Lure retrieval view" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMTAy/MDAxNzYwMTg2OTExNzIy.2rsIetaZCzh_pVb08akJL5X12BSM2ujkcWAyEEDrNlUg.rJvNapV_o-oWknqcThAsW-L9BZgMEDHjQU1-i41jTGQg.JPEG/900%EF%BC%BF20251010%EF%BC%BF084137.jpg?type=w800" alt="Casting setup on bank" />
+<img src="https://img.sanjangboarder.com/posts/46/4684b942cc83c87040be6e40.webp" alt="Lure retrieval view" />
+<img src="https://img.sanjangboarder.com/posts/88/8829b167e1f4507b01d38c63.webp" alt="Casting setup on bank" />
 </div>
 
 ​
@@ -145,8 +145,8 @@ The cage reportedly contained rockfish previously and now held red seabream. I t
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMjk5/MDAxNzYwMTg2OTE2MjUy.MsYWavrm91zWa8JZ0DsrSV4ToK4EwPFoO7kCpG6yqNIg.397b63Xy9ngPP7Myi6ZgsjAmLpS2aAjZgyXqTXL0oqAg.JPEG/900%EF%BC%BF20251010%EF%BC%BF103735.jpg?type=w800" alt="B-Line cage structure" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMjIz/MDAxNzYwMTg2OTEyNTE1.3y_LhO16fFxqJ21oSjLxp-526t-f_Or4KnUmFXb5xoIg.h5TxvhwlYZ25Np-ylHRV4zHOUPj6iYwqK-WguwE1IXMg.JPEG/900%EF%BC%BF20251010%EF%BC%BF103737.jpg?type=w800" alt="Casting along cage edge" />
+<img src="https://img.sanjangboarder.com/posts/ee/eebe905041f62e2e0b6e532e.webp" alt="B-Line cage structure" />
+<img src="https://img.sanjangboarder.com/posts/2d/2dcd4c8b6a52debc23eb0457.webp" alt="Casting along cage edge" />
 </div>
 
 ​
@@ -160,7 +160,7 @@ No further fish were caught after that.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTJfOTUg/MDAxNzYwMjM4MTEzNjI1.5epD_hBDPoM7i-F0jeJw_7Y-cfFpnu8Lk1ttZhltZFEg.VEXE0vFlYly3PxTKhZWu64a5_myc-xBIz_ngEN-QMR0g.PNG/SE-bef45215-1a18-4ef0-b629-468767db3f1b.png?type=w800" alt="First rockfish landed on deck" />
+<img src="https://img.sanjangboarder.com/posts/70/70aa3ec8b31db6c16bc45b08.webp" alt="First rockfish landed on deck" />
 </div>
 
 ​
@@ -170,8 +170,8 @@ I also targeted the middle gangway. I observed a large sevenband grouper swimmin
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMjI5/MDAxNzYwMTg2OTEzOTI1.QfANVK1BCXCdD4Bo4XoyCYWZ8BJueF99RosceqGILxEg.5zPy-lioBN82NaiOwosKgeylzXsYM5MRYPMDlaMyPvYg.JPEG/900%EF%BC%BF20251010%EF%BC%BF104150.jpg?type=w800" alt="Middle gangway area view" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMTQ2/MDAxNzYwMTg2OTE2Njkx.hrzTo9TQdge8vShCjpvyS939UTwYD_Cf6KPjXKt26pgg.FjiSKKBFJ-2NOSBOP5qP8h8P4v_X-XQujluMSANEWNkg.JPEG/900%EF%BC%BF20251010%EF%BC%BF104153.jpg?type=w800" alt="Casting near gangway pylons" />
+<img src="https://img.sanjangboarder.com/posts/2e/2e5bdf4bf78e4311036a1fc3.webp" alt="Middle gangway area view" />
+<img src="https://img.sanjangboarder.com/posts/31/319a06609b1241d6c52737f4.webp" alt="Casting near gangway pylons" />
 </div>
 
 ​

@@ -5,7 +5,7 @@ category: "Metropolitan Fishing Reports"
 categoryNo: 3
 logNo: 223989297448
 source: "https://m.blog.naver.com/sanjangboarder/223989297448"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA4MzBfODEg/MDAxNzU2NTYzMjA2MzQx.OA0c-no71XamQrgnD9D65hTSNaptzdnOKXXDz3JBwXIg.m352ang3sNxSqXdmu3ybzux6oG9-boALJ2YblQZnXmsg.JPEG/900%A3%DF20250830%A3%DF105101.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/cc/cccf8e3e2e34db2952f4c036.webp"
 description: "A field report from Seonjae Fishing Park in late summer 2025, detailing active saltwater lure fishing for red sea bream and sea bass."
 lang: "en"
 ---

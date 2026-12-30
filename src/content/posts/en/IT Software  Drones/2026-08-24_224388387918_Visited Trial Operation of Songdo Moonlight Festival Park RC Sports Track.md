@@ -5,7 +5,7 @@ category: "IT, Software & Drones"
 categoryNo: 38
 logNo: 224388387918
 source: "https://m.blog.naver.com/sanjangboarder/224388387918"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDZfMTU1/MDAxNzg1OTk0MTEzNzUz.E76V5kuVlZpkQEzbh_JkTZe_Kn1CByKMHrOhd-qJN18g.eQO3kRMFZhC6KsxaV8e3oBKdA2GytauQgKMZE7ppd18g.JPEG/900_20260805_124716.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/6a/6a7079356ae8e779dfb9378c.webp"
 description: "A comprehensive walk-through report visiting the newly constructed Songdo Moonlight Festival Park RC Sports Track during its trial operation period."
 lang: "en"
 ---
@@ -23,7 +23,7 @@ Today, I am sharing a visit report on the trial operation period of the newly bu
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDZfMTU1/MDAxNzg1OTk0MTEzNzUz.E76V5kuVlZpkQEzbh_JkTZe_Kn1CByKMHrOhd-qJN18g.eQO3kRMFZhC6KsxaV8e3oBKdA2GytauQgKMZE7ppd18g.JPEG/900_20260805_124716.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/6a/6a7079356ae8e779dfb9378c.webp" />
 </div>
 
 ​
@@ -37,7 +37,7 @@ Here is the view when exiting the main track and walking toward the auxiliary tr
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDZfNTEg/MDAxNzg1OTk0MTE5MTg3.EO0s7HiWFhtESSbH1QYdNCO7EM1mRKt4WaqqzyimTlUg.pTdGJyaQnRWquwBv1jVpTmlorCASBHBzPHrTVCUK0Wwg.JPEG/900_20260805_124816.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/8e/8efc6ffa214e4a9be030d51a.webp" />
 </div>
 
 ​
@@ -49,8 +49,8 @@ Between the control buildings of the main and auxiliary tracks sits the manageme
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDZfMTQz/MDAxNzg1OTk0MTE3OTkz.wKH870S7aSjwNEFwbPMoENTN6UxEVnmHDJnnVGI16rsg.kA_-2jEbvSUjekpxjRqIBgm8zXMmsJdjpVvmsGrYi1gg.JPEG/900_20260805_124817.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDZfMTU0/MDAxNzg1OTk0MTIwMjM5.eWb8f0sVdYbiKYcdZI-gTRTuJRJ_YuDxb-kGF2CH6nUg.16ScxBd36pC7fKnC6C9PEL55Sv1pU0kEFmg_3z7nGeQg.JPEG/900_20260805_125016.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/5a/5ae85093d8c9a274ff2a8510.webp" />
+<img src="https://img.sanjangboarder.com/posts/27/2778048469fd31875de556f3.webp" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjky/MDAxNzg1OTk0MTE1MTQy.G5KSxmvTGqzqjFegzlxQ4idYMtzUbcX0AvE06nwC9kUg.upxwIMHQqDf5OXj-EBOWrDuZsHwCyVgBT2VkIXFQDi0g.JPEG/900_20260805_124841.jpg?type=w800" />
 </div>
 

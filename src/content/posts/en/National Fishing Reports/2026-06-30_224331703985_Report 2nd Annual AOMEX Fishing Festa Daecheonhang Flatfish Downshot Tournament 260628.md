@@ -5,7 +5,7 @@ category: "National Fishing Reports"
 categoryNo: 33
 logNo: 224331703985
 source: "https://m.blog.naver.com/sanjangboarder/224331703985"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA2MzBfMTAz/MDAxNzgyNzg2ODMzMzk2.V8N7-dixP9p8qbVJuHZyfgEz4Hrd4sBpNnnEriI4SPUg.ClXvJzCs8NvAau8-ZZORT8_uaQBsfZjyBLESBFK_5Tgg.JPEG/900_20260628_124346.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/b9/b9a811a3f4902d5e1f6309bf.webp"
 description: "A detailed tournament report from the 2nd AOMEX Fishing Festa Flatfish Downshot Competition out of Daecheonhang Port aboard Team Luffy Fleet's Superman-ho."
 lang: "en"
 ---

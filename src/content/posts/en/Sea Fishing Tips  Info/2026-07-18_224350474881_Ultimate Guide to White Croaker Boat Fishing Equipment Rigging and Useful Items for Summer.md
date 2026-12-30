@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 224350474881
 source: "https://m.blog.naver.com/sanjangboarder/224350474881"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMTgz/MDAxNzg0MzczMzIwMjgw.KDmWfwsZHZ1XHPF2GATMXzBEH-45Wf80KDgNgYu59swg.wYnTfYj7eHHRyDFTxh0vxjraVNsKrdk0hHmXlNxvHHkg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/b3/b3ffec45a1e0f50e8ea3fdd7.webp"
 description: "A complete guide to summer white croaker boat fishing on the West Coast of Korea, covering essential tackle, rigging tips, recommended charters, and useful accessories for high-volume or jumbo croaker catches."
 lang: "en"
 ---
@@ -26,7 +26,7 @@ When targeting white croaker in the summer, choosing the right strategy is key. 
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMTYg/MDAxNzg0MzczMTEyNTMx.dqy0YC7dOHoVYpvW2z45hxxLyoZo-aOII7jI6bo6n2Ag.b03FvwDjv4U__i38R3VtXeMnCveWUrWMvNDMPXNjFSQg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/18/1817acc6a0ed56080a69669f.webp" />
 </div>
 
 The white croaker season typically begins in June, starting at Hongwon Port and gradually moving northward. The peak season runs throughout July and August. By September, most charter boats switch to webfoot octopus and cuttlefish fishing, effectively marking the end of the white croaker season. As a rule of thumb, fish sizes tend to improve later in the season.
@@ -37,14 +37,14 @@ The pattern in 2026 has been slightly different. Normally, high-volume catches a
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMTY5/MDAxNzg0MzczMjY4Nzcz.tGjwetpc00fd-h8HwQsbxHX68O0B9EflKp8WmQEa_QEg.-tn38hOq68oSBFhuPpAJCLzhLtS8r6tzL19SUDIHwoUg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/cc/ccdee4e501ed2bebfef0719c.webp" />
 </div>
 
 Small croakers under 20cm are great for stacking up numbers, whereas jumbo croakers over 30cm yield lower numbers but deliver much stronger fights and higher culinary value. The choice is yours, but I personally favor targeting jumbo croakers.
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMjI2/MDAxNzg0MzczMTMxNTQz._PSJrwN-p7NN6f0R9SoB29Z5RnWSxNELefDmIiduFZcg.qLnFsp3SCWcYGdrPs8c73PkWh-z8UruPMK8qwKVJRakg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/1c/1ca17bf3e767bc0dd5e56a7d.webp" />
 </div>
 
 Here are a few charter boats I frequently book. Check out the summary table below to choose the boat and port that best match your preferred fishing style:
@@ -68,7 +68,7 @@ White croaker fishing does not require specialized, dedicated gear. Beginners ca
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMTMz/MDAxNzg0MzczMTQ1ODc3.EJ9iBOmK5XZzcd1N7R4W1Vh22DXAn_EPovz4W1WE39Ug.ozWSXTiMmKIuMAsfNMISZczWve9dkPg6tfWJa17rdDIg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/82/82a79cb8365889ff38dbb2f4.webp" />
 </div>
 
 **Rod:** You can use flatfish downshot, live-bait (Oesujil), or octopus rods. Slow jigging or light jigging rods work just as well. On the West Coast, sinker weights typically range from #30 to #50, so any rod capable of handling this weight range will suffice.
@@ -144,7 +144,7 @@ Here are several accessories that dramatically improve comfort and efficiency du
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfOTEg/MDAxNzg0MzczMjE0MzI1.vtv7Ftg_s9F3fG-e29mwetpvqxs8PWE53bgxnTJjTZMg.g9u8q_oGelEFR7r8COFLVmqo20BF8p93-Np9P9kJEdQg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/bb/bb60dae5599d02b4831c14a6.webp" />
 </div>
 
 2. **Bait Presentation:** In high-volume spots, trim sandworms short to cover just the hook point. In jumbo croaker spots, thread one whole worm to present a large, tempting target.
@@ -153,7 +153,7 @@ Here are several accessories that dramatically improve comfort and efficiency du
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMTM5/MDAxNzg0MzczMjI1NjEx.JfBzMbr69VJlf5dWCcz1rhclseFZtL2jJ4g6fFWGLiIg.5zpZYIm1InOiLY5rLBdTInr0jzynZxP4Jwgj4JOHdMYg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/0a/0ad0ad8581df1816c7267123.webp" />
 </div>
 
 ---
@@ -162,7 +162,7 @@ White croaker boat fishing along the West Coast is an accessible, beginner-frien
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMTgz/MDAxNzg0MzczMzIwMjgw.KDmWfwsZHZ1XHPF2GATMXzBEH-45Wf80KDgNgYu59swg.wYnTfYj7eHHRyDFTxh0vxjraVNsKrdk0hHmXlNxvHHkg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b3/b3ffec45a1e0f50e8ea3fdd7.webp" />
 </div>
 
 Thank you!

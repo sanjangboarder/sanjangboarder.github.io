@@ -27,7 +27,7 @@ Although it rained until early morning, the precipitation had stopped by the tim
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMSAg/MDAxNzYwODYxNTA3NzU4.MFZ7_CmxapwaQE6-ivhDm5TfilNquTbKPJ-MGx63BK0g.4-U7sCRPDl3vG9KxAhfHddCqcZ85_kMrb10usdqeOnog.JPEG/900%EF%BC%BF20251018%EF%BC%BF064520.jpg?type=w800" alt="Seonjae Fishing Park office entrance" />
+<img src="https://img.sanjangboarder.com/posts/26/260c57914a24a692afbab326.webp" alt="Seonjae Fishing Park office entrance" />
 </div>
 
 ​
@@ -41,7 +41,7 @@ On the monitor, green represents occupied bungalows, stars denote positions that
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMTYx/MDAxNzYwODcxNjExNjc2.c5SnCeClBmJSVpnM7vHuPdbo52UGY1CQQVUxRSJpfhog.8QI_0buj3v9oNTj36pLY-M9W22-0QyBtfNo-Taxo1aQg.PNG/image.png?type=w800" alt="Bungalow map showing reef colors and stars" />
+<img src="https://img.sanjangboarder.com/posts/ab/ab6e6824b916c2b256bc6f75.webp" alt="Bungalow map showing reef colors and stars" />
 </div>
 
 ​
@@ -51,8 +51,8 @@ Recently, bungalows 16 through 28 have performed well, but they were occupied by
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMjkg/MDAxNzYwODYxNTEwMTgy.z48mQnS3oRkDRr7bzvTeX70iu_kTDqEsgaIkIWeL4Ekg.6cXm9iKMMTKiq6nJNT-3bWt-PpNtnlZP2ANgapDBuv8g.JPEG/900%EF%BC%BF20251018%EF%BC%BF071129.jpg?type=w800" alt="Bungalow 8 deck area" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMTcg/MDAxNzYwODYxNTEwNjAy.NQw6r8V0obIg7hkw4F3FAhgH4seeuB7dqb2rFAUQfXkg.h7aGXD8JeAEcx3YamiJDS_IRaHowamn2rvl3yvSrphAg.JPEG/900%EF%BC%BF20251018%EF%BC%BF071127.jpg?type=w800" alt="Rod holders on bungalow railing" />
+<img src="https://img.sanjangboarder.com/posts/e9/e9cdf924c8476ddd10bc4059.webp" alt="Bungalow 8 deck area" />
+<img src="https://img.sanjangboarder.com/posts/1e/1e816c1e6c8b567d36edcdf8.webp" alt="Rod holders on bungalow railing" />
 </div>
 
 ​
@@ -62,7 +62,7 @@ The bungalows at Seonjae Fishing Park are equipped with air conditioning, a smal
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMjgw/MDAxNzYwODYxNTA4NDMy.A61eiYqiBYjCqEBriC2srB2jMRQSFpNGB8sCsXX4eJog.wF6GNptdcJzER047Jc12sxu9mgU1C6XCBR8Y_iKlwHgg.JPEG/900%EF%BC%BF20251018%EF%BC%BF071125.jpg?type=w800" alt="Air conditioner and TV inside room" />
+<img src="https://img.sanjangboarder.com/posts/f6/f6543521886c93fc53cf03b4.webp" alt="Air conditioner and TV inside room" />
 </div>
 
 ​
@@ -91,8 +91,8 @@ The stocking session occurred around 9:00 AM, but I did not receive any bites. C
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMTg0/MDAxNzYwODYxNTA5NjE5.fxFrMPxKN2DbqD9zeCCzmTCXMF_cqIqqGCOcc1pQ29Yg.uppfjWGKhc5c4xorgBKo4lUvAyAa_01fz1AjwYqtD2Qg.JPEG/900%EF%BC%BF20251018%EF%BC%BF071132.jpg?type=w800" alt="Casting rod on deck" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMjcg/MDAxNzYwODYxNTA3OTIy.GYvtg6cfdDmTGqpJfEDj41FBwJ3qIrxUXYEAlu31VPYg.qQcEmeNp3i1Qrl5doV_h3V_KJMcble42UtLm-e22J7kg.JPEG/900%EF%BC%BF20251018%EF%BC%BF160313.jpg?type=w800" alt="Float floating on the water" />
+<img src="https://img.sanjangboarder.com/posts/d8/d86cca0bc5b6f06e16044135.webp" alt="Casting rod on deck" />
+<img src="https://img.sanjangboarder.com/posts/e0/e0242a82f5ba56f046f376a0.webp" alt="Float floating on the water" />
 </div>
 
 ​
@@ -102,7 +102,7 @@ Float fishing is generally more relaxed than active lure fishing. However, since
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMjEy/MDAxNzYwODYxNTA4Nzk1.rEszSKbTdKN-OUChA8r_VARdw5JWMHNdoUr_9Pb-Tfog.f4sCa5bSEf_xfNKQTgyoqpCPIJwoEIqnU5yiFYWc_-gg.JPEG/900%EF%BC%BF20251018%EF%BC%BF094003.jpg?type=w800" alt="View of the fishing pond" />
+<img src="https://img.sanjangboarder.com/posts/61/610d3651edfb17e4c60f58f4.webp" alt="View of the fishing pond" />
 </div>
 
 ​
@@ -112,8 +112,8 @@ During a break, I had breakfast with Mancool Fishing, who was in the adjacent bu
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMjk4/MDAxNzYwODYxNTA4NjUw.B-KfEVjYUvzkHnNkypyM_QN-Ju57sDm_KETfKtsoDB4g.tWiclTd6jzFa7dM1vZpXQQ2K3CW6ePckWTxSV1E5BT8g.JPEG/900%EF%BC%BF20251018%EF%BC%BF080623.jpg?type=w800" alt="Restaurant menu table" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfODIg/MDAxNzYwODYxNTEwNjgy.tl74G8IltXbadtDS2TNfcZ1go10YkyPSlE48k6xUoYUg.UXif2EftmXQh6TjygEio1t-EmGv4oBCXGY8GYVQ-L14g.JPEG/900%EF%BC%BF20251018%EF%BC%BF080628.jpg?type=w800" alt="Mackerel kimchi stew" />
+<img src="https://img.sanjangboarder.com/posts/f3/f3a5ea4d45f535157948ae91.webp" alt="Restaurant menu table" />
+<img src="https://img.sanjangboarder.com/posts/5a/5adf9eb8a1591deb629c95bc.webp" alt="Mackerel kimchi stew" />
 </div>
 
 ​
@@ -129,8 +129,8 @@ Even after the morning stocking session, my bait went ignored. However, by late 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfNyAg/MDAxNzYwODYxNTA3NjU2.EvkBVPGJEzj5tQMn7TqqCbSWEP4rVYGcarKHASvV5msg.oOHzuPaEySSoMYYYrHbHe09v0yJi0XlfLBmyDGczDtEg.JPEG/900%EF%BC%BF20251018%EF%BC%BF090821.jpg?type=w800" alt="Clouds breaking up over pond" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMTA5/MDAxNzYwODYxNTA5Nzg1.7LMg7z_hKSLwAC1BuoN-L2_n3a6hwSKuVuW510QO54og.fGfX-IC0aobBU7oInqs2XFt9HmEV-p0gQWPRXNUQ6xUg.JPEG/900%EF%BC%BF20251018%EF%BC%BF091211.jpg?type=w800" alt="Sunny view of the bungalows" />
+<img src="https://img.sanjangboarder.com/posts/57/57078cc7c3b7613271752f85.webp" alt="Clouds breaking up over pond" />
+<img src="https://img.sanjangboarder.com/posts/33/3336b6646d62f9f9bffce3da.webp" alt="Sunny view of the bungalows" />
 </div>
 
 ​
@@ -140,7 +140,7 @@ Close to lunchtime, at a casting distance of 20 meters and a depth setting of 5 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMjgz/MDAxNzYwODcyNzY1OTk4.kmpAk3AG0VVOVb0EIFbhqD3IfW4UTHAB5U_gtlxaXIQg.dOJ0BCGwluNyCfV_oPZlxkiwXnwaRc6vovVBGustyQwg.PNG/SE-5686202f-be20-45f3-be33-4d7cdddb3dee.png?type=w800" alt="First red seabream landed" />
+<img src="https://img.sanjangboarder.com/posts/1e/1ea317b3226030673b9665d2.webp" alt="First red seabream landed" />
 </div>
 
 ​
@@ -150,7 +150,7 @@ Following that bite, activity ceased, prompting me to change locations before th
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMTc3/MDAxNzYwODYxNTA5NDg1.-MOUhjDF-IWSGxFN02kqDkQjIa7njS-ROGE8sHPA9YMg.4PdWfV76GGHxG3FIl8Zh1y10XdExxJY4qrcAS2jdUlIg.JPEG/900%EF%BC%BF20251018%EF%BC%BF160559.jpg?type=w800" alt="Relocation office receipt check" />
+<img src="https://img.sanjangboarder.com/posts/e1/e13f47407e5875efa8d1ad8c.webp" alt="Relocation office receipt check" />
 </div>
 
 ​
@@ -160,7 +160,7 @@ Bungalow 64 was in a wind-exposed area and had fewer anglers nearby. The positio
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMjM5/MDAxNzYwODYxNTExNDIz.dIlEBaS60fHiaIan_J-oLMgK3Jh4ZxEHylo5AlW4xacg.4aF1Z760k-o5-hhSI4O-PDVW5sO3HWODPMouoNXn10Yg.JPEG/900%EF%BC%BF20251018%EF%BC%BF125252.jpg?type=w800" alt="Bungalow 64 pond view" />
+<img src="https://img.sanjangboarder.com/posts/89/89af6b06f4e916e181776982.webp" alt="Bungalow 64 pond view" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfNjEg/MDAxNzYwODYxNTA3NzU5.YXx1skMt3Dqe4MM612LLS2q2r5-qq1-IMNqJy5Xpy0og.YwAftsNXePxOHa1HbJ3X6mE2QNszgS928fuU1fL-nSYg.JPEG/900%EF%BC%BF20251018%EF%BC%BF125253.jpg?type=w800" alt="Angler casting near the cage" />
 </div>
 
@@ -171,7 +171,7 @@ The afternoon stocking included red seabream and large seabream. Although a sign
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMjU4/MDAxNzYwODYxNTEwNjcy.cIBLYaGD1_zP5qlCgORAcVIkIklRV9Tf_WV0mLGkrREg.JC7Qdy6iaoAV1gops5sw6JVeKXQuKwlMEbi7rkQoyfYg.JPEG/900%EF%BC%BF20251018%EF%BC%BF125554.jpg?type=w800" alt="Stocking boat releasing fish" />
+<img src="https://img.sanjangboarder.com/posts/a0/a0d9f982be7498f69af90358.webp" alt="Stocking boat releasing fish" />
 </div>
 
 ​
@@ -185,7 +185,7 @@ I ordered black bean noodles and sweet and sour pork from a Chinese restaurant o
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfOCAg/MDAxNzYwODY5OTk3Nzc2.a9l8UF1j4HCJOlgEsQ9eJO-soMmERlHqF_slxn9_AzIg.tHlvbidCOmR-seYrdE_5Xq-pcvgXxms2z7JGTIaiqjYg.JPEG/SE-41a15ea6-acc3-11f0-b261-33c96c40f77f.jpg?type=w800" alt="Chinese food delivery on table" />
+<img src="https://img.sanjangboarder.com/posts/58/58d83432f92c66e9b47a7f27.webp" alt="Chinese food delivery on table" />
 </div>
 
 ​
@@ -195,7 +195,7 @@ In the afternoon, because the adjacent spots were clear, I cast further out and 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMTU1/MDAxNzYwODcyNzI0NzE4.Y_IlzX9OZh28G6q5VaK92s2FPoPGhsZhmkJTStoi_iEg.FFpnbVCgc6QEW4eeS5Xn3WyysG-rrW1gsjZadam5PhIg.PNG/SE-0fd271d8-4406-4cc3-93da-44cbb7f18e09.png?type=w800" alt="Second red seabream landed" />
+<img src="https://img.sanjangboarder.com/posts/71/712ea604691dedbb4dd04351.webp" alt="Second red seabream landed" />
 </div>
 
 ​

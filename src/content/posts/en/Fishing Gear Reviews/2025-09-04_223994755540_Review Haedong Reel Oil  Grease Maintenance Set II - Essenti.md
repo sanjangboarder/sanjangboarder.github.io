@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 223994755540
 source: "https://m.blog.naver.com/sanjangboarder/223994755540"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA4MTdfOTIg/MDAxNzU1NDMzMzE5NjEx.mcUkzag8MaMom7y1QBIBHZDo2brr0I7CZ-UwnBw1XjQg.Zald8LuNZKpOCdSy1AyKZCC_BUKS9GBKyVU9DA7xbc8g.JPEG/900%A3%DF20250815%A3%DF160140.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/eb/eb08293e02f55f7124744983.webp"
 description: "A review of the Haedong Reel Oil and Grease Maintenance Set II, an essential DIY maintenance kit for keeping spinning and baitcasting reels operating smoothly."
 lang: "en"
 ---

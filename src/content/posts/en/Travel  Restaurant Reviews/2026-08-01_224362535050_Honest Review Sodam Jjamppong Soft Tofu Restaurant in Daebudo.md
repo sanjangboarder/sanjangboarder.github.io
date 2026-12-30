@@ -5,7 +5,7 @@ category: "Travel & Restaurant Reviews"
 categoryNo: 39
 logNo: 224362535050
 source: "https://m.blog.naver.com/sanjangboarder/224362535050"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjdfMjAw/MDAxNzg1MTMwMzMxMTIx.P_-Kdnc1omqhlEaGRad-JEaTnkK4jnKxFAKl_mitS0wg.A-UlWnPRpHPZseST_ggFazXWhq-j1_G6WxoAUsKGS2Ag.JPEG/900_20260725_113402.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/1a/1a0ef4a9672709945708d350.webp"
 description: "A personal expense dining review of Sodam Jjamppong Soft Tofu in Daebudo, covering seafood soft tofu stew, seafood scallion pancake, and octopus dumplings."
 lang: "en"
 ---
@@ -22,7 +22,7 @@ Today I am sharing an honest personal dining review of **Sodam Jjamppong Soft To
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjdfMjAw/MDAxNzg1MTMwMzMxMTIx.P_-Kdnc1omqhlEaGRad-JEaTnkK4jnKxFAKl_mitS0wg.A-UlWnPRpHPZseST_ggFazXWhq-j1_G6WxoAUsKGS2Ag.JPEG/900_20260725_113402.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/1a/1a0ef4a9672709945708d350.webp)
 
 ​
 
@@ -39,11 +39,11 @@ Visiting around 11:30 AM on a Saturday, the dining hall is spacious with plenty 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjdfMjUz/MDAxNzg1MTMwMzI5OTYw.VWEw_xQqpNVdypxC45A8l5rdGsY-XQW6BYIKt9MH3pAg.uKdDnyDh9w_HQRDNZ0WkASm2bIUOlM9D07BbkZ1gZb8g.JPEG/900_20260725_113738.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/92/920bac1d98f08f75f82f0e28.webp)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjdfMjU5/MDAxNzg1MTMwMzI5OTM8.vAJaed8VYVUkfVnzZ7lgduLwpLFSe69UIlgJqWeUk0Ug.x-PHo7FHSZLtLvJfezqYyzSRvL6Sb4nvxuySY4ikegEg.JPEG/900_20260725_113740.jpg?type=w800)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjdfMjI4/MDAxNzg1MTMwMzMwODEz.X6jQy-lpfl7eSOtnDjHujiPqkAsF_64OKGkNtgGjzMkg.Y28YoXdWzHab-X1GOKOxlDCujDNVZTwUVNTzGLajW7gg.JPEG/900_20260725_113440.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjdfMTU0/MDAxNzg1MTMwMzMxNTQ1._-btfufOpNU4iq1XF71kyJw8Fad-XB1sNB1pYLKtvrwg.k33zoBGE0_AWTDBuvISqJ28H10HBUmusDd-yaao6-rQg.JPEG/900_20260725_113757.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/6c/6c31a07429cb38b2c34c07a4.webp)
+![](https://img.sanjangboarder.com/posts/fc/fce03dce12718a215db865aa.webp)
 
 ​
 
@@ -63,11 +63,11 @@ The octopus dumplings fared much better. Featuring a chewy translucent skin stuf
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MzBfODAg/MDAxNzg1MzcwODk3NzY2.4ASrHjN4uiuLlcVWN12gAsEnf8G1Jf9rELKF44TnqIYg.Kupm2_57tRl4eKCgLMLWp7CLosx1D9xCpQeX7hl9sxIg.JPEG/SE-823cab5d-897c-11f1-bc75-d5cdc5bb32e7.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjdfMjk2/MDAxNzg1MTMwMzMwMjU0.EPPOROyBBXJgj28KJa5v72xlDo4-A96kryq6vX7BKX0g.gjg2Xqa0x8j-0yC210StqBKTwK9wyiMgF0xPDy7FM4gg.JPEG/900_20260725_115409.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/9e/9e7ecb86a4f4b913f10d5540.webp)
+![](https://img.sanjangboarder.com/posts/49/49684fafa62a19a13f9f0c29.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MzBfMjkx/MDAxNzg1MzcwOTU5Nzcy.0F5j7blrZIA74Qm2qPMEGUYqAsvgXrsM4OGSAvwgYWkg.neGhbvCx5tSe7P-unVUwVwqNJjSjhzoyqHtFVxZX5MUg.JPEG/SE-8241b473-897c-11f1-bc75-b7387fe2d938.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MzBfMTUz/MDAxNzg1MzcwOTYwOTU1.VrQQJ2BfnXcKiLCX9g6IAQQf0ycPX1EiUPIMpKh5i5gg.N2leFVwfwK7SeDwPNEoEEzxYgyHsymz9x9O0rSZ_7w0g.JPEG/SE-824277c4-897c-11f1-bc75-7959c82a1254.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/80/80d317a11c32db156ffde621.webp)
+![](https://img.sanjangboarder.com/posts/9a/9a2d87a98769d2b7192cca5e.webp)
 
 ​
 
@@ -84,8 +84,8 @@ The main stew is served in a tabletop hotpot over a gas burner.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjdfNjgg/MDAxNzg1MTMwMzMyNTY2.E1IJ_8QqKh8Ub5FmXCdB9XWhwdbwapLdugbv7I0FAokg.rEyrndDMFs9JeXcYQ1ayAT3rtxHMcopWet1b-QRiv9Ig.JPEG/900_20260725_115321.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjdfMjQ4/MDAxNzg1MTMwMzMwODMw.-spmV6soCAfjFZCWtXtuXh0i4ZiLUfQZ7obzKMtGWQgg.Lold9GQ11Rf_GPy0uN4_67SCO05DyneccsVnF9c4r98g.JPEG/900_20260725_115841.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/7b/7b10fa60ed6aad8f2cbed76c.webp)
+![](https://img.sanjangboarder.com/posts/aa/aa9a1c698635b9f29855459a.webp)
 
 ​
 

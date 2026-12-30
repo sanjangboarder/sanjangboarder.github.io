@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 36
 logNo: 224352972191
 source: "https://m.blog.naver.com/sanjangboarder/224352972191"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDZfMjUw/MDAxNzgzMzA5OTg5MjMy.NPCJh6T85ZFJDVOKM90V940JibQChN7e8-7TBQblzqYg.Tgr8Go5EL7djiXDYP95aBvZt0gSQbnz3YALvC8DukvMg.JPEG/SE-94e94030-7835-11f1-928d-d9ae6f1c147a.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/24/24ad01d9c767db8066b65924.webp"
 description: "A hands-on test and review of the Haedong Charisma Squid Ink Remover, removing stubborn squid and octopus ink stains from fishing socks, arm sleeves, and t-shirts."
 lang: "en"
 ---
@@ -22,7 +22,7 @@ Anyone who enjoys targeting cephalopods—such as webfoot octopus (주꾸미), c
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDZfMjUw/MDAxNzgzMzA5OTg5MjMy.NPCJh6T85ZFJDVOKM90V940JibQChN7e8-7TBQblzqYg.Tgr8Go5EL7djiXDYP95aBvZt0gSQbnz3YALvC8DukvMg.JPEG/SE-94e94030-7835-11f1-928d-d9ae6f1c147a.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/24/24ad01d9c767db8066b65924.webp)
 
 ​
 
@@ -34,7 +34,7 @@ The kit includes a main jar of ink-dissolving powder, a measuring spoon, and a s
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDZfMzAw/MDAxNzgzMzEwMDA5NzMx.Jcvs6YQkWh7H9qRT5mT8PSwN4SmlCpx3KMOk1F2ThIsg.DJJLbXN7GDHAVgdme41fcI6BYAbT1vNEpCJWmpbI2Owg.JPEG/SE-94ebd842-7835-11f1-928d-7f2f4696b227.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/c0/c0719978b5ee65d94fe14c1a.webp)
 
 ​
 
@@ -46,12 +46,12 @@ For this experiment, I selected three heavily stained fishing items:
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDZfMTY3/MDAxNzgzMzEwMDY3Mzgy.LUifOQbgsi7_IEn90OJOnJFywVJ9R6N4xEJp6j9OWqog.Puc7iVeyHcKgZ5pdiSBl8gC_tL18GqsT0lZ-i_Pjfrkg.JPEG/SE-94edfb24-7835-11f1-928d-a9592fa0f505.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDZfMTg1/MDAxNzgzMzEwMDY1OTEz.VS5Sfvzf7eXFgHq4sRGGGE8W69XD-_tRtywfMHGlK4Ug.fQ5RrHbJ34bIl7lCoQ1rFb6FNkrQEXbX24jO7ta7mHMg.JPEG/SE-94f1cbb8-7835-11f1-928d-7f825f824883.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/f3/f36daa393ed0fa82562cdc44.webp)
+![](https://img.sanjangboarder.com/posts/ab/ab271b38288f9f746ace73bb.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDVfNDcg/MDAxNzgzMjMwNjk4MzIz.Wib9H1sHeFCGSGZkGKYLV6fCOOdCY1KW9VLxO9Rjdm0g.R0ouAHoqL_ddl52rGCxWrz7aSnpHw7sUxl9Srr_bFwMg.JPEG/900_20260704_111847.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDVfMTU0/MDAxNzgzMjMwNjk4MTIz.Z9muEd-eWigX35pX1t9DHY0NRYCJHRXARjy19JkWlUkg.jinlKbbTxcYLh11hSvSdyJEReMY72byYY2PHFUrzQPwg.JPEG/900_20260704_111902.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDVfMzMg/MDAxNzgzMjMwNzAxMjAw.H2VOeZku8SoGRR0B5LCKtV_i__C8_hp6e-_VNW6liNAg.wSaAz6Gvf2JnXHX9q1Zz8FsRt0AllSSiz8FXBZDApPsg.JPEG/900_20260704_111911.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/1e/1e7b5a95a044f31a640b0691.webp)
+![](https://img.sanjangboarder.com/posts/e7/e772b72805d82b875241db6e.webp)
+![](https://img.sanjangboarder.com/posts/29/29d604ba02f14b6c2447e104.webp)
 
 ​
 
@@ -65,12 +65,12 @@ For this experiment, I selected three heavily stained fishing items:
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDVfMjMg/MDAxNzgzMjMwNjk5NDA2.HaQ_q-fx17nPxT2QVXLIJS-3AJQmr_De_u-hHJpvKRIg.hxBIUIj0T5msoTxFrwZLTQ4EcI7nhkRF6Crr2VarHeQg.JPEG/900_20260704_112450.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDVfODYg/MDAxNzgzMjMwNjk3MzQ0.b6ZYrz0aY6CJo4deqUgAmpAH9u_hX7n4iZn2vEpwWLsg.AB4zBQjXsTM5dAwSvyN1MCZ6FAi_3a13WuxL_VFkNIog.JPEG/900_20260704_112429.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/ff/fff1e5452384c6a927254e5d.webp)
+![](https://img.sanjangboarder.com/posts/aa/aa1d3f712c9457458d031ce2.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDVfMjcy/MDAxNzgzMjMwNjk5OTI4.a_qRKLsr-bPI4X6uJXmtHqRBl2GMc3Hq6z144fo6De4g.aIIBX6VFEd5HhpU3BloHw3wT1illX7V5PKc3oOz4zUUg.JPEG/900_20260704_112516.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDVfNzUg/MDAxNzgzMjMwNjk2NTUz.mo2R8XNgbGyGG8yZwBAoIEepxCyjEYbP3w5pQkje5cEg.FSg2lC4WAoBhBRM-Kdq_YDfyXuCoyuZAbsNtmvukOUQg.JPEG/900_20260704_112517.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDVfMjEz/MDAxNzgzMjMwNzAwODU2.SvE2j21wB0EyB80VQn9AzC9oV9pHsGWhl7vxSwbcHfUg.ViyIXE0TFY1Bb0F0Ey--uVHVK4Jz4RuT873bsSSPiA8g.JPEG/900_20260704_112608.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/51/51d7432ea8770542052e689b.webp)
+![](https://img.sanjangboarder.com/posts/ff/ff8df96708c1e5340ed1833b.webp)
+![](https://img.sanjangboarder.com/posts/92/92204abf2a90f3d289c94ed9.webp)
 
 ​
 
@@ -78,7 +78,7 @@ After 5 hours, the soaking water turned murky grey, showing that a significant a
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDZfMTg0/MDAxNzgzMzEwMTA2NTIw.t1IEyZPihRIDRqCnPOgQ5H4E6TTRy2BMpQqiOYg1PQkg.N7yZLOa3t8NTtgVGNMcYIUfOA1y3j62Y384E5OG-cmAg.JPEG/SE-94f7710e-7835-11f1-928d-dbd7fdd8430c.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/73/734e90c64bad243076ea7d26.webp)
 
 ​
 
@@ -90,13 +90,13 @@ After rinsing the garments in clean water, I ran them through a standard washing
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDZfNTcg/MDAxNzgzMzEwMTM1NDY5.MsulAnPuIAbHee1g5_JPTWSCLZddq6oPse_xlVrzV4gg.D_rYv4PawxgEnLNYIHmW3y-VvATZVlGqpAv57q0_l-cg.JPEG/SE-94f8827f-7835-11f1-928d-1790346f7d5a.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDZfNTkg/MDAxNzgzMzEwMTM2NTA4.qOW2w3CbESf_8OyhQ_--sIpvXJL3CflWWCBEWHPF0H4g.8-kXmNBwZT0N2-5LcHzjonQoREyCGkExXIRVzRfWzEYg.JPEG/SE-94fa0921-7835-11f1-928d-4926162661c1.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDZfMjY0/MDAxNzgzMzEwMTM0NTUx.OoCxx8ir7X_mhzZ1hhLHKOw9FPXXHFa4I0iNU3pIQlQg.S7jNY6y_JjEdam5y2BfEUUSdG41jx72JqTRTgq28C8Eg.JPEG/SE-94f945d0-7835-11f1-928d-d9f4092a27d0.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/89/89fe59b8d98e0b91ec5d6d69.webp)
+![](https://img.sanjangboarder.com/posts/2c/2c2e99a4ebc1c2680c37939b.webp)
+![](https://img.sanjangboarder.com/posts/17/1762f5f0f95abb9c01a1e6fe.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfNiAg/MDAxNzgzMzkzNDQzMDMy.7mHWqjWZ5StWnaxx9R1FNHnEc3PKBLDd0x-ndU2UnFIg.fJN3G7Ha-dYHJptEK9gewFMTcKBQqoqPzwXej0XjGjog.JPEG/900_20260705_213315.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/7c/7cb52e121e3ee101744550f2.webp)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMjMw/MDAxNzgzMzkzNDQzMP80.unx-KTXZrf2vqtVlAxLGF0XnIWAcqSK3ebWyGTYu2Acg.1FZP6VoXpGNSAZX1lP6jPHBFegK7_RXXHMM7UIHr24Ig.JPEG/900_20260705_213350.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMjYw/MDAxNzgzMzkzNDQ0OTc5.4znmWeZuJlUB4omXfESdFgSj_xW2_T5k7Ebvuvv5ie8g.THUsxsRDM_ty1SGLtnm_mfq5YLYfnu_yTsEgB6iUnqUg.JPEG/900_20260705_213443.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/06/06c5a7b2e975ca9fcd69decb.webp)
 
 ​
 

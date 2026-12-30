@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224464431695
 source: "https://m.blog.naver.com/sanjangboarder/224464431695"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMTM1/MDAxNzkzNzEyOTUzODgy.HHjDWPl5eOYstYDI3vTskpSGsgl5xEMY7jxoxEsdgFIg.FCsEtPY-zTPpP10mXwKkaQxVvvlEZeGiueVLH5Gn3cwg.JPEG/900_20261101_093447.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/f5/f50d4c9331ee72e7a9287a96.webp"
 description: "Comprehensive review of STICO NEC-A52 PLUS ultralight shoes tested on fishing boats. Evaluating patented anti-slip outsoles, gel cushioning, and cuttlefish ink."
 lang: "en"
 ---
@@ -31,21 +31,21 @@ For these reasons, I decided to test the STICO NEC-A52 PLUS Comfort Kitchen Shoe
 When the package arrived and I opened the shipping box, I was greeted by STICO's distinctive black and orange branded packaging. The bold "Slip Resistant STICO" lettering across the top instantly conveyed the confidence of a specialized anti-slip footwear maker.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfNDAg/MDAxNzkzNzU1NTExMjMy.IZ4QH7p1KFojdXnii6C791QLuMxJ7TXkrjD4A_tlhz0g.HGDeJziwgHJfKgK0qos6Rofis5wAILlzUL2vcew-mDkg.JPEG/SE-7a78a93d-d78b-11f1-ab1e-014963ff2d98.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfMjI5/MDAxNzkzNzU1NTIyNjQy.lTi4JophUJsqqegzPazAV7mmN3e7LCgQpAg0ANLaVTYg.rS5JdCv_Vh3l7Z33bI3b8Hk8Cc0tRedIqMW9cWxV_xIg.JPEG/SE-7a7a7dfe-d78b-11f1-ab1e-919bdf12000d.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/2d/2daad594c35d7a03d894074a.webp" />
+<img src="https://img.sanjangboarder.com/posts/55/55175220f321d887424911ce.webp" />
 </div>
 
 The model I selected is the STICO NEC-A52 PLUS in Black, sized at 280 mm to match my regular sneaker size. Lifting the lid revealed a clean, understated black silhouette contrasted with vibrant orange insoles inside.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfMTYw/MDAxNzkzNzU1NTc4MTg1.m0PnDpLoMlGlfFNUySWZF9WEHlAQ7a__gz1Zm64_XHAg.KdhHKCWUTZnKmES2FUIs94T5SbNawqNWjfOKHppy_rEg.JPEG/SE-7a7c2baf-d78b-11f1-ab1e-adaacd5708c6.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfMTAz/MDAxNzkzNzU1NTc3MDg2.mdg8_ddgm0IpuHuboIdQPBaOHDqX4eQ_mOVU8MnduRgg.1YI8UmTPXya_RQLM-lDrhe6PslY5e-PbJkBB84jTw00g.JPEG/SE-7a7d6430-d78b-11f1-ab1e-59dd059e8ab0.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/8b/8b64c43f8fb529161b0a1e4e.webp" />
+<img src="https://img.sanjangboarder.com/posts/71/71fe2c57d71e07fdb8f55f87.webp" />
 </div>
 
 Historically, most traditional kitchen clogs or industrial work boots were so bulky and unattractive that workers only put them on during shifts, feeling compelled to switch into ordinary sneakers immediately after work.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMTg4/MDAxNzkzNzEyOTU0NjY4.wDkUGhuuSK2JaW_oCf0_JBcSwqI5r32kpo9M9MBSIv0g.NgcTmWLLBJavx8GqfxnowKBwBlw2vwc0GalLqa6dF3wg.JPEG/900_20261025_181157.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/82/82e85c58962357e907e5c1d4.webp" />
 </div>
 
 In contrast, as you can see, this product is designed with a sleek, minimalist black slip-on silhouette that gives off the visual impression of a neat casual loafer or waterproof slip-on. A subtle metallic STICO logo accent on the lateral collar adds a refined touch. Thanks to its unisex, clean aesthetic, you can wear this pair seamlessly from professional work to daily errands without skipping a beat.
@@ -59,16 +59,16 @@ In contrast, as you can see, this product is designed with a sleek, minimalist b
 Before heading out, I examined the internal construction closely. Holding one shoe in hand, its featherweight quality was instantly striking: built from high-grade molded EVA, a pair weighs merely 500g (approximately 250g per shoe).
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMTE4/MDAxNzkzNzEyOTUzMzk5.RYMtZ-wKMPBdYYs3yi9-hmc6ZiwqSPpuR2-FT411Sqsg.NrYYQ1pNPVUmsu_QPwupS0i9LQGLCl0nCy7lgB1datgg.JPEG/900_20261025_181205.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMjA3/MDAxNzkzNzEyOTUwNjk1.2ITz2zgxKleHeIId_nKwU3IE-ZTrxNHj465TyALhWdgg.1s9Cjf4OZ8QmX4by1lFg9tfdblTLchcVRqCGAzNS0XQg.JPEG/900_20261025_181208.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfNTUg/MDAxNzkzNzU1NzI1MTg0.GS1NMLs84cloPKrAQUe0L6w0-m1GMBHWAC15y9cAhNog.MwbqhI5hN7TaaWaKEG3JOpw8Ds8uvurTNHzuigQE-NMg.JPEG/SE-7a81a9f4-d78b-11f1-ab1e-a9e1f37d02a7.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/11/119e3dae1a5216c1acef8746.webp" />
+<img src="https://img.sanjangboarder.com/posts/a9/a9acb9edd1092e002d0f5c2b.webp" />
+<img src="https://img.sanjangboarder.com/posts/7f/7f843c885e19d1c77b7e553e.webp" />
 </div>
 
 For commercial kitchen workers and boat anglers alike who must stand on their feet for 8 to 10 hours continuously, shoe weight correlates directly with cumulative physical fatigue. Holding such a featherweight build was immediately satisfying.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfMjMx/MDAxNzkzNzU1NjgyMTUw.-6VvwvdtFVekBqijUm88rkiGJI9lwcECKx9bww4TORkg.7EuQMfgBmdkBMQTv4MPUjx5r2QnyRw6366PDZqaGRmMg.JPEG/SE-7a824635-d78b-11f1-ab1e-ab0b9437c8fc.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfNDAg/MDAxNzkzNzEyOTUwNzcx.cHmrgVlY10feWJQalLyx3N_gYQ-DZkIvqoqLFb_meUcg.RaLQGI_Qj4-xJ20IwXpxDpGQUSJmIqz8oQ5gZSz48XYg.JPEG/900_20261025_181222.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/7a/7a04b8ecb1e3672fc2731074.webp" />
+<img src="https://img.sanjangboarder.com/posts/61/61af5e5545eacfacb676b159.webp" />
 </div>
 
 Pulling out the removable insole makes it immediately apparent why this shoe receives acclaim for long-standing comfort.
@@ -76,9 +76,9 @@ Pulling out the removable insole makes it immediately apparent why this shoe rec
 Unlike basic one-piece molded foam clogs, this shoe incorporates an advanced 3-layer functional ventilated insole. The footbed surface features fine orange mesh fabric, while perforated air holes under the forefoot and metatarsal zones facilitate active air circulation.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfNDYg/MDAxNzkzNzEyOTQ5OTA4.VJEFREF_ZokmX8QeYWFotYXqipOhVKoYM-9uF3v4pJsg.yyu5Q4dLFQ09juPRFGnraZBH_eywmiwZvdafJLw24OQg.JPEG/900_20261025_181225.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfMjc0/MDAxNzkzNzU1Nzc2NjYw.HGi5yKvV8Y45DI9rDtF-rZ0qj79XiC-29wAqf1oeg_cg.vACSKHRf3-TVZygdDpsBjVPYleaMgWVJxuDeuAnQzDkg.JPEG/SE-7a8664e9-d78b-11f1-ab1e-5594e1aa4d7e.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDRfMTkw/MDAxNzkzNzU1NzY3MzMw.tR5TKN9AuXfouuZdMArM-MNVedm-aaJMbbg-aWfyw28g.OTIt69C5lCnb_62b9pDhG19xohEDGYY90NdIU0PwNrwg.JPEG/SE-7a852c68-d78b-11f1-ab1e-19354d01d522.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/4f/4f02119d7dd6785ae23fb17c.webp" />
+<img src="https://img.sanjangboarder.com/posts/dc/dc375607d92f6efab604e447.webp" />
+<img src="https://img.sanjangboarder.com/posts/4b/4ba4d674119d6c6bd9ce8501.webp" />
 </div>
 
 Flipping the insole over reveals even greater engineering detail: built upon a resilient EVA base, the forefoot features specialized ventilation channels that expel heat and moisture to suppress odor.
@@ -94,14 +94,14 @@ Now it is time to examine the outsole—the true core and lifeblood of any anti-
 Flipping over the STICO NEC-A52 PLUS reveals vivid orange hexagonal honeycomb outsoles integrally molded across the forefoot and heel zones. This is the globally patented anti-slip outsole technology.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMzkg/MDAxNzkzNzEyOTUzNjg0.bDfPqhb9HeQw9dbabKGuMKQs3XrnzxbWRxivzlUX08kg.a84WlNtB0OfJclIwj-vAWsC-DbNoT3QwlcpyWzWLuB8g.JPEG/900_20261025_181247.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/59/59bb1a250ceea047166b2814.webp" />
 </div>
 
 Under macro close-up inspection, the surface texture is fundamentally different from generic rubber soles. By compounding microscopic ceramic particles throughout the specialized rubber matrix, this patented compound delivers immense traction not just across water and detergent foam, but critically across cooking oil and grease—the most treacherous kitchen hazards.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMjUz/MDAxNzkzNzEyOTUzNTc3.P-I_fviUMYCtWL6KltVnrK7TdNG03RNeRyujalgWDUcg.YS7A3HtPYrJ-Fgz5BggHBlWOpFTo-71EwnoqqzIQqqog.JPEG/900_20261025_181251.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMzMg/MDAxNzkzNzEyOTUxNDU2.wFA1me4ytnxOvWALUSqaD2ODboS96frjGmFBsSmOwuIg.HKyZBagrNJKSMQ1diAKiB6hkM8XPzhSDZNhnFAq6_nEg.JPEG/900_20261025_181253.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d8/d8f35ca8ad11055287d87b87.webp" />
+<img src="https://img.sanjangboarder.com/posts/c4/c4515c122afb0b774a828a63.webp" />
 </div>
 
 Furthermore, a feature worthy of immense praise is its "Long-Lasting" durability. Typical anti-slip shoes grip well initially but lose traction rapidly once surface patterns wear down, requiring frequent replacement. In contrast, because STICO's ceramic compound permeates throughout the rubber matrix itself, the anti-slip performance remains intact even after extensive abrasion wears down the tread, representing tremendous long-term value.
@@ -113,8 +113,8 @@ Furthermore, a feature worthy of immense praise is its "Long-Lasting" durability
 Before heading offshore, I test-wore the shoes casually around home. The instep profile is streamlined yet roomy enough for standard Korean foot shapes, with size 280 providing a relaxed, secure fit without pinching.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMjcz/MDAxNzkzNzEyOTU0NjA1.GvDjEdhX_4GSfcSpgTKsVu-cfCSFhYPxGg7tlTJXt7wg.pC5E0rewUUZZ-DX7AsQ0VpGg_bxVKf42jJeSVFkkKGIg.JPEG/900_20261025_181333.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMTYw/MDAxNzkzNzEyOTQ4ODgz.WkiJyBOVKSaUewxRlmTsUV3nozxf9xOKoIAeBbMTyrEg.NdAn7py94hsDXncMPQ0Mb-L89NPIgvy1e4oKRHOpEOEg.JPEG/900_20261025_181324.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/17/17c4aa8c645e6d246ccd1c05.webp" />
+<img src="https://img.sanjangboarder.com/posts/c8/c8860aca677e4ddefecb6ffb.webp" />
 </div>
 
 Most impressively, the combination of the rear heel gel cushion and supple EVA body provides plush, comfortable impact absorption. Viewed from above, there is none of the clumsy bulk associated with work clogs; the clean black slip-on silhouette matches effortlessly with joggers, jeans, or casual chinos.
@@ -128,8 +128,8 @@ You can wear them as protective work shoes on duty, and step directly out into t
 Now for the real reason I had my eye on this footwear: an offshore boat fishing trial at dawn.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMjY1/MDAxNzkzNzEyOTUwMjI2.leB-4t-hMTyKNguNKgs2TJ3p2BYzZBRrsxZ5IRHQ_sgg.nZrb4PedA2Yv2eHVyrb53LcPiKCSPPBD0M9UXk41PXMg.JPEG/900_20261030_053051.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfNzQg/MDAxNzkzNzEyOTQ5NzEz.yQoXLRH1tPgbnfp6a52HjwA--1DF1ZvL82XCeSvPix0g.dpy2nxOqZBSrcJr3VDWLvPMOxNAXNa5rdPyADkc2N7Ag.JPEG/900_20261030_052337.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/63/63ccee3b67b1274792eedab2.webp" />
+<img src="https://img.sanjangboarder.com/posts/2a/2a084e0562e8f0f97fe3198c.webp" />
 </div>
 
 I drove straight from home wearing the STICO shoes instead of sneakers, arriving at the port and stepping right onto the deck. Around 5:30 AM during departure prep, the wooden deck was slick with overnight dew and washdown seawater. Water beaded cleanly off the exterior EVA surface, providing complete waterproof assurance without soaked socks.
@@ -137,8 +137,8 @@ I drove straight from home wearing the STICO shoes instead of sneakers, arriving
 Once full daylight broke and cuttlefish action began in earnest, I fished dressed comfortably in black joggers and a windbreaker. Looking closely around my feet on the wooden deck in the photos, you can see dark black splatters: sticky, thick cuttlefish ink.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMjg2/MDAxNzkzNzEyOTU0ODk2.bq0X_4Xrp5NKHUbefhNT_oHUalpsxBctLQOTJxrSIiAg.OZAylPi29wiIumH_0FhWFuXB-AMicZyVpqMcwSctPckg.JPEG/900_20261030_124652.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfNjAg/MDAxNzkzNzEyOTUxNjg5.Hf1jmn0JgmAszBcnukbzI9gmJekX-JCSg5wz3bp4aeEg.v281AsH50hwOoTcRVVN8Wd9DCh_E8l6V2iaI5oeCfVkg.JPEG/900_20261030_124704.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/dd/ddb848890d1787e10360cdba.webp" />
+<img src="https://img.sanjangboarder.com/posts/00/00388a580e76a95eee600988.webp" />
 </div>
 
 Anyone seasoned in boat angling knows that cuttlefish ink possesses a viscous, oily slipperiness that turns wooden or FRP boat decks into a treacherous surface akin to spilled kitchen grease and detergent.
@@ -154,15 +154,15 @@ A single outing wasn't enough, so a few days later when rain was forecast, I wor
 On a rainy day, rolling ocean swells rock the boat while rainwater, seawater, and fish debris blend into an intimidatingly slick deck. In the photos below, sheets of rainwater continuously wash over the coated wood decking and red painted sections.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMTM1/MDAxNzkzNzEyOTUzODgy.HHjDWPl5eOYstYDI3vTskpSGsgl5xEMY7jxoxEsdgFIg.FCsEtPY-zTPpP10mXwKkaQxVvvlEZeGiueVLH5Gn3cwg.JPEG/900_20261101_093447.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMTQ2/MDAxNzkzNzEyOTQ4OTky.hf5JJv1BJqKd8eiDjJ8Q9EmJxbn-hhjjHIVDgpNDTSUg.3oTW9eqW3LsL5pgzONZNnAisGzkfLxb-cQ2EdSFLtf0g.JPEG/900_20261101_093443.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f5/f50d4c9331ee72e7a9287a96.webp" />
+<img src="https://img.sanjangboarder.com/posts/73/73be05d99ff62b41932affb7.webp" />
 </div>
 
 Normally, maintaining balance without specialized deck shoes or felt boots is tough, but thanks to the anti-slip outsoles on the NEC-A52 PLUS, walking across the drenched boat deck felt as stable and secure as strolling across dry pavement.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMjIx/MDAxNzkzNzEyOTUxMzU0.MDAaZcsTZ2_thFt_P0uYucQZUEN-dF1h_uHZBOqQi5Qg.D8JyWEto3u3rgSmXnX6BIb1vO91DBvUohF1fIUWbYbog.JPEG/900_20261101_093629.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDNfMzIg/MDAxNzkzNzEyOTUxMTk5.m9MXAnBJb6zH6B0m4SKIyVql9up3FsaDUtzLMUdwlZEg.WK1jaeiKVxZ0LyENvBGPIq-rPP8uldA8Q7E4237-VPwg.JPEG/900_20261101_093436.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/53/53d865d139aea3f8024bc0a6.webp" />
+<img src="https://img.sanjangboarder.com/posts/d0/d027492efee66475ad04093f.webp" />
 </div>
 
 Moreover, standing on the pitching deck for five continuous hours from 6:00 AM to 11:00 AM docking, the 500g featherweight construction and rear gel cushioning kept arch and heel fatigue noticeably lower than past footwear.

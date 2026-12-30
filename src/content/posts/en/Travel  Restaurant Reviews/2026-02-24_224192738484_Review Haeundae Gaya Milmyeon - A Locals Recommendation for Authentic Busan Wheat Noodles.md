@@ -5,7 +5,7 @@ category: "Travel & Restaurant Reviews"
 categoryNo: 35
 logNo: 224192738484
 source: "https://m.blog.naver.com/sanjangboarder/224192738484"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMTEg/MDAxNzcxNDc1NDQ4MDEw.26R7bnuYD5c3giceUa0SrZpAzcG_spA03peaUIeUuTAg.vvQaZtA7eZHwP65ElYQtvVca7UqUChYqpaodJN4MHSEg.JPEG/900%A3%DF20260219%A3%DF123417.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/2a/2a65fcb0e8b109a1be46baf9.webp"
 description: "Hello, this is SanjangBorder. Today, I share my review of Haeundae Gaya Milmyeon in Busan, recommended by a local friend. I review their cold wheat noodles, spicy mixed noodles, and dumplings."
 lang: "en"
 ---
@@ -27,15 +27,15 @@ The location is slightly away from the main tourist strip of Haeundae, situated 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMjc5/MDAxNzcxNDc1NDQ3MzA1.CK2nqqaveEJM2RhS5jEU6NIu-LQs7IiYvdEly3qNX5Ig.TPAw3wTjMMZEVbTdXBEBzIyuhk1ysV41lC94hT3AsG8g.JPEG/900%EF%BC%BF20260219%EF%BC%BF122632.jpg?type=w800" alt="Gaya Milmyeon storefront" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfNzIg/MDAxNzcxNDc1NDQ3NTE4.lMRCBaNoimXIgdRCCyaQ_R8SyK23Kn87qfzDHPES8Xcg.3bI6j_wcx5QI7wa-VUwjtjuODJDVXNa17fj9E5P2u10g.JPEG/900%EF%BC%BF20260219%EF%BC%BF122647.jpg?type=w800" alt="Main entrance doors" />
+<img src="https://img.sanjangboarder.com/posts/ce/cebed5c8dbdfa14c6bb10a71.webp" alt="Gaya Milmyeon storefront" />
+<img src="https://img.sanjangboarder.com/posts/2c/2c24655287cde001f33de770.webp" alt="Main entrance doors" />
 </div>
 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMjFfMTcx/MDAxNzcxNjc1NTUyOTQ4.jN8HL5UaOGO7XZwoiD2PS4ycrr30js1QnNDVT0cq-Awg.Es1ZYTVszJQtTxkSwYASkNedRDhm0uA7CuraZaOc03cg.JPEG/SE-c1742ae4-0d4b-11f1-a77f-9df020cbdd65.jpg?type=w800" alt="Waiting list guide sign" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMjFfMjEy/MDAxNzcxNjc1NTYxMjY3.K7HuK1AFd9KL73rWtIPMskvnXYLylPt6lCjVUsAFN-Yg.Ah20ahe9iRc_NIGC7llogbrRrxaYInZn-MWu2PywpXEg.JPEG/SE-c174ee35-0d4b-11f1-a77f-39e9c0fbecfe.jpg?type=w800" alt="Self service water and broth counter" />
+<img src="https://img.sanjangboarder.com/posts/91/91de15ebb67e32f0d0389a4f.webp" alt="Waiting list guide sign" />
+<img src="https://img.sanjangboarder.com/posts/4d/4d502eb65f153b840e8837c0.webp" alt="Self service water and broth counter" />
 </div>
 
 ​
@@ -45,8 +45,8 @@ The tables are arranged closely. The interior is clean and well-maintained. Whil
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMTc0/MDAxNzcxNDc1NDUwMTk5.7Y2xg09QRdHEkRrVYvcpoMpBIoad1v3gK8myZdd7j18g.QaceeuOj3O3NYJbTG9VmRAUmD_2d1bNM0_-rKda7JGkg.JPEG/900%EF%BC%BF20260219%EF%BC%BF122726.jpg?type=w800" alt="Dining room tables view 1" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfNTIg/MDAxNzcxNDc1NDQ4Mzc2.P3FAx2XzyZUFYc0N3IH17FY0YMnux4zRVrb29I7qgJYg.9zdU1PuIc4XYcyuogjRlAYPFBsXJfWbso-MIUiPmUhcg.JPEG/900%EF%BC%BF20260219%EF%BC%BF122727.jpg?type=w800" alt="Dining room tables view 2" />
+<img src="https://img.sanjangboarder.com/posts/ad/adf6d0fe1a3f5cb27866dce1.webp" alt="Dining room tables view 1" />
+<img src="https://img.sanjangboarder.com/posts/4d/4d2d3c300682bb73f56773ba.webp" alt="Dining room tables view 2" />
 </div>
 
 ​
@@ -64,8 +64,8 @@ The broth is prepared using beef and chicken feet, which is a unique base, and a
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMjFfMTE1/MDAxNzcxNjc1NTc5Nzk2.rnq1QmjzOmykGd-UA1AnqyrPoShxnrjT7kg9hCcgQOUg.evVtsKbC4V0zT7mV1IM7Y6KzzVEHza1-6N1AOg0jSc8g.JPEG/SE-c1798219-0d4b-11f1-a77f-c704d7a33b32.jpg?type=w800" alt="Menu board on the wall" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMjFfMjcy/MDAxNzcxNjc1NTk1NzA4.gKN_JCmE9ILfI9nN1iMiZdaSyt43sUEmVNgq6F36Wmwg.stWAQaC0S1MAC0TMZ0gnaja9mNrhZ6-hMAtW_aZPbMEg.JPEG/SE-c17a938a-0d4b-11f1-a77f-97f76e491d81.jpg?type=w800" alt="Order ticket summary" />
+<img src="https://img.sanjangboarder.com/posts/c2/c2ac1ae730d18acbe6b98b77.webp" alt="Menu board on the wall" />
+<img src="https://img.sanjangboarder.com/posts/fe/feeb5b184086d5327248acd9.webp" alt="Order ticket summary" />
 </div>
 
 ​
@@ -79,7 +79,7 @@ A ratio of one basket per two diners is appropriate.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMjc3/MDAxNzcxNDc1NDQ4NTcw.K2pEMTifuOpSni_8GRPDFcPSjk_HOk43oOZWNrGqdHcg.MpRkhvycvXkhp3m46fnLndUxXobZU0nkgJUVDZ7QHvMg.JPEG/900%EF%BC%BF20260219%EF%BC%BF123028.jpg?type=w800" alt="Steamed dumplings in basket" />
+<img src="https://img.sanjangboarder.com/posts/e3/e3b85c186ac6d4d1be269041.webp" alt="Steamed dumplings in basket" />
 </div>
 
 ​
@@ -89,8 +89,8 @@ The dumplings serve as a standard side item and do not appear to be handmade in-
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMjkw/MDAxNzcxNDc1NDQ3MTUw.8dnhqIOjdraG-VujeWcRKe_VX0JDQSDHpNlo6mcjVWAg.k9Wod50tEOSqEUO4n2YkM4h9VaC2ln9TaVkB-E5aiZgg.JPEG/900%EF%BC%BF20260219%EF%BC%BF123005.jpg?type=w800" alt="Placing dumpling on plate" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMjFfMTUy/MDAxNzcxNjc1NjE5Mjg5.KdKCV35bqftAFvteGAvyoXM0vE_Iquqh31Llq4GqW6Yg.xXoWxVFCkD_arV7mlYWE_n-Qro5LEdpJMDDZ-Oqmq98g.JPEG/SE-c17e3d0d-0d4b-11f1-a77f-d778956403c1.jpg?type=w800" alt="Biting dumpling filling" />
+<img src="https://img.sanjangboarder.com/posts/c9/c98e1df2efec20f3b810769f.webp" alt="Placing dumpling on plate" />
+<img src="https://img.sanjangboarder.com/posts/1c/1c039dae21263c7ad6699d08.webp" alt="Biting dumpling filling" />
 </div>
 
 ​
@@ -100,7 +100,7 @@ The Milmyeon presented a unique appearance. The cold broth is dark and concentra
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMTEg/MDAxNzcxNDc1NDQ4MDEw.26R7bnuYD5c3giceUa0SrZpAzcG_spA03peaUIeUuTAg.vvQaZtA7eZHwP65ElYQtvVca7UqUChYqpaodJN4MHSEg.JPEG/900%EF%BC%BF20260219%EF%BC%BF123417.jpg?type=w800" alt="Cold wheat noodles bowl" />
+<img src="https://img.sanjangboarder.com/posts/df/df60543a9e911eb13253e8de.webp" alt="Cold wheat noodles bowl" />
 </div>
 
 ​
@@ -115,7 +115,7 @@ The noodle texture is distinct. It resembles the thickness of Jjolmyeon (chewy w
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMTY0/MDAxNzcxNDc1NDkzNDU.x0YDJFxgrYvCLo12_iuNkZuZn0NtufsJrhPU43hTFWsg.jG4O-fI6KxSp2zCEJHh0_Z3aQDtOzuaP2slF_d1yUwgg.JPEG/900%EF%BC%BF20260219%EF%BC%BF123443.jpg?type=w800" alt="Cutting noodles with scissors" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMjc2/MDAxNzcxNDc1NDQ4NzU1.GKGV-tpSy3VZLQtq9JYa2CT70MbUwvFct-hvDag4mJ4g.M-YSRc-u3rchMMHdqtKsJvRwOc0WO9__sRIZQf_fcWAg.JPEG/900%EF%BC%BF20260219%EF%BC%BF123528.jpg?type=w800" alt="Mixing cold wheat noodles" />
+<img src="https://img.sanjangboarder.com/posts/c8/c8a0314b82349336ca2d842e.webp" alt="Mixing cold wheat noodles" />
 </div>
 
 ​
@@ -129,7 +129,7 @@ The price point is higher than typical Jjolmyeon, but the taste was satisfying.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMjg2/MDAxNzcxNDc1NDQ3MjYw.SrFOIsXFGrozFIR2VC1GfPn1yRGT-oLNahPU4x5f7dIg.NiduyFDfo_wfDav65NoPIXW-hRhJ4nnNYQk9DTwEnn0g.JPEG/900%EF%BC%BF20260219%EF%BC%BF123504.jpg?type=w800" alt="Spicy mixed wheat noodles plate" />
+<img src="https://img.sanjangboarder.com/posts/dc/dc0f1d563dfada4d035c2a8b.webp" alt="Spicy mixed wheat noodles plate" />
 </div>
 
 ​

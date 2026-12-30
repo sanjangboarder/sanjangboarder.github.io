@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 224273099839
 source: "https://m.blog.naver.com/sanjangboarder/224273099839"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjdfNDcg/MDAxNzc3Mjk0ODI2MDE5.Y1vGNRGHiDDuKb4Vq5pkpQMGjAeuyggbZp9TxGyOevgg.QZeKN9FTSSTxDRBllseL-FaQ2GWVSehYlI2cFdiPNFIg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/84/84c0109e4c637d253c4b25e1.webp"
 description: "Hello, this is SanjangBorder. Today, I introduce Victory-ho, a small-group charter boat out of Jindu Port, Yeongheungdo. I review its location advantages for accessing Incheon fishing points, private group bookings, target species (flatfish, snapper, rockfish), and booking procedures."
 lang: "en"
 ---
@@ -31,7 +31,7 @@ Their office is located in the Coast Guard alley. Manager Hong assists visitors 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjdfMjU4/MDAxNzc3Mjk0NTQwOTQ2.jGsnRPtv961EQq-psnuRjX6guxPCf6Ny_TEN1Z06rqog.CxPhbqZnkRuPqn6T6hua1xnbIRvJ2szMl9rlolqEeJog.PNG/image.png?type=w800" alt="Victory-ho Charter Office" />
+<img src="https://img.sanjangboarder.com/posts/db/dbab5df8041460a3c4e78442.webp" alt="Victory-ho Charter Office" />
 </div>
 
 ​
@@ -45,7 +45,7 @@ Although smaller than standard 9.77-ton commercial passenger vessels, it accommo
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjdfODQg/MDAxNzc3Mjk0NjMyNjI2.R351ZOg7VqlBDjv1eGai6JEyMYIGaSGTh36g7aMGTEgg.muJUo5oFYQCnlvA3tc5PvE5-CtBRayChICz-sGyNCogg.PNG/image.png?type=w800" alt="Victory-ho at Dock" />
+<img src="https://img.sanjangboarder.com/posts/92/92fdd18144c5e0cd8565fff6.webp" alt="Victory-ho at Dock" />
 </div>
 
 ​
@@ -59,8 +59,8 @@ The 2026 booking schedule shows bookings are open for flatfish downshotting and 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjdfNDcg/MDAxNzc3Mjk0ODI2MDE5.Y1vGNRGHiDDuKb4Vq5pkpQMGjAeuyggbZp9TxGyOevgg.QZeKN9FTSSTxDRBllseL-FaQ2GWVSehYlI2cFdiPNFIg.PNG/image.png?type=w800" alt="Large Flatfish Catch" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjdfMTU1/MDAxNzc3Mjk0ODMzMzM1.fvX2pFdicNUoBVTLF4K7MhGwEVk1LAYliwTqyjI4i3Ug.xacTflyOFp_zlvV2xcFEO_Y4hxYaR5evXzKYZ1Huzvgg.PNG/image.png?type=w800" alt="Angler with Flatfish" />
+<img src="https://img.sanjangboarder.com/posts/84/84c0109e4c637d253c4b25e1.webp" alt="Large Flatfish Catch" />
+<img src="https://img.sanjangboarder.com/posts/d7/d7a59c89e4942ccc46016ed5.webp" alt="Angler with Flatfish" />
 </div>
 
 ​
@@ -70,7 +70,7 @@ The skipper is a local veteran of Yeongheungdo, with extensive experience balanc
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjdfNjEg/MDAxNzc3Mjk1MDY1OTI5.K_OHYkM01PrVCPY855uH8Q6CAxwKvol9qpRhUMOGv0Ag.1igwPgnIqfGOHHTXnDfD9oIRjLdKiRe57ljTDDyFlnwg.PNG/SE-cbbf96ef-59a2-4350-8536-cb7874500202.png?type=w800" alt="Flatfish Downshot Results" />
+<img src="https://img.sanjangboarder.com/posts/48/48680d9798f2b312c23c2339.webp" alt="Flatfish Downshot Results" />
 </div>
 
 ​
@@ -80,7 +80,7 @@ Last year's monster flatfish season produced excellent results, which is a stron
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjdfMTUz/MDAxNzc3Mjk0OTA1MDg3.Ic31Gcn4U8EHCBDLDS0K6pgb2AlW8utI8gVPLec3lxog.5UhQIfnyA_aXY9hAhHNdQkPOdoArh1zvj_RvaOKxvDsg.PNG/image.png?type=w800" alt="Flatfish Catch Board" />
+<img src="https://img.sanjangboarder.com/posts/40/4034518b952df11ca0ac943b.webp" alt="Flatfish Catch Board" />
 </div>
 
 ​
@@ -90,8 +90,8 @@ One of the skipper's specialties is live shrimp bait fishing (*oesujil*). He tar
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjdfMTQy/MDAxNzc3Mjk1MDA0MTYz.j4Ktaf0QVy7w8kIF42udEuRXVcmRTh43gvonjuMRSWEg.jMrq8TOtWlCS1WBBb5x305AFr605WDYZ38mgV1iVPeQg.PNG/image.png?type=w800" alt="Live Bait Rockfish" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjdfMTcz/MDAxNzc3Mjk1MDE3MTQ4.pbKBnRYyfJAXlKJQn_FsZrSKXPaYYRDfHlf0hg1QC60g.xHmfZGoTWByUI2LsuN-uFHEXPjLwWoANdbUMZMbbFoMg.PNG/image.png?type=w800" alt="Live Bait Sea Bass" />
+<img src="https://img.sanjangboarder.com/posts/76/76068e792e4a66a50c03b170.webp" alt="Live Bait Rockfish" />
+<img src="https://img.sanjangboarder.com/posts/18/180241875987152079de269d.webp" alt="Live Bait Sea Bass" />
 </div>
 
 ​
@@ -101,8 +101,8 @@ The skipper also runs Tairaba trips, which is a productive technique for targeti
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjdfMTM3/MDAxNzc3Mjk0NzQ5NzAy.cpyxeqINUeQt426moyR1EpTvjB4Ok_95UkVYLdfbBOsg.ZdIvRhA7nslBVul8YOL9A-6R0K3PdDy7cb1Amo_nBEwg.PNG/image.png?type=w800" alt="Tairaba Snapper Catch" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjdfMjk2/MDAxNzc3Mjk0ODAxNjE1.QOORdoaV7n33eV0aP-g9sPwK3TqwEzGLTNymVnPqpREg.TB9YzZ2qkOVNBljMOLEjvZjX_952pVlK1z0JeedvaTog.PNG/image.png?type=w800" alt="Red Seabream Catch" />
+<img src="https://img.sanjangboarder.com/posts/f2/f230f9e3e3e59f1845fd2751.webp" alt="Tairaba Snapper Catch" />
+<img src="https://img.sanjangboarder.com/posts/6c/6cb21db54389c9b97ac82dd1.webp" alt="Red Seabream Catch" />
 </div>
 
 ​
@@ -113,7 +113,7 @@ Tairaba setups catch both flatfish and red seabream. With bookings for red seabr
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjdfNjEg/MDAxNzc3Mjk0Nzk1MzQ3.7exyp6f7HBObWLUI3jQ_GKwIz8Y3T2evhrSM-KcVGm8g.PNG/image.png?type=w800" alt="Mixed Tairaba Catch 1" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjdfMjk3/MDAxNzc3Mjk0ODc3NTU1.FCb72fev9J4R-HZC20pAQAxOTsTtfNUSxj4hH2O2ipsg.3CPLS4-uYS4XTnfinjcqxh3PkMmLZsI2B_dw3VQi8I0g.PNG/image.png?type=w800" alt="Mixed Tairaba Catch 2" />
+<img src="https://img.sanjangboarder.com/posts/f0/f0dc7a3fe97072231b6f051a.webp" alt="Mixed Tairaba Catch 2" />
 </div>
 
 ​

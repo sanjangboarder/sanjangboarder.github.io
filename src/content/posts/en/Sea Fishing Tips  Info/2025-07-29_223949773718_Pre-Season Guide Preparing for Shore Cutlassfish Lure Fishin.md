@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 223949773718
 source: "https://m.blog.naver.com/sanjangboarder/223949773718"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA3MjhfMTcg/MDAxNzUzNjczODA3MDg2.vmUab6tVjY0TWQ_rQgiCJuEsn8CNXcky-AZ-TwndW8Eg.9mFSR6jKJEMzvtvEXuiDkJ9no5Dsv3f7jcaVT9QinDAg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/02/02ab5375319b074e82dc83cf.webp"
 description: "A pre-season preparation guide for shore cutlassfish (pulchi) lure fishing, covering rod selection, lure heads, wire leaders, and night lights."
 lang: "en"
 ---

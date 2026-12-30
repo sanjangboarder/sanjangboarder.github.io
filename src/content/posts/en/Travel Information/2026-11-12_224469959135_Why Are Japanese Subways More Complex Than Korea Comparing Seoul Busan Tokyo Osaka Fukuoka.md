@@ -5,7 +5,7 @@ category: "Travel Information"
 categoryNo: 57
 logNo: 224469959135
 source: "https://m.blog.naver.com/sanjangboarder/224469959135"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfOCAg/MDAxNzk0MDQzMjA0NDkw.C32FbI5sAoMX0iIYM9f3-OINXUA9H8-rf9t8Mp5bFxYg.ctIqyNScPdacm3VhnwBuCqGhAp1KQkg7riLgut1cN1kg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/4e/4e2319fd699ded733a3bde37.webp"
 description: "Compare population, area, and subway stations across Tokyo, Osaka, Fukuoka, Seoul, and Busan to understand why Japanese rail feels complex plus Osaka tips."
 lang: "en"
 ---
@@ -42,7 +42,7 @@ First, if we compare the capitals of both countries—Seoul and central Tokyo (t
 
 Seoul covers 605 km² with a population of about 9.4 million, while Tokyo's 23 Wards cover 627 km² with about 9.7 million people—practically twins in physical size and population. Even the count of pure subway stations is almost identical: 289 in Seoul versus 282 in Tokyo (Tokyo Metro + Toei Subway) haha.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMjUz/MDAxNzk0MDQyNTg3MzQ0.-37KcRrWAgICiob1Zx6dYzlA2JK44Uu606kzjgU8_TIg.bwo_pnefaGMDQ5mqNt2ibXX0QB9Zs1O0AlJHC1RZrf8g.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/c8/c8f1d360ac5f3c84068b82e3.webp)
 
 You might think, "Oh, then isn't Tokyo's subway basically like Seoul's?"—yet the moment you open a Tokyo transit map, your head starts spinning.
 
@@ -56,7 +56,7 @@ Preparing for my upcoming trip to Osaka at the end of January next year, the dat
 
 People often compare Osaka, Japan's second-largest urban hub, to Korea's second city, Busan (population 3.3 million, area 770 km²). Yet administratively, "Osaka City"—the urban core where we actually do our sightseeing—covers a mere 225 km².
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMjcy/MDAxNzk0MDQyNTk5MjI5.grgQTEqZ0KP3M_ySquhuQZKEBwF2FW9JqWg5axQWdegg.6dn9mFvbNIkvIkiXANi4nf1bU0bs8OfGSUVqz5VCiYkg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/a6/a60d235d3895e6d3e0706461.webp)
 
 To put that into perspective, that's roughly one-third the area of Seoul (605 km²) and not even a third of Busan (770 km²)—an extraordinarily compact footprint.
 
@@ -70,7 +70,7 @@ And crammed inside that tiny 225 km² plot are 134 pure Osaka Metro subway stati
 
 Meanwhile, looking at Fukuoka—a favorite weekend quick-hop destination for Korean travelers—the city has about 1.64 million people across 343 km², wider in area than Osaka City, yet its subway system consists of just 3 lines and 38 stations.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMjU2/MDAxNzk0MDQyNjExMDgx.Fd8cuEoFehwx3gfOTIM3W4pM5RAUOZDQL8Ag8PR-3lAg.nI0kOBfoIkFnK-Ve5uqklAJ6oe2GB2eK9VeiIl0ruXkg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/90/905e0d3a1be38f35954e4d88.webp)
 
 Compared to Tokyo (282) or Osaka (134), Fukuoka's subway map looks toy-like in its simplicity. Hop on the subway from the airport and in 5 minutes you're at Hakata Station (the Kyushu JR and Shinkansen hub); ride 5 more minutes and you're in Tenjin (the downtown shopping core and Nishitetsu private rail hub), making it almost impossible to get lost. The numbers immediately prove why Fukuoka is considered the most approachable city for first-time independent travelers to Japan.
 
@@ -88,13 +88,13 @@ In Japan—especially Osaka (the Kansai region)—to serve the 8.8 million resid
 
 Put simply, each railway company bought its own land, built its own stations, and stacked its own flagship department store (Hankyu Department Store, Hanshin Department Store, Kintetsu Department Store, Takashimaya, etc.) right on top—operating in a fiercely independent, every-company-for-itself structure.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfOTUg/MDAxNzk0MDQyNjgzMjg4.YevmdCTrbUCj9WsGaVzuo4eLVsG0haJJ88RQq0zWNLcg.-Nq2xGWokC1PZQ9C6BhOhGpUdkmNYUuPP-7sZtJQYRgg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/69/694972cc3c9467cc207826b0.webp)
 
 That's why when you arrive at major Osaka hubs like Umeda (Osaka) Station or Namba Station, even though they appear to be in the exact same neighborhood on a map, you encounter the wild sight of "Osaka Metro Umeda Station," "JR Osaka Station," "Hankyu Osaka-Umeda Station," and "Hanshin Osaka-Umeda Station" all sitting in separate buildings with completely separate ticket gates.
 
 💡 Key Trick to Avoid Getting Lost When Transferring in Osaka! Don't make the mistake of thinking like you would in Korea—"once I'm inside the ticket gate, everything connects"—and tapping into just any gate. Check Google Maps first to see whether your line is Osaka Metro (subway), JR, or a private railway like Hankyu or Nankai, then follow the matching company logo and color-coded signs hanging from the concourse ceiling before tapping through the gate!
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfOCAg/MDAxNzk0MDQzMjA0NDkw.C32FbI5sAoMX0iIYM9f3-OINXUA9H8-rf9t8Mp5bFxYg.ctIqyNScPdacm3VhnwBuCqGhAp1KQkg7riLgut1cN1kg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/4e/4e2319fd699ded733a3bde37.webp)
 
 Comparing the city sizes and rail networks of Seoul, Busan, Tokyo, Osaka, and Fukuoka like this, all the puzzle pieces from Part 3—why you need to pick your transit passes and cards carefully by operator in Osaka—click right into place haha.
 

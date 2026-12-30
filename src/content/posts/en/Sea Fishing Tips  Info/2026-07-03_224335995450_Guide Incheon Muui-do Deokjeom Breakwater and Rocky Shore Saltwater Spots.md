@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 36
 logNo: 224335995450
 source: "https://m.blog.naver.com/sanjangboarder/224335995450"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA2MDdfMjEz/MDAxNzgwODMxNzYzMTM2.YzQM226eR4lpGhw8qsKLI1omdlM_LG9XnpigoJV9qAog.Z4hysXDe-pTJfjAyMfc2U4tB-i3t-FBXL2Oqx-5jNj4g.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/c2/c2aa10b3ea0dc1bbc07ef2ee.webp"
 description: "A detailed shore angling guide for Deokjeom Breakwater and rocky shorelines in Muui-do, Incheon, featuring tide timings, bottom structures, and target species."
 lang: "en"
 ---
@@ -46,7 +46,7 @@ Deokjeom Breakwater acts as a natural water channel, producing strong side curre
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDRfMjky/MDAxNzgzMTIxNzI2NTE3.ctuVFgKsHzk23yuKR6yVgJ2i5pTHkNsmrLFAPy7E9_Qg.-_I3FLTp8vYx6dxqNxH3aZAvnQfMdLD2Csbjirl8LRIg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/f7/f759e64d865f1fac58ef3f32.webp)
 
 ​
 
@@ -59,9 +59,9 @@ Because lure, float, and surf anglers fish side by side, pay close attention to 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDRfMTY1/MDAxNzgzMTIxODI5MzM5.n8cjdATppq6A76j_k4jhTfnR2yxeDPBQC9L4O3ewCYog.NHsYHm9Emv_CpwWUBdgCrz647j8vMyEzaJEvMV3X0tEg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDRfMTky/MDAxNzgzMTIxNzc4Nzg0.K0BavM0U08R2e2Jdy0P9IhIoInn1kKwrycUHsGm0iFcg.s1iTfBRyLzEiCvTakbQBf6Ue4VpVIJnVneb4CGjHWGsg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDRfMTEy/MDAxNzgzMTIxOTUwNTgx.Px3g11-rUtKMkoJjfbEGRhm4IwZ4nQ0hAfN1TYVdTQ8g.azk8-xDnQ2CzOahCayBmVXdArVfr2C-VxRVWp0c675kg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/60/60290017b7fd7e0e2ae31fc8.webp)
+![](https://img.sanjangboarder.com/posts/57/5742cba049a705bc1c54ad4e.webp)
+![](https://img.sanjangboarder.com/posts/a7/a7e43e8538800b988260045d.webp)
 
 ​
 
@@ -77,7 +77,7 @@ Access to the rocky shore is strictly tide-dependent. You can walk around the ro
 ​
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDRfMTc1/MDAxNzgzMTIyMDY6MzMy.8f_gt8hUK38ydqJIL9nIJepCx23B6RWLWMaTRUIYjhgg.4H1Cty932Fa_mFVfO4yVkwjw7juMjeYT0Ufs9v7zgZEg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA2MDdfMTIz/MDAxNzgwODM0MzMyNzY0.AnJCeT3xbISKl-cGj3yT3UizggcvZgNdVS3ke_VksHEg.ZwVFQ1mquEitrIV2rpKepIXIywcFfX77UKX04jma2iQg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/15/159cb5ceceba3668e24a47e1.webp)
 
 ​
 
@@ -90,10 +90,10 @@ The rock/boulder reef extends outwards over 40 meters from the high-tide line. D
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA2MDdfMjk3/MDAxNzgwODM0MTI5Nzky.7uEMI5kte-5dZBJJHekDVA-JfUFAQpA8mFtVKb0-EEQg.DfYWmzAcocuJMw4Z7IopFmAhnbvBkMkzkaWml-4u98Yg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA2MDdfMjk5/MDAxNzgwODMxNzk5NjI0.0hwwOTwxfd2sssM1V3hHtHH84JuDuKb8Cr3DuOCTFqIg.QRynfC8kR9nICeCMmdwOJpVd4QLr_NS1DP2NxGxZb_8g.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDRfMTQ3/MDAxNzgzMTIyMDMwMTk1.7ticobcH109ylNIApp2bVfWNONYC4JqfAtigqZZFUJ4g.O4PMi60EF19EhGGtBnQkc9YAQjzKajAsOCEMiEpFl24g.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA2MDdfMTI2/MDAxNzgwODMxODMxOTU5.CdslFZWm5guBa9NRr2P2HSis02zG-brk-AkKQqGMDHog.xCSpdxg5_3y5BDPAI2Knqg-lnqgYEgDyjm2wQTltX6Ag.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/1c/1cd1319a12305b673e45bf7d.webp)
+![](https://img.sanjangboarder.com/posts/8d/8dd11ced1d63b5d2fed8df2d.webp)
+![](https://img.sanjangboarder.com/posts/bf/bf568ae05f338d7a5b35becd.webp)
+![](https://img.sanjangboarder.com/posts/d8/d8446412514a13e21ab55ddc.webp)
 
 ​
 

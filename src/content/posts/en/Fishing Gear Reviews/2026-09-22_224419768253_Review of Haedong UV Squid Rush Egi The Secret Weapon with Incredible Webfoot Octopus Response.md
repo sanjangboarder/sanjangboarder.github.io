@@ -6,7 +6,7 @@ categoryNo: 34
 logNo: 224419768253
 lang: "en"
 source: "https://m.blog.naver.com/sanjangboarder/224419768253"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfMjkw/MDAxNzkwMDQ5MjE5Nzg5.doRytndkNab0tuJJT28HJZ0UoK_mLKvYOdzXDM-mM5sg.9z0klLW6--I84cu4SOUztXKT9YGEiJ6rjbGda_S_Ojog.JPEG/900_20260830_165945.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/a9/a98e8e53677efaedfee47912.webp"
 description: "Hands-on review of Haedong UV Squid Rush egi, featuring powerful Keimura UV glow, luminous points, fabric texture, and lethal webfoot octopus catch results."
 ---
 
@@ -20,45 +20,45 @@ It is the UV Squid Rush egi from Haedong. Many anglers are probably unfamiliar w
 
 There are about 10 colors in total in the lineup, and I will be showing you 5 of them. The colors of the UV Squid Rush egi are designated by numbers, and here are the ones I selected.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfMjcg/MDAxNzkwMDQ5MDIxNzYy.6blyxikJBUrxgD2Mk4Whs3hD9kj10uxj8k_GXbMOmZUg.JJ4n-o8Igz_hLJjlXm-jYZ8KtP-Fy2P2INsHd2NJmekg.JPEG/SE-89a0a156-b305-11f1-98b7-751d7b95fd29.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/b2/b2ef60123d1d7ee6045f3feb.webp)
 
 While Gochujang (red head) and Watermelon serve as all-around anchors for rotation, I chose Green and Blue for times when natural colors shine, and Purple for probing deeper water columns.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfMzkg/MDAxNzkwMDQ5MDUyOTQ2.DKb1xPGNv_Y3hN6RdEBZRyvCYaU7SKdIrFb3NtMdm1og.9FhBHTQiaNVSUsellZIRzmx-w2CgLnKFvXBq_lP54jMg.JPEG/SE-4fb94904-a3cf-4e42-8084-f5271b5f901c.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfMjIz/MDAxNzkwMDQ5MDUxODA0.AMtR5UXRuJ5JiNAX-hHhadm6ySoNdnSD7BtkbE_1TYYg.kefriCxWoLveBClTL7UrC5Vjm-nt167MrtYQ4YAzF1cg.JPEG/SE-89a498fa-b305-11f1-98b7-2d34e54d5850.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/fd/fd1ddd98f90e6634d3be8e75.webp)
+![](https://img.sanjangboarder.com/posts/87/877f3a455e26654f511ecc43.webp)
 
 On Naver Shopping, special deal outlets list them for as low as 1,500 KRW, while the standard price hovers around 3,000 KRW. Let me walk you through one of them up close to show what kind of quality you get.
 
 First, a rolling swivel is installed at the nose, and luminous phosphorescent treatments are applied to both the snout and tail section. The eyes are standard in size, and side feather fins are naturally included. In terms of body profile, it sports a slightly plump belly shape.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfMTc2/MDAxNzkwMDQ5MDc1MDg0.uW9BJglUXm47uWvi5DiF1JAnP6AeUAqIM6JlhsoK8QQg.eec8qg7xX8RRib7CgTwNlT0hz67FfDh2jIAnErWCiR0g.JPEG/SE-89a9a20f-b305-11f1-98b7-ddf1da08ac73.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/8d/8df371c6314a13435e43885d.webp)
 
 The body is wrapped in a fabric weave finish with an exceptionally pleasing texture. It conveys a very natural look and feel underwater.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfMTA0/MDAxNzkwMDQ5MDg3NjU1.-aOxmja2iEMlzIRlzW8DNFkkmSmCmnHFNXdajcl6ZZ4g.vBJgPL91TfhvmhWoGX09ayDC73MuGqWYC_SwM2JRR38g.JPEG/SE-89a646ab-b305-11f1-98b7-8556def23a04.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MThfMTc4/MDAxNzg5Njk3MTkxNTg4.6FjF8nTDcz5Ep3otH8ILajq4oG0EiPuR44rjlaUt6Yog.xskHR2lx8M6g97zK4bA3wv93wCC36KC0MqYgvjj6olIg.JPEG/900_20260830_165551.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/80/80060aa39b846dac4b41172c.webp)
+![](https://img.sanjangboarder.com/posts/f1/f166b1cf0dba9e82aa538c0c.webp)
 
 Sharp double-tier umbrella hooks are fitted at the tail; they are not excessively rigid, possessing a touch of ductility that increases your chances of bending out and escaping bottom snags.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfMTI4/MDAxNzkwMDQ5MTEwOTUy.hhjlJx0RLEs4-dy0ajRaVz3Bhqlrdm3JnAfP8tbEmBog.82kIEwygBvh2JbcD-JmsJHQQ-RT-OVStdnFXJaMgmpYg.JPEG/SE-89a8698e-b305-11f1-98b7-e5442d02c52d.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfMjM1/MDAxNzkwMDQ5MTI2ODU3.m0f7Tjp8GMRsavpq5gWvUZ_sQSHi6ANbTgIynulu3zYg.ncx8kqwQ4bRN5eVBwhTkSc8iLeaxYl09_31Z30DO3Qcg.JPEG/SE-89aab380-b305-11f1-98b7-4f8e1ceb1e28.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/73/73fef2705f71b37087922126.webp)
+![](https://img.sanjangboarder.com/posts/16/169bbe1a8f1e1b252a7ad74b.webp)
 
 The standout feature of the UV Squid Rush egi is its Keimura (UV) fluorescence. You can visibly observe it glowing when illuminated with a UV light even under daylight conditions, and in dark conditions, the reaction becomes dramatically more pronounced. Among the colors shown, you can clearly see that the red head on the Gochujang and Watermelon patterns, as well as the Green body, produce an extremely potent Keimura reaction. This seems to be especially irresistible to webfoot octopuses, and I have high hopes that it will trigger great responses from cuttlefish as well starting in October.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfNDgg/MDAxNzkwMDQ5MTU4MzI0.ITXgaXTgQE2gaRcfpE5D3oBobwrYm3tOisVUwwQPOdcg.Lum19oEmr_jyQH1ObqOL4y11IKbLbXP3F-bD2CynOuQg.JPEG/SE-89ab4fc1-b305-11f1-98b7-e99fad500f91.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfMjkw/MDAxNzkwMDQ5MjE5Nzg5.doRytndkNab0tuJJT28HJZ0UoK_mLKvYOdzXDM-mM5sg.9z0klLW6--I84cu4SOUztXKT9YGEiJ6rjbGda_S_Ojog.JPEG/SE-89c03758-b305-11f1-98b7-818d0631d4bd.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/06/066e291411ece19cf9f0957e.webp)
+![](https://img.sanjangboarder.com/posts/6f/6f2e7300fb98690e9b7126b9.webp)
 
 In boat fishing for webfoot octopus and cuttlefish, phosphorescent glow is just as vital as Keimura UV fluorescence, especially during dawn hours or overcast skies. As you can see, vivid phosphorescent glow emanates from the snout, eyes, and tail base.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfMTg5/MDAxNzkwMDQ5MTk5NzU1.qkp4YZF8zDW7YYw0254H4dmVbKIQ4wmz3aKb9oNzUOUg.zZ8Tuf6aQsXbADlgQ0z_HXQg1dCsDQ-v1C2ME6FULrMg.JPEG/SE-89be89a4-b305-11f1-98b7-23904861d525.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjJfMjIy/MDAxNzkwMDQ5MTg4Njc0.Yy59-UYgI78zHOJnD29XxF-h6L9eSUmwbRxk_Bq0QVQg.e8nlnXRJ-nTEBfgIFX8ppd3o9YdhAUUxgOXXvv3gTfgg.JPEG/SE-89befed5-b305-11f1-98b7-db87ecbee78a.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/fd/fd785efaec2bb932096322e5.webp)
+![](https://img.sanjangboarder.com/posts/a0/a0722c21c1c423421ce006fd.webp)
 
 Having fished all 5 colors across 4 separate outings this year alone, the most impressive performer was undeniably the Watermelon color. True to my expectations, it served as an all-weather workhorse, and I easily racked up 20+ consecutive hits with it multiple times. Whether on windy days, murky water, clear skies, or deep zones, its consistent bite response was remarkable. Following Watermelon, Gochujang and Green ranked next in effectiveness.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MThfMTMx/MDAxNzg5Njk3MTk1MzY4.qQs_FPz7wtWs_wYoBReBIcXbuR7jLatnmjZJMxftPh4g.1gD8fXUWS8b3_JcG_tf0L1193ChkZsSHxdERjCBBYRYg.JPEG/900_20260905_141047.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MThfNzIg/MDAxNzg5Njk3MTkzNTM3.8dAziXWanFzmY9I8iSHCXXlvhVAVneuoO5jURFVI_HMg.Ju1psut9L-c68oiVg4hjFkQ-Bss1TUYVoFbfn8vCPD4g.JPEG/900_20260912_111329.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/8a/8a5e5b40c6282df6ee9b7530.webp)
+![](https://img.sanjangboarder.com/posts/17/172f0694626dd0a7c46b9320.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MThfMTA1/MDAxNzg5Njk3MTkzNDA4.gL3ZL5my1VflL20J7n5eMXKom2A0QXctWkpvPQKJw2gg.bmItRl6ac_HhC63BdCt1cfTEpmEWPkHmfZjyte26x9og.JPEG/900_20260912_101826.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/8c/8ca80e8f2cbdcc20197ca9ec.webp)
 
 Nowadays, egis priced over 5,000 KRW are widely used, and I certainly deploy plenty of premium-priced lures myself. However, the Haedong UV Squid Rush egi holds its own against lures costing more than double—in fact, it often elicited superior bite responses, rightfully earning its spot on my favorite lures list for this season. For those seeking outstanding cost-performance egis, this is definitely one worth picking up, which is why I gladly recommend it.
 

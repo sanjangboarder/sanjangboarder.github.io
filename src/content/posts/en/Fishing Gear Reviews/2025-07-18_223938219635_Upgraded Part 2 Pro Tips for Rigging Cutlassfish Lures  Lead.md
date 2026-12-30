@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 223938219635
 source: "https://m.blog.naver.com/sanjangboarder/223938219635"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA3MThfMTk0/MDAxNzUyODA4MjQwMzYy.vwFy6WhicrhR_a4I0f-8Piq3QshiVe7VPgiI9NI5fdQg.V7ObraIwD4m2pVVZg3We9hX3jv3xWrU0hsiH7Lal6eQg.JPEG/900%A3%DF20250717%A3%DF173643.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/03/03ae36f17fcf552af1de2461.webp"
 description: "An upgraded Part 2 tackle guide sharing tips on wire leader length, glow bead placement, and treble hook positioning for cutlassfish lure rigs."
 lang: "en"
 ---

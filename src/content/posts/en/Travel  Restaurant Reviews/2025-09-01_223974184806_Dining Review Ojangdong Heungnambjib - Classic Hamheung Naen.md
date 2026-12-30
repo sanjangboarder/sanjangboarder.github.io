@@ -5,7 +5,7 @@ category: "Travel & Restaurant Reviews"
 categoryNo: 35
 logNo: 223974184806
 source: "https://m.blog.naver.com/sanjangboarder/223974184806"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA4MTdfMTQg/MDAxNzU1NDMzMjQ4Nzkw.pfJ-Td1iWnPnJMDZGf5sv4hpNTPGYFzV-CuexTbSOkUg.bFINZAC_ZoLgGJfhB2DI0uhrMbUbGjIBp1fRLTsHMrQg.JPEG/900%A3%DF20250817%A3%DF111601.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/57/571d9ee5c0c2e235151c62d9.webp"
 description: "A review of Ojangdong Heungnambjib, one of Seoul's most famous traditional Hamheung cold noodle restaurants, featuring spicy raw fish naengmyeon."
 lang: "en"
 ---

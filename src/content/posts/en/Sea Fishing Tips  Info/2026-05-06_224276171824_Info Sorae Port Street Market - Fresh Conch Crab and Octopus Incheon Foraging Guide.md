@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 224276171824
 source: "https://m.blog.naver.com/sanjangboarder/224276171824"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMTc4/MDAxNzc3OTY3NTM0MjA0.U0s2YKaT_50v5MQLiUVvBIntL8Z6T4rKiIZANG4fuTwg.IPHYXyq4YQPAf7Nn1d6h3hP5d-5Id8yH3Rl-YzLSjoMg.JPEG/900_20260501_121014.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/83/835e4e020c5fcbec0145304b.webp"
 description: "Hello, this is SanjangBorder. I regularly go shallow-water foraging (haerujil) in Incheon (Songdo, Muuido, Yeongjongdo). It requires matching tides and hauling heavy gear, and catches are never guaranteed. Today, I introduce Sorae Port's open-air market (Nanjeon), where you can buy fresh conch, mantis shrimp, and octopus directly from local fishermen."
 lang: "en"
 ---
@@ -30,7 +30,7 @@ Parking at the public lot and walking past the Sorae History Museum leads you to
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTI4/MDAxNzc3ODc4NDIzNDk1.pH0Ks8aHfGloTlsOKJKa5MAjO4XTD87MdTZPmCUqSdYg.pEL7pvDoz14JtkqZ6CYXPKzI1mbbT5AqOwct2-wbcuIg.JPEG/900_20260501_092220.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/f3/f3daca1ba2ab605607d8392e.webp)
 
 ​
 
@@ -42,7 +42,7 @@ Walking through the Sorae Port Traditional Fish Market to reach the open-air sta
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjgx/MDAxNzc3ODc4NDE3MDY1.kzT-N4UNHuZICPG8_JqsLwqPcj7amG_BN9hPyR9tSXIg.c1ttPV0AS-_p89fm8_0Swz6nf31bblsknoq-jRon1eIg.JPEG/900_20260501_092244.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/4c/4cb42c5ff0353608270ef859.webp)
 
 ​
 
@@ -50,8 +50,8 @@ Turning into the alley from the main road facing the Sorae Railway Bridge and th
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMzMg/MDAxNzc3ODc4NDE1NTY1.x5v_2Ccprnxs9cvf06q7_HJMn2oAt6oSmVhDZPgwcbYg.I-l3dhiZZpEmRROZS9T3O7DQYMEdY6Da2nRY-LKMs2Ig.JPEG/900_20260501_092304.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfODUg/MDAxNzc3ODc4NDE4Mzc4.pXZmUenjFQ0PCWyW1SbEwEa7pxbdBKb5GIvq96pCj74g.QIFKyU8RR1Uv6OznQpMkeS5LD9DiqziSnVgELD0xK3kg.JPEG/900_20260501_092404.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/fd/fd4d9479e597b294ed7f56f9.webp)
+![](https://img.sanjangboarder.com/posts/21/21aa744d6b46634b9e1cfec3.webp)
 
 ​
 
@@ -67,8 +67,8 @@ The open-air market starts at the far end of the Traditional Fish Market. I reco
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjUy/MDAxNzc3ODc4NDIzMjg1.rUFU4ZNd0oYFbd6NFgEsn9T9PYvJ5-xPNiMuBbWbcOUg.ct6Tmcb0jWx9Q5BnHPMBl2ZLwAh4MptQQpGZ6v7eDPMg.JPEG/900_20260501_092421.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTA4/MDAxNzc3ODc4NDIyMjk1.1YMZsQzBh9qtUIRuoKS685zOTjd8pOZdJQuB7GH9Higg.IFI22h_22uyF2xZusbspNqTcBrJ4Cdly9eg-FtztIBgg.JPEG/900_20260501_094246.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/98/982af41765d1da46dc83d0b0.webp)
+![](https://img.sanjangboarder.com/posts/88/88166c7b9b8a47221216cf78.webp)
 
 ​
 
@@ -76,8 +76,8 @@ Exiting the far side of the Traditional Fish Market brings you outdoors.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjgx/MDAxNzc3ODc4NDIxNDY4.D1aukqgCNRONorrcXphFoiiY24o1oBYQNHpTkXur1icg.wEA4-YK17VvzcW5w4QJC4GcVhxTzJkzL4pYC2PJPPB8g.JPEG/900_20260501_092450.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfNTAg/MDAxNzc3ODc4NDIyMzMy.8X5DswhZPfWHCUHtYAowbwxjAzkN0AT8c_knhbp-ek0g.-hzjDv20yGgXYBVjwIknBQ9ZTBVpywU8D5ML7RmYBFIg.JPEG/900_20260501_092710.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/6f/6f1985fd8beb464c5bf25252.webp)
+![](https://img.sanjangboarder.com/posts/f0/f0a41ca3bc2c7daf9ccd3899.webp)
 
 ​
 
@@ -85,7 +85,7 @@ The scene shifts dramatically, delivering the feel of a remote fishing village o
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMzYg/MDAxNzc3ODc4NDIwNjgw.vbs02-5F8aaTf2eZVMXPdXC6LH07F0X4ajNjuZmKa_8g.-l6D-4dv6KL92mVYVvcduhBuDBa-sqRP4BnEWj1WfaEg.JPEG/900_20260501_092702.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/11/11073654bba075a387c0a614.webp)
 
 ​
 
@@ -94,7 +94,7 @@ The edge of the open-air market displays a wide variety of fresh seafood. They a
 ​
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTgw/MDAxNzc7ODc4MTkyNDI.XPGEL0nSbzEjBp7vDcv05io_mQeBrAR4HGcUs35tp1Ug.laiSYz1eBJBwZ736w9UNjESmT_mjg_d19w-L6kskMkAg.JPEG/900_20260501_092757.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTI2/MDAxNzc3ODc4NDE2Njgx.YNn6u8v0X0H4NMCn2xwNl_aYoWBjcQzClXx9uGx8r7Eg.-JifEwLcLEOp1cJMr3WpcPZ6vYRnZILXmxJaA4Xo9N0g.JPEG/900_20260501_092734.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/7f/7fefb160c01b336160bbd17f.webp)
 
 ​
 
@@ -102,7 +102,7 @@ The Nanjeon market sits near the Suhyup auction dock. If you spot red umbrellas 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjUz/MDAxNzc3ODc4NDE4MDUy.W3qWOoEM4a77opbhpsUUKbu5W1ipgIEKvyZdA3BtgLsg.MVGAwfM4mguwNJtoptaPSuy16YwBtaPZVLM0ibQzccEg.JPEG/900_20260501_092849.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/41/41404d4ef7c6142637f7abad.webp)
 
 ​
 
@@ -110,7 +110,7 @@ Here, you can find a diverse range of seafood harvested from the Incheon coast. 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfNDQg/MDAxNzc3ODc4NDE2MDY2.nTa9jkj81Y58W1o-fuhyuwN35nK27dWBF3GQMTVT-VAg.jJQplTZx36oQRQapY9d7P9sx4mGUKLHsCRhjqbJdlkMg.JPEG/900_20260501_092851.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/2c/2c368a66212e2b6a8147a3ad.webp)
 
 ​
 
@@ -123,7 +123,7 @@ They also sell fresh-chilled monkfish, flatfish, and butterfish at exceptionally
 ​
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfNDMg/MDAxNzc7ODc4NDI0OTEx.utRSgwYiGShu214NgH-IgQNNnkZWebf_kxrmPXx2oxcg.EYB9En8iUk2omejDGXlXWnSfkfpt2JQwbync7gjDd2og.JPEG/900_20260501_092902.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjcy/MDAxNzc3ODc4NDE1ODUw.bkNHj3nxnaIieuD0_RO3CttNdHL2XVzfxSULW3oIR5cg.tvQUXZUSiJVaWf-gHz89oEcUzODxiiNX3Ijo1PvthHYg.JPEG/900_20260501_092929.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/83/83e8604380f28dbd3cba7001.webp)
 
 ​
 
@@ -132,7 +132,7 @@ Shrimp are also plentiful. Buying shrimp now makes May salted shrimp (o-jeot), w
 ​
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTU3/MDAxNzc7ODc4MTUxOTM.DouNa8Z26Lse3uiHF9LjUWIuQHdCpOQMj8QSZi6TMXQg.WTaz8KzUNStxzJZ0WwweEF2f4z9Xh-TCScp8cdC5KAEg.JPEG/900_20260501_093950.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjE0/MDAxNzc3ODc4NDIxNzAz.JdYVrU5v0fZiloX9WciRaFQhYeZHEGIfVvEdlP5mDssg.shE87znMPKb8iasnvp8QyGN8-ad2YCr7w1K_8PiaPakg.JPEG/900_20260501_092931.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/44/449211702b4b8165d9335dd0.webp)
 
 ​
 
@@ -156,8 +156,8 @@ I am familiar with the online market prices for conch, live octopus, and whelk. 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfNDgg/MDAxNzc3ODc4NDIxMDY3.7hVvWAcEFQzdFDHPKUqBIJ0QETUyYsInQNDC1U0LD3Ug.pvY4DfUcrafQVsLFQujUZIrsi_n_PblTDh6kmd6XLw0g.JPEG/900_20260501_094027.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjQ2/MDAxNzc3ODc4NDIxODgx.KP55-jV9bw-FRz5uPQQXx48JcmZvZHEiMERT10afX5kg.JALPa5iAbh5lLqyWCxfnoj4A5YqeKLzMPyj66zTvaDYg.JPEG/900_20260501_094029.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/cf/cf6c1e04eb754142989529c0.webp)
+![](https://img.sanjangboarder.com/posts/f9/f9035a2f80bf503b6ad66592.webp)
 
 ​
 
@@ -165,7 +165,7 @@ I purchased three live octopuses—a species that is rare to find when foraging.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfODIg/MDAxNzc3OTY3MTc3Nzcy.rPKE_3KhjFhpr_B3x-EZdlyp3IXssD6X28V2ieZvgMMg.LdgrcZHDi9fmf0WBJJeZMRv7FOp-epx8UvJQ21zh9jwg.JPEG/SE-d329b9d4-4787-11f1-9824-5fc6952f6f28.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/1a/1a35123d259d72fe6408d77b.webp)
 
 🔗 [Fresh Korean Octopus (Naver)](https://naver.me/GkIkzJDF)
 
@@ -179,8 +179,8 @@ Roughly 80% of the mantis shrimp were filled with roe. While it was my first tim
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTU2/MDAxNzc3ODc4NDIwMzY1.njVzLC_7bMDuYftjC74pNeqM8EHYG31fRAMmLNRIajsg.STJ9JE9sSdipuxBB004Q28DyvA4ewpPzc5e1ZKJatLQg.JPEG/900_20260501_115215.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMTc0/MDAxNzc3OTY3NTYyNDc0.dty6QiQCUV9da4GCTVocSD6PAg9JqPGTHBUbCWbZpEMg.x7afim8Gj8f_wAD-hwQidlb-sYi30NCdgtPXJAyY1Ygg.JPEG/SE-d33811c1-4787-11f1-9824-995546e1141f.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/f8/f89b16152168333fcddcb86e.webp)
+![](https://img.sanjangboarder.com/posts/c2/c273ceb33dce95514f5a2ba3.webp)
 
 ​
 
@@ -188,7 +188,7 @@ Personally, I consider wild horned conch (cham-sora) the best prize from foragin
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMTc4/MDAxNzc3OTY3NTM0MjA0.U0s2YKaT_50v5MQLiUVvBIntL8Z6T4rKiIZANG4fuTwg.IPHYXyq4YQPAf7Nn1d6h3hP5d-5Id8yH3Rl-YzLSjoMg.JPEG/SE-d334683e-4787-11f1-9824-09f3db3b8afe.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/ff/ffcc17be4a3d6f3f9a82a816.webp)
 
 🔗 [Wild Korean Conch 1kg (Naver)](https://naver.me/5eDwAFsE)
 
@@ -198,12 +198,12 @@ Finding conch this size when foraging is rare, but here, 10,000 KRW buys a full 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMTIy/MDAxNzc3OTY3MzQ0NDM3.KhTyTkjW0I-AkHWG8KBJZcg1AO1Ork6HBZTodfqsjWEg.96ZiG9x_Utlti8EmfISPTizggwahOvtYyP4Y4kuIt3Ig.JPEG/SE-d32cc717-4787-11f1-9824-87add5819bb0.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/2e/2eb97a1bff2880913510d429.webp)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTQ3/MDAxNzc7ODc4MTM3OTQ.8SneQOn0GQPc4h8mNIdBnOkG2_apJLMmxzNb53libYwg.4AHxzRYDWFt8LAzWRf25EyzU4zWC6GGq7-h0JzLCJgEg.JPEG/900_20260501_120451.jpg?type=w800)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMzAw/MDAxNzc3ODc4NDEyMzI2.hHY3bXc990JVEPrCIBVpx2Bk-G7tURBXV2nvgrHQrnUg.6iel0KAlI2o3srdAhnvH54DKGU65rzLSSxkB-4nnQ3Ug.JPEG/900_20260501_120513.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/d5/d51adde1a1bdb21d66753ffc.webp)
 
 ​
 
@@ -220,8 +220,8 @@ Foraged mud conch often require tedious cleaning to remove mud, but these Nanjeo
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMjE3/MDAxNzc3OTY3NjQzODY5.0mZzuRQyKWR3wp39Gb7u-7f4GTsdUYEZmom2FZY5g4sg.zYGDXogt8Sz02k_k38Uvn2iXUYgo9VvNnVC8wv_nP4wg.JPEG/SE-d3424af9-4787-11f1-9824-6da028bfbb0a.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMTQx/MDAxNzc3OTY3NjM1NDI2.eZl32kmn2rpgjosETfk7SziCNc0UeC-05mdPugalyIgg.9kQkdv32uzJM8DbnpRYR7Jp7NtwDSz5QbaFrxU9bUx8g.JPEG/SE-d343aa8a-4787-11f1-9824-d78a900e6301.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/a8/a8f61dcdfa4a58f188254076.webp)
+![](https://img.sanjangboarder.com/posts/fd/fd6f00ede99037cec1c94612.webp)
 
 ​
 
@@ -230,7 +230,7 @@ While whelks are best steamed in a pressure cooker to prevent toughness, simply 
 ​
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjMg/MDAxNzc7ODc4NDIzODQz.gINQa3L_ATcdBC4aagBcDu509oTrvptQ73WlmekC8R0g.QsD3ruJcwXVUfTy6pFc1ELWl9jwTvJ8-vLg2r3fb4FMg.JPEG/900_20260501_131817.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTY1/MDAxNzc3ODc4NDE4NjQz.DaHbNajmfv90JG_UanBGC_8O1VQjuDw1KVTaAjzgP1Yg.h1IJEV6VKJRJvBwUX4E-3u-y338K_lXBeUfkzbROtA0g.JPEG/900_20260501_131818.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/0c/0cf8b2a368cf43afada339e7.webp)
 
 ​
 
@@ -238,8 +238,8 @@ For the octopus, I prepared vegetables like water dropwort (minari) to cook Yeon
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMjM1/MDAxNzc3OTY3NDg2NjUz.JBr5PagPdhFhpsT-z6qIta5sWKkp3rMsMjRkzOgd7pMg.VFj8zbJE1iGbdbPBO81MCYZ_O562jCcxf8T3CiDlUsIg.JPEG/SE-d32ffb6a-4787-11f1-9824-d1de31693e0f.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMjgx/MDAxNzc3OTY3NTAwNDYy.Ace_E1VBSmXQBKWtkZZyRTQkG8_RIqIiSa81C__DlL4g.OwnoEncaHmw6KVrItDzjPs6arhrUXRJ3Ujsmf9D3tUcg.JPEG/SE-d3337ddd-4787-11f1-9824-8fd8475cb657.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/5b/5bf5e9a59587d752544a8756.webp)
+![](https://img.sanjangboarder.com/posts/e1/e1b2064976e7eca4ae47c7a9.webp)
 
 ​
 
@@ -251,7 +251,7 @@ Yeonpotang requires medium-to-large octopuses to deliver the ideal tender, soft 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjE4/MDAxNzc3ODc4NDIyODU5.Lv1m9hAfJSVOx49TKh7jWV4ZOPPK2WFKvi66x2EpxGYg.MQDBF5Ie6WnJVmNymQOQNCXoLMMexVo7pNm3riXBsRgg.JPEG/900_20260501_123102.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/5c/5cb9f9d7ad3b8a76ef9309d5.webp)
 
 🔗 [Bulnan Octopus Yeonpotang Kit (Naver)](https://naver.me/Gi0eWs1P)
 
@@ -270,7 +270,7 @@ Finishing the Yeonpotang broth with ramen noodles was the perfect wrap-up.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMTAg/MDAxNzc3OTY3NjE2MjI3.qOZDO760qi4BF2EGbYdHMO7PFzPEKVI2PsuYU9s3HlIg.M3kA78Y5AuiCMgqMX8Xeza8_2xaK38SB8D_vziFVC40g.JPEG/SE-d3409d47-4787-11f1-9824-01bd066f6c14.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/36/3679d9fdfe9327c0420e1652.webp)
 
 ​
 

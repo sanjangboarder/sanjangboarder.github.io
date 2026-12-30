@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 36
 logNo: 224365827592
 source: "https://m.blog.naver.com/sanjangboarder/224365827592"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDNfMjgx/MDAxNzg1NzQyODkxNTE0.Qn4n9dAxDERkMNzPwmgGlQ9NMZ1uB8vpD-3AxLT6ga8g.X_WSTL_9GC8jRFWAPlLaiRdcfYu6LxSZtNUJBXNZLZ4g.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/31/31603f792cfab6fcd60f4026.webp"
 description: "A comprehensive 2026 buyer guide and roundup of ultra-lightweight sub-120g baitcasting reels for Webfoot Octopus and Cuttlefish boat fishing."
 lang: "en"
 ---
@@ -22,7 +22,7 @@ In 2026, the biggest trend in Korean Webfoot Octopus (주꾸미) and Cuttlefish 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDNfMjgx/MDAxNzg1NzQyODkxNTE0.Qn4n9dAxDERkMNzPwmgGlQ9NMZ1uB8vpD-3AxLT6ga8g.X_WSTL_9GC8jRFWAPlLaiRdcfYu6LxSZtNUJBXNZLZ4g.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/31/31603f792cfab6fcd60f4026.webp)
 
 ​
 
@@ -60,8 +60,8 @@ Below is a breakdown of top lightweight reels suited for squid boat fishing:
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfNTcg/MDAxNzg0OTc3NzYxMDUy.8am0jstHzIyXAJq7kKANfD7MlpqrUo2Zwf-kxV5Dq7kg.Fqb21mjvlINABkx5A61fqHuiSPBxZOnbs7ixFJ4Q2s8g.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfMTIz/MDAxNzg0OTc3ODEzMjQy.Qx0vUaNbjn799wSFVrxGcnYRik-JbtKbvmInNsmAlWcg.WxG1Qg0Ij1RkzzE9uwXg3zv8FRX5g8QY_lga99rBllQg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/f0/f070faf8d1cb452323f6c93d.webp)
+![](https://img.sanjangboarder.com/posts/4c/4c0f23dcc34fcad8b90b6d76.webp)
 
 ​
 
@@ -72,12 +72,12 @@ Below is a breakdown of top lightweight reels suited for squid boat fishing:
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfMTc4/MDAxNzg0OTc3OTMxMzUw.YL8yCqdElPZhGSJVFyUxFI4QMOSsEVn-twtXlmJSYsog.j2uTYW68mrjP3TrMgCfUSgvNC-Mba-RG4p5TzjQAnCMg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfNjcg/MDAxNzg0OTc3OTU2OTYz.syAcwIEAxIU_10bcqsvCh-hVSHQwkVW_1j7boFDpWCwg.IQXA5SQnGdmlxU_CdzQSyVLXBdloWnnj0eI6cCsx1MUg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/59/59602b64cf495700cd06c296.webp)
+![](https://img.sanjangboarder.com/posts/b5/b5c1d660def9fa4400a07dc7.webp)
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfMTM5/MDAxNzg0OTc8MDQzNDc0.CmHldWXVXAUz41rXZsYovb6VI6lSfvncSXUcnK40gJYg.8AhKOEf7CqJNpLKoi32kJt12sJeMDAAKgaUR-wMSFpYg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfMjcx/MDAxNzg0OTc4MDY0NzU1.B5PgadcjD0pwQn3ku7pOeAveRMmdEdYFbOcBAnw8OAsg.CvO-vy2xd-JRMamVVtz74JpOwpPRvWVVxuTbzGKRSXwg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDJfMjYx/MDAxNzg1NjYwNDI2MjU1.UeQ7pO4I-RDXcb0qxdfeZRfr0BLfr4eQbUJPQcbA4L4g.ZeFBajgxKxZrvTJ63KozgKl92nDhPdSLBz9z6u0abDYg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/93/931c829536cdeaaac019bad8.webp)
+![](https://img.sanjangboarder.com/posts/3d/3d8d373f7f6e9d0dfb779822.webp)
 
 ​
 
@@ -94,7 +94,7 @@ Factory stock handles on BFS reels often feature small, uncomfortable knobs or s
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDNfMjgx/MDAxNzg1NzQyODkxNTE0.Qn4n9dAxDERkMNzPwmgGlQ9NMZ1uB8vpD-3AxLT6ga8g.X_WSTL_9GC8jRFWAPlLaiRdcfYu6LxSZtNUJBXNZLZ4g.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/31/31603f792cfab6fcd60f4026.webp)
 
 ​
 

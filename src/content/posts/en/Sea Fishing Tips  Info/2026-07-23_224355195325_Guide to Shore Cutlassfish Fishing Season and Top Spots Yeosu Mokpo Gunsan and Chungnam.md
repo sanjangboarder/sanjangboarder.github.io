@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 224355195325
 source: "https://m.blog.naver.com/sanjangboarder/224355195325"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTlfMTA0/MDAxNzg0NDE5ODU1OTYy.gzh6GpIhMQwFWc80TjaYZTY8Qmt71LtHktgiHUxVPLgg.ovoB20XShDpPveWWbbuwbYowIVCH4pvqz-dhc6hAot0g.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/f1/f1f79ef8acb5185ae0961aaa.webp"
 description: "A comprehensive guide to Korea's shore cutlassfish (pulchi) season from August to November, featuring top fishing spots in Yeosu, Mokpo, Gunsan, and Chungnam, along with gear setups and practical tips."
 lang: "en"
 ---
@@ -26,7 +26,7 @@ The highly anticipated "Silver Sword" cutlassfish season officially opens on Aug
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTlfMjIx/MDAxNzg0NDIxNjY4Njkw.ZUuwmWK_b75LwGSZchn-_e9Mvchht8pIIj55jHXwHZwg.ezJGo-D2qAtHyd50IMW-kLA1-vGVDSd5eno243xvCJ8g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/8d/8ddaddea9fd16e4f5e6c9e82.webp" />
 </div>
 
 ---
@@ -52,28 +52,28 @@ Cutlassfish migration follows sea temperature currents, moving from the South Co
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTlfODAg/MDAxNzg0NDIwMTA1NTc3.hjt4EGLI7XEhTW8PBsamOEt_WmbFJnzslmNzIOQeHOgg.1xYsKePBfu_qTpnI6SyL6WkC0zffVZBUN0TNin4v_SYg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d4/d4803b390a4beb91caf04ded.webp" />
 </div>
 
 * **August (Early Season):** Action kicks off in the South Coast (Busan, Masan, Yeosu) and Mokpo's Yeongam Seawall. Average sizes range from 1.5 to 2 fingers (finger-width measurement), though island spots with strong tidal flows yield larger specimens.
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTlfMjQg/MDAxNzg0NDIwMTIwNTgy.gMZ9Miu58vPSvZIkaZrpUOOp1T6n5USVtqPIPcT7fsEg.EH_IT13iBg3YseOMbenYK81BBAK3mYdm3LMlPvZs_C8g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/78/781a9a26c1ae76750b3e9279.webp" />
 </div>
 
 * **September (Expansion & Peak):** The fishery spreads into the Central West Coast. Saemangeum and Gunsan reach peak activity, and spots around Anmyeon-do and Taean (Chungnam) open up.
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTlfMTYz/MDAxNzg0NDIwMTM5MjE1.g2s6HWtgJeQGHO4Rr6oCxGxOFbpP9Ag17hbTBLCpA_Ag.OI6ixHCeTHJP0pUfQ1nV42S7A7VUBUkrQP8MAQG6otgg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/53/5374c0d3c78eb01a91bd53fb.webp" />
 </div>
 
 * **October – November (Trophy Peak):** Average size increases to 3 fingers or larger. The West Coast holds water temperatures well into early November, offering the best opportunity for larger late-autumn fish at spots like Seosan Seawall A, Mageompo, Anmyeon-do, and Wonsan-do.
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTlfODQg/MDAxNzg0NDIwMTUxOTQ0.K_QCJ_GW-IX2aSxd1eccaHLjoToLc-Khi-A71211TIMg.n5XB3YygCuZEe4RPoJWPUDuPUwYqV4RFuAHthlA-J-cg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/86/86a101feaf1c574a2741d825.webp" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTlfMjc4/MDAxNzg0NDIwMTY4Njk1.I_i7MCWgUN7CMOCmUIEE-EQTMDxF5tlWwBB2w12MkM0g.oZVMsVEo2Njlj8Gclg_goySi8Kg23ozEWQnAR1GgdbQg.PNG/image.png?type=w800" />
 </div>
 
@@ -107,7 +107,7 @@ Cutlassfish migration follows sea temperature currents, moving from the South Co
 ---
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTlfNzQg/MDAxNzg0NDIwMzMwMDM5.noUwk4FTG0hOMFY1QThnJ4F0oZbOfm6O25YoAhDizg0g.9cDQ_orRh-2hZYRdQyjZCaLmdi12e9n9iLNmKvwhquYg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b9/b923ecda53363b3666566f34.webp" />
 </div>
 
 **Tackle & Tactical Essentials**
@@ -117,25 +117,25 @@ Cutlassfish migration follows sea temperature currents, moving from the South Co
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTlfNTIg/MDAxNzg0NDIwMjI3ODIz.xWAoKW4eVykdMYWUTkr5ytlnfxejTQ-0xgaRM7SjpwQg.JsTfBJibvKkjkCxv3lWjxc9bBCBnYq_j9cplNQr8u-Ig.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/e6/e6bc5fa16bd67d59d3ad14ec.webp" />
 </div>
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTlfMTIw/MDAxNzg0NDIwMjU5NDYw.geBHw1mF1ci7wx2Eb6HGr8qls9pGfPgW9aatYVIolhcg.o22EjQa8JEPBfCwQinyOB0zcI01O-kJI2ocVmuBbG1Mg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/4f/4f86cd520f047d0d6e737f2e.webp" />
 </div>
 
 3. **Gathering Light Strategy:** Cast into the shaded boundary line outside the main light beam, retrieving your lure from dark into light where cutlassfish ambush prey.
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTlfMjg5/MDAxNzg0NDIyMDU4NzEw.dhwd1wZe-NGAA7IT1fjp_zoIjs5VIbQ9M0JMsAlNo_gg.0--tgEh0b9dz4X25cndK6Sirj1Z_F8o0NtNyXDUlLdUg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b3/b30f88dd9a7bc4e30ebb6b08.webp" />
 </div>
 
 4. **Depth Counting:** Count down after casting to locate the active feeding layer. Early in the season, fish feed near the surface (1–3 seconds). As temperatures drop, work deeper layers.
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTlfMTM0/MDAxNzg0NDIwMzA4NjU3.no4XvakR8emsrFQAR7Dd4dSqE7JcJfJm2VRGyYKZLs8g.Zmzdr-tqrtI_s4Vd2Ru9X9VpIHio1JSFtcOwMdSlYN8g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d0/d0920588fcc5b4364e4371e2.webp" />
 </div>
 
 ---
@@ -152,7 +152,7 @@ Cutlassfish spoil rapidly. Snip the spine behind the head with shears and pull t
 ---
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTlfMTA0/MDAxNzg0NDE5ODU1OTYy.gzh6GpIhMQwFWc80TjaYZTY8Qmt71LtHktgiHUxVPLgg.ovoB20XShDpPveWWbbuwbYowIVCH4pvqz-dhc6hAot0g.PNG/image.png" />
+<img src="https://img.sanjangboarder.com/posts/f1/f1f79ef8acb5185ae0961aaa.webp" />
 </div>
 
 Enjoy the exciting summer shore cutlassfish season safely with proper life jackets, fish grippers, and sun protection.

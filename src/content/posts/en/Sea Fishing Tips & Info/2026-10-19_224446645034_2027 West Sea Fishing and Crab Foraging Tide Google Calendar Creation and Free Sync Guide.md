@@ -6,7 +6,7 @@ categoryNo: 26
 logNo: 224446645034
 lang: "en"
 source: "https://m.blog.naver.com/sanjangboarder/224446645034"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfMTQ0/MDAxNzkyMDYyODE5Njkx.UMc3w-RFMTjc7qBADufhAI9tkwNX6iZrs6NMuvZMWLIg.ar1x9wjzNrn5kFarJF5ovjyOjnY6uTfBCobqLjrDNTwg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/5d/5d5e341e450dc8888401ed3e.webp"
 description: "Comprehensive guide to syncing the 2027 West Sea Tide Google Calendar. Discover target species traffic lights, extreme low tides, and free 3-second sync links."
 ---
 
@@ -17,25 +17,25 @@ As the current webfoot octopus and cuttlefish season approaches its closing stag
 Focusing on major hub ports along the West Coast where I primarily fish, I also integrated night coastal foraging (haerujil) tides into the system. Rather than displaying raw, convoluted data tables, the calendar is intuitively styled to highlight core metrics at a single glance.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfMjA1/MDAxNzkyMDYyNzI1NTI2.yR-UcnrEdCJXFWMDCu8xQff4tFHMlingTRtJQC63MCgg._J-lYT5EEIHnfOioNHEh3ywcZgOiHn2_ZN29RJJJUsUg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/08/08feb8262cb032866dfe87a5.webp" />
 </div>
 
 Using this calendar is remarkably straightforward. When reserving a boat for webfoot octopus or cuttlefish, simply display my calendar and pick dates marked with a green traffic light indicator—these represent the golden, prime tidal currents for boat lure fishing.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfNjkg/MDAxNzkyMDYyMzY1MTUy.eesOLob7VSMbJu1yZ_ZwltUhTR49aUj9440aZBPzCuwg.hI-24jyG2v7NAN0XA3P__1bXUre0PNMUVY2i83DiLQ4g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/7d/7d68c8da5143f68ba0b39f8a.webp" />
 </div>
 
 To examine this in greater detail: I calculated current intensity percentages based on high-to-low water level variations, and assigned color-coded traffic light signals accordingly.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfOTUg/MDAxNzkyMDYyMzg1MDM5.iYndNO4uuoDP5aAGPPlOOoUPmkaJNUEIDnzhdxTs3WMg.sI4EYbXOkDU8rFqJRcX9WPvuSIm99AAg2IIhr_eJ9bQg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/63/634e369db92300e118190f25.webp" />
 </div>
 
 Clicking into any individual date reveals comprehensive fishing tide analytics, as shown below. The tidal foraging calendar applies a similar intuitive concept with detailed field metrics.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfMTA4/MDAxNzkyMDM3NDI2MDQ4.wfXJ1dvheEjIrX94euSNg08_r154wzZmhAdDie8xvX4g.pw3hqTvy9iJEebV_H1pP417yodWsmrm65mtiQE-1lQYg.JPEG/42459.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/70/704226d66099d00d26502d40.webp" />
 </div>
 
 Since the official 2027 tide tables are not yet indexed on Badatime, searching for this information elsewhere is nearly impossible right now. Below, I explain in detail how to subscribe to and make the most of the Sanjangboarder West Sea Tide Calendar.
@@ -56,21 +56,21 @@ By registering the URL feed in Google Calendar or Apple Calendar, an entire year
 💡 The service currently supports 9 major strategic ports: Incheon, Pyeongtaek, Sinjindo (Anheung), Mageompo (Taean), Wonsando (Boryeong), Muchangpo (Boryeong), Hongwon Port (Seocheon), Gunsan, and Mokpo.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfMjU3/MDAxNzkyMDYyOTM4Mjk3.-E-NeRTEpJDzsDAcSgj0H4jaTkc5foqr4_Lq_TQ9AqUg.80AVxQilbiEOjmNCshj2Y6fPrmpEdrKTt5ZqEwgLBlwg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfMzQg/MDAxNzkyMDYyOTI1Nzk5.mVyIvN0tD9-YcMS9tNlYar67pjBR6rZDqAIAZJCKhYIg.sBKoSeJRFt0QAILjUnLLKZ2NYRHsaY3pQRJLja704mkg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/8e/8e6867a7ee3f4fa9379ed40c.webp" />
+<img src="https://img.sanjangboarder.com/posts/8d/8da8fc1b78d3fb4035e567dd.webp" />
 </div>
 
 This procedure outlines manual addition in Google Calendar; subscription URL links are neatly organized at the bottom of this article. While one-click addition is also supported, walking through this manual method helps you become familiar with calendar settings should you wish to modify or remove entries later.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfMjU1/MDAxNzkyMDYyNTk2Mjc0.AiT552SiknHtVRv1IIlB7j2FYGU_L4HBSVFa9aOwVLIg.VRZFTIOnYeYXNQmu9zW9MXgpfSmhLoOQBLGF5_2FTTQg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfMTUx/MDAxNzkyMDYyNjU3OTYz.klTadvlP0_PA1-4r99Hc1GPvqerkcU_nRrI4nnLJ8JAg.SBiUCD2RBAf6fZRvuDYkafloT5dv7x8xeUwrEJMPsWcg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f0/f0e367b5486845d3d64da3b9.webp" />
+<img src="https://img.sanjangboarder.com/posts/e9/e914f5d6363876fb70fee1f0.webp" />
 </div>
 
 Calendars added via URL will appear under your calendar list in settings, where you can toggle visibility or delete them with ease at any time.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfMjIg/MDAxNzkyMDYyNjg4ODQx.cE_1zRTPaRCb8v8ZttSgRbUoUr73ZjhOPMxUnJD_-1Yg.psrBwst8az9wNoTb5jhmj_8fxMZURD6WPzaHoTiP__Eg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/11/111138e979da22b06b657c28.webp" />
 </div>
 
 ---
@@ -86,7 +86,7 @@ Every date entry displays an intuitive traffic light symbol alongside concise ev
 • Title Syntax Example: 🟢 Tide 1 / Current 184 (20%) - [Octopus]
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfMTQ0/MDAxNzkyMDYyODE5Njkx.UMc3w-RFMTjc7qBADufhAI9tkwNX6iZrs6NMuvZMWLIg.ar1x9wjzNrn5kFarJF5ovjyOjnY6uTfBCobqLjrDNTwg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/5d/5d5e341e450dc8888401ed3e.webp" />
 </div>
 
 Traffic Light Meaning:
@@ -100,7 +100,7 @@ Traffic Light Meaning:
 🔴 Challenging (1-2 Stars): Fast spring currents or extreme drifts resulting in higher technical difficulty
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfMjE5/MDAxNzkyMDYyNzUwNzg0.p13QBd8j-D5g9lCkIImNgrtPoj-3MKs5nM828AqPMwog.CK4vNvzMkNKGg5HctsWqNJ3xq-y3OG6MPnYo-IAszi0g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/fb/fbb4fdfee027824fa08734b2.webp" />
 </div>
 
 Monthly Target Species Codes:
@@ -120,8 +120,8 @@ September - November: Webfoot Octopus & Cuttlefish [Octopus]
 December: Winter Flounder [Flounder]
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfMjMx/MDAxNzkyMDYyNzY5MDkx.Sjam_JYEh2strRhybmsAyDWGhLDsVX8RVraMwSBxvIog.ehdqX98T-qpsAi3jjozpvsEeWbULgBIeJkq0OjfICc0g.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfNjMg/MDAxNzkyMDYyNzkyOTc0.w5cqmVARvMekjEBET4KyingvrRdtFL7V7i__vK4uhwkg.1YA8dgjYCXkqJinVpiJgeIlC_g6uvDMyDo7sqSm5G9cg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b9/b9d8fcab2090c7fbd4c806bb.webp" />
+<img src="https://img.sanjangboarder.com/posts/fc/fcb59e7cadb292feb048544b.webp" />
 </div>
 
 **② 🤿 [Port - Foraging Tides] Calendar**
@@ -129,7 +129,7 @@ December: Winter Flounder [Flounder]
 The coastal foraging calendar concentrates strictly on parameters essential for nocturnal mudflat and reef exploration.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfMjY2/MDAxNzkyMDYyODMxMTU4.rFhnftIMw-q-lbwU-IwIlZnerjYMS-aRKMSEBNLpaX8g.xr8zDgWZYf6IkrC8j2jKgO3GX7RUUZvrwwPeHLnnHPAg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d1/d1916c956b74570929e6ce49.webp" />
 </div>
 
 Title Syntax Example:
@@ -137,7 +137,7 @@ Title Syntax Example:
 🟢 Tide 8 / Current 940 (Peak Spring Tide) - [Foraging]
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfMTk1/MDAxNzkyMDYyODc4Mzky.QWk0ZmrL4hcovUM1H05polYKRqmzCUCS9uh8TKQwtEAg.oKEyFgXy-dLmNeSZPnkkyW5k4MurIQljbL4CVNw0w_Yg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/64/6435f6bac0ad4de51b1b5721.webp" />
 </div>
 
 Traffic Light Index (Mudflat Exposure Ratio):
@@ -167,7 +167,7 @@ Tapping into any schedule item provides actionable tactical guidance suitable ev
 ⚠️ Safety Protocols: Always partner up in pairs, wear life vests, and set redundant smartphone exit alarms
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfODEg/MDAxNzkyMDYyODk3Mjg2.Ee-Bd3sA_uIQsuShKBHEnRCHJ0IpA1RI7eziQr5JJvYg.3ab_xiUu7exJHWg-RN2fZ6Km_UoB76WhkbZBMASwkQEg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/3a/3a91df23f8147feffc740be7.webp" />
 </div>
 
 ---
@@ -177,7 +177,7 @@ To make using this entire system effortless, I built a dedicated web portal on t
 🔗 [2027 West Sea Tide Calendar (Fishing & Foraging) - Sanjangboarder](https://sanjangboarder.github.io/tide-calendar/)
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTVfMjA5/MDAxNzkyMDYyOTU1NjEy.jjYfsegVkrFB6kzipHRW3suwiRCZlOQnBdUQxQ4xV_kg.GN6npuaU1Z-0bvtayOoQDQu9JHS5bycX_OgScK_Wal8g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/3b/3b0e747e5558216cd65c469c.webp" />
 </div>
 
 This project is one of my personal explorations leveraging AI workflows. If you have creative ideas while using it or wish to contribute to its development, the source code is completely open-sourced on GitHub.

@@ -18,7 +18,7 @@ Water temperatures are beginning to rise, bringing Incheon boat fishing back to 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMjE0/MDAxNzc0NzkwMjc2NjA5.WccQDUkOCoGo3_gAGKFHCxAJO6uhmF3_yaPLzouCAFQg.0pb1hK0ixZFRDK3WT9zzeRvGPJHMV_4SJbl1BLAqqiAg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/06/062cc1a2b629a4c808d6b1a5.webp)
 
 ​
 
@@ -30,7 +30,7 @@ At Namhang, boats are divided into full-day and half-day (morning/afternoon) ses
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMjQ4/MDAxNzc0NzU3ODIwNDky.Ddv1hQsns7cZVff61sAjFfvAprvycX3I6qglOgWtq2Ag.Drpi0ADS-EaT58Jpc_VuOGgL6CnWzEaGAuU8HtafrzQg.JPEG/900%EF%BC%BF20260329%EF%BC%BF060325.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/95/95809cced57b4e155982bffc.webp)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfNDgg/MDAxNzc0NzU3OCkxMTAw.tw-ROKKvnbj3K-s4wd6-bN6PFKpnWanSovxd7cZ_mZwg.KlVWF88SgkN6Kk0bVs-jCjlIjTKwgDaZmpNX4JPM6swg.JPEG/900%EF%BC%BF20260329%EF%BC%BF060426.jpg?type=w800)
 
 ​
@@ -39,7 +39,7 @@ It has been about 5 months since my last trip with Gukje Yuseon during the autum
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfOTIg/MDAxNzc0Nzg5OTk4ODY5.64nbERDvV9o4xlwkIdro_pKXsWo4viwsYGDfqPokCaMg.A7JPG0lSVaTHHPIvkAFhlVGUl3S-JYkGTcxMVTcz62Ag.JPEG/SE-1e575f9f-2b26-11f1-9502-f1093b18e557.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/63/63a18614bb59714caeaaf061.webp)
 
 ​
 
@@ -60,8 +60,8 @@ Incheon Namhang serves as a home port for large passenger vessels. The Happy-ho,
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMjI0/MDAxNzc0NzU3ODE2ODEy.je946fsp1BCSFwH4_g5VTbsL87D0rj7742WBm6I11uIg.lArGmBaOYx3o2osJWQ0GZihkYvkWSNQ-5zgaTTiwwtQg.JPEG/900%EF%BC%BF20260329%EF%BC%BF060718.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMTkw/MDAxNzc0NzU3ODI1NzMz.gARD7T5HImGYKaJ3W3oYojdugmv_3gZHm20M886YYH0g.ea7meLmnxJBPubzirKvlS-s7-Fkmcp21O1nAPY4-CJEg.JPEG/900%EF%BC%BF20260329%EF%BC%BF060714.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/cc/cc3c3423e457bf8077ab034f.webp)
+![](https://img.sanjangboarder.com/posts/f2/f2fd1dfb2b7ac32871259383.webp)
 
 ​
 
@@ -69,8 +69,8 @@ The Happy-ho features wide walkways and bench seating, providing a comfortable f
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMjc5/MDAxNzc0NzU3ODI1MjIy.YDdYStDMXi4UMpCQmdpCS8bPvI_ybOcJXGqn5fWgOzQg.B5jty6GaxTRDz6ckCtK_6TgHaaPvFmVKoaAlKLPLAMUg.JPEG/900%EF%BC%BF20260329%EF%BC%BF060828.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfNiAg/MDAxNzc0NzU3ODIwODUy.cGFkHtSwEAn9w31ZEMYNfnazWoPBEccPI8xyYwHjqawg.ScSRiASXYBeyamBWY0UQngSafPCuxBKYKjmhEO-awTcg.JPEG/900%EF%BC%BF20260329%EF%BC%BF060829.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/5b/5bb51ccaa3f24c9e64c0d494.webp)
+![](https://img.sanjangboarder.com/posts/3b/3b8b527320ec055d3400a170.webp)
 
 ​
 
@@ -82,8 +82,8 @@ It includes a central corridor and a spacious relaxation deck at the stern.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMTk3/MDAxNzc0NzU3ODE4MTA3.S6yT8mV6ymGTNX8r2W4-Pw4wU3UPN_hLvEAokLqlSbAg.qLYngafPY_MFJ2uIwuWBE2tR0mimKRRiYLJ5TKcuj8wg.JPEG/900%EF%BC%BF20260329%EF%BC%BF060846.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMjAy/MDAxNzc0NzU3ODI1Njc0.tDF7qvqQfx-z4q4DYzdXTSHvkUPcWoTVWELrslpENrsg.5RBX6JkikWQ-k6dMzTpphqKL1NCDsQD1Uh8XGPAYmCEg.JPEG/900%EF%BC%BF20260329%EF%BC%BF060854.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/3b/3b33e12338b9a4acd76519e7.webp)
+![](https://img.sanjangboarder.com/posts/a6/a6ad13a513b26f419b94869a.webp)
 
 ​
 
@@ -91,12 +91,12 @@ A stairway leads to the second deck, which features outdoor seating and an indoo
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfNDMg/MDAxNzc0NzU3ODI3Njg0.5hQWbTZolfu2_xItkoZxWiZKibTd5REKUjlLWILkO7Ug.6YgUqB3MtP0gMc144bS9EysDG76SlJmcRg06cSDUjfQg.JPEG/900%EF%BC%BF20260329%EF%BC%BF063842.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/b3/b36acdb0812e57857fefef6b.webp)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMTMw/MDAxNzc0NzU3ODgzMDYy.ivbt5D0M9EvVDyEeURSPU0Hi1-vBfh7aBT5ep0H2B4Ig.tDDOxGh0rnw0FndzCl4nDgBEAP-6d6DPzwGGQbUKkdsg.JPEG/900%EF%BC%BF20260329%EF%BC%BF063613.jpg?type=w800)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfNDIg/MDAxNzc0NzU3ODI0NzIx.RawDr_wfYqKyJar-PPX36hGd16th5qXerOQI2fDPX8sg.bHvzOR5uKXeFmKuSUNCvZWZ7jdZvnRFN1XrDmeRymn0g.JPEG/900%EF%BC%BF20260329%EF%BC%BF095613.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/47/47e12ddf756a1cb9e301be52.webp)
 
 ​
 
@@ -104,7 +104,7 @@ We departed Namhang at 6:30 AM. When boarding Gukje Yuseon's Happy-ho or Hana-ho
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMjkz/MDAxNzc0NzU3ODIxNDEw.ruVw8jK6BJgqY0pCO5LUx3lh00NWk3JlN-4egSGReQkg.Peg1cFQH0yv6WXc2e-YVh6x2N_2Kp5fHMxEfJL2J4yMg.JPEG/900%EF%BC%BF20260329%EF%BC%BF062406.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/99/99e6fe316d6ef4f9aeb83586.webp)
 
 ​
 
@@ -112,12 +112,12 @@ The first-floor cabin kitchen serves hot ramen, water, and warm coffee.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMTA3/MDAxNzc0NzU3ODIyMjQ1.eHBqeCDL_9GVja5dkv5pvJk6lATJq79SGCzKEu9n_Eog.ytKUU4KqUGWeHjlcNFITzZ6x8M9UPThKnm0w1yeg_RYg.JPEG/900%EF%BC%BF20260329%EF%BC%BF062422.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfNDEg/MDAxNzc0NzU3ODI0NTAy.PBsLU8smiX1_Kkjo6Jl_ygG_DKacLBh4DuNJBUfu_E8g.QUukwagyp_ibL9N3ixE8r414ykWJgTix8E_p52L5cdUg.JPEG/900%EF%BC%BF20260329%EF%BC%BF062500.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/ae/ae339b15e7e9754b17a58f77.webp)
+![](https://img.sanjangboarder.com/posts/ce/ced782c8dd516df76d8378be.webp)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfNDIg/MDAxNzc0NzU3ODI3OTk5.VTwQveX21RK4A4B1KxxEy0pbokj8hvcMTDiejMvoBVkg.Gylv4t8DxJb5sjZUJFZkakIdvF6wou1sOiMHJeieCyIg.JPEG/900%EF%BC%BF20260329%EF%BC%BF062508.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/42/421a0e2f30beee28d9b66538.webp)
 
 ​
 
@@ -125,12 +125,12 @@ With a 40–50 minute run out to the first spot, we ordered ramen immediately af
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMzAw/MDAxNzc0NzU3ODI4Mzk3.KZvHpCUTgh-nE7bCtoY6EGtUkE5Y1WujtoscN_wmcQcg.XBPuB8RGgnye8Bi20wBnev_57-XESvK6FKIAKz6wlFUg.JPEG/900%EF%BC%BF20260329%EF%BC%BF062608.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMTA3/MDAxNzc0NzU3ODE5NTE3.HmfYKqYfsE9PqbJ0Z8C2JN8gMHIOFlNuIBIZiAKNjeMg.IJ6rc4DRYW6jbuEk6uzRYu5NMm0xdCVyDE1ImE29zy0g.JPEG/900%EF%BC%BF20260329%EF%BC%BF062616.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/5e/5eedce8e662477646d088861.webp)
+![](https://img.sanjangboarder.com/posts/8b/8b59298ecf46002c13f495b0.webp)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMjc4/MDAxNzc0NzU3ODIxMzI5.GGOpeBxZMCip-_qpzxMkVZB8xdyVnO4AFTPMrMGRyg0g.Zsxh0zc8DQ9E9zm2-WZ0KpcWQLkWCNGESH61UXyZ4Dcg.JPEG/900%EF%BC%BF20260329%EF%BC%BF062648.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/89/89433d9d80093ca246a1f686.webp)
 
 ​
 
@@ -138,7 +138,7 @@ Departing Namhang provides views of the Incheon Bridge. Living in Songdo, Namhan
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMjEg/MDAxNzc0NzU3ODI0MDI1.SQtyvZpXWG1MvAc8mo-h4qmfLXTKfynaGVmRHLd7UiIg.pP4ry_RZiAi6jU4kMK0FwsPIExut-GJCLcMCXMcD67og.JPEG/900%EF%BC%BF20260329%EF%BC%BF063906.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/e6/e640f6bd9c116a48c49b31b9.webp)
 
 ​
 
@@ -146,8 +146,8 @@ Our first spot was positioned between Muuido Island and Yeongheungdo Island, ove
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMjU4/MDAxNzc0NzkwMDgxNjU2.rx9c2iWK8G6R59BwlSHlY5tHOm8it7x6Org0n2mVPwAg.4nlIx40fYHV4SB_Bapfq8wnw5RiiNS3EgA9EAxPt7SYg.JPEG/SE-1e6a9894-2b26-11f1-9502-6f7144028499.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMzIg/MDAxNzc0NzU3ODI0OTY0.Png1CriWd9b07jmsLqZRT-DaBf4HNamj8ob72T401wcg.AKz3lAQDDkxU3psZHh8LwFtwYqayqyHxRTXoTE9Tkzcg.JPEG/900%EF%BC%BF20260329%EF%BC%BF081242.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/e6/e6d82b5cce149e396f23855a.webp)
+![](https://img.sanjangboarder.com/posts/88/8817e7edb290f1eef740db9a.webp)
 
 ​
 
@@ -166,8 +166,8 @@ I set up my tackle. Given the low-water, inshore conditions, I fished the **HDF 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfODcg/MDAxNzc0NzU3ODI2NTQy.qAyPL0uVYl5ck1d3rC08keo_2WwgsLUUUQqkJbK8Y94g.NO34M6nFbk0iQOrvmm4oD1odkfWnz7C5_rXx2wvZsjog.JPEG/900%EF%BC%BF20260329%EF%BC%BF094530.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMzMg/MDAxNzc0NzkwMTgyMjY5._BOOdY7S2JU9USRGwfhKbYpXKpDn_BfeWyGPiltd5T4g.rFt6KRPINF_8Qd-3PXuESMx96TiUVZfgUvzJ8TccaUUg.PNG/SE-9ce3c986-3767-4f86-b489-6ce4f5eb1de9.png?type=w800)
+![](https://img.sanjangboarder.com/posts/53/537887ef4a84c28e80d7c4d8.webp)
+![](https://img.sanjangboarder.com/posts/40/4025016a23609cc768b254d9.webp)
 
 ​
 
@@ -179,8 +179,8 @@ The HDF Cha-Pro rig is designed for inshore lifestyle target species like rockfi
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMjg5/MDAxNzc0NzU3ODIzODk1.bG7rDW6etliFEphUOhMREjG6xH8Xr1pVP7lsxJYHrsYg.M1SstShkxz4wXMrDtyp-XBf1l6LWCjYDWNYUBD2aGx4g.JPEG/900%EF%BC%BF20260329%EF%BC%BF072655.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMjgx/MDAxNzc0NzU3ODIzNjAw.26mi5hxoCL14C-hIx1nT0xYD9u6EgQzYBDyaIkLq_7cg.JjewYB_LJjpqSe6W5IkdrlP6xpzrdb-0a3CRpYGY7H4g.JPEG/900%EF%BC%BF20260329%EF%BC%BF075016.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/ee/ee37ff6b79238af1d9c0ba22.webp)
+![](https://img.sanjangboarder.com/posts/b4/b4b952b790db1b9f70f7037e.webp)
 
 ​
 
@@ -196,7 +196,7 @@ The greenling and rockfish bit steadily enough to keep the session engaging.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMjQg/MDAxNzc0NzU3ODkzMDg5.FZbDf35uwyuAESYxk64PFUNg4wXgc7STMLtgiKLanWYg.gr9YDdv8xDkHHOvpg9hmOxX3uJueYrWAtuNKEiON18og.JPEG/900%EF%BC%BF1774757847648.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/0c/0c8e0318e150ee2ade7cde3d.webp)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjlfMjUy/MDAxNzc0NzU3ODkzMTI0.eh43Yw-37pEPP8It6p7iWa2NbeyXFoScgew7qvrwjAIg.L-795ileK-Wv3UgT3hKD-twDme-auasaPcc037Z5P7Yg.JPEG/900%EF%BC%BF1774757847683.jpg?type=w800)
 
 ​
@@ -205,7 +205,7 @@ I also landed a large yellowbelly rockfish.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMTYz/MDAxNzc0NzU3ODIxMDk1.58VGtnB9V3SS9v2zucyZa_QnPKnIgLg1-P72sowUmbUg.605IX3M6ObjnDbz3yPyBP7VEiwHfRAGKChv49iKpe9sg.JPEG/900%EF%BC%BF20260329%EF%BC%BF084916.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/31/31afdc21a4948990758a2658.webp)
 
 ​
 
@@ -213,7 +213,7 @@ The weather was clear with a light breeze, and the session moved quickly.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMTI2/MDAxNzc0NzU3ODI4NTU0._VzMH0cYYvU7vxrlZYosa-wVGU-ZYkhImSAhcnYtm5Yg.CBv3gp-S-gl-ghxG-UJwkYIellH5FqmbXb-axa-Jqpsg.JPEG/900%EF%BC%BF20260329%EF%BC%BF081230.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/96/96c92b27b6169dc22aa5c518.webp)
 
 ​
 
@@ -221,8 +221,8 @@ Midway through the session, the crew served tteokbokki. The Happy-ho kitchen pre
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMTQy/MDAxNzc0NzU3ODkzMjMy.I8JChB0t-BNCAUlA6OMUtnWp43uSjGaGUB0o05ydIt4g.kIjA0AKQ31hF0ieRnCCBAXdEkvHOfJvfX_UVsTDWiRkg.JPEG/900%EF%BC%BF1774757847470.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMTky/MDAxNzc0NzU3ODI4NzUy.Q70rSjjypaSao0gzo0COKvahxYdzoSnHSk2tpviU0TEg.vGLFKxyGqSOA3c8L4qNPl5nQjDfN8KfhLfC-ImbHsxog.JPEG/900%EF%BC%BF20260329%EF%BC%BF083421.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/38/38a8a45fcdbf1c49bd15d6c7.webp)
+![](https://img.sanjangboarder.com/posts/b4/b452e736432a59af43c9ec6f.webp)
 
 ​
 
@@ -230,7 +230,7 @@ After eating, I returned to the deck and landed a double-header of yellowbelly r
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfNDAg/MDAxNzc0NzkwMTMyMDQ2.i8CWdWV4kMVX8YzgW3ZFWGjDn_6AGmxlrxQEvSQkdZUg.N9bsZpVOwUKluedWJuT4un1R2wpoIXdY8g7Gcdplc78g.JPEG/SE-1e703ded-2b26-11f1-9502-85048a9790e3.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/8b/8ba5f8e1a02f4ce9e851b5c7.webp)
 
 ​
 
@@ -242,8 +242,8 @@ Looking in the livewell, the fish had regurgitated small shrimp, suggesting that
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMjk0/MDAxNzc0NzkwMTQzMzE0.zUBkc6Di3yFbgi5jLm-K1q1Dw3L6wVl_WGJvNSzAV3Yg.ocXBJk90AYpfQxLFKu7lLjC2aVbdhWmf6BsdCRqbIy8g.JPEG/SE-1e70da2e-2b26-11f1-9502-ebed3d5a9157.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMjU0/MDAxNzc0NzkwMTU0NzIx.SbLMBgKIVTo36r1Ia1ZFYeSFyukhXEnS6-MeU95Aqssg.LKYKCeBVl9UUC9nXHg07ZFIhoJ1f9Av_ZVEozn-NE18g.JPEG/SE-1e71766f-2b26-11f1-9502-13ae1a2a11fa.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/43/4372586f33ec5bc133819f91.webp)
+![](https://img.sanjangboarder.com/posts/1e/1ef744962a806136305fcc49.webp)
 
 ​
 
@@ -251,8 +251,8 @@ Mankul Fishing landed a keeper-sized greenling, and the galley staff sliced it i
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfNTIg/MDAxNzc0NzU3ODE3ODM3.HXbXDLBz4wI9GdEaMxxOQsoHhrVeAVrw61Q-sDg0VNQg.GRVsJCocoosSF7WN7u1tanw2jF94Z_hmawULj04taJIg.JPEG/900%EF%BC%BF20260329%EF%BC%BF091523.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMTMw/MDAxNzc0NzU3ODI4OTEz.sRGm8MT5Nl9Z_dzz2RkCfNw51Dm9b2GPs_fRUssiDyEg.N9FwkHQLy0pkcGXKK-2pzPb6zXF0xAi5BgS8J3afxFog.JPEG/900%EF%BC%BF20260329%EF%BC%BF091700.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/0c/0c6ade5f2d2ce1f4a5eb4f00.webp)
+![](https://img.sanjangboarder.com/posts/21/2137e5da8c98da8396aaea9d.webp)
 
 ​
 
@@ -260,8 +260,8 @@ The morning session provided ramen, tteokbokki, fresh sashimi, clear weather, an
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfNTIg/MDAxNzc0NzU3ODE2ODE1.gsZLFuwdjohqFMjyDeKPGXjRJ53_mB7_5Nmjw6TJ-_gg.ESl8_SFko0aqG4IEGkv7Ne9y7iH32IV49xGM2k-glaIg.JPEG/900%EF%BC%BF20260329%EF%BC%BF110333.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMTE2/MDAxNzc0NzU3ODI2NzU5.aKy-HAwHUK_feq3xi6jPqOkhy17rrjLVX3pdTRvac3Ag.dPbYFwRmNkHdKJLkS0XSwM3kHEa3JCn-5jsR-HlNbWgg.JPEG/900%EF%BC%BF20260329%EF%BC%BF110639.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/5a/5ab06d722bed6b6e763d36e4.webp)
+![](https://img.sanjangboarder.com/posts/99/994e9d4ec56a3c0fa396e574.webp)
 
 ​
 

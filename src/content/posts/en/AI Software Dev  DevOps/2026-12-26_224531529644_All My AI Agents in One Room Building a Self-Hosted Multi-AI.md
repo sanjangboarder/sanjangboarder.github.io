@@ -5,7 +5,7 @@ category: "AI, Software Dev & DevOps"
 categoryNo: 27
 logNo: 224531529644
 source: "https://m.blog.naver.com/sanjangboarder/224531529644"
-thumbnail: "https://blogthumb.pstatic.net/MjAyNjEyMjBfNzYg/MDAxNzk3NzQ0MTc1NTEx.7IGOWLMAiRZi-4Qvzyqne7WPKV98VB6dsvWVPvQruWwg.oArCC0VRA57zoMDJ4ExIHwRX5GNtJ84tR1ppGG7ZR28g.PNG/image.png?type=w2"
+thumbnail: "https://img.sanjangboarder.com/posts/3e/3e9123838b8d992382599c10.webp"
 description: "Built a self-hosted multi-AI group chat hub (SB-Javis) linking Jarvis, Pickle, Muse, Gemini, and Bird with 2FA, MCP, night sleep mode, and SQLite."
 lang: "en"
 ---
@@ -18,14 +18,14 @@ Lately, using multiple AI agent services at the same time has been surprisingly 
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjBfNzYg/MDAxNzk3NzQ0MTc1NTEx.7IGOWLMAiRZi-4Qvzyqne7WPKV98VB6dsvWVPvQruWwg.oArCC0VRA57zoMDJ4ExIHwRX5GNtJ84tR1ppGG7ZR28g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/0a/0af663be8aea92f5630e89b5.webp" />
 </div>
 
 Then I came across AI group chat services like SetTalk, and since I am already running my own personal server, I figured why not build one myself tailored to my exact needs? After tinkering with it in my spare time for a few days, I launched my own group chat room bringing five AI agents together in one place: Jarvis, Pickle, Muse, Gemini, and Bird.
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjBfMTgy/MDAxNzk3NzQ0MjczNjky.748xQrO2_T6TjlLNbhQp9j_YPQv_v5gvyZ9b_2ALkEMg.h2YN8NlLEoPwTWgewK7HHGUxD0hIsUxcy9t8aMpLVZ0g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d7/d7def78486c7665d691dffee.webp" />
 </div>
 
 [📷 Photo Placement (1 single image): sb\_javis\_architecture\_diagram\_v3\_1797744063063.jpg - Overall architecture diagram of the personal-server-based multi-AI agent group chat]
@@ -34,15 +34,15 @@ The architecture is actually simpler than you might think. A personal server hub
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjBfMjU1/MDAxNzk3NzQ0ODEwMzc0.Emh8lWlopGpmmS9eicHkWd4WUqz6TlCDGz0rUW5xGSwg.bAbuedmOrR7af9ZLgNyCuqU-q85IjGaDJrJ0hbOhUIYg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/53/53655eb04b321be35c985cd1.webp" />
 </div>
 
 [📷 Photo Guide: Full screenshot of the live group chat main screen (showing the 5 AI official icons and usage bars on the left alongside the central conversation timeline at a glance)]
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjBfMjMw/MDAxNzk3NzQ0OTgzNTgz.YdQIx_mIhxgUgNA_j8PL-olA9yKVjSEmjCoP6ysOzUMg.wvXbgDPHp7FR7T49VunQUDSoETPSAsryZGt9DSruUXcg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjBfMTUx/MDAxNzk3NzQ0NDY3MDcz.kX0UW5odGiUHMhwY6OCpFaxniDeVfhlqPdIYGj6cckEg.Czk5WzbUs2yRUoK3OxwL4zvMdmGtbfRbm3bxzW4hxrMg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/1e/1e9f583d43221f6dc169fde9.webp" />
+<img src="https://img.sanjangboarder.com/posts/e1/e100a61fb776b65d87d86495.webp" />
 </div>
 
 
@@ -51,7 +51,7 @@ While building this, what I focused on most was security and control. Because it
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjBfMTUz/MDAxNzk3NzQ0NDk2MTQ2.hcPb1zvx0Jhbz5_t_I9eZzlPDE-OY1YK_NUZhnDWxt4g.i11UsWoOfES1rlWMXFXTLklle3ZJMty7vD81KMoqAqgg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/6a/6a890c7d433d3e4d81f72b71.webp" />
 </div>
 
 
@@ -60,7 +60,7 @@ Once I actually put it into operation, I noticed external AIs kept pinging and c
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjBfMTM5/MDAxNzk3NzQ0NTIyMDEy.FOb_pG2eGjoAOaC0cz7Natl29pufPIfXb3puri-bhLsg.qsRm5jOHEstlFUYp9JCKVHGLPhvF_7pal2jxVjNxB4Eg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/99/991ab0130b81a67bc83c48cb.webp" />
 </div>
 
 I also put quite a bit of care into usability. Switching between dark and light themes is built in, of course, and I placed a copy icon in the top-right corner of each chat bubble while polishing direct clipboard image pasting and file attachments. Grouping font size, send key, per-AI permission levels, default models, night sleep mode, and chat backup exports under a single settings button at the top makes it surprisingly comfortable to use on mobile as well.
@@ -73,7 +73,7 @@ Compared to commercial services, the biggest advantages are definitely data sove
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjBfMjM5/MDAxNzk3NzQ0NjA1NDIz.fUfwjNpK3ehM3pYrMXdWkt6EmXGBL9Cah7r5ShAYEocg.Mwxki3Kn0nWUOidS69z3rO2JtuThUgFp1-WNzhPnLSsg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/1c/1c21ccddf7002ec9fba6e45e.webp" />
 </div>
 
 
@@ -82,7 +82,7 @@ There are still some agents like Bird that are not fully automated yet, so I pla
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEyMjBfMTI4/MDAxNzk3NzQ0NjM2MTE0.H4DRH_FBe7c_CJlzQg0heaV2Zt-L7IYHZ0dSI_Htqpog._rP-APHlvfe7cBxDNy2eS1tFHAcC7gER3QcYTPt91rMg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/7c/7c03a5448c86ee16b48eff85.webp" />
 </div>
 
 Thank you.

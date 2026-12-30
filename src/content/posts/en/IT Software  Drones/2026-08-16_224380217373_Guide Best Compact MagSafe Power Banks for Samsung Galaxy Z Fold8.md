@@ -5,7 +5,7 @@ category: "IT, Software & Drones"
 categoryNo: 38
 logNo: 224380217373
 source: "https://m.blog.naver.com/sanjangboarder/224380217373"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTZfMTQ5/MDAxNzg2ODU0NzEyMDY3.zd8FkWM9IwfFWJs87pfJEcQQj6mmrzucboG3qNTb6Ngg.Bi_SSZ2BBPL-uE58gaw-jPuZhkGHD2NJ3jzIJt8aqbAg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/cc/cc09fc72930b8df9f7b8ef5f.webp"
 description: "An authentic buyer guide and review of compact MagSafe wireless power banks specifically sized for the Samsung Galaxy Z Fold8, covering Miniduct Oh-Yes, Pepsi, and Urbanus Qi2."
 lang: "en"
 ---
@@ -31,7 +31,7 @@ My personal criteria for selecting items suited for the Fold8 prioritized **attr
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTZfMTQ5/MDAxNzg2ODU0NzEyMDY3.zd8FkWM9IwfFWJs87pfJEcQQj6mmrzucboG3qNTb6Ngg.Bi_SSZ2BBPL-uE58gaw-jPuZhkGHD2NJ3jzIJt8aqbAg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/cc/cc09fc72930b8df9f7b8ef5f.webp" />
 </div>
 
 Unless mentioned otherwise, consider that all models support **15W wireless charging**. Capacities come in 4000mAh, 8000mAh, and 10000mAh. Consider that 4000mAh delivers about 80% rather than a single full 100% charge for the Fold8. An 8000mAh pack naturally delivers about 1.6 charges, and at 10000mAh, it can deliver 2 full charges for the Fold8. Also as a note, the MagSafe power banks sized for the Fold8 were selected in small form factors that will fit the Flip series as well.
@@ -55,8 +55,8 @@ For detailed manufacturer descriptions or purchase links, refer to the link belo
 🔗 [Miniduct Oh-Yes MagSafe Power Bank 8000mAh, Choco Brown](https://naver.me/5eDiJmGt)
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTZfMTA5/MDAxNzg2ODUyODA3NjEz.UBm_ophBylXMuT9Nf9SodNYicPooZ6X0CzGJcJxSKTMg.q5Qfb06c73OEqOrgyzB8o1lwiVHwhvGjtijockNNfxAg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTZfNDcg/MDAxNzg2ODUyNzc0MjUw.BSxwGlC25N8VNcGISUfATP9ESh0L4AG6sfKg9RelNfYg._SxBeUq053ew5F6bv1tPnlDVK-8oeYEpGRQf6YbyBj4g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/10/10922a25544295cb7c689a26.webp" />
+<img src="https://img.sanjangboarder.com/posts/8b/8bbe19a43a5171bdeb8a0983.webp" />
 </div>
 
 ---
@@ -80,8 +80,8 @@ For purchase options or detailed specs, check the link below:
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTZfMTkg/MDAxNzg2ODUzMjE1NjY1.dr5rPDsQpRTxZqya86AO_cfxHl4czed9vixPGc7dNZwg.uqfj0gmDa7Xai67f19fjY9uqXP0pzq714l7SC2MluX0g.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTZfMjAx/MDAxNzg2ODUzMjU0NTIx.ubTqvv3ONbcsCkduiy7vGPS3AAt0CRlY9cyn6op1uksg.-qTFufIX4Dp2VUseo0lHVHrK95A3VuzOuFO1b-YFbe0g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/79/79056a1a240bc36d4647fcc0.webp" />
+<img src="https://img.sanjangboarder.com/posts/f5/f5d229865bf90d6861b57abd.webp" />
 </div>
 
 **Miniduct Power Bank 4000mAh (~30,000 KRW)**
@@ -105,8 +105,8 @@ Check the page below for sellers and detailed specifications:
 Featuring an understated black design with outstanding cost-to-capacity performance... Not that its performance falls behind, as it has virtually no major difference compared to the products introduced above. If you don't need cute designs and prioritize pure cost-effectiveness, picking this will be the answer.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTZfODAg/MDAxNzg2ODUyNjY3ODA3.x69yrF6dJJ-QfsHbvwIdhlAifctCBVBlBEiDv2xYg34g.CFAhj2GH0CqaccZ259W9uC7h5uImsIg6IRZit1m-fAAg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTZfMTM0/MDAxNzg2ODUyNjkxNDUz.xe_zdIT_4cL-FeUm-6ByCG6HtK8Eh_fvAvxvh-yndQog.H1uP8orBu3tx2KZt_mwXIBe55B5c_x2xuSMeOtt8jw4g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/8e/8ef69fbb9c59f4d07e746fb8.webp" />
+<img src="https://img.sanjangboarder.com/posts/94/9464f6b3c6eee1a7dece06fb.webp" />
 </div>
 
 ​

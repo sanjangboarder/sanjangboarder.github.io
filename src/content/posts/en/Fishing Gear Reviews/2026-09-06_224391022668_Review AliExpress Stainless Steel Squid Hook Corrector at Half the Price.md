@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224391022668
 source: "https://m.blog.naver.com/sanjangboarder/224391022668"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjZfMTQ4/MDAxNzg3NzE2NTgwNjU5.L4BNDUSsDE0jG4-965gnJhOuuC0Cd8Xb1xd6LvpDyScg.smoeRnMaJx6nVYPMmoeRXpB7nwE9ug7z097Iqq4gpAAg.JPEG/SE-55ec3bf2-9f93-11f1-ae1d-c1f12f68d0d1.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/e8/e8ef4c89c9620a9564d30c47.webp"
 description: "A hands-on review of a stainless steel squid hook straightener from AliExpress, comparing its 3-step stepped diameter design against domestic tools at half the cost."
 lang: "en"
 ---
@@ -33,8 +33,8 @@ Simply insert the center push-pin into the cylindrical body:
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjRfMTI3/MDAxNzg3NTU5MDY0OTkx.97jf0-jAU3i2Gk85jnsjKjxS2CoXMIqNF50azwWPrqIg.4yW7Ct-LNAsI3lfVB2f0LXQnN-lm8KDZbsWXwcFpVW8g.JPEG/900_20260821_172658.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjRfMTU5/MDAxNzg3NTU5MDY0NzIy.TVVtOVA-K4wwbZuIkWq1KpHFyF6WZZ3vi44gnL18dDUg.Fc3juxue1GXcCnnenLMbBmi85fTshsMuzB2e2aQZvjQg.JPEG/900_20260821_172708.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/4d/4d76652768b25663a4667b84.webp" />
+<img src="https://img.sanjangboarder.com/posts/6e/6e69a2e271addff27efb5555.webp" />
 </div>
 
 ​
@@ -44,8 +44,8 @@ Tighten the locking bolt to prevent the center shaft from sliding out, and assem
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjZfMjA3/MDAxNzg3NzE2MjA4MDIx.LNuRodQhExveuK2AtRBm85b036FETNMP2OsN_3eNTG4g.YKzrgXw3_myZmRi83c4-2cVQdtUcBc503kLg3xJIeFcg.JPEG/SE-55df6aa6-9f93-11f1-ae1d-03ca4ffb20ab.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjZfMjU2/MDAxNzg3NzE2MjAwNzM5.6A-IQRpu0KRFjQSl6HA728MOQcF_3HE1wNiogrOJ3okg.m_wNIOLMGXWSglQcMwYf6TssQSlnCsg4O0shZdOAoGQg.JPEG/SE-55e02df7-9f93-11f1-ae1d-a992adaf0178.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/af/af236ec93035896254bcd90f.webp" />
+<img src="https://img.sanjangboarder.com/posts/ea/ea9694647f081ffab1618d18.webp" />
 </div>
 
 ​
@@ -55,8 +55,8 @@ The center shaft serves as an ejector pin. When bent egi needle hooks are presse
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjZfMjI2/MDAxNzg3NzE2MjU2MTI3.9Wre-RaSjU1OvL4KQGwCdGH54aG3X8hRug2pZpu3wMog.XYgmvzIAOK_PXN6gHwQCaZHEBNcARRPs1tUz3sDmhyog.JPEG/SE-55e473bb-9f93-11f1-ae1d-691ab08bf43a.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjZfOSAg/MDAxNzg3NzE2MjU1MzM5.t1ZIumlFbOcQ2kaFhMFVIuEaFGMM-uGLOy5aKaDkqHAg.LSxFrOb1BWj7Sg6eK1iiU8WYLWgfRvJel3nM_gZ8YBAg.JPEG/SE-55e3624a-9f93-11f1-ae1d-b91d2447087c.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f1/f123ea866a693425f8071d9a.webp" />
+<img src="https://img.sanjangboarder.com/posts/c2/c21fde74aac0a72865059b30.webp" />
 </div>
 
 ​
@@ -66,8 +66,8 @@ Some domestic sellers add return springs or heat-shrink tubing and resell these 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjZfNSAg/MDAxNzg3NzE2MzM0NjQw.QPZqjITuzZCY-cR2AJcZmd9LbyrwWcYin-ClIB2upRQg.85O4CCRx-smf7bc1AbUwkDALeQ9tM1qhfb9Mi-zgIFsg.JPEG/SE-55e6216c-9f93-11f1-ae1d-c50d4880bdbe.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjZfNzgg/MDAxNzg3NzE2MzMzODA3.VptsOeVC9RGpth6HyD9kGy_biD5aJE-8oK02r_fx344g.HhF_YZ1fIMJ8Ox0FKlwKWPU4RR7Uh4DgvP2BDkpW0Jwg.JPEG/SE-55e70bcd-9f93-11f1-ae1d-cb3a4fb13c5e.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f8/f80be84741a1c5ca9c2225ed.webp" />
+<img src="https://img.sanjangboarder.com/posts/0d/0d734c268f4d96d76e100b98.webp" />
 </div>
 
 ​
@@ -87,7 +87,7 @@ The corrector features 3 distinct stepped diameters:
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjVfMjE2/MDAxNzg3NjYzMDY0OTc4.gbFKuEBjIGG1Kkn8yWLa0UbHflUj5JgjA12nGe_weRIg.OUAh_M5vraWNRDQC77hamqGbkQKIeHeB3bntbrChmo4g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/77/77f8d0c9e250f45e8cfe1f17.webp" />
 </div>
 
 ​
@@ -97,8 +97,8 @@ The corrector features 3 distinct stepped diameters:
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjZfMTQy/MDAxNzg3NzE2NTQwMDc2.9F0XYIuu62eRmCGh9-Y6ynbXfkFE8-Hyghw398MCFs0g.LMAYeDjxXiNAF8b3ipqTHlg-oqwRl-ITJmaUgxxnUYMg.JPEG/SE-55e81d3e-9f93-11f1-ae1d-17e4e26361f1.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjZfMTk1/MDAxNzg3NzE2NTQ5NzQ4.BYNlIbE_W1unr3pQbAccVu5IzrcNcf_6Ywmzxq9ND_Yg.8l1vhXvFEQcb83vwQIEpiNUSl1TQ9rTPJg4SGlL5sYsg.JPEG/SE-55e97ccf-9f93-11f1-ae1d-4b0a0af87d85.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/a7/a79583c3a6f6febc6ac494b0.webp" />
+<img src="https://img.sanjangboarder.com/posts/25/2593ec3fc1da6d5f10487eb2.webp" />
 </div>
 
 ​
@@ -109,8 +109,8 @@ The corrector features 3 distinct stepped diameters:
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjZfMzYg/MDAxNzg3NzE2NTE5MzY5.RRvDSTx5T7r5c-iXIxPWKC6iScYCEzdSj0dfmC0CyJ8g.6-UTaMBtLxbGtQF1r7Fi0GZHFfc3oI6oQinYl_BAkOYg.JPEG/SE-55ea4020-9f93-11f1-ae1d-77e387894f5e.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjZfMjI0/MDAxNzg3NzE2NTI5NzI2.N7eq2koKejYe6uU37Fjh-q6yNhChY9yfNgfENsplfQUg.k66-ZjUcV7PbVCp4uwFwfWieJE9uNY1PW-H9JpFObaEg.JPEG/SE-55eb2a81-9f93-11f1-ae1d-65154648f91b.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/46/467440d81f2337274595c4cb.webp" />
+<img src="https://img.sanjangboarder.com/posts/32/32c060e72ae1bb98c8619145.webp" />
 </div>
 
 ---
@@ -126,9 +126,9 @@ Because this new corrector is solid machined stainless steel, hook points cannot
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjZfMTQ4/MDAxNzg3NzE2NTgwNjU5.L4BNDUSsDE0jG4-965gnJhOuuC0Cd8Xb1xd6LvpDyScg.smoeRnMaJx6nVYPMmoeRXpB7nwE9ug7z097Iqq4gpAAg.JPEG/SE-55ec3bf2-9f93-11f1-ae1d-c1f12f68d0d1.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjZfMTkw/MDAxNzg3NzE2NTc5Nzc5.xQeJOZMwy-vbqjjNZQBcYTsXQq4wrSoZqi4aHu6HKukg.HaIiwd8QXGbrX4LQwvMtXsPcAfetRGaRoXFvdWKQmEwg.JPEG/SE-55ed9b83-9f93-11f1-ae1d-1f90619f6ee2.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjRfMzEg/MDAxNzg3NTU5MDYzMjg3.N3EZIYkyJzekHd5ksm0MXIp3PP3djdAv8yzNb5FoZS8g.PsynkD43OiG3XCYb1T12LR3TSrVFrnR4lNEwBaUw2h4g.JPEG/900_20260823_171924.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/e8/e8ef4c89c9620a9564d30c47.webp" />
+<img src="https://img.sanjangboarder.com/posts/f9/f97e7a67ab1ef9750537fc75.webp" />
+<img src="https://img.sanjangboarder.com/posts/d4/d4e36dd382beeb552f825b56.webp" />
 </div>
 
 ​
@@ -138,7 +138,7 @@ Similar stainless correctors sell for approximately 15,000 KRW on Korean domesti
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDdfMTQg/MDAxNzg4NzM4MDA4Mjk5.9GgPbZSTh1UuGwGnWGnKWGaNH2xsITLr1VGEb3gMs1Ig.maCWdV41oNQQGARTrU8B55OrQb0uEO5Ay7mgDhB4h8gg.JPEG/900_1788738004414.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/db/dbea35179209398ba6f83f1a.webp" />
 </div>
 
 ​

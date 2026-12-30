@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 224278786840
 source: "https://m.blog.naver.com/sanjangboarder/224278786840"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDdfMjMx/MDAxNzcyODcyMzQxNjY3.7gVLzJhN4UJmjfb5iXkeYX5v3uervE-WmfFLM1tzQCEg.H75I6CcwQXVAC1S9JIMDTf_bv3wnChdmxj0gA-r-B2Yg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/b4/b40eb1e6bcb23f7c8c9dde83.webp"
 description: "Hello, this is SanjangBorder. In recent seasons, the most dominant trend in boat and lure fishing rods is lightweighting. What used to be exclusive to high-end rods is now standard in entry-level gear under 100,000 KRW. Today, I analyze the advantages of lightweighting (reduced fatigue, advanced blanks) and its tradeoffs (durability, balance, price)."
 lang: "en"
 ---
@@ -22,7 +22,7 @@ While reduced weight offers massive advantages in mitigating fatigue, lightweigh
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDdfMjU5/MDAxNzcyODgyMTU1MDYy.pnb9bkpVX3yHm6pyDsy8I9T2ITK98DXgo7O2SwpuElAg.hHCkMuJwd4_t7qEt7o5EHqe4nKEjU3AINg8vB_SPcbEg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/90/90c059fee5aed157e67cd70a.webp)
 
 ​
 
@@ -48,7 +48,7 @@ Reduced fatigue not only prevents general arm fatigue but also dramatically redu
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDdfMjMx/MDAxNzcyODcyMzQxNjY3.7gVLzJhN4UJmjfb5iXkeYX5v3uervE-WmfFLM1tzQCEg.H75I6CcwQXVAC1S9JIMDTf_bv3wnChdmxj0gA-r-B2Yg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/b4/b40eb1e6bcb23f7c8c9dde83.webp)
 
 ​
 
@@ -62,7 +62,7 @@ If you are looking for an ultra-lightweight rod today, models utilizing Toray's 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDdfMTkw/MDAxNzcyODgxNTA2NjY5.Wjxs0KOnqi1qfDclg0gd348eutavuX7FCN82GE0GH9cg.HxA7ccf0EJ1QtHF4mCuBBDvAJOvl7T5vUTitIvSCSTcg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/2c/2c5439d5577d9a7fed04e86a.webp)
 
 ​
 
@@ -84,7 +84,7 @@ While guides, reel seats, and butt grips have evolved to support lighter designs
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDdfMjg5/MDAxNzcyODgxNjExNDc3.sQj2AcrWHm3Ve0VPh4h0wNPeBsCg-LESTxRmmxBPvc0g.5E6OivACjBhw8xum7vHAQsPzsL5hLdWpw6pIQo9v1iwg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/bf/bfe122d7db0b147a31764685.webp)
 
 ​
 
@@ -106,7 +106,7 @@ Manufacturers claim to counter this using proprietary wrapping technologies, but
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDdfMTEz/MDAxNzcyODgxNzc5NzU1.Hm2J-EH8Sz_xtdmHfz5AlDP2HRg9PC7QntTtD1uHgI0g.-zAbeB9s8T8s-j6WiSdnCc4ukuLy1PFGAfrwrrfzRWkg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/4c/4c9135b60d2a91fed1dcaada.webp)
 
 ​
 
@@ -116,7 +116,7 @@ Similarly, moving towards high-modulus carbon blanks naturally increases manufac
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDdfNDkg/MDAxNzcyODgxODgzOTQz.PNwZsjrl7CM0o-Zxe89Enl6f8iw6gZX-IesQ-B7rFY8g.SxcsTQt6eTXbre7fX28LKJWkBA3Rsra1TKDfM-F7DQgg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/80/803273671407eab7e1eb5de7.webp)
 
 ​
 
@@ -126,7 +126,7 @@ A lighter physical weight does not automatically translate to a lighter feel in 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDdfMjkz/MDAxNzcyODgzODM2MjA0.BYm_xgze2MFvlm3eKA0lRR2woc0cWTCsMUM6VrVHOxog.T-lz_tINoAn7NgCT8GZ5LHurLMT9qJcxKCbELDoFNDUg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/67/679eeaa0e498d91be249d7bf.webp)
 
 ​
 
@@ -134,7 +134,7 @@ Achieving ideal balance requires keeping the rod tip section exceptionally light
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDdfMTIg/MDAxNzcyODgxOTc2ODE0.qQGEROovUU0lQ9Zpt6Zlllpvtn8xlyyJYS7h2Dmv0lUg.Bvm4aILXGGrc_H1aD8wUZ55DHK56KcctGzzMxvFHwaQg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/80/80116b0c9ecc4ce7b70a5332.webp)
 
 ​
 

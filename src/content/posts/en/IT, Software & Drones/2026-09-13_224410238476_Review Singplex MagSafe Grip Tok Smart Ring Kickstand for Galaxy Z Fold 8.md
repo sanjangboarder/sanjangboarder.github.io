@@ -5,7 +5,7 @@ category: "IT, Software & Drones"
 categoryNo: 33
 logNo: 224410238476
 source: "https://m.blog.naver.com/sanjangboarder/224410238476"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTM4/MDAxNzg5MjY3NzYzMjM4.VuTml3iifJ8AdvJhiaSLOEVg3RWMKMTmOFplRUwFNuwg.wMIv7jYvWPRRAmbPYCfpq4pnNN_IrBMRjReIJN5CJukg.JPEG/900_20260906_212128.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/35/35c0c7b0b931c10f2d6f6226.webp"
 description: "Hands-on review of Singplex Macfit MagSafe grip tok ring stand for Samsung Galaxy Z Fold 8, featuring metal design, dual magnetic mount, and 360 kickstand."
 lang: "en"
 ---
@@ -26,8 +26,8 @@ Due to its compact form factor, the package arrived very quickly. Upon opening t
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMjQ2/MDAxNzg5MjY3OTQzMjc2.a62CEz6jMJ8eARHGUf7Hl0rsePxN022bNvN1bqk8Cpsg.LjufAwNUY2-5sbTsP1RhCBVx9lr287HoIaCdXtk0pcAg.JPEG/SE-b4a8a6bb-af1d-11f1-a35c-e727448a57b9.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTI1/MDAxNzg5MjY3OTQyNTUx._vlkox6HuRuVELAf4nZm5Fbp2M0_N5bfz6ZxniyULG8g.QTWLyjPmzR-_dBXCnzLJPU5pBhZWSlahlmAA-5R_njcg.JPEG/SE-b4a9911c-af1d-11f1-a35c-bf5f63b5642d.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/84/8490cf625d8533caad9f96c2.webp)
+![](https://img.sanjangboarder.com/posts/11/118f33e84c7b25b7c1f3ae99.webp)
 
 ​
 
@@ -35,7 +35,7 @@ The package contents include the main grip tok unit, a flexible silicone finger 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfNDAg/MDAxNzg5MjY3OTU4MTYz.Cy-endZEKsdZhGeNY-FiSvgGDMBfJ8_cP9zAmNTgIi8g.lEotMtKK8BZ9ty7nIj8FdKgsZrOZIBel6-9ZNyY2NRsg.JPEG/SE-b4aa546d-af1d-11f1-a35c-53749c77d320.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/d3/d301c02738011c8c0ccbf4ff.webp)
 
 ​
 
@@ -43,7 +43,7 @@ My immediate impression upon seeing the grip tok was how high the build quality 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTM4/MDAxNzg5MjY3NzYzMjM4.VuTml3iifJ8AdvJhiaSLOEVg3RWMKMTmOFplRUwFNuwg.wMIv7jYvWPRRAmbPYCfpq4pnNN_IrBMRjReIJN5CJukg.JPEG/900_20260906_212128.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/35/35c0c7b0b931c10f2d6f6226.webp)
 
 ​
 
@@ -51,8 +51,8 @@ A notable characteristic is the material finish: unlike standard plastic grip to
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMjE4/MDAxNzg5MjY3NzU3OTgw.bLcdamfzOvgJGbDSIOGqKf1NwOL13EY9pB9ZV7EQp5Ig.fgDoBJTnhMje4psCjD4WwiOnDBw_CewmxtjDPcNOLoQg.JPEG/900_20260906_212130.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTg3/MDAxNzg5MjY3NzU4OTky.loe1AD4-fWV_oV-VxMpD28HNr7Zgr-0BlroWXqNAtFgg.LJWi0szJHVcWInebM6sAgWhuLu9V7yhwmCq7MyLEU3og.JPEG/900_20260906_212135.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/5f/5f28e9934d4d381b3fe7360c.webp)
+![](https://img.sanjangboarder.com/posts/42/4244798aec3e1787146b6104.webp)
 
 ​
 
@@ -60,8 +60,8 @@ On the back sits a soft rubber silicone finger grip, which can be detached as sh
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTQ2/MDAxNzg5MjY3NzYxODY4.4aa86x0PcvQPAxEMh8PVNV2cGqhPQWOClhJnbMy7dZAg.EQhcBCInhspCgbvHPItYY43SIuC4826GJ6NB28Hl42sg.JPEG/900_20260906_212143.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTQ4/MDAxNzg5MjY3NzU3ODkx.fAVPssJJQ4ts6UqoAqC6xDLyRAbTZ3o-VdolUPl63P0g.q6ycXfZaQhJUEc4LyhHZnyGSKTrSkjg1Py1eBdmeq7Qg.JPEG/900_20260906_212138.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/73/73da0a561f16b86dc07c70bb.webp)
+![](https://img.sanjangboarder.com/posts/18/18b3944c8e370884ece0ebd3.webp)
 
 ​
 
@@ -69,12 +69,12 @@ For a phone stand, the articulating joints must move freely while firmly holding
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfOTAg/MDAxNzg5MjY3NzU2MzI5.FbXstMPs9F-iX16DMkG2nLj9HLTZl7AsaaOKu8hwQh8g.a7t6kl8OcDyteqjUTaEK83dty72tarSKFkm3fKzg8m0g.JPEG/900_20260906_212158.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMjY0/MDAxNzg5MjY3NzYyMDM2.viqv21z3fbevjuYC5DzLYGonP-MuH5xf47U708yYbgQg.DcdQwPAECPh_yBcQ0EoVbxv6LP6DG4SS5-95eoXPYBEg.JPEG/900_20260906_212155.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/a1/a1800210b630145dacf15794.webp)
+![](https://img.sanjangboarder.com/posts/c7/c7b587e494aa5af81b8c69c9.webp)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMjYx/MDAxNzg5MjY3NzYzNjI5.LFU246R1UzcYEIGRCZtGFKAWER4ZN6iycnoeVTwrWhIg.u7_Nya3MEvuteK5P9OJYvjPKDqnnejdXaZ7ACuPB8Z4g.JPEG/900_20260906_212205.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/33/333a2ed6c2d7807d7b19a85f.webp)
 
 ​
 
@@ -82,12 +82,12 @@ As illustrated in the photos below, the ring rotates across 360 degrees and adju
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMjIz/MDAxNzg5MjY3NzU3ODU4.poQJg1tAV2qX5s4wj8sF5LoO9AAxl3nLncwyxqCvFicg.O4Jas4YPnPYeGq6Cb2hecUOHR4JCqSMRLGeyFqc7Ww8g.JPEG/900_20260906_212234.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfNDIg/MDAxNzg5MjY3NzU4MTYy.OV4PuIrii1vC5jETtdk2VG2Q5O3LB8j9RQnugTZavMcg.33o3LJxLtQp_eHve7yomJ9MAskdy-w1qDtW2llkvoOog.JPEG/900_20260906_212239.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/f8/f8a43addfd1b79a3fe7205c9.webp)
+![](https://img.sanjangboarder.com/posts/d5/d52c4b1b67a07226e5581e11.webp)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTkw/MDAxNzg5MjY3NzU2MjY0.PP7p5v1MjJb14Rpp2JyscsgLVeQsvoKM2mm1W6FHsH0g.CKk9-3utVAoTOFffWIy0bulFZ7L3SH1ifVgkQod4Zeog.JPEG/900_20260906_212243.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/2e/2e31707a13a7821cc84debdf.webp)
 
 ​
 
@@ -95,12 +95,12 @@ The diameter measures slightly under 6cm, and it weighs 60g with the silicone fi
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTkw/MDAxNzg5MjY4NjM5NDA2.QJtLUfkJ3NDa9S6VAmIE_olAg74JXlT0rd8PCceQh1kg.EoITuuaSFraPSpCTlXx8T7PUxQVfqaL-GvIqJNsoq2gg.JPEG/SE-b4cf8fcf-af1d-11f1-a35c-f747b91da3bc.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTIx/MDAxNzg5MjY4NjQwMjQ3.h8G5w6fVv_PwpETxTNF-W4Q4Pt13a8VrLHVwDftIGYUg.MDqYTYF96C1_vRrz8ivoeWKmJlW3biEHeogABsy4TMwg.JPEG/SE-b4cd45dc-af1d-11f1-a35c-8728a4a62cd1.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/eb/eb794e5e5a301fe2ef3d64f6.webp)
+![](https://img.sanjangboarder.com/posts/f8/f85652680729a20fff5d8c9d.webp)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMjk2/MDAxNzg5MjY4NjM4NzI5.fQ7YA4eWfqawQJsjAs7UQe8qeHRCYr_UnePG704WHyog.7ox9K0EyRhFO_wLO1EroV3qrRsnFDXi_LFirjq5-M_gg.JPEG/SE-b4cef38e-af1d-11f1-a35c-4961bb40ce56.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/00/0046dae3a1a620dc2872cfa3.webp)
 
 ​
 
@@ -112,12 +112,12 @@ Crucially, it is engineered with a slim profile that complements the ultra-thin 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTEx/MDAxNzg5MjY4NDA1MzQy.4ZV1pM3lIDVDB3QMS-O6wHyRW04cKbO3e3gtwUnXEtQg.1Iyffn3RrlSgdLgqacB8D_Sm8FQh1p0VfOEes06MmBog.JPEG/SE-b4bb6b7b-af1d-11f1-a35c-d30786e65093.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTQ0/MDAxNzg5MjY4Mzk2MDM1.0sEGquBKRGjeBCvqWuPBZB_DOGnLnWoVp3Ocnubazgog.X5PHnTNNSxJ5x7LxCAVbbEObn2zkfkzbSVthyV0Kn8Ag.JPEG/SE-b4bc2ecc-af1d-11f1-a35c-e7901f747236.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/07/0754ca5fc7c8f41720b34131.webp)
+![](https://img.sanjangboarder.com/posts/57/5784609fad1dca096d29e757.webp)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMjEz/MDAxNzg5MjY3NzYxMjYy.y75MY1zNqF-u0It35-bM5JZbWmQNzsfYrMUX9TU_5Hwg.aSTLTBdyLVX78l8esPmJXWOXOncNyee942mvv32VGZYg.JPEG/900_20260906_213201.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/6d/6d2cac47c28239c5e252b32f.webp)
 
 ​
 
@@ -125,8 +125,8 @@ Its folded thickness extends only slightly beyond the camera bump, maintaining a
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTQw/MDAxNzg5MjY4NDE0NDAx.1A7kq8s3tG8PT2rsD9weFJKjuZqZuouUW1Trul5rq_Eg.fwRdi4shpockGkbk_a3b_WS4w7fRUWhnuHgqTYKDhz4g.JPEG/SE-b4bccb0d-af1d-11f1-a35c-191c393feaa4.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTMy/MDAxNzg5MjY4NDIxODA5.x39pvjQr6XynJTAAj59kNTjI-o7yJQNGZaIfVjCa5Ngg.jZaQXIJ-WoFKoRCZczEXjHY6zKkXP6ccfjLhVudL2rAg.JPEG/SE-b4bddc7e-af1d-11f1-a35c-1b32e4255f4f.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/35/35ddc5ee465cd0d4f34a8f14.webp)
+![](https://img.sanjangboarder.com/posts/57/570c8fbe33a83e215e437498.webp)
 
 ​
 
@@ -134,12 +134,12 @@ It also provides dependable finger grip security. With the flexible silicone fin
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMjUw/MDAxNzg5MjY3NzY0MzE4.8D4e_28QnBeoTRZG6LFO4j6KklaoCCUz6qKk0xvOpjkg.Jgaxa8jMuqWDubftlKSqnqlWsEHWtxwBN9SHW-GStjkg.JPEG/900_20260906_213351.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTA4/MDAxNzg5MjY3NzU1Mzk1.ioccGWDVX-rqy838OrWQq_LQWLlFWwCLTW7JysMw34kg.IyW4fuOhTelaZXhM3q3jwfLjsO2TIW_o3MQ165JPEjcg.JPEG/900_20260906_213353.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/49/491dbd6d6386bd524e761795.webp)
+![](https://img.sanjangboarder.com/posts/c1/c1b6bf2ff19a0fde321a0aa6.webp)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMjk0/MDAxNzg5MjY3NzYxNDIw.KxL-7ogKMw5dBP4UqPTRcUW-BDs4Iq4Kw0KxMg1vZBAg.TBeROeqVHFP3aez-s5LuRT2VQ0zh9Nlt4PbNmddIbbQg.JPEG/900_20260906_213356.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/3a/3a4e6d749368310744acd91e.webp)
 
 ​
 
@@ -147,12 +147,12 @@ What I looked forward to most was its flexible kickstand capability. The hinge t
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMjY2/MDAxNzg5Mjg1MzIzODQ4.Gty9DeJmlzk_XgHGEga3CZv2GWxmQBMqHD5yrvJYKdgg.cxcRBJcCe2JGQ0JDf2lgnikdGTnUqjIWj1AOGFjwhRQg.JPEG/SE-b4c110d1-af1d-11f1-a35c-ed4f107fc049.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMjk0/MDAxNzg5Mjg1MzMzMzUw.df_LqgAGTMm_r8Lvm_1qY4wUIZwXBHpiOA9JF-1c8gMg.JcXGkGOeFBBS5xXgnmKX4V_t9BOxd8lHoPGuFkkXdqkg.JPEG/SE-b4c1d422-af1d-11f1-a35c-6776da7da731.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/c3/c30f1b63d0d47210bf325b2f.webp)
+![](https://img.sanjangboarder.com/posts/f1/f16fa31a940d056841aff954.webp)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTk4/MDAxNzg5Mjg1MjkwMzI4.ACdqPErJhoTbyiesrJDmbzC7MdYkU4Y44-sFITnBi2Mg.-L9tfjeIqKCiqzTmQFCxx2iyhkLegUUARmze-HDRrkog.JPEG/SE-b4c90016-af1d-11f1-a35c-6528535aa549.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/55/555875c2a5577d3c9886e9f6.webp)
 
 ​
 
@@ -160,12 +160,12 @@ You can set it horizontally at wide angles for video viewing, or adjust it verti
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMzAw/MDAxNzg5MjY3NzU1NTEw._u4qH7--c3H2c7RKqvpMBS_vZzUtxw0KKLf-vbVWSGYg.SPR4_zEFLuvDAjsaE7afMkAl-AtsWkL6lr5PCBRtZ28g.JPEG/900_20260906_213316.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMjgg/MDAxNzg5MjY3NzYwNjEz.ybO-_gP99M-ZIbKhm-EgQ6rUNQsdbQZEXCi2dJljd_Yg.TNKIXstiCMT4VKvgEbhxttZre1V4IlnKO6d84OouwSkg.JPEG/900_20260906_213322.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/46/461e04960594c2ceb9adb732.webp)
+![](https://img.sanjangboarder.com/posts/ae/ae051c903fad27081e9482fa.webp)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfNTMg/MDAxNzg5MjY3NzYyMTM2.gJYMoiGDl_QfS0X00YpAQLaYv-lfNbK_g9wcvJbxY64g.I3blIyHwzwEfcnGBRve9YfB7u_4SOaO3vxn5yOgoE_4g.JPEG/900_20260906_213325.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/f7/f7a18f0e80a9a23c1e1ad0cd.webp)
 
 ​
 
@@ -175,7 +175,7 @@ And there is one more unique capability: the outer face of the grip tok is magne
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTcx/MDAxNzg5Mjg1NTg3ODE4.gp6OVvDHEqHX1RnDUD3Lh25eTyWpi04YdeTeJs946L8g.47YeG1-Yk305K8cKc2XNhRIFN_BEavqlfXM91LgqHpEg.JPEG/SE-b4cbe64a-af1d-11f1-a35c-77c2fbce7058.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/d3/d34a8c7607d2bf335fe537be.webp)
 
 ​
 

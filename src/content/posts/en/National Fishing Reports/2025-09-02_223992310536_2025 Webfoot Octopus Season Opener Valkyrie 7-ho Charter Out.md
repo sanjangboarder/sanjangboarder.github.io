@@ -5,7 +5,7 @@ category: "National Fishing Reports"
 categoryNo: 17
 logNo: 223992310536
 source: "https://m.blog.naver.com/sanjangboarder/223992310536"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDJfNDEg/MDAxNzU2Nzg1ODE0Mzk3.ootC2i073WmO4P5A1yflGVTj7w96_Ozf2lRifVERFCsg.SaPxLRIpXXaO2Wv907vzACpNMKhUuprVn7jtuIPAuAIg.JPEG/900%A3%DF20250901%A3%DF161316.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/9a/9af5aabddab16405dde793f1.webp"
 description: "A charter fishing report aboard Valkyrie 7-ho at Ocheon Port on September 1st, 2025—the opening day of the webfoot octopus season—featuring massive catches and tackle tips."
 lang: "en"
 ---

@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224370081636
 source: "https://m.blog.naver.com/sanjangboarder/224370081636"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDZfMjEw/MDAxNzg1OTk2NDczODc2.PbwLd_X60C9vcK-Saq2BvtMR4_G4IuNsj7Wx09r8PXgg.PHKsLS8yTkltnfJ0Y_Yn3_FbPkTC0KUw6ilAOOLUGBwg.JPEG/SE-95af9bf7-9149-11f1-b77b-1d5f1a6853fb.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/57/578904a9b0264b9f2f896b5d.webp"
 description: "A hands-on review of the 2026 KF Iidako Titan Black Label boat rod, featuring a 66.4g measured weight, titanium tip sensitivity, and 9:1 action."
 lang: "en"
 ---

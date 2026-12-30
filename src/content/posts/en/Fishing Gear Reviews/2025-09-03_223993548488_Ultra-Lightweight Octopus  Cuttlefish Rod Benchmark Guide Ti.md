@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 223993548488
 source: "https://m.blog.naver.com/sanjangboarder/223993548488"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA4MTVfMTM3/MDAxNzU1MjE5MzkzNzUx.1pPukBm-kGGRfVifzKmLpnZe5HoY4TByt3oYcYtzrNMg._7XSke412MQRCUnQaBlZhQIeqk2MJ4fp2i2BSaimszMg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/a8/a88e04b9d94bf4fc65b9b0f4.webp"
 description: "A comprehensive buyer's guide for Tier 2 ultra-lightweight webfoot octopus and cuttlefish fishing rods, comparing weight, blank sensitivity, tip action, and price."
 lang: "en"
 ---

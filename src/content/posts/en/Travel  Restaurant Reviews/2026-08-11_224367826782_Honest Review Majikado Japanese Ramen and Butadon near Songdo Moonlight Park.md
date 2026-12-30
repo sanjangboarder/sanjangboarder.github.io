@@ -5,7 +5,7 @@ category: "Travel & Restaurant Reviews"
 categoryNo: 39
 logNo: 224367826782
 source: "https://m.blog.naver.com/sanjangboarder/224367826782"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDNfMjQ2/MDAxNzg1NzQ3NjcxODk4.WLM8sXQeWkrKMUXGQG4S73NhTqZP-0zmYol45Xly9aYg.sA2Wumb8PoTluTGkjhcED2v7hhGsf7cKg6SEewrDO1Mg.JPEG/900_20260803_170709.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/63/63569acf2ba0b6d861506582.webp"
 description: "A personal expense dining review of Majikado near Songdo Moonlight Park, covering Tonkotsu Ramen, Miso Ramen, and smoky pork rice bowl (Butadon)."
 lang: "en"
 ---
@@ -39,7 +39,7 @@ The restaurant is operated as a solo chef kitchen using a self-service kiosk ord
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDNfMTk3/MDAxNzg1NzQ3Njc0NjIx.v7RqM_4Pwc78T7MgbGwTCPxmglJmioihwUkrCaoTJOUg.bMqyFFZNfOutltRajjll5eb4J_RGIJZQPQyUNmZU0m4g.JPEG/900_20260803_170816.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/5a/5ac18d35773a8c9f59bb2313.webp)
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMTE4/MDAxNzg1NzQ3Njc2NzQ4.yFGEjEmsF8qAmxdr8iQhr76jpoY4gaZ80chHJa4J_8Qg.2bPErRPecZKgrmqyRoU0sfEhOtkFuw-Wwop-Es6kYO8g.JPEG/900_20260803_172131.jpg?type=w800)
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMjk2/MDAxNzg1NzQ3Njc1MDM1.fRj0Mntuo2WWd3yRwO2VFqukS7j7C7c7vEASrKoruhEg.TWmuoFVx8xW5Q0GBY6oMVviDuDPIz0YIRIWwc3Uzn2Ig.JPEG/900_20260803_170711.jpg?type=w800)

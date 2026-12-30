@@ -5,7 +5,7 @@ category: "National Fishing Reports"
 categoryNo: 17
 logNo: 223981602757
 source: "https://m.blog.naver.com/sanjangboarder/223981602757"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjRfMjMg/MDAxNzU2MDA3OTk0MTIz.0FeWJ4GNTPgGtJErg7I8Hk5JsMVi9Gu3Yjtzi4COlq0g.nMmrc4lOvsvloqVyZ6KAVNg4YsMSk-MJQ86eGjCsUf0g.JPEG/900%A3%DF20250824%A3%DF022804.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/af/af54dba7b864300845a8ce6f.webp"
 description: "A fishing report from a night cutlassfish boat fishing trip aboard VIP Limousine-ho at Samcheonpo Port on August 23rd, 2025."
 lang: "en"
 ---

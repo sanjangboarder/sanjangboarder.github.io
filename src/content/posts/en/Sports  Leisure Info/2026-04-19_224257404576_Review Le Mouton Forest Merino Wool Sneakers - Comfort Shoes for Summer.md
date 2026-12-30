@@ -5,7 +5,7 @@ category: "Sports & Leisure Info"
 categoryNo: 36
 logNo: 224257404576
 source: "https://m.blog.naver.com/sanjangboarder/224257404576"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTlfMjAw/MDAxNzc2NTU4MTM4NDgz.cRgnP__QHsklTzQ3cxD1hWHUOWzhWv9wj-zbZ-IqaPsg.YP9Cji2D8XUgUaFJ0D28zqJ330LRJf0hDJZx2DxBbL4g.JPEG/900_1776558137836.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/0a/0a8f97c65ea5124374256cd1.webp"
 description: "Hello, this is SanjangBorder. Today, I share an un-sponsored, honest review of the Le Mouton Forest Merino Wool sneakers in Indigo Navy. I examine their Merino wool upper breathability, Ortholite insole comfort, and outsole durability compared to the Mate series."
 lang: "en"
 ---
@@ -44,8 +44,8 @@ It arrived double-boxed, with the inner box being sturdy.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTNfMTQ3/MDAxNzc2MDUxNDA5ODA1.9sWNACc88JAdUi6Pie9rS_LM1cVmtoxXTcuraVYdchIg.5_eNNNOQjfk2DhWp5UEcgGZxb_Wga2fd-DKpaOtrNjgg.JPEG/SE-d1bcfdc5-36cf-11f1-8665-21fcb9a6104c.jpg?type=w800" alt="Shipping Box" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTNfMjQ1/MDAxNzc2MDUxNDIyODUw.9dK7kXpxuvaCkvEflF-eyL1I0sgsoaP8HC-4GAJ1UCEg.gsVIjMFFTDvaaBiQ6FfkRj-oot9zauR1DZkBZGzZGIAg.JPEG/SE-d1be0f36-36cf-11f1-8665-e9259564c81a.jpg?type=w800" alt="Inner Box" />
+<img src="https://img.sanjangboarder.com/posts/b1/b1b83f1be666b41d555b0f0d.webp" alt="Shipping Box" />
+<img src="https://img.sanjangboarder.com/posts/cc/ccb1216d34e41b41a25043ef.webp" alt="Inner Box" />
 </div>
 
 ​
@@ -55,8 +55,8 @@ Given that Le Mouton shoes retail in the low 100,000 KRW range, the packaging qu
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTRfMTcg/MDAxNzc2MTM4MDQ5NDg4.btslVqc2pf0AG5k0zHzIIAcBhJp4k_RBo-yAioUjK-Eg.EoAOb0k5Lk__P40won0shUqZn24sYN2tpJ_pHT9ST9Ag.JPEG/SE-d1bef997-36cf-11f1-8665-01fe2c8e3633.jpg?type=w800" alt="Unboxing Shoes 1" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTNfNTUg/MDAxNzc2MDUxNDQ0NjY1.gJx6dNlfbKT9ly3x-9QhdXJ6-c-nP_6uXBownE6RBCEg.3lSy3pKZnu_jdZGldP_uFjn3_BZ5LqX17rPWeZKvQtEg.JPEG/SE-d1c00b08-36cf-11f1-8665-0314b3731c82.jpg?type=w800" alt="Unboxing Shoes 2" />
+<img src="https://img.sanjangboarder.com/posts/71/71f8b88746b005d8fde745ef.webp" alt="Unboxing Shoes 1" />
+<img src="https://img.sanjangboarder.com/posts/00/00bedd62d7f1e38ab81ed300.webp" alt="Unboxing Shoes 2" />
 </div>
 
 ​
@@ -74,7 +74,7 @@ The insole uses Ortholite technology, which is formulated to manage ventilation 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTNfMTk4/MDAxNzc2MDQwMTY1OTY5.DydbKX3rPV3FfTIkvfv7laUZU9gxYZx306QtgPYEBgcg.4vdRfIKPItB20jnTcSGOjQ6ICmc8LvkpHEytJ2jEl5cg.JPEG/900_20260410_194351.jpg?type=w800" alt="Ortholite Insole Tech Card" />
+<img src="https://img.sanjangboarder.com/posts/45/45831d76df86c8e6da50579f.webp" alt="Ortholite Insole Tech Card" />
 </div>
 
 ​
@@ -88,7 +88,7 @@ I ordered the navy color model. While the outer upper looks like standard fabric
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTNfMTk4/MDAxNzc2MDQwMTY0Njk3.FWaII2jrdky7n1QknJKZY0BVMFB3oPZjjTGEzjMFQAwg.XmqqFIxjQPnCHjdnGZWWmc0T7hJvLb4dmzRQ5IKhX5Ag.JPEG/900_20260410_194301.jpg?type=w800" alt="Shoes profile view" />
+<img src="https://img.sanjangboarder.com/posts/95/95527a567942d57ac1f0a8ba.webp" alt="Shoes profile view" />
 </div>
 
 ​
@@ -98,7 +98,7 @@ The shoelaces arrive pre-laced, which is convenient. However, the shoelaces matc
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTNfMjEz/MDAxNzc2MDQwMTY0Njg2.bCST5xAA3pqstmH6ooUwPJLesUv9jlQR9YtUDW4QqpMg.02dZXajAJUjiu10UrFlspYpFETXI5VcmLpJKJfauC8sg.JPEG/900_20260410_194304.jpg?type=w800" alt="Laced upper view" />
+<img src="https://img.sanjangboarder.com/posts/20/2079f8b01f4e7ccb41c6809e.webp" alt="Laced upper view" />
 </div>
 
 ​
@@ -108,7 +108,7 @@ The interior features a wool texture, and the insole utilizes the Ortholite tech
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTNfMTkw/MDAxNzc2MDQwMTY1Njk4.AWGZ5SFmIxqJK3FxJPx_jMAvXNZRDizrTR3TYlmNopIg.66vJoedw6YKwGyrZtRTVtDqxUoPnARtH1SiJrgq3gOEg.JPEG/900_20260410_194307.jpg?type=w800" alt="Interior Wool Lining" />
+<img src="https://img.sanjangboarder.com/posts/79/7912666e152415145c46c5b4.webp" alt="Interior Wool Lining" />
 </div>
 
 ​
@@ -128,8 +128,8 @@ The outsole thickness is moderate. It is suitable for regular walking, but walki
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MThfMjI1/MDAxNzc2NDk2NzIxNzA5.7QWeGbB1UzrktUK5Q5LVyDQcU1aELhrGVFC_EmB_M68g.I1Oc2UU6uuSXw2M5zbKndAOeLXjGbSvndtGezzKo7C4g.JPEG/SE-d1c5d76c-36cf-11f1-8665-7b500bf49964.jpg?type=w800" alt="Heel Height View" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTNfODQg/MDAxNzc2MDQwMTY3NTA5.NXr6fZPuB7GXENuHxFq7PUAWHNn7N4l8Yv7BL95kYOkg.YgPoeKPS9j7TVElIXsFupveX66VbD-C1ChOYLQnziAMg.JPEG/900_20260410_194315.jpg?type=w800" alt="Rear view" />
+<img src="https://img.sanjangboarder.com/posts/ae/ae90b10ae721b064a7be1641.webp" alt="Heel Height View" />
+<img src="https://img.sanjangboarder.com/posts/6e/6ef20b020b09039fa5a54264.webp" alt="Rear view" />
 </div>
 
 ​
@@ -139,7 +139,7 @@ My previous Le Mouton Mate, worn since last summer, showed significant heel wear
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTlfMjAw/MDAxNzc2NTU4MTM4NDgz.cRgnP__QHsklTzQ3cxD1hWHUOWzhWv9wj-zbZ-IqaPsg.YP9Cji2D8XUgUaFJ0D28zqJ330LRJf0hDJZx2DxBbL4g.JPEG/900_1776558137836.jpg?type=w800" alt="On foot view" />
+<img src="https://img.sanjangboarder.com/posts/0a/0a8f97c65ea5124374256cd1.webp" alt="On foot view" />
 </div>
 
 ​

@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 224414217503
 source: "https://m.blog.naver.com/sanjangboarder/224414217503"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMjc3/MDAxNzg5NTY0NzY0NDgy.T_QwSrsu4vvclZi44PbNhcdvGXurjpesT1DQ-G5WlBYg.px2JLFQwC4drrmMux5bnBg-aHypDGburioqwCcZHXMQg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/ef/ef0fb3fbc0988b11b096c0ed.webp"
 description: "Comprehensive beginner guide to Mokpo cutlassfish night boat fishing aboard Seohae Gold Ho, covering seasons, rental gear, techniques, sashimi, and schedules."
 lang: "en"
 ---
@@ -26,7 +26,7 @@ The cutlassfish season runs from early August through late November. Early in th
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMjMg/MDAxNzg5NTY0MDg2MTIy.ViwGQULYY7-JebEJAxej4dilCLrDWmahXL4XzP1siQQg.NOw49UYKfZUk6yYiKVzPQVPau2mCtTLYmttfkYX3HLIg.PNG/SE-7459e1b9-1bd6-4e17-b1f6-b47255636be2.png?type=w800)
+![](https://img.sanjangboarder.com/posts/3b/3bbb06267cb0d4e1e13f9edf.webp)
 
 ​
 
@@ -38,8 +38,8 @@ The departure port is located at Pier 3, Mokpo North Port (11, Goha-daero 597beo
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMTY2/MDAxNzg5NTY0MTE0NDY1.qgShAp3D4Xf3HiHY3ijLzbqsPDW38hnaLFA25Mdwd6Ug.VslW7TjiT5HlrN3KVh44-JTNRVFvkltEhqSe054zsUAg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMjU1/MDAxNzg5NTY0MTc4NTk0.fYvCfuXlrcXEPAZQNt1InpBrF5yodvyJLvBuAMSWrUAg.sYMTbul0RgGm__0vzw5RfBkDwlg7B77MmMcciZUaau0g.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/0c/0c21cf4bd0f84987da331de2.webp)
+![](https://img.sanjangboarder.com/posts/f9/f9a41ea88dd9f570ee93ea96.webp)
 
 ​
 
@@ -47,8 +47,8 @@ Furthermore, the wheelhouse is outfitted with advanced fishfinders, GPS, and nav
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMjg2/MDAxNzg5NTY0MjA2MDM0.7UOJtaqWWWezlpWBNSYQWA-4giQzkhpJj-qzMUr6P7Qg.y3vQgywv461rcomO7yV2Rn6LoL_vDDpWkDBTQb1MtfAg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMTEy/MDAxNzg5NTY0MjE5OTcz.3Z2-8hNws1XUvvU8A-I4UKgeijOnZFbrglmEKbYTKxkg.49vlTEDvHYNIeiIxMae9b0-JCBOJSW5hmaadi4sgtfMg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/00/005b2958d59d320396949c65.webp)
+![](https://img.sanjangboarder.com/posts/9e/9e3c01f0832c3934fd3761b9.webp)
 
 ​
 
@@ -64,8 +64,8 @@ On the Mokpo North Port Seohae Gold Ho, the boarding fee of 80,000 KRW includes 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfNzQg/MDAxNzg5NTY0MjYzMjM5.IXF0QBYdMf3zf7BGeINrCDk0d7UevFFllDKRj2FJrE4g.GT82VOyoldngwgTWP35JWmkHG9QsnuslnQ1v7As-tzMg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMjMy/MDAxNzg5NTY0ODMzNTI1.Z53_lZB5d4Ej60nUK1RQj5V2x5uMEWDuowAPKknCqVQg.MedKfSjLzbPczdEsZPcVvhkBE4MKSyvOzsPEZBazuRUg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/a5/a565e4de8eefb72465a2d868.webp)
+![](https://img.sanjangboarder.com/posts/18/18777024ec0b25dc58162817.webp)
 
 ​
 
@@ -77,8 +77,8 @@ Inner-bay cutlassfish charters out of Mokpo depart at 6:00 PM and return to port
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMyAg/MDAxNzg5NTY0MzAxMDc0.ySxTBA9fYjrcHKesqX6Vubzgs2YmDiqGm2x7C2oBguwg.3RTwdTYe8wyH4GQuzzUwBIyCxx21ecUH7iRnlt4ouIMg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMTA0/MDAxNzg5NTY0MzEwNDcz.dZJ3Q-iCYZ1jXxDwyZq1jyJwCpq9q1zCPDqqAPavtGgg.L3UdBl0AXE5luYkpMVVSr693jie1cTuUsn9OL62lk6sg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/6c/6ca53afc33de9cd64fb51831.webp)
+![](https://img.sanjangboarder.com/posts/fb/fbcb9795e0d6cc3bdac4eac2.webp)
 
 ​
 
@@ -90,8 +90,8 @@ Even beginners can dramatically boost their catch count by keeping one vital rul
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMjEg/MDAxNzg5NTY0MzQ4OTY4.kN62pWKkkyOp5GDejUsSJxnkfkaTrmboGAmClcZvDqwg.DwfNBUe84FrYg1f9w36Rk2maoFWBWy4ExhGdfHCDW8Ug.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMjU5/MDAxNzg5NTY0MzU1OTQx.YHkHvLgfSfAGW-Mh5yu0CIB0NuFgfeIJtctR1fUfS5gg.8PmdzHOW78NNKYeeKtARfrOwvozgI_IFSqWbk34509Ag.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/d3/d3ebeb6e25d2c7aee112a036.webp)
+![](https://img.sanjangboarder.com/posts/9c/9cb4cea7ed034e0ed2eb9a54.webp)
 
 ​
 
@@ -99,8 +99,8 @@ When you feel distinct tapping bites followed by a heavy bend loaded onto the ro
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMTEz/MDAxNzg5NTY0ODk4MDgx.oJN9W8mPSIu2CdMFkXJLbFT7mzLKn8K5JZfD8Zf5_iQg.tKLpiSTjksPYl_VULaZrpcJho671hSFCn0hXGiPAH4kg.PNG/SE-cf7113c8-1618-44f5-8e0f-aecdb7b34a78.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMjUz/MDAxNzg5NTY0Mzc5OTk0.PWt3CPvTfit7gitax2RBtZHOX13hTpHM5gaG3NKzxuUg.9lo5ZiaKPn9cK8P3GyUqqH2Ur8lqbTzIi3Xb0r0_S60g.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/df/df967140da62331498e4bc00.webp)
+![](https://img.sanjangboarder.com/posts/5d/5d0dc3ca4d74d16f2dbe5ac0.webp)
 
 ​
 
@@ -112,7 +112,7 @@ Heading out during the peak autumn season often results in bountiful catches tha
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMjMw/MDAxNzg5NTY0NDQ4MTI2.twfaaxy1uQb_LXnfTnZ2ffr-pyRTl4kevqxryqBjGNsg.eID15ULhbpqiFl5sF7-KaF_IIQmIB_7LCKH-pq1r0msg.PNG/SE-3645bcce-2c7b-4b28-80ec-607482fae786.png?type=w800)
+![](https://img.sanjangboarder.com/posts/71/71893d41762dcb6f44f85a3e.webp)
 
 ​
 
@@ -120,8 +120,8 @@ Ice is provided so you can chill and preserve your catch in cooler boxes right a
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMjQy/MDAxNzg5NTY0NDE0NzE3.qyHQ6Mo42dxg6cd5RFzBGGpFkdGo76_quB3LZOek_3sg.yWc0c9M7Ow66oLeflumYmGXZjHBmKn4irZ8vPogYM4wg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMjc3/MDAxNzg5NTY0NzY0NDgy.T_QwSrsu4vvclZi44PbNhcdvGXurjpesT1DQ-G5WlBYg.px2JLFQwC4drrmMux5bnBg-aHypDGburioqwCcZHXMQg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/17/171826e07367f175d9eb96b0.webp)
+![](https://img.sanjangboarder.com/posts/ef/ef0fb3fbc0988b11b096c0ed.webp)
 
 ​
 
@@ -133,8 +133,8 @@ If I had to pick the single greatest highlight of Mokpo cutlassfish boat fishing
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfOTEg/MDAxNzg5NTY0NDgzMjQ5.Iim7nMUnfUEh1PcrrZ7FOnQiE_EHdihjoEBAGa7UeMAg.Idii4ne0gC9AXS3aBT84_dtoNmUyJXFHNS-NxRJ_pjIg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMjQ0/MDAxNzg5NTY0NDkyNTg1.xJ7FGeYNk3kChU16BlG1ogbo-cMsPIWptAdDJFVh18cg.YhwoawL4nzRkN6JyadctywIaLc-2wGx77b0QOmCU7awg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/46/4643e546a2a221b2a97e00f0.webp)
+![](https://img.sanjangboarder.com/posts/d2/d2cc701fa8696a3288b75c83.webp)
 
 ​
 
@@ -160,7 +160,7 @@ Mokpo Seohae Gold Ho (9.77 tons, 22 passengers)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTZfMTgg/MDAxNzg5NTY0NTE5Njkx.TgLUEnsDTJQEsRriH8fmaTL8b6t2ZsO9BO0rBAGfLJ4g.gFakh7MDNGwIEnB4aL3Ysr4d8rGNH0nigGBIMsXb3Usg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/1e/1e26f3208e8448700a9328d7.webp)
 
 ​
 

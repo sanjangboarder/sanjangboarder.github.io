@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 36
 logNo: 224366322747
 source: "https://m.blog.naver.com/sanjangboarder/224366322747"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDJfMjMg/MDAxNzg1NjYxODAyMDI0.ZDXx__fwpOw1MLyNj7_kQSDMio_B3_6dlGpsSyIYHTkg.IsMZUI8bPn6e06DUeSiZ3aILjDj1DswPvU21tWOwf3Ag.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/3e/3e00e577f346fcfd81619fb5.webp"
 description: "A nationwide shore angling report and spot guide for juvenile cutlassfish (풀치) right after the 2026 closed season lift on August 1st across Namhae, Yeosu, Mokpo, Saemangeum, and Busan."
 lang: "en"
 ---
@@ -22,7 +22,7 @@ August 1st marks the official lifting of the annual **Cutlassfish Closed Fishing
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDJfMjMg/MDAxNzg1NjYxODAyMDI0.ZDXx__fwpOw1MLyNj7_kQSDMio_B3_6dlGpsSyIYHTkg.IsMZUI8bPn6e06DUeSiZ3aILjDj1DswPvU21tWOwf3Ag.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/3e/3e00e577f346fcfd81619fb5.webp)
 
 ​
 
@@ -52,10 +52,10 @@ Yeosu is producing impressive size profile for early August, with solid 2.5-fing
 ​
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDJfOTQg/MDAxNzg1NjYxODI0MjMx.noRzKqk4en3j30cj7cMq7BMuCAc6wtK3fKbFHlxqoO4g.tZqWuWiyCHrrH6Bczr5lx8rPHe4jIsSdSr3S9KPAldEg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDJfMjUz/MDAxNzg1NjYyMTM1NDU0.B3uVDQeco5nFeofQBOnahZleJ5jMRO-rMyyF3GO9DIIg.VDW6bPkh8-1oSLppCNf3deabXFAPyyBxr9lTga-kl0gg.PNG/SE-e7c1d347-c0f7-4210-8f10-28b94176c771.png?type=w800)
+![](https://img.sanjangboarder.com/posts/a0/a0ea6fc37bea5939498084ba.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDNfMTc4/MDAxNzg1NzEyNzkzNzM1.2rBoiEnTr4MDmyri-0lpekxDbmW2X0Q76giXxtd9Hrkg.zF7glJlQ9wZFlinXfi1LHMofwWKeUvmpkiRrw1bdwq4g.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDNfMTMx/MDAxNzg1NzEyMTg1NjEx.xMkE8XhcYDyyoLC_5PGKiDTwBIO-6jieOUn9zPbd4M8g.coZ-vYoV4we5W1j7re4Upoj7Q4DneR1tZE91hXy004Ug.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/0d/0db483474f300fc176d2d6ce.webp)
+![](https://img.sanjangboarder.com/posts/05/05a94230ce6d1a0e9513b870.webp)
 
 ​
 
@@ -72,9 +72,9 @@ The West-South coastal sea walls are living up to their reputation for consisten
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDNfNDkg/MDAxNzg1NzEzMDU3ODQ0.3OuC2sliZ31rEGH-EucpzG3ViEA5yB5O1_PANb1vt9Ug.n2355HCpcB52enF2ZMuE7QBNve7xIq9MW1a5gZwNOj0g.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDNfMzAw/MDAxNzg1NzEzMDg0NjE4.OE9igGsxz-XybibLlak2Xu8YmBSP8DVYCDS7Inowm-gg.2jvhK-10-RQiIHXOfeZ1CMLsXVPztNUSZ7IU1AYB040g.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDNfMjE5/MDAxNzg1NzEyOTY5Mjc5.-QLQSgSllrieicKqTWTxDznh_eUwU2UUtY5HNboQQLsg.CvmvU53YwRymJTaW_9mb-jGJ_smiHZqBHXWskcK3mNkg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/23/23de1610e614cac67c9cbf0e.webp)
+![](https://img.sanjangboarder.com/posts/be/bec960f03f46dbe9efb7c81d.webp)
+![](https://img.sanjangboarder.com/posts/02/0200ff73b4dbb60c522a4dd7.webp)
 
 ​
 
@@ -87,9 +87,9 @@ The West-South coastal sea walls are living up to their reputation for consisten
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDJfMjM2/MDAxNzg1NjYyMDY2OTA2.UsSZIga_N6Jaj_OWqp16dh2PiKWJ5MmHLWbY1FNweVwg.IO2Cs4dAD1nnoMeat4OnoF-lF27OVLHC_jf_5Es_15og.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDJfMTYg/MDAxNzg1NjYxNzI3NTY1.tBmtAM4n7j3c1YuXbFdo1O55m1aFl-BGsubES_oroh8g.k5kFkfjhBpIBCLAefsOZy0OHscIsid-OUVv43VfOJ_Ag.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDNfMjI4/MDAxNzg1NzExNzUyOTgz.SfyFgNOe4gwwpbZ9wWSdkZFa8hoTmgEUc1kMq3dbnc4g.v2kmxjRgSnOHsGjfDPPM6KPhNfQPCw8vq9heqVPaLTIg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/c5/c578cd9c0bff0cc35b0e1492.webp)
+![](https://img.sanjangboarder.com/posts/6c/6cea23bf4449e4b22f622ba8.webp)
+![](https://img.sanjangboarder.com/posts/f6/f60be0234f09f148757e1508.webp)
 
 ​
 

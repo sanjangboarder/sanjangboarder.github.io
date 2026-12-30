@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 223994871796
 source: "https://m.blog.naver.com/sanjangboarder/223994871796"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA4MzBfMjQz/MDAxNzU2NTU2MDk0NzI3.FBoJ39QXXGX4l9Sr3r0aXwvwRob1bCdGK_0Q38RdQkIg.da1NCpCAFapq3rYC7Ps2KATvWXVzNjTDTobjyFEDd4Yg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/b1/b1fc1321e3b4ebc741078493.webp"
 description: "An in-depth review of the Kolon Weather Monster premium fishing suit, featuring waterproof GORE-TEX fabric, ergonomic design, and durability test results."
 lang: "en"
 ---

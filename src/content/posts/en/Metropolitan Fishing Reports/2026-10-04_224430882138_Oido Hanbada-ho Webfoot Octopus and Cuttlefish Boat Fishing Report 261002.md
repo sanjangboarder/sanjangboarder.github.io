@@ -6,7 +6,7 @@ categoryNo: 3
 logNo: 224430882138
 lang: "en"
 source: "https://m.blog.naver.com/sanjangboarder/224430882138"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjgz/MDAxNzkxMDcwNTM5MDgx.ZXd2nUQ0vfa0EqpGX-gyXRFvC4fbK3D71cadaeBEQJkg.lBSKDAhfAuhgawtOcQLOGu7NfNrCE_uU_SbVJlKCFocg.JPEG/900_20261002_150506.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/a2/a2669e26db09fe5e4bdf7677.webp"
 description: "A webfoot octopus and cuttlefish trip aboard Oido Hanbada-ho out of Sihwa Seawall dock. Reviewing shuttle logistics, conditions, lure colors, and 172-catch total."
 ---
 
@@ -18,15 +18,15 @@ Parking space at the Sihwa Seawall midway dock is very limited, and depending on
 
 Street parking in Steelland is free of charge, and being shuttled over means you can arrive right around departure time with peace of mind. However, because a single shuttle transports guests, each charter company operating from the midway dock has fixed shuttle departure slots. The schedule is adjusted periodically, but with fixed shuttle departure times, hardcore combat fishing extension hours are impossible; departures and returns are kept strictly on schedule. You can easily think of it as running the half-day schedule of Incheon South Port steel boats aboard a fast speed vessel.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMTQy/MDAxNzkxMDcwNTQyODcw.eROe5yghQbfI3oRD1TZsdy7A6VrvNOn28bV3mfOKPMkg.ByHrwvlF6-cYsvkInY2U01IHZs7qpjIgTdHNu_gP0tog.JPEG/900_20261002_042243.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjAz/MDAxNzkxMDcwNTQxODQw.Zwwtvld5W7oTUy0ebokfmDzLTUXPaLbPa3H6cBLUd1Qg.nZZ1uACj6n1gzJ3Kq2_jCg60JgbC7OKWKKrnhu2RUOIg.JPEG/900_20261002_044156.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/23/232adda1e8093d024f437e13.webp)
+![](https://img.sanjangboarder.com/posts/71/71ca2aee39b5ad8aca86e772.webp)
 
 Once each charter vessel docks at the midway pier, anglers board accordingly. Hanbada-ho is a relatively new build about 3 years old, and its deck and interior are generously spacious. It feels quite similar to Yeongjin-ho out of Yeongheungdo. In other words, it offers an exceptionally pleasant fishing environment. One unique detail is the presence of chairs on deck, something rarely seen on high-speed boats. You usually only see them on larger steel vessels, and here they seem to be a thoughtful amenity for beginners stepping into sea fishing on hourly trips.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMTEz/MDAxNzkxMDcwNTQwODc2.n1F9kd5vb69p6KTB85Rk4qBiiQmcpST9ELK-FzRRMuQg.CiDs72PKwYlUWRNqY-PnGc6U7fi6rUG3ZevBlZHvERcg.JPEG/900_20261002_052420.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjUy/MDAxNzkxMDcxMDA2NjU4.W7B9K6e2WnWfzD0MYNuBiXy7nxxI3XKJo0Mi7F5toe8g.QOUD7ZY2tHXb6T33I7-P2MF82EfqbBIZnxjoMghfw9gg.JPEG/SE-21d0d0c9-bf83-11f1-9454-d1963253115d.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/3a/3aa35d7a26a0e1743575539a.webp)
+![](https://img.sanjangboarder.com/posts/e7/e7d80a8033278ec97ed891fd.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfNzAg/MDAxNzkxMDcwOTkyODQ2.RSAtsjhA27FVbXGNPdl2Ak3Vi9OAgyULGr3CDAWyluYg.Bw1gXI7FoNBlvzU29BtZHo-PJvhnS5IYAgUbxXdsvOQg.JPEG/SE-21cf4a27-bf83-11f1-9454-4d90c6f0ef4a.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/65/654d2f9958a4b34eacb9816d.webp)
 
 The tackle prepared for this day was set up as one of the few remaining mixed webfoot octopus and cuttlefish trips before the season completely shifts towards cuttlefish. Since webfoot octopus was the primary target, I opted for an ultra-light tackle setup.
 
@@ -58,76 +58,76 @@ The tackle prepared for this day was set up as one of the few remaining mixed we
 
 As I detailed in an earlier dedicated review post, this Eustass rod purchased via AliExpress this year is truly unbeatable for octopus and cuttlefish. Even with a tuned baitcasting reel, the total combined weight of rod and reel is only around 150g. Anglers who pick it up are always taken aback by how featherlight it feels. I own many sets of gear, but after using this, going back to anything else requires readjustment. I think this might be the ultimate combo for webfoot octopus and cuttlefish.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMTc3/MDAxNzkxMDcxNDA4ODY2.gV6_IPXSfLBUpVOysUkQqQBDIOekzFRALrl3w6jtU-wg._rtpai7Ztw0YaYZUJGaKVxB5_dDXkQb3h1UioIQPiKQg.JPEG/SE-21d27e7b-bf83-11f1-9454-c927cd383f61.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/a8/a8033647b7f618c866d188dc.webp)
 
 On my last Incheon boat trip on Deokjeok-ho's morning run, I finished the entire outing using just Nude Gochujang and Military Green egis, but today required frequent egi rotations. That in itself shows that webfoot octopus activity was sluggish. With strong winds blowing for three consecutive days combined with a spring tide, the water clarity had turned extremely muddy. Whenever water conditions degraded even slightly, the octopus completely refused to climb onto the lures.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjEw/MDAxNzkxMDcwNTM2NDMx.s0X6Z1Ys8RnM8lrasdl6sfII231fuYp0RDmhI3xAoPgg.DuoDnyHGc1ZI43_L2X4LbiFM6SOJCx4Pm3FF1GITGDEg.JPEG/900_20261002_065137.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjY3/MDAxNzkxMDcwNTQwMDE2.OtpW-BRRlrUhVm5nhaHCwbhurSAn7-1L108bg_Kj7_og.pZJeR-Fc8LEHSs1ZArNo6QU3y-H5tD53TPSM9CTlGO0g.JPEG/900_20261002_074832.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/3f/3fcfbc8d7f33af52eb45ce89.webp)
+![](https://img.sanjangboarder.com/posts/ad/ad5636c0c1913ee2fee92321.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjY1/MDAxNzkxMDcwNTM4NjAw.zuEj7j_rd6-XClA0VWhObJF2nvGfMgUCMCYJGTNitKQg.TJ-HeX6ZcGKBMLfTxJ5d1UQSOTK4DRW-SR6NjAyPcRIg.JPEG/900_20261002_092416.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/d2/d2a62e2e4b1032adcbc9b617.webp)
 
 Perhaps due to the muddy water clarity, natural-toned egis showed clear dominance. The Haedong 3D printed egi proved effective in murky water, while Cinex's Silver Scale Anchovy egi, rigged on a dropper leader intended for cuttlefish, kept getting struck by webfoot octopus as well. Throughout the morning, these two lures played a pivotal role, and whenever the bite slowed down, I kept rotating through other colors.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjAz/MDAxNzkxMDcwNTM3OTQz.1p9301Ts1aXGzs2VatbSh9Kim79bUEx3BpzagNKog1Ig.nB1mMCY866GI-770IvwknYd1RZs4iqcFODE9TODth7Ug.JPEG/900_20261002_080849.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMTgw/MDAxNzkxMDcwNTM4MTMx.lBcZqywU--8YJH-0DyKtg27k896kPSfm3iQUmkYu8UUg.x9j7ipIkJolPazM8yjCGIuEzpUgXzM5iUyQBx62uMCQg.JPEG/900_20261002_082020.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/70/70f296fe8f2f19d543527868.webp)
+![](https://img.sanjangboarder.com/posts/01/01cc30c14640d3b2f915e593.webp)
 
 Hanbada-ho operated mostly in shallow waters south of Palmido Island. During the early morning hours when winds were still relatively calm, catches were coming up steadily one after another, but the wind gradually began picking up.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfOTQg/MDAxNzkxMDcxMDg1MDU2._tihKqbEDasbU5co3o5Ck3pqlBtdqucy5hM4tYGtn1kg.zVmml9zLBKFhBEF9p0ZPKqNlUJOQGlMdByAILhdiLpcg.JPEG/SE-21d823d0-bf83-11f1-9454-afa48b5a1a7c.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/bb/bb5956b043e977cb187d75f2.webp)
 
 Past 9:00 AM, the wind picked up uncontrollably, forcing us to head towards Gubongdo Island for shelter. During the run, I enjoyed a hot bowl of ramen!
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjE1/MDAxNzkxMDcwNTQzMTg0.e08wycELB0WHtiSkHsgZeIkeZiOCyIxfMJtZAh5ya9Mg._Ux_kbL8PF0iMo_rdeP2yb04P95v2xjY8x9PjXgUpJ0g.JPEG/900_20261002_085736.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfOTMg/MDAxNzkxMDcwNTQwOTY5.iX9819IMJtVJKwYnOJMvKwxz4MjEIlyQbAV14tpwjFwg.IbnkU_MKv9y1iv8JDwYRGf40Z2EDiaTxjOZX9CmIUFwg.JPEG/900_20261002_084718.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/84/84ce5d37072379d4bb7b9dfe.webp)
+![](https://img.sanjangboarder.com/posts/ec/ec38b0ee45616904509f5a93.webp)
 
 While Gubongdo offered some relief from the wind, the water clarity there was at its absolute dirtiest. Things began getting tangled from this point on. Whenever bites ceased completely, the skipper relocated us to spots with slightly better clarity, but racking up numbers remained tough. I continued rotating through colors diligently in search of anything eliciting a positive response.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjQ1/MDAxNzkxMDcxMTMwNjI0.NT78y46l3h-Ssz5IZ96L3E42Dc3poj-y2DCjqd1XWoUg._dkTAnFbK2bDjq8bh4QV3PQFeF-nCgOOc1bBGsavZh8g.JPEG/SE-21e08847-bf83-11f1-9454-8f6a6de470b5.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/d7/d7744699a2d8541201d72b4d.webp)
 
 Around 11:00 AM, we had lunch. Thanks to the productive window before the wind picked up, quite a few webfoot octopus and cuttlefish had already accumulated in the live well. You could consider this equivalent to the tally of an entire morning half-day charter.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjQg/MDAxNzkxMDcxMTUyMzAx.qabKJWuNun6bpnjLzVq8y1hYHozf9x9lh2DW9Eg169Qg.v2x34AG5A_h7YxYaNXS3dsHUZ3HlgpodhC3uHaKTbrgg.JPEG/SE-21e14b98-bf83-11f1-9454-49a221848914.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMTEg/MDAxNzkxMDcxMTQ0OTQ3.57I1BjWPKWFOLN09gmZtv6v8OpzKgh3A_s85MfSPF0Qg.2EobmB9H7CbcW3bKdmypD62qXc3t0CjIsYGfbIfmPm8g.JPEG/SE-21e2ab29-bf83-11f1-9454-dd4022fdb917.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/63/631d5ca625aa772f4e02ca04.webp)
+![](https://img.sanjangboarder.com/posts/73/733652e06b30a8a0a3efd3a1.webp)
 
 The morning tally stood at 113 webfoot octopus and 7 cuttlefish. Compared to a typical morning trip on a steel boat, this was quite a decent result. Had the wind not exploded, I likely would have easily surpassed 150.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMzAw/MDAxNzkxMDcxMjYzMDY4.ZdG5nbayRFSUxlrgjMK1YXLIFkEa6tPAgkZKROt7y0Qg.xX8Uuu9K8Ab5qfLslLZR2-nDTgT0S4lFiqJECE52ggAg.JPEG/SE-21e4ce0b-bf83-11f1-9454-c152aed1f8cb.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMTcg/MDAxNzkxMDcxMjc3OTA5.6AeBDSYPO1oXxuMMYJ0VUeFtU6eRUoZirQlRnaM3nsEg.IZo3mzopEy-KrqtoI8a97q5HTZUR9au1T_PzZEWd020g.JPEG/SE-21df01a6-bf83-11f1-9454-2d8f0c40afac.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/25/2596ac427118b8de686a68f9.webp)
+![](https://img.sanjangboarder.com/posts/87/877847d9c14de777ed9339b2.webp)
 
 At a glance the weather looked deceptively glorious, but the gusty wind was ferocious. Lunch was served buffet style, and as the grueling conditions dragged on, the warm meal tasted wonderfully delicious.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMTc2/MDAxNzkxMDcwNTM3NDIz.QVH848DW1O-Gx0JUFjsv5KP36-H-ftGJkR7Z8bIzzU8g.E9DMbJC5Gd2_nwQMx0HTKsb1h5HzIClmzV_-jto0UIkg.JPEG/900_20261002_105852.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjEg/MDAxNzkxMDcwNTM3MjY1.N6FOy0O9bWeUTqsR_lpZp-mVPTQIgSzdUouj6VQYUawg.4G5AeadhtxpPUiHqrChnw3ROwMtobNvvxqWmaKFMlxog.JPEG/900_20261002_112620.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/9a/9a82e0d9bbc3535ac65ad910.webp)
+![](https://img.sanjangboarder.com/posts/59/59a082429cc84dd296c49d2b.webp)
 
 Regrouping for the afternoon session, I picked lures carefully. Seeing that greenish tones seemed to work best, I configured the setup primarily around natural colors for the remainder of the day.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMyAg/MDAxNzkxMDcwNTQwMDg0.5ssLw8MG-dvTUq0YSt3vqy7NQ16JRgAKwb01v4qqafog.DQuRCnEXhlRCfriO-wTyTVuy3tLrqT5_dh4wJTFCZxIg.JPEG/900_20261002_111154.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMTY3/MDAxNzkxMDcwNTQzNTg0.QLvTSKcfMqE-pLoGyo8zSpxr960c8YRQkyFrkxOAks4g.A_ICAZy9jQ4W6pR-40zpFS5Yi38fc3XlO0IZvinH0u8g.JPEG/900_20261002_115414.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/51/516dd85304768069219e947b.webp)
+![](https://img.sanjangboarder.com/posts/6e/6ee73ec6e29f01876b74c2e1.webp)
 
 The Cinex Silver Scale Anchovy egi is a new release this year, and because both cuttlefish and octopus pounced on it so readily, it feels like an ideal primary lure starting from October. I had another trip scheduled out of Yeongheungdo the following day, so I planned to put it to the test once more.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMTYg/MDAxNzkxMDcwNTQyMTg3.qMbzY15eU6-_ZK0xwUELT_XhC1RPksEO8oYlBIbsJkYg.x-8KZCAVMsExxJRHtC_AC9MUGzGwcqZedhb7aJ3S1uog.JPEG/900_20261002_105047.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfNTkg/MDAxNzkxMDcwNTM3NTY3.9Bsi-H-381EqLcqgECIuwMvorf-0_gyKWOFKN1wuo6Qg.gkCdCdY_2_MpmxXk0Daec7BjXqXnfZs0zs0_0VEn_PEg.JPEG/900_20261002_115624.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/63/63a3ce03a9657b9e3db9beda.webp)
+![](https://img.sanjangboarder.com/posts/11/11fb9c13c29ae1d760264542.webp)
 
 In the afternoon, the fierce wind caused water clarity to deteriorate everywhere. We pushed back out towards Palmido to fish, but the bite was far more subdued than in the morning. As always, once strong winds blow out the water, fishing loses its charm. The combination of daily gale-force winds over the preceding three days coupled with the spring tide seemed to have aggravated conditions even further.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMTA0/MDAxNzkxMDcxMjAwMzA1.OHmWE4hKsBoKjRkwZzWHqvhWauB3gwmbG8gfnuejZyog.nEu_SaHkV9Jr_S9xpcEHmg51025Wpo2kQ5YVsX2Uy8Eg.JPEG/SE-21e9d723-bf83-11f1-9454-4f2398e639e0.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjIw/MDAxNzkxMDcwNTQ0NDAz.3YUR0T3QUYykvuE7HLQYCeC7TMnDy4Nv3QVcGzco_aIg.IDiv26SVq_TTCdKm4FUHPh1Rr3NnGMpMo5gx3bBE9Egg.JPEG/900_20261002_144440.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/e5/e57370ee08bf8b282c117f8c.webp)
+![](https://img.sanjangboarder.com/posts/6f/6fbafa1bc26a5e6e7a494396.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjUx/MDAxNzkxMDcwNTQzNDI4.BWEEDdG3WJ3ppqjRiHpnZfFpdOmekdARsJO43AxIzrQg.f9HbCBXGCQZ0-ELa3o3U78m-MfkPaTfrRTaOdDu8u48g.JPEG/900_20261002_144453.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/8b/8be84448ef0356b593d4f76b.webp)
 
 My final tally was 159 webfoot octopus and 13 cuttlefish. The octopus had noticeably grown in average size, occasionally yielding late-November caliber specimens alongside small early-September sizes. The same went for cuttlefish: remarkably large ones were mixed with tiny palm-sized juveniles, reflecting the transitional nature of early October. Although the overall head count fell a bit short of expectations, their substantial bulk yielded 6 full vacuum-sealed packs, making it a satisfying outing.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjgz/MDAxNzkxMDcwNTM5MDgx.ZXd2nUQ0vfa0EqpGX-gyXRFvC4fbK3D71cadaeBEQJkg.lBSKDAhfAuhgawtOcQLOGu7NfNrCE_uU_SbVJlKCFocg.JPEG/900_20261002_150506.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMjU1/MDAxNzkxMDcxMjE1NDQ2.ZVpI-JAWu27cfIGSMra-yrilc0J4ZQvqX8t6paobXHUg.sHlTYbt4sbPjttZHb-Ac-5imxsNUw0p0956BOI4TZFog.JPEG/SE-21ebd2f5-bf83-11f1-9454-131fc40045fe.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/a2/a2669e26db09fe5e4bdf7677.webp)
+![](https://img.sanjangboarder.com/posts/03/035f69dac2d25ebbebb96689.webp)
 
 On our return, the boat docked right around 3:00 PM sharp. This was because the return shuttle was scheduled for 3:40 PM. While hardcore combat anglers might find that finish time a bit early, I was out with beginners on this trip, and everyone felt the duration was just right.
 
 Seeing the Sihwa Seawall Tidal Power Station and the expansion construction of Songdo New Port brought back memories. Since I haven't been shore fishing much recently, catching glimpses of familiar spots I used to fish from shore felt quite refreshing.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMTY4/MDAxNzkxMDcwNTQyNzE3.zUwYJSIV2A67CsxpXiTsejs9t4oW2fBjfw9bJrb0-Fgg.cOEm-GcB7edV3PXhUFdooLX8gzYnF_uYAT0E-8LetJ4g.JPEG/900_20261002_150847.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDRfMTMy/MDAxNzkxMDcwNTQwNDQy.RWi5Es-X_nqihSWOmNe7SqUVND_DtLSSpGg2FzVnHqcg.BSOJ3b3b-W9ZjgTPVAy2IdubjWaWm5DgCKaojiaMbosg.JPEG/900_20261002_154413.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/2c/2c6306c6f5f5a53f6982a43d.webp)
+![](https://img.sanjangboarder.com/posts/3b/3b8158c3aa7ca864140081b9.webp)
 
 The following day, I headed out again aboard Yeongjin-ho out of Yeongheungdo specifically targeting cuttlefish. I will prepare that report promptly and share the update soon.
 

@@ -19,8 +19,8 @@ July 9th marked the opening day of the South Sea stone octopus (Dolmuneo) fishin
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTBfMTQw/MDAxNzgzNjcwODYyNDMz.bCsVH51FdUoCp4Q9WjfvIDmmYkDQH0AMx9o9PP0ZYvog.QFGNdhOcCGutEjNsEvMyFBmlWpHq0Vj6_A5pErpJOdAg.JPEG/SE-c3d789cc-7c26-11f1-8d5c-77bffa54db7d.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTBfMTgz/MDAxNzgzNjcwOTQ3Nzky.waZgppsMHSSuJ-aPoaSxjW6rrXhDXdgfCNvD8qi7SyQg.P8tO2fbPHYOzkL5EmV39ZmQOQGUK7soMFuHDx_KqV94g.JPEG/SE-c3d89b3d-7c26-11f1-8d5c-f3bc4447bc00.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/17/17999c097c3442bd4a725889.webp" />
+<img src="https://img.sanjangboarder.com/posts/5c/5c48bf2fbdeea2db3412b965.webp" />
 </div>
 
 Across all ports, the bite was slow during the early morning but exploded as the sun rose.
@@ -52,9 +52,9 @@ While Nokdong and Goheung had slightly lower numbers compared to last year, the 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTBfMzYg/MDAxNzgzNjcxMDcxMzEx.XlRh8bBmUSyxSnAylrCHutEIdqo3CMS742nyKMTr464g.pquIFQqxZx43wUdFEwIgupH-V48iFmha5UCsRQD8eoEg.JPEG/SE-2f3163ae-7c36-11f1-b48e-c51cfb4b9e3e.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTBfOTMg/MDAxNzgzNjcwNzYxNDIz.Nud5CileppaL3YeXatfmy7Fya0_r_UYweB6QJfJ7aaQg.o9nR4aDUnEC7wygww5dUUd7h2CKbqsVkc_dJYrwvN2sg.JPEG/900_BandPhoto_2026_07_09_18_58_02_25.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTBfMjYw/MDAxNzgzNjcxMjA3NjMz.Jd-KykCjvmmJwUne51d45_DvRDhAeXk0GCVJpKT9bv0g.PZ0IIt9ZmFnATHvkO4SgvRcRoPhu7lJjye6Blf9ulXog.JPEG/SE-c3d9acae-7c26-11f1-8d5c-97b9be5df144.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/50/50f4cd9f057baa61566c58ed.webp" />
+<img src="https://img.sanjangboarder.com/posts/12/12527b86000df74bb9872df0.webp" />
+<img src="https://img.sanjangboarder.com/posts/fe/fe7f49fdbf92c0404eeea912.webp" />
 </div>
 
 ​
@@ -74,7 +74,7 @@ Many anglers filled their 24L coolers early and had to buy additional boxes to h
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTBfMjky/MDAxNzgzNjcxMTY3NjY2.GQFpQ6KNLwB4ITLs96-9k6vVby78yVADsKRub21FRmEg.k2z20rqy5UApTKGI-CiHgRlUCkunYzTrNiWULU-5bOog.JPEG/SE-2f2f67dc-7c36-11f1-b48e-77b6a55f33dd.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ea/eaab712fe2750babb3c11315.webp" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTBfMjE0/MDAxNzgzNjg0MDcxTZ16.kja3iu_0YFOpQl_zHDcVWdtW4GykRZYaXArfarbzCLIg.KeKSdMZM8GbAcrudWUotrst4w5t_shf8Mdwc8CTbHAQg.JPEG/900_1783684070673.jpg?type=w800" />
 </div>
 
@@ -89,8 +89,8 @@ While slightly behind Yeosu, this region recorded highly successful results. Mul
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTBfNTgg/MDAxNzgzNjcxMDM1MzI1.Q4GmehhZTKkDIAa-ZKOAF9qutX-I1ttZQ_njjLZS48Qg.DMRHYP6SgKxRdhvQPjrcQ7UNtpuf_hH1iDctRjSEUDUg.JPEG/SE-c3db8170-7c26-11f1-8d5c-cfe68359684f.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTBfMjkz/MDAxNzgzNjcxMDQ5MzI5.iGCIBS-m5icgBkzWVpEdbZXT-O4i1IaWsqHgoPM1QKgg.78rWfW8tavbgMUCgA6X_pGH3KqHDcV3crin2Cs_x4_Mg.JPEG/SE-c3da970f-7c26-11f1-8d5c-858ff96d6272.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/60/607f564951502b743137e0b2.webp" />
+<img src="https://img.sanjangboarder.com/posts/74/74474b2da397a98a03c35072.webp" />
 </div>
 
 ​
@@ -102,8 +102,8 @@ Tongyeong showed high variability depending on the charter boat, with rental boa
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTBfMTcx/MDAxNzgzNjcxMTIzNTI1.2ahq6p4nbaZNUl5FBsHUvFW_vO3NC8NoQk-rNe2ctRIg.v1ZtjxaRw9-HJ49xO0lhytTl-wFatL1iNTj8puuNwMYg.JPEG/SE-c3dc44c1-7c26-11f1-8d5c-ed3015b87251.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTBfMTc4/MDAxNzgzNjcxMDIyMzc5.XK6kDLjDQxreyuIjklKMtuPbQy_F0PMnO2wGh9tM1E0g.7QBpXjU6MmhI-jSyaDXGVrdfrGt-EoFZmmIPGCBGPesg.JPEG/SE-281bd466-7c31-11f1-8d5c-651408e89f0c.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/0c/0cc64255f449133070375ac8.webp" />
+<img src="https://img.sanjangboarder.com/posts/94/94c6b93d83177a5556a9706d.webp" />
 </div>
 
 *(Right: Rental boat catches)*

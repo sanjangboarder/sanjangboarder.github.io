@@ -5,7 +5,7 @@ category: "Metropolitan Fishing Reports"
 categoryNo: 3
 logNo: 224460357619
 source: "https://m.blog.naver.com/sanjangboarder/224460357619"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfNDUg/MDAxNzkzNDI2NzEwMzMx.OgSkKGCW0BiwEixakqQM-hnwRjvMGs8PsKhUPdoCe3Eg.oz1XVBU-m7TXH7tKrzpMAaouRY8NfadgOKAz8MFWOOcg.JPEG/900_20261030_122303.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/8f/8f4d2f9d768b37ef0b4bdf8d.webp"
 description: "Incheon Yeongjongdo Rise boat cuttlefish fishing report. Overcoming muddy waters around Jawoldo with Yo-Zuri Tinsel and C-NEX jigs, landing 36 cuttlefish."
 lang: "en"
 ---
@@ -22,8 +22,8 @@ Jamjindo Wharf was teeming with an astonishing crowd—I honestly hadn't realize
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfMjU1/MDAxNzkzNDI2NzEwNjc5.uTm4aHrQDD0YnO2p1dn_1BnDcLDmk06U7hnruM7mplUg.g6p6xBf-SmUOSKU9EqtM7TD8K897OFaCMK7D0uZFgTAg.JPEG/900_20261030_045631.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfMTY3/MDAxNzkzNDI2NzA4MzY3.ivXPh_qIJdB69LfIi4inxeG8pdNecsJsi-28lqJXEZwg.5_qX11Cqyqox_vXBBjJtOpLifC9fwQGLrfLeo1MCQO0g.JPEG/900_20261030_051614.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/10/1042d3e71fe8b7dfbdcab8aa.webp" />
+<img src="https://img.sanjangboarder.com/posts/fa/fa31c96af08543f26b46d88a.webp" />
 </div>
 
 The Rise is a 7.93-ton commercial passenger fishing vessel with a capacity of 18 people. Reservations are capped at 17 anglers, and there was no deckhand onboard. It is a modern build roughly 2 to 3 years old, and the overall condition of the vessel was exceptional.
@@ -32,16 +32,16 @@ The bow casting deck is very spacious. When booking, assigning seats 1 or 2 allo
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfNjYg/MDAxNzkzNDI2NzEwNjU3.zN6q4-58PcLtphYnVtkmwf7sGPsg-d525zkiB0JfXE8g.-YOsUhEsBcdRd6diKqUVIJE0x7CIYwhtuFsUVz6KupUg.JPEG/900_20261030_061126.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfMTM3/MDAxNzkzNDI2NzA5OTk2._aHOXhWUL29rVeOxo6rnpR5dHlrqawU1M8MmF_GEoIkg.acYawc0Lz7xU80VpXB7U4wWUlKH1XPo_JGb1Uek15U8g.JPEG/900_20261030_061142.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/3f/3f9747a3772d96329e72d44d.webp" />
+<img src="https://img.sanjangboarder.com/posts/38/38c7cad8dd4db396c894e81b.webp" />
 </div>
 
 The walkways are decently wide and maintained impeccably clean. The stern area offers generous working room as well. An interesting touch is that male and female restrooms are completely separated, with the men's restroom equipped with an individual urinal haha, which was quite impressive.
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfOSAg/MDAxNzkzNDI2NzA4Njcx.DNW74mx4qR6LSJKq9kWGXyi5ij0sxjPpURWaNv9NhOkg.7JnhFXqRW5_ZmB6mkqV8bpVeGcVODtrjl8LuWtBHPQUg.JPEG/900_20261030_051815.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfMTEz/MDAxNzkzNDI2NzEwNDAx.8HPe3S1iHhb7WbqOMy5sBjxkUlWOOSTxv7cM0jmzJ2og.NYbqoVpoKolUuQZG5EoQUnhmfj_Vaf6os-Cj2QtuP6wg.JPEG/900_20261030_051819.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c3/c3be118832a4c7b9a089fbd1.webp" />
+<img src="https://img.sanjangboarder.com/posts/16/16a08cdd81ed54fcd68e7be6.webp" />
 </div>
 
 We departed from Jamjindo cruising beneath the Muui Bridge. With rain falling, wind blowing, and temperatures chilly haha, it truly felt like cuttlefish season was heading toward its finale.
@@ -52,7 +52,7 @@ The pre-trip notice recommended sinkers between #14 and #20. Having spotted char
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfMTM1/MDAxNzkzNDQxNTY5Njk0.xUQDbzwCiDm6HsmpE8CYoI9VlMEr7xPZZvR7csOUOgUg.SA1CpDrq0arc4xaUpJvhZAZld4el0YAyVgqZ8O17IMog.JPEG/SE-fb1da716-d4f0-11f1-8a43-cbf29336331e.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/81/814ced6af54d7ff022df3979.webp" />
 </div>
 
 Anticipating deep water, I prepared my Aomax Navigator rod with #20 sinkers in mind. However, throughout the entire day, depths hovered primarily around 10 to 20 meters, so I ended up using a #16 sinker all day long.
@@ -83,46 +83,46 @@ The Aomax Navigator has been my primary workhorse rod for webfoot octopus and cu
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfMTIx/MDAxNzkzNDI2NzA4NDE2.oYdI6Q0-TBhJBnpU6LxDq7UER5a4GRxUYBZSFWhqD6Ig.noKx0I8bfhR8oQO5tKUSa7-dXbmwgFvffMTZxoJc_Hog.JPEG/900_20261030_060447.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfMTk0/MDAxNzkzNDI2NzA5NDU3.yJ4GAIlJNGP-P-VjKyQizSo05qSY-dg4mGvrVSgTxCwg.yFdIYWU1yuoalmuz_O1qrpUnzifPXEFQUD7IWAVJtjAg.JPEG/900_20261030_060428.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfNDMg/MDAxNzkzNDI2NzE0MDQw.pIXeg4vHt5GkT0blYS2XKanyow0gpAJosKcWz5bYE4Ig.sIhBVjwguxgWuUFLr9Fa-iOKCQgBo1xx7rQwZxo06HIg.JPEG/900_20261030_113934.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/07/0728c1852c7d2c2ba5b05923.webp" />
+<img src="https://img.sanjangboarder.com/posts/b7/b77bf7fcd7d13fb050f24e53.webp" />
+<img src="https://img.sanjangboarder.com/posts/06/06e1b8834952bd7c85b2c078.webp" />
 </div>
 
 I rotated through more than 10 different egi models, but aside from those two, reactions were remarkably cold. Colors I had high hopes for—like Military Green, Tiger Prawn, HRM, and blue patterns—darn it, not a single one produced results.
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfMjYy/MDAxNzkzNDI2NzEwMDEy.G4Nrj5TtTF5e6KUa9RinD--0mDSOPi3trUp1GJ5baKUg.m08JuDhKy1n9hhej3akW1761cz3pMMY2hRHgHeTGzNMg.JPEG/900_20261030_084712.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ce/ce311ffea12f05e4e60b42be.webp" />
 </div>
 
 We began the morning casting close along the rocky shores north of Jawoldo, but with zero bites, the captain promptly relocated. We primarily targeted shallower flats on the south side of Jawoldo around the sandbar (puldung). A few cuttlefish surfaced across the boat here, but by that point I had only managed a single webfoot octopus... Total disaster haha. At that stage, I downgraded my daily ambition to just catching at least 10 cuttlefish.
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfNDYg/MDAxNzkzNDQxNjMwMTg0.o-2fqsXSdAz31HAiWE-eJ1jPj2co5CTiu7CAFKwaRGog.fQHP1Tzhi94o0BM5sxVbb_UmdWMKFEzc20wLZiEfWU8g.JPEG/SE-fb234c6c-d4f0-11f1-8a43-bbf7bc1e7020.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/bb/bb1852cf3755b3751a4fa2e5.webp" />
 </div>
 
 Around 9:00 AM, the captain made another move directly over toward Jawoldo Wharf, which proved to be the absolute masterstroke of the day. Rather than hugging shoreline rocks, we drifted over a mud bottom slightly further out at a depth just over 10 meters until the early incoming tide began in the afternoon.
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfNTAg/MDAxNzkzNDQxNjU3NzA1.MxsLAFhHz3fwnaXyDeNhprm3vdOVuN6IIqq7ke6UtB4g.WJJtKIPLXYxBGL8EUGXgwl2gcqcZd8RX1B19ZJFfntog.JPEG/SE-fb24d30e-d4f0-11f1-8a43-c1b96f23ee56.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/9b/9b7eba4a3ccf54fa9c7d754f.webp" />
 </div>
 
 Here, cuttlefish finally began coming aboard. While the bite wasn't a frenzied blitz, decent-sized cuttlefish started appearing consistently. Although I missed a few hooksets, feeling solid cuttlefish tugging on the line instantly lifted my spirits. Static stays drew virtually no interest; subtle rod twitching or a gentle lift followed by a momentary pause triggered almost all of the strikes.
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfMjM0/MDAxNzkzNDI2NzEzMDYx.QTyGFyUBzQuGVdPcfYu64yuqsI8NKuMJ4kwjoJ00_vgg.ofp-gRrBJSYO2pYUFUZ42KvlGD75LAhK4U7-F4SBKeog.JPEG/900_20261030_113135.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfNSAg/MDAxNzkzNDQxNjc4NTM2.uIEmAfWgYBslx06W2BpCuhCpIMEB978hoU2CZAitQuIg.oQxV5KRGImSDIkNzd8SnFLypevs03qoeZikpyy30ImEg.JPEG/SE-fb279232-d4f0-11f1-8a43-99d9d0eb61eb.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/3a/3a700243ef6ea6187de566f5.webp" />
+<img src="https://img.sanjangboarder.com/posts/df/dfb378b80315cc1dac1f7cfa.webp" />
 </div>
 
 My morning score stood at 3 webfoot octopus and 18 cuttlefish. After early morning rain, the clouds vanished like magic and the weather turned pleasant... but the tough conditions could only be explained by the previous day's gale winds. Feeling quite worn out, I recharged my energy over lunch.
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfMjgy/MDAxNzkzNDQxNjk5NTMw.hxW01tSE1_uu2sQ_Dm59-RYECHQlQ_E9-BpThWEL74Yg.HANk4hJ1QCBOqPXQQ36vSY04qvMjbNy34_2Z0h1411Mg.JPEG/SE-fb26cee1-d4f0-11f1-8a43-7f82ae96de72.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfNDUg/MDAxNzkzNDQxNjkxNDUw.0GH13j-gx8L5PooANhL3YN0xhAA1S-pQYLefswAz6B4g.5O0mi6KEjIjHFtQBKJFHDivfVBfjycn0btkFVUaQmAAg.JPEG/SE-fb282e73-d4f0-11f1-8a43-99042ed64399.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/24/24a4092bef66162672b8e7d5.webp" />
+<img src="https://img.sanjangboarder.com/posts/94/94027acf6a0fc9b965706bb8.webp" />
 </div>
 
 Until the early incoming flood tide began, we remained right around the Jawoldo Wharf spot. Initially, there were few other boats, but once word spread that squid were coming up, fleets from Incheon Yeonan Pier (Lukina, Lukina 2, Lukina 5, Goryeho, Boss) and Yeongheungdo (Myeongseongho) gathered to drift alongside us.
@@ -135,8 +135,8 @@ During the afternoon falling tide, several more cuttlefish came aboard.
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfMjMx/MDAxNzkzNDI2NzA5NTA5.Vqcx-vwsm6CEX0oSUuGUqLCEqjWWJLGuE2R0qKGus-Qg.hAhy_vw7J6L1iwvPlBk3WeIaJSv842zokrtJoyGoVGYg.JPEG/900_20261030_122301.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfNDUg/MDAxNzkzNDI2NzEwMzMx.OgSkKGCW0BiwEixakqQM-hnwRjvMGs8PsKhUPdoCe3Eg.oz1XVBU-m7TXH7tKrzpMAaouRY8NfadgOKAz8MFWOOcg.JPEG/900_20261030_122303.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/a4/a49c2dd73dec8acd4577a4c2.webp" />
+<img src="https://img.sanjangboarder.com/posts/8f/8f4d2f9d768b37ef0b4bdf8d.webp" />
 </div>
 
 As the incoming tide gained momentum, we relocated once again to the shallow sandbar flats on the south side of Jawoldo, but bites tapered off there.
@@ -147,15 +147,15 @@ The slight disappointment lay in the sizing: about 30% were nice large cuttlefis
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfMTMg/MDAxNzkzNDQxNzM2NDc3.yBjnOfcx9Mau1Dh_R67-4AnDKYFSGYmGeNft_QRnq5Qg.J4j6KMYvTbT6iVgO9ytJ5LB6tn53e05U2cEs-ifSFrEg.JPEG/SE-fb2bff08-d4f0-11f1-8a43-dfba2960217a.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfMTI3/MDAxNzkzNDI2NzEyMTMz.MBeb_WxLND3QvzkYfNKPbQjbyXJhz55iaToY3KwqipYg.Tmo_C5QPZUGarw_3nYGduXtvrx-BKIqE8qQPtUX0iFAg.JPEG/900_20261030_153535.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/77/774a4216e28d3de4b68c3403.webp" />
+<img src="https://img.sanjangboarder.com/posts/03/03250ae7511cdca6fd0b4401.webp" />
 </div>
 
 The return journey from Jawoldo to Jamjindo Wharf takes a little over an hour. After taking a sound nap in the cabin, we docked safely just past 4:00 PM, and took the shuttle bus back to the office. Arriving home around 5:30 PM is truly the greatest perk of local Incheon boat fishing haha.
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMzFfOTcg/MDAxNzkzNDI2NzE0MjYy.kLpBBSw7ogTQopWmbNnbh7FBjXIgQWhO5oX9n9hAmTkg.TnzRTmeylQH9VEHkbdlBjiT1bxZD8KMea-U_LwwPOaMg.JPEG/900_20261030_164128.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/39/39fd934d28281981595cf02e.webp" />
 </div>
 
 The strategic decision by the captain of the Rise to work the Jawoldo Wharf area paid off admirably, and it left me eager to board the vessel again under milder, clearer conditions. Booking may be tough for the rest of this year, but I'll reserve early for next season and share more updates.

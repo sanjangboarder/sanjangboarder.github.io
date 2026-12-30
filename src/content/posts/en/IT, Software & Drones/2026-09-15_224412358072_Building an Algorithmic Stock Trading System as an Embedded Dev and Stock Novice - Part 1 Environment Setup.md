@@ -5,7 +5,7 @@ category: "IT, Software & Drones"
 categoryNo: 33
 logNo: 224412358072
 source: "https://m.blog.naver.com/sanjangboarder/224412358072"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTE2/MDAxNzg5MzA0NjEzNzg4.wP2s9ukg2m3WA_dMg-5leBqGzXMK51vvUthic2tL-AMg.UsTECEfu7RvBTfNMtDCI5elaFRsT7Rro_WAycWreqDIg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/ba/ba04695424086d084708bec8.webp"
 description: "Embedded software engineer and stock novice shares how to set up a 24/7 algorithmic trading system using AWS Lightsail, GitHub CI/CD, agy CLI, and Telegram."
 lang: "en"
 ---
@@ -50,7 +50,7 @@ To maintain code history, enable rollbacks at any moment, and guarantee stable s
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTY1/MDAxNzg5MzA0MzQxNzQ4.1gpEAUaiO1qyGLc1PtUtOKGlr346RtIiT8uy8aikXAgg.sMtV63nVSlLDXiXoM2FlZhMsDRoOG-RFMB1MdXjJ7ysg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/06/063c2fbb4576e2d9679d57a0.webp)
 
 ​
 
@@ -58,8 +58,8 @@ Using GitHub makes source code sharing straightforward and enables effortless pr
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfNzcg/MDAxNzg5MzA0NjYyNDIy.6-NZVDO9_e2ZCXjUirl6Uz3U6o4yMJEyd9LDeAJyFOsg.214Y31NvWwM1_ZuhR8Hx5mqlz7jQzm43a4KCf5Y8798g.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMjgz/MDAxNzg5MzA1NTQyNzM1.KkK2c1C_s6sNL1RtqC-U76daSTd1Tx2tSGqaIfZ5Oekg.QE1tK9E8uEeVnXEesG9dq2OB7kHmgZwdKIuZbmt88IMg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/46/46602bd8b647719fc19a1119.webp)
+![](https://img.sanjangboarder.com/posts/b7/b7d7babf5ec2b224dcea8975.webp)
 
 ​
 
@@ -79,7 +79,7 @@ Automated algorithmic trading cannot just cater to regular Korean domestic marke
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTMx/MDAxNzg5MzA0NzU0NTM1.nEhDX1Okc-IgFuFcnuxZ1mi4DLmSy9nxit6iHN02zvQg.WLCeSkxtQBllcUh2HljRJekAPIGQYQ_mfYn0ltmAyuwg.PNG/SE-8e39fcd8-0f54-40ac-b759-a02f08a47b08.png?type=w800)
+![](https://img.sanjangboarder.com/posts/bd/bd7f32df09545fcd3e940b9c.webp)
 
 ​
 
@@ -87,7 +87,7 @@ Please see below for the remote architecture and development environment setup.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTM4/MDAxNzg5MzA0NzgyNjk2.ug6cq-rFRIJJVpAA9wlDNCmGZQH9nQpCbv29oRxldRkg.t1k5_YhNb0Tq2snqrmPdjC8CnZ51Q4nUi-8OvWRehoMg.PNG/SE-dc8de2b2-1d34-4968-a589-2442d0335533.png?type=w800)
+![](https://img.sanjangboarder.com/posts/ac/ac1faefc673661419000887a.webp)
 
 ​
 
@@ -95,7 +95,7 @@ To inspect algorithmic trading statuses through a web dashboard, I allocated an 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTQz/MDAxNzg5MzA0ODIwNDE4.3gfQZvAQTi15-LiPoN94hHCXYGO1L4gDkcFcAg7NEncg.uWFNIK44Cds9Gsk8lmpoRZCfWtkN7_QxPIaQ2rhtvesg.PNG/SE-6564e814-37b6-4b5e-a70e-7878e0e50c8e.png?type=w800)
+![](https://img.sanjangboarder.com/posts/fa/fa9af0fa394f2532b07fd721.webp)
 
 ​
 
@@ -103,7 +103,7 @@ This server was also configured to monitor system resource utilization externall
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMjUw/MDAxNzg5MzA0OTQxOTkz.qrp0GCSAv_QInB7bwn8nWqKfnnW4NRxJ11ilwR1pKhkg.jomwV42U2WZRivxPf2hbi0Mn5BXEXgiKPcCZy6xIxkIg.PNG/SE-23e121ea-45a0-4f97-9165-355e2195f3e8.png?type=w800)
+![](https://img.sanjangboarder.com/posts/c1/c1650a8ac47c6c98c7b18db3.webp)
 
 ​
 
@@ -119,7 +119,7 @@ Previously, I wrote software by installing tools like GitHub Copilot or Google A
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMjUw/MDAxNzg5MzA0NDEzMTY2.li8LOv68fliektyiCi2K7kt_vnlSzZVXzmd6iwGvoJUg.LBdUDA_5J6QytC5KE9QgGH6v163hmsYYnHdWtEm06agg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/02/02ddf2e6bb9bc74df55f9cfc.webp)
 
 ​
 
@@ -127,7 +127,7 @@ Once Antigravity CLI is installed on the Amazon Lightsail instance, it can be dr
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTEx/MDAxNzg5MzA0ODY0OTk3.CO1QOuoXOp_NX72Fxu1ynutUsYgrdiKrN8QC5qPsZPEg.m7zqABy9CWNCubT4nA04tGpMPdV-dBvisVk7AC6kF_Ug.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/a5/a5c681f831f23918c7385947.webp)
 
 ​
 
@@ -147,7 +147,7 @@ The web interface is structured to let me adjust various operational parameters 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfMTE2/MDAxNzg5MzA0NjEzNzg4.wP2s9ukg2m3WA_dMg-5leBqGzXMK51vvUthic2tL-AMg.UsTECEfu7RvBTfNMtDCI5elaFRsT7Rro_WAycWreqDIg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/ba/ba04695424086d084708bec8.webp)
 
 ​
 
@@ -159,8 +159,8 @@ Telegram provides effortless, push-notification-based monitoring anytime, anywhe
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTVfMjYx/MDAxNzg5NDQzODY3ODMz.8khJ0hmMxtRAfVIhxTgPUfD7n4A6wD9m47-261LqRx0g.fxR5sMfqkH40s9RHEnkOhWa861WAlBrX14ak0Xb1020g.JPEG/SE-98221467-b0b7-11f1-ac60-536d5d4b9712.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTVfMzIg/MDAxNzg5NDQzOTgxOTk0.NnO99XUd8fwCZOqaQz2jUeEkmdp6SVQB0Kat-9RbYe8g.T95pk-Gjjg4DcFzhllHCp32qm45KRFndHbl_QntwAiUg.JPEG/SE-ecdc7311-b0b7-11f1-b6dc-6d83f3cb3215.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/0e/0e91fd868e9caa063884f745.webp)
+![](https://img.sanjangboarder.com/posts/60/60f5131dc5eae00b913347c8.webp)
 
 ​
 

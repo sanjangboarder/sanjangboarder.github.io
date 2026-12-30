@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 36
 logNo: 224349411094
 source: "https://m.blog.naver.com/sanjangboarder/224349411094"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTdfMTcz/MDAxNzg0MjY1MDEwNzIx.-s_X3QlL2jaDJsOWxHxKCGw_fRYqQgV_iZ784RInDfkg.ARuUOgWkn5EZFt1uMa4O1LkIpW0vxv4AKKVbBXwpD50g.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/0a/0a0d7018ffc00957a587ac6b.webp"
 description: "A roundup of West Coast saltwater charter boats in Incheon, Namdanghang, and Daecheonhang that serve premium griddle-cooked pork belly and stir-fried rice."
 lang: "en"
 ---
@@ -45,7 +45,7 @@ While Incheon fleet setups are generally more compact, two well-known boats feat
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTdfNDEg/MDAxNzg0MjY0ODU0NjM0.wK4GkTx7UB_tun4Mw2biY92fWJyg5ZUwJZ6ilXYl81Yg.u9Q6rYD_yq_HDfi0vD4d4dHHb53LG0NP4hwZ_Bub2x0g.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/ea/ea1ae2ec529fd07bdac3b4dd.webp)
 
 ​
 
@@ -55,7 +55,7 @@ While Incheon fleet setups are generally more compact, two well-known boats feat
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTdfMTAx/MDAxNzg0MjY0OTEyMTI3.ud97cgGttSEv7T-DXLYKz3r9bjxG-Q4UmkfP7B1gR1Ag.6yvsoprVfDouOyNT-jRAOtIJERWMqSimt9rIOCU7xpog.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/c3/c3e4840f6af51b1d6ad67590.webp)
 
 ​
 
@@ -72,7 +72,7 @@ While Incheon fleet setups are generally more compact, two well-known boats feat
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTdfNTkg/MDAxNzg0MjY0OTY1MTkx.j8zT6xKJ-P18jnG6Q2UVuY4v768jnehONHL9nxswHRAg.IyUPGs3t3SSVKVNNam--JN14U6KFFKicShD-YGMg4Igg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/b0/b006cffcb38ee86f649838cf.webp)
 
 ​
 
@@ -83,9 +83,9 @@ While Incheon fleet setups are generally more compact, two well-known boats feat
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTdfOTcg/MDAxNzg0MjY1MDUwNDAy.zGQ9VM_n7ampf-wBbBEanxwWv9s2lYXDH1ghSwUK-3Mg.rUNoKLfbOeuiiJUOhXCBEymq3WbiQsjUyT1Rtsm02hcg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/8d/8d19567b3e27084065179ef5.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTdfMTcz/MDAxNzg0MjY1MDEwNzIx.-s_X3QlL2jaDJsOWxHxKCGw_fRYqQgV_iZ784RInDfkg.ARuUOgWkn5EZFt1uMa4O1LkIpW0vxv4AKKVbBXwpD50g.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/0a/0a0d7018ffc00957a587ac6b.webp)
 
 ​
 

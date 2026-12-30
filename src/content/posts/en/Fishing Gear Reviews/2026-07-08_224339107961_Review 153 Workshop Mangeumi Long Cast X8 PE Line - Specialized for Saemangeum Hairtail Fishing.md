@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224339107961
 source: "https://m.blog.naver.com/sanjangboarder/224339107961"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfNzgg/MDAxNzgzMzk0NjA4MTUz.8twMzbuoU-yCbfjayKC8pGne7raEmpVViJbt2u3mu2wg.rp63ByRWIWjSdiTa8PIRMFOHXfllt63i-iOVu-oyC5Mg.JPEG/900_20260704_100003.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/12/121183d8a3153f2084f783fb.webp"
 description: "Hello, this is SanjangBorder. Saemangeum Seawall is famous as the absolute hotspot for small hairtail (pulchi) lure fishing in Korea. In this post, I review the new 'Mangeumi Long Cast X8' PE line from 153 Workshop, a brand renowned for premium seawall fishing tackle. Let's analyze its casting distance, thickness measurements, spool test, and value-for-money."
 lang: "en"
 ---
@@ -33,7 +33,7 @@ Since Saemangeum hairtail size increases rapidly as the season progresses, angle
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMzAw/MDAxNzgzMzk0NTA1OTE5.NQj9wEjOiW1a3WSa858IFN9JJlAGI7zlfi3a0yV9jpYg.ZKXELj1k0uiA8BCrtBuYC1A0q5bC1rpskFMuj5QQcAwg.JPEG/SE-41e2acff-79b2-11f1-9a0a-27bceb932691.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f3/f34e401d245be410c4de90b4.webp" />
 </div>
 
 Why does the Mangeumi line place such emphasis on casting distance? Anglers who have fished the Saemangeum seawall will immediately understand.
@@ -53,8 +53,8 @@ The 153 Workshop Mangeumi Long Cast X8 was specifically formulated to optimize t
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMjU2/MDAxNzgzMzk0NTM5Mzg3.2Yxk_LIfD09k6U-X1sWq16i-U3B6Y7Rbtf6uvArxc1Ug.bBvVSAlGwJzY-WjzbctEroxnzeQ3nydhc4EkiglV0Kwg.JPEG/SE-41e54512-79b2-11f1-9a0a-cd6d414d39d4.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfNzcg/MDAxNzgzMzk0NTM4MTAw.MKWqr3N4VcVNijA9hbHs3DFJeHu2D92KM0FugZ7K9eEg.DLjgywPKwhiqY2BSmIod-_5kr9ojltUlmNRQ8bWl1SAg.JPEG/SE-41e433a1-79b2-11f1-9a0a-6b271ea58469.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/94/947a31d8d475f3a74843f640.webp" />
+<img src="https://img.sanjangboarder.com/posts/8e/8ee61b5157bd58c302403874.webp" />
 </div>
 
 It retails on Naver Shopping for 20,000 KRW per 150m spool. While budget Chinese braids retail for under 10,000 KRW, premium Japanese braids easily exceed 40,000 KRW. Thus, this line sits in a highly attractive mid-tier value-for-money position.
@@ -62,7 +62,7 @@ It retails on Naver Shopping for 20,000 KRW per 150m spool. While budget Chinese
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMTg0/MDAxNzgzMzk0MTk5NTE1.eYBVBj39h7edqAtBLK-6fhdh2J6gOdjchNPM8iU6bqYg.CAWuNO4l_WZXPejFzvD9x7_MuZYOsh2CgobnWBsY6b0g.JPEG/900_20260704_094239.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/70/70f79fd6fa254bb02b85c331.webp" />
 </div>
 
 The specifications highlight a high-density water-repellent gel coating designed to maximize slickness, and it felt smooth to the touch. Having experienced the difference in casting distance between coated and uncoated braids, I had high expectations. It features an 8-carrier braid weave.
@@ -70,8 +70,8 @@ The specifications highlight a high-density water-repellent gel coating designed
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMjgz/MDAxNzgzMzk0NTYwNjc2.sDX8xYB4X2zJMdp3mK8XXzIMcpnGkQlH_Iz0lat0DdUg.B603eB7ff-5935vDbyl_4aOrPI8_d97SwPu5fNRNF1sg.JPEG/SE-41e767f5-79b2-11f1-9a0a-d12ebb26d00d.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMTE1/MDAxNzgzMzk0NTY5Mjkw.h92Y_VYIgNrgCldFFCBzzY4cDom6znpWlpFYrVPVpc0g.986XMJjUzs3javg0PenPIPdIMOY5YiYtaSiMvK3EJ9cg.JPEG/SE-41c2582c-44c8-4631-b6a0-daf4d79d35ef.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b7/b715fd3bfd284b518c61bda8.webp" />
+<img src="https://img.sanjangboarder.com/posts/d0/d0f0b22c9ad1858569473f4f.webp" />
 </div>
 
 The manufacturer's tensile strength ratings are 8.2kg for PE 1.0, 6.8kg for PE 0.8, and 5.5kg for PE 0.6. While I lack the laboratory gear to test this precisely, pulling the line manually showed no lack of strength compared to premium braids. Field tests will verify this, but the initial strength is promising.
@@ -83,9 +83,9 @@ I measured the actual diameter using a digital caliper accurate to 0.001mm. The 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMjcx/MDAxNzgzMzk0NTk0ODA3.OGd_JXgCFz0tmcoSKDxVE118WtCE3xuh_D5Lx-ppnpcg.xRJ_4RTdEZnhSEEq5Jz_9mo7_Pg5nkYv1Pq_t43qwi0g.JPEG/SE-41e82b46-79b2-11f1-9a0a-6b17ff5f2745.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMjgx/MDAxNzgzMzk0NTk1NzY3.ETUwv786qCzlHcYb8XYVuBSZaFn2PVk0eapvawSNc4og.XBWirKmUyBw0im9e-KW9ARjsBzW_62xdIExk-dRa9xIg.JPEG/SE-41e8ee97-79b2-11f1-9a0a-15bf2787eb32.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMTQ1/MDAxNzgzMzk0NTkzODY5.FE6mgSsbW_BuEF3BaZn3lHtaJ13wWxwmDOcsxM0M4ZIg.WDEb73EEQVwan2_dQ4BA0igGRFgHS55WdyyudxeGl24g.JPEG/SE-c5e0bb33-9523-4b54-9add-8db6d27c82cf.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/8d/8db3916bb9a89a39f5945ced.webp" />
+<img src="https://img.sanjangboarder.com/posts/30/300179fe2793d45db197760c.webp" />
+<img src="https://img.sanjangboarder.com/posts/94/9485be0e434ac70a4c6bc2d1.webp" />
 </div>
 
 While caliper measurements are useful, errors can occur depending on pressure, so I believe the ultimate test is spool capacity. I wound the line onto a Shimano Vanquish C2500S spool.
@@ -97,7 +97,7 @@ The C2500S is rated to hold exactly 150m of PE 0.8 line. Budget braids almost ne
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfNzgg/MDAxNzgzMzk0NjA4MTUz.8twMzbuoU-yCbfjayKC8pGne7raEmpVViJbt2u3mu2wg.rp63ByRWIWjSdiTa8PIRMFOHXfllt63i-iOVu-oyC5Mg.JPEG/SE-41eb388a-79b2-11f1-9a0a-db393f6a99c7.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c4/c4fc85ea44c0dc2b256ec4d5.webp" />
 </div>
 
 I wrapped the line around the spool 3–4 times and secured it with a small piece of tape. This prevents the braided line from slipping on the spool arbor in cold autumn weather.
@@ -106,7 +106,7 @@ I wrapped the line around the spool 3–4 times and secured it with a small piec
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMjAx/MDAxNzgzMzk0NjQxMDI5.vI_KBi_QUOJRWZH8SrmJxVWvegY0XkadX2JQDUHaICgg.xaum8_Z4jxPlApz0_Df_XrAS-PjwKePjEE0cmyw5yBUg.JPEG/SE-41ebd4cb-79b2-11f1-9a0a-099e948e1b89.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMTI2/MDAxNzgzMzk0NjQxODYz.vBz4rQ1X-JpqH5Ysuqx6Y9figaW9ZSry82M_6G5qhNQg.9mZRzx3IBDqoiCRydvb8uSyVODLBYGL-8ICj11bgmlQg.JPEG/SE-41ec710c-79b2-11f1-9a0a-117b64001d60.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/97/972a770797496c8a9fbfa29d.webp" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMjcv/MDAxNzgzMzk0NjQwMjQ2.1-DI24o-0B_fiHSaLUJb1awEy0yxyfrriDaJIwO-7c4g.nHRydPTE4OJAJG0TuTNPW7YzUG982ZGXgMPmFpD_m9og.JPEG/SE-41ed0d4d-79b2-11f1-9a0a-55855444d9a3.jpg?type=w800" />
 </div>
 
@@ -115,8 +115,8 @@ Using a line winder with consistent tension, I wound the 150m length onto the sp
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfNDMg/MDAxNzgzMzk0NjY2MTA5.izI5lR0C_4WE1ImNClnUM3WMQTe4qem6TgC7SrQDF90g.OCeqqO3o0xEXScBkmR8WbL4_P08bPInG-I4QUI9AB54g.JPEG/SE-41edd09e-79b2-11f1-9a0a-1f3de8b0262e.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMjU4/MDAxNzgzMzk0NjU4NTc1.aNm0lFcaDLZDB-Cwgdl26V7YmcDxyIOG0K_0_qDAx-wg.qpe8cLcIllzlQ3L4Q0R_OVOu2A5REd47_DTbNKUuOVUg.JPEG/SE-41ee93ef-79b2-11f1-9a0a-7b48b24025a5.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/84/84b0ce327eb06e277ea61665.webp" />
+<img src="https://img.sanjangboarder.com/posts/4f/4fae58ec7a7ed06c6bde478a.webp" />
 </div>
 
 The aqua blue 8-carrier line wrapped onto the spool perfectly, leaving a tiny bit of clearance on the spool shoulder. This confirms that the line diameter is thin and accurate to its specs.
@@ -124,8 +124,8 @@ The aqua blue 8-carrier line wrapped onto the spool perfectly, leaving a tiny bi
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMTY1/MDAxNzgzMzk0Njk5NTMx.ym_61ok3W8oCkechPQ5L1oHrA_ImuxQWNYufjgYGLHcg.i3pND4d_jcHBhNwr_eUqhwWeJrTn7af7gerTJzkKAL0g.JPEG/SE-41ef3030-79b2-11f1-9a0a-ab28f9da4562.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMTg1/MDAxNzgzMzk0Njk4NzUz.xfcVEpgMk88SHCAIqr2a7IBJR1_ERd2abFSZg0uMX-8g.oc8H5Oopvkgm_nBPp1Ols9dD1p6caBOy4A8uj7dsiqQg.JPEG/SE-41efcc71-79b2-11f1-9a0a-93057201d432.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ea/eaae1f63d63343fcd105c5d9.webp" />
+<img src="https://img.sanjangboarder.com/posts/ff/ff3207b4b1546e0f6d93648f.webp" />
 </div>
 
 The Mangeumi Long Cast 8-carrier line prioritizes casting distance, accurate diameter, tensile strength, and water-repellent coating. While optimized for hairtail, its thin diameter and strength make it useful for other styles of fishing as well.

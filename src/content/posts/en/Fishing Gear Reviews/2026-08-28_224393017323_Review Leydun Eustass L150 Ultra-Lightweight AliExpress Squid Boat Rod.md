@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224393017323
 source: "https://m.blog.naver.com/sanjangboarder/224393017323"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjhfMTYx/MDAxNzg3ODg1OTU0NzAz.P68WAVCSgCA35TdEhxp1OUZx6RL92K7feEt3N4M78Pog.5jmkHqA5tYDNWgEU8oSuYmg6i_t4vtb8kSVwO6KGECQg.JPEG/900_20260826_210527.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/71/716e4b1ca9fee99d262be58f.webp"
 description: "A comprehensive review and measurement analysis of the 45.4g ultra-lightweight Leydun Eustass L150 baitcasting rod from AliExpress, comparing its specs with premium 200,000 KRW rods."
 lang: "en"
 ---

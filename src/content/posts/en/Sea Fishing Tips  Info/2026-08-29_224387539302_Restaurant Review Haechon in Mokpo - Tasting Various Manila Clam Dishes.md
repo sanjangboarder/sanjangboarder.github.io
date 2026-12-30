@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 36
 logNo: 224387539302
 source: "https://m.blog.naver.com/sanjangboarder/224387539302"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfMTA2/MDAxNzg3NDY3NzgzNzUy.E25mZUzNAuzrfCZhFsApJcohX7RrFU0SEL3IZIuXWbwg.mzYaiCNxNHtntf5NYTXCyyWolIi__L6h_fFE9lP8cVwg.JPEG/SE-e0a3fd61-92dc-11f1-bb73-7973aca929ca.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/bc/bc2059dda58366b11dca2757.webp"
 description: "An authentic food review of Haechon restaurant in Mokpo, featuring freshly shucked Manila Clam Hot Pot (Jeongol), Bibimbap, and Mung Bean Porridge."
 lang: "en"
 ---
@@ -41,7 +41,7 @@ Fresh Manila Clam stock boiled with fresh vegetables... as expected, it was deli
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDhfODIg/MDAxNzg2MTYxMzA1OTU2.yUKhsqxDRiYn4WSxZNPsCUPEvHXrHcAfaEGoX_V91w8g.RvV3n9sAUiR7vl__HEJOQr9hFFDI1GP8jz9Qc145hS4g.JPEG/900_20260808_105322.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/7e/7eba3d4d992cc4ee53086eea.webp" />
 </div>
 
 ​
@@ -62,7 +62,7 @@ The broth was deeply satisfying. Most impressively, **there was ZERO mud or sand
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDhfMjQ5/MDAxNzg2MTYxMzAzNjg5.UTO1drBW7GqBV28WjXWNwGM8pd6YnSwczA4ZPWrkJqQg.kKyB15COLot4ZTv2nvXBfetQtWJBw5yJll4kLIAf8cog.JPEG/900_20260808_105343.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/05/053965080794f489a2a3bde5.webp" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDhfNyAg/MDAxNzg2MTYxMzA3ODk0.k15ItDtjQi1jx-YcfTEa_K_caN9ht6IPDKK6JMzuqwog.KPpUo34prdeIZ5oJ29aIOUJHibf6hoW1u2Qf4BbEkg0g.JPEG/900_20260808_105349.jpg?type=w800" />
 </div>
 
@@ -74,13 +74,13 @@ Ordering a small portion yields enough broth and clam meat for one person to enj
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjNfMjY1/MDAxNzg7NDY3ODU0MDkz.4EASGu1F7Fez9p30yujOjdidMwaOfa0Jamf8ZLr0xj8g.ecvAwGFgoax3dsTvvEpfSg3_gzf7TL_JqsyU7cfG5Ggg.JPEG/SE-e0bd78dd-92dc-11f1-bb73-d7eaf1292b43.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDhfMjAz/MDAxNzg2MTYxMjk4Mjg1.N4plGa0ckI3Io28pdSih5GopjDIkI3jBUbspZbCOTnog.s4wvIFKX59D-n1sld0TutXMSv2AkeqfY_uOalEfmYKkg.JPEG/900_20260808_105703.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ef/ef120970dd7485f65043807b.webp" />
 </div>
 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDhfMjA5/MDAxNzg2MTYxMzAxODgz.GUg2bsmC-CYb9438VB9wQe520SgnCBq0GSW3V0lgeUcg.9tw4PBM9k7sg0dJogkgiAIdpRQ7oK0_2MYJfTcw7Gz4g.JPEG/900_20260808_105921.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d6/d6ef35977ec3cb5d15dac83e.webp" />
 </div>
 
 ---

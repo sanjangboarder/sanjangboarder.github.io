@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224393565454
 source: "https://m.blog.naver.com/sanjangboarder/224393565454"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjhfMjI0/MDAxNzg3OTE2NzA4MDE4.mYu8NvaT6d-YGKMgPP4ugA0R_YqNIGNHfXuTgeD0AJ8g.SAZFUBs4ddh-MCjEJtY4-hniDEFmZvHhN7NVmI1tLpEg.JPEG/SE-44bc8335-a2d3-11f1-85ae-09780311366b.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/6a/6a880e93f1854685cf292099.webp"
 description: "An authentic, detailed hands-on review of the Tulbo Fishing Delli Rig BB TUNE, featuring fixed sinker droppers, 0cm to 60cm variable branch line adjustments, and 5-号 Ester line specs."
 lang: "en"
 ---
@@ -34,7 +34,7 @@ The **BB TUNE (BB 튠)** version perfectly refines this: sinker dropper height i
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjhfMjI4/MDAxNzg3OTE2NzA4MDE4.mYu8NvaT6d-YGKMgPP4ugA0R_YqNIGNHfXuTgeD0AJ8g.SAZFUBs4ddh-MCjEJtY4-hniDEFmZvHhN7NVmI1tLpEg.JPEG/SE-44bc8335-a2d3-11f1-85ae-09780311366b.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjhfMTc0/MDAxNzg3OTE2NzE4OTQ0.7jBtv7-j1kWek1stY8_xWIZ4q4KX1q66_02eHYt2zFgg.x6ELejqVQoHD83V12gBBNnmKizZI9y-eg223etlnYF8g.JPEG/SE-44bd1f76-a2d3-11f1-85ae-83ad5c9a6730.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/8d/8df673d3ed0334972ec9607f.webp" />
 </div>
 
 ​

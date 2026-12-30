@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 224333309405
 source: "https://m.blog.naver.com/sanjangboarder/224333309405"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA2MzBfMjU1/MDAxNzgyODI0MDIwMDgw.WIY0B2M3hd8E8aDmnGKMUDRDdrirNmZM3cof_i3MFEgg.ayHaXUQ6yOgj_MbZgYFpfBACGejGp30iooe2T0sgzowg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/3a/3a6cf7d2877afb8e539e5c4d.webp"
 description: "Hello, this is SanjangBorder. 2026 cutlassfish, &#x27;juvenile cutlassfish&#x27; . fishing gear ? cutlassfish . juvenile cutlassfish cutlassfish reel , outing !"
 lang: "en"
 ---
@@ -27,8 +27,8 @@ Hello, this is SanjangBorder.
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MzBfMTg1/MDAxNzgyODIzOTcyMTUx.K6yYPmVG5mlvuJeq-y-wgTUf4lJyx_TztxKS4aaWZgQg.IgEgJVVMjcLukJ3yn9boeHvYOjkhex3ePy6cCoJY0Awg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MzBfMjAg/MDAxNzgyODIzOTkxMDI5.SoxLKgy2HuwIXFDHWwGujV1DIor4vUAWJZ1hk-Uv5y8g.g7WE7brWbWf5JJBbQcEYbO8MNjnO77uSvSb9wS4qUtEg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/23/2313ea3c4b9a1da43b8b9235.webp" />
+<img src="https://img.sanjangboarder.com/posts/4f/4fbcbe74216647cedbd2a618.webp" />
 </div>
 
 Juvenile cutlassfish cutlassfish reel , outing !
@@ -77,7 +77,7 @@ Fishing gear fishing gear 7 cutlassfish , 80 .
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MzBfMjU1/MDAxNzgyODI0MDIwMDgw.WIY0B2M3hd8E8aDmnGKMUDRDdrirNmZM3cof_i3MFEgg.ayHaXUQ6yOgj_MbZgYFpfBACGejGp30iooe2T0sgzowg.PNG/SE-3d5a0802-96f8-462f-a320-1451a4feaa48.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ee/ee33db48edfb1eb4c91602db.webp" />
 </div>
 
 1~2 juvenile cutlassfish
@@ -88,7 +88,7 @@ Fishing gear fishing gear 7 cutlassfish , 80 .
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MzBfMTAg/MDAxNzgyODI0MDcwOTk3.TJ0halYCYVUzDisL7acjbkETjGI_Gpbbtn7BatCGjtUg.kwrZjgqJoei6l1Oh8-sce01qIgQnWodKt867Ld4Gnagg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/3b/3b7a70a97c16ec435a4e2519.webp" />
 </div>
 
 3. 2026 juvenile cutlassfish
@@ -101,7 +101,7 @@ Fishing gear fishing gear 7 cutlassfish , 80 .
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MzBfMjE3/MDAxNzgyODI0MTA1NTA1.fE_P44iFp4W7FvFnz9QcdVYSdioabmAIEYEqNGnCExkg.a3zUKdTv12y_Nxrfkqoa-YVcYgIyMpKNCmNxkF-Is2wg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d2/d2fe7982184f22da720afc7a.webp" />
 </div>
 
 Cutlassfish , juvenile cutlassfish fishing gear 7 18cm .
@@ -114,7 +114,7 @@ Cutlassfish fishing gear . , , .
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MzBfMTM1/MDAxNzgyODI0MDkyODMz.PmbyiPC_p5VnPrUlCClpK1EBU8495zRADxUkPBmToPEg.I-9zkdWl_FVL8e5uJdu5UqUA4Plx__JyK2QG1nj0X0Ig.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/0c/0cea79a0b8d7eb7a4f3b8f36.webp" />
 </div>
 
 Lure fishing juvenile cutlassfish 8 fishing gear .
@@ -122,7 +122,7 @@ Lure fishing juvenile cutlassfish 8 fishing gear .
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MzBfODIg/MDAxNzgyODI0MTE5NzIz.pvubxjJ4jCJHgTQ_dyyhJ9fxnzlSqUKvJ1pRdAzKyu4g.zATST7KZkj9kXLqkI7VAzK--CtOiGF6AHYqyAgRCDwgg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b7/b7c533102e960cd4cb62437f.webp" />
 </div>
 
 7 , 8 1 ! . 8 juvenile cutlassfish .

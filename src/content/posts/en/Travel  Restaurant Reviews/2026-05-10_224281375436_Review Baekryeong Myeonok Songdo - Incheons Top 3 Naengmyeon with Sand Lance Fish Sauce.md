@@ -5,7 +5,7 @@ category: "Travel & Restaurant Reviews"
 categoryNo: 35
 logNo: 224281375436
 source: "https://m.blog.naver.com/sanjangboarder/224281375436"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMjk4/MDAxNzc3OTU5MTA2OTI3.zmz7PGHSK3J-Dn4e-i3xEG9DBEE9EV6n8mPHNk6rusEg.dp6V0hrKGLp-NSITo-AhmgGP9_hJ-mb_8vwNoIVePjYg.JPEG/900_20260505_134732.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/05/05207d0468d8ae88648f51e9.webp"
 description: "Hello, this is SanjangBorder. I have been exploring top-rated restaurants, and searched for 'Incheon's Top 3 Naengmyeon' (Cold Buckwheat Noodles). Today, I review Baekryeong Myeonok's Songdo branch, located in Canal Walk Winter Pavilion. I share my thoughts on their unique naengmyeon enhanced with sand lance fish sauce, bossam, and mandu."
 lang: "en"
 ---
@@ -22,7 +22,7 @@ While their main branch is located in Jemuilpo rather than Songdo, the main shop
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMTc0/MDAxNzc3OTU5MTA3ODg5.CDzvNyGWjj-ybUtBhn3kncmgZzseI33yZys-kHrk0jMg.exgetMQFCbUwbEOdJILF9vIh0yKpTNC9qRvdzce-c_Ag.JPEG/900_20260505_141305.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/dd/ddf080e85d74980e4fb6b017.webp)
 
 ​
 
@@ -30,8 +30,8 @@ Songdo's Canal Walk has seen declining commercial activity over the years. Havin
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMjYx/MDAxNzc3OTU5MTA2OTgy.qsBvs1rEpGT9B4Hun8leHa1GwCvBa3IFurH6FItn-Vwg.Go_Z_ozwJq51bzeDsy9x37fktnGBbIHtgqyGIKpI68Ag.JPEG/900_20260505_141308.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMjk2/MDAxNzc3OTU5MTEwMjc4.0FP0fF845KS0abtwz-eVJ5_TC0y5bhjl849gby_rp50g.KCKuad9d6uMVRgW2byPTP7feoWQOms39Ng8H2O5mkSQg.JPEG/900_20260505_133346.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/73/739903ef66182b77c053a8ba.webp)
+![](https://img.sanjangboarder.com/posts/11/11453c090d2e2ab72dd8a6b3.webp)
 
 ​
 
@@ -39,8 +39,8 @@ While the entrance on the second floor is narrow, the interior of Baekryeong Mye
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMjA0/MDAxNzc3OTU5MTA5NDM5.sx6Zp74GRUAgZgxNuZer9FbySkIZ74u-4m8uV4Dsi6Ig.xKxWEItl--zXOTYzzGzuNoWC8UkqmEvFVTX5FV6gUWQg.JPEG/900_20260505_133352.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfNTkg/MDAxNzc3OTU5MTA3ODcy.UANLKOKy_2AmEqB0LMJeL4U9ORQd3ct1qcrwhwapEPwg.yaK9CQ3M-3kdU1FKBtElxVQUFw8DWFkG-gIGV-T7bEIg.JPEG/900_20260505_133356.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/7a/7a61abd5e3902c6a9a0803f1.webp)
+![](https://img.sanjangboarder.com/posts/33/33708cee2d62093cf323cda1.webp)
 
 ​
 
@@ -60,7 +60,7 @@ To complement the noodles, we also ordered bossam (boiled pork slices) and wang-
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMjYx/MDAxNzc3OTYyNzI3NzU4.5pzzjTlo4JP_LNnHW8N3dAMzBucZ-bKtOHydWLpEt6Ig.yaSyy3XanuYflRc0HTvzSjzX7L-t_WFaMsywfwyLsI4g.JPEG/SE-afe5aeea-4843-11f1-b572-217d84e1ea4d.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/98/98b17dce344c792614f070fb.webp)
 
 ​
 
@@ -72,8 +72,8 @@ I expected the kettle to hold hot seasoned broth (yuk-su), but it contained plai
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMjE1/MDAxNzc3OTU5MTA2OTc0.FT0rAh1zqI5LRQ5EQPAzIcueTpmQ5AZDb8IQi01L0sgg._7Ns6ZGOPiCEf70veQvx52UZNjnN9CbQJSnTqbcuMuAg.JPEG/900_20260505_133600.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMjk1/MDAxNzc3OTYyOTMwMjcy.lJLNBnUQfqtpMlMw3Y7b6aMv0Gn01qRsKqCqGh7bcZwg.tY4x5WRF9M0BNq98Cn8fuNie3ZKBCkDDrF8XsoDBGDog.JPEG/SE-afe9a68c-4843-11f1-b572-89815cd4dbb1.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/51/51bc43b59bff51d382995061.webp)
+![](https://img.sanjangboarder.com/posts/7b/7b821f4f29f8c94029980b33.webp)
 
 ​
 
@@ -81,7 +81,7 @@ The side dishes for the bossam pork include salted shrimp, seasoned soy sauce, a
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMjc3/MDAxNzc3OTU5MTA3ODA2.IjaZzLvhC6giNcg6StmKVNNP1JG1XcKH0X_RbM_y-QUg.ak2sRBgoy8nsUG1p7Iw6rX0puKHEWL2jCiVwfwU5Jfsg.JPEG/900_20260505_133818.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/1d/1d6a7b720f6ce1e7cc51a600.webp)
 
 ​
 
@@ -89,7 +89,7 @@ The bossam kimchi is a aged, sour style (mukeun-ji) that is clearly house-made a
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMTE2/MDAxNzc3OTU5MTExMjMz.9sLev_ARql29paJ2y2PJ8EGLOQuYk8jI1HF-wji5cnsg.D08rEm31vDHzx3Qbxx_3P1kcHajDyYAUhiCo4rhamHkg.JPEG/900_20260505_133819.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/12/122f2a0381ec60c39ce7c2ed.webp)
 
 ​
 
@@ -97,7 +97,7 @@ However, the standard pickled radish and altari radish served with the noodles t
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMjkx/MDAxNzc3OTU5MTEwMzU0.8i3I8wHmJ4ew-ma-NImG9kx0qoWct8D-PzepmpSKd4kg.5AkgUlychSgUYnRyLHk6lI7OylTJLA8-QY6UOC9LTXgg.JPEG/900_20260505_133826.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/18/18a13e93cdb7abb48ee8dea6.webp)
 
 ​
 
@@ -113,8 +113,8 @@ Pork belly delivers an ideal fat-to-meat ratio, making it hard to get wrong. The
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMTYy/MDAxNzc3OTYzMTA5Njc5.rdzaIf_c6Ap24aelhIbut6kTg4p7XtieLzy4xxcEickg.wq2Nb3mRGHqIeBYvoomoZtwjR_BwEupSiGjp4zncgq4g.JPEG/SE-aff0ab71-4843-11f1-b572-13ca377882d7.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMTI3/MDAxNzc3OTYzMTE5Mjkw.I9iqJSbQVwPnkIYgalum0E6mC1zn9vEa_EtaBIOkosUg.VFdHXLeozdTHHaTjOiH7UTIA_uSb8r2vFLo6DVnreSMg.JPEG/SE-aff195d2-4843-11f1-b572-3983fb20a550.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/58/5892beb3c793256afb48a406.webp)
+![](https://img.sanjangboarder.com/posts/d6/d6294ce5547cd01c5d8b4dd6.webp)
 
 ​
 
@@ -122,7 +122,7 @@ Wrapping the bossam pork in the aged kimchi tasted excellent.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMjUy/MDAxNzc3OTYzMTU0NzY1.TN5_zJUiJOVqdbuWirAXnrId2MPgWxBBd3QfJmWy-f0g.DnRVcBqjQ1hAqNlWmX-aYrgqOwlV2zgvcy6dFDriJT8g.JPEG/SE-aff391a3-4843-11f1-b572-6dd4f3b596c4.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/63/63949f821f2e6a52e3777c44.webp)
 
 ​
 
@@ -130,7 +130,7 @@ The wang-mandu did not taste house-made, appearing instead to be a commercial pr
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfODEg/MDAxNzc3OTYzMTc5OTY5.5JQUqtR_hOtyVjg83gnFecWu0k0P7LpnbZvQWmRt_n0g.NpNOnkIQNXk5Nzm1MQAhMQKk6K-AcAHndy419mfMqpog.JPEG/SE-aff4ca24-4843-11f1-b572-5771c8fd289d.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/2c/2cd929589cedb796e85520c3.webp)
 
 ​
 
@@ -150,7 +150,7 @@ The noodles are medium-width buckwheat noodles, rather than the thin, highly ela
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMjYy/MDAxNzc3OTYzMjc3MjE0.iq6ZCsCSZepCxv7w7ZzHrsu1xwI8HWnShL-rvQs6R38g.lNfEUJLWOulRTb4Ak0sWDDdgNFXIA_Yab8CQPnCgY_Mg.JPEG/SE-b0051dd7-4843-11f1-b572-4b1eef5e251f.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/b4/b4e6addbac09087e851542ce.webp)
 
 ​
 

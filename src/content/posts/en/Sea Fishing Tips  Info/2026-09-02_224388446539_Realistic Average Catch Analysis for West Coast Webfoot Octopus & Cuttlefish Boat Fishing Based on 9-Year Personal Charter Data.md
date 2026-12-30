@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 36
 logNo: 224388446539
 source: "https://m.blog.naver.com/sanjangboarder/224388446539"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfOTUg/MDAxNzg3NDYwNTgzMDA3.rAKy2XIiuPmdHRPDHxEySqp6WDFJDoFXc0gFylRoS0og.dGCVLL2PNu2C_8Y_UR5sPivBtegVZYBv3Z7wuMtae94g.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/88/88db190612c9129c130c605a.webp"
 description: "A comprehensive data analysis examining 9 years of personal West Coast webfoot octopus and cuttlefish boat charter logs, analyzing tide impact, weather penalties, and regional catch differences."
 lang: "en"
 ---
@@ -53,7 +53,7 @@ Analyzing my 48 charter trips using Google Gemini Notebook AI models revealed th
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfOTUg/MDAxNzg3NDYwNTgzMDA3.rAKy2XIiuPmdHRPDHxEySqp6WDFJDoFXc0gFylRoS0og.dGCVLL2PNu2C_8Y_UR5sPivBtegVZYBv3Z7wuMtae94g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/88/88db190612c9129c130c605a.webp" />
 </div>
 
 ​
@@ -63,7 +63,7 @@ Analyzing my 48 charter trips using Google Gemini Notebook AI models revealed th
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfMjUw/MDAxNzg3NDYwNjAwMTc1.drZJUeo-OVIq9JbAWyo7lpiah-Nz3UW8ezASV5ZbkIIg.W1sKeQlNJRxQa-9y98eWJDgec8l6SzszgVlGX6rcgz8g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c2/c23c88374df60a2790a42155.webp" />
 </div>
 
 ​

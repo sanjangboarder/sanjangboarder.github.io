@@ -5,7 +5,7 @@ category: "Metropolitan Fishing Reports"
 categoryNo: 3
 logNo: 224258348148
 source: "https://m.blog.naver.com/sanjangboarder/224258348148"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMjMy/MDAxNzc2NjQyMDYyNDU1.YEj9YgS8d-GnJP0BN_OtngJXlW6Q1ZODmv3buUNo4tAg.Jmz1MdZ7d5g7WgbB1dSj-5D73Q_TPR-r4LbRDO3wCIMg.JPEG/900_20260419_223113.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/6f/6f7de3a68b2c96ff80c85d0b.webp"
 description: "Hello, this is SanjangBorder. Today, I share my trip report from Seonjae Fishing Park Lure Zone's Mini Float Pond, targeting late-season rockfish and early red seabream. I cover tackle setups (Ali 3-300 rod, Stradic C3000), live shrimp baiting, and reef strategies."
 lang: "en"
 ---
@@ -31,7 +31,7 @@ This transition marks the start of red seabream season. Since I prefer rockfish 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMjQ5/MDAxNzc2NjQyMDYxNjg5.QhGsB91fPulf2tYu9ZMNr5LXgTlcFmgsI7FxNesSGXQg.2Pcdj0FQA8gOFM0fWzpdpxMoujHfbCmemT8OtjjeX6og.JPEG/900_20260419_153134.jpg?type=w800" alt="Aerator Setup in Car" />
+<img src="https://img.sanjangboarder.com/posts/f4/f4dab3d06a5c47fc191d9294.webp" alt="Aerator Setup in Car" />
 </div>
 
 ​
@@ -45,8 +45,8 @@ I checked in at the office; the head count at the pond was low.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfNiAg/MDAxNzc2NjQyNDYwODk0.60AaHHRPSXb3Hym2zqZA9DuBpeNMD4TbE7cZgYmTADAg.kxOk4aW6NuA0yTzMLyUvQgbPv_S8PB6bM8QWu9WEWaAg.JPEG/SE-31cb92c9-3c49-11f1-8486-a1a8a1a5eddf.jpg?type=w800" alt="Ticket Office" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfOSAg/MDAxNzc2NjQyNDcxOTMy.-_zsuBrrjMALnpbwaZwyTJ5DdecvNcPOt-Uat0Iatzog.duOr1ALb9FH9N9wuIPOQgZ9JC7e6exdOh8BnjQxq9fYg.JPEG/SE-31cc7d2a-3c49-11f1-8486-bd93b68b4615.jpg?type=w800" alt="Pond Map" />
+<img src="https://img.sanjangboarder.com/posts/99/99ba67c2754786ddd0b3edca.webp" alt="Ticket Office" />
+<img src="https://img.sanjangboarder.com/posts/25/25f1653d47071e46bf2749ef.webp" alt="Pond Map" />
 </div>
 
 ​
@@ -56,8 +56,8 @@ Before rigging, I walked around the Mini Pond. Anglers indicated that daytime ac
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfNzgg/MDAxNzc2NjQyMDY0NjAw.XcuUp2wktBzAGVsF8JB88t2FJkcVnELXQagjd-BcP8wg.5eUUGVQQcS-DWUAibv7XHjvrgXZA6AuWAzqtEcBHtQEg.JPEG/900_20260419_164652.jpg?type=w800" alt="Pond walk 1" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMTYg/MDAxNzc2NjQyMDY1MDQ4.GWG91P2l96cVdexQQOs9SkseNoKJxthE4d2ZZtlRunsg.Jiig6kBbRjuMN_gNBszP_cihctzr8WhKOExubJJziQwg.JPEG/900_20260419_164651.jpg?type=w800" alt="Pond walk 2" />
+<img src="https://img.sanjangboarder.com/posts/80/80d84f2314c2a7b64403d000.webp" alt="Pond walk 1" />
+<img src="https://img.sanjangboarder.com/posts/44/44d82a8706825a8121fb9de0.webp" alt="Pond walk 2" />
 </div>
 
 ​
@@ -67,8 +67,8 @@ My plan was to target patrolling rockfish. I monitored the water to spot migrati
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfNjkg/MDAxNzc2NjQyMDYxNjI0.q0HC8pppMB4eBb7uC44iZV5yaNynBHntdCkxu5rV6ZMg.g_pemfpBAdmiOMcdb1anY6OQaHJlRoaTnN7qGXbXYvgg.JPEG/900_20260419_164929.jpg?type=w800" alt="Pond walk 3" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMjgx/MDAxNzc2NjQyMDY0MTc3.IJajTMLt3OrqnASIoyhn8d24WSt556ZaOVsw3mJ6Me0g.QOJmQMU4TqRtKK5f_ts41xUgC23NflnFTzMo0VjWBKEg.JPEG/900_20260419_164927.jpg?type=w800" alt="Pond walk 4" />
+<img src="https://img.sanjangboarder.com/posts/53/53de6f20e357fd9f822a0696.webp" alt="Pond walk 3" />
+<img src="https://img.sanjangboarder.com/posts/89/8979ff40b6c61d6051b014a2.webp" alt="Pond walk 4" />
 </div>
 
 ​
@@ -78,8 +78,8 @@ In the Mini Pond, the area around Net Cage No. 1 is a preferred spot. I set up m
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfODIg/MDAxNzc2NjQyMDY3MjUx._H0-9jALpRmD9gqHkFt9mcI7oTVkMDpDCZV3HCRLA5cg.daXHsgF9tUv58ijOWIqJP9OIcZoED03j0dM-dmgdGnsg.JPEG/900_20260419_172656.jpg?type=w800" alt="Net Cage 1 View" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMjg5/MDAxNzc2NjQyMDYxNjI0.KneFg9Kgi-egVzChG13-6_cldFbTN-Xfo1cr5IxxiqEg.lEjGKCVoiKTMipGw3aYBX4tRlClZ3hKJ8PkZoHgxrU4g.JPEG/900_20260419_172658.jpg?type=w800" alt="Rigging Setup" />
+<img src="https://img.sanjangboarder.com/posts/85/85dfb5000e1ee03ffed7dd4d.webp" alt="Net Cage 1 View" />
+<img src="https://img.sanjangboarder.com/posts/5a/5a118c4647b7e4f97f9b4f71.webp" alt="Rigging Setup" />
 </div>
 
 ​
@@ -109,7 +109,7 @@ I spooled a ZISS Vertical Size 2.0 float. The high stem tip remains visible duri
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMjY1/MDAxNzc2NjQyMDY3Mzkx.q2Narw4ES_GFanyNCWopsXHL1uvDoFbpVGG0y_VOofYg.Fy71DtrTromBxdxfjoNnmxnw9B5WSnM7E9uxdrNz6LMg.JPEG/900_20260419_172700.jpg?type=w800" alt="ZISS Vertical Float Rigged" />
+<img src="https://img.sanjangboarder.com/posts/ed/ed376377c05112573c40315e.webp" alt="ZISS Vertical Float Rigged" />
 </div>
 
 ​
@@ -123,8 +123,8 @@ Live shrimp require water temperatures above 14°C to remain active, and they su
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMzMg/MDAxNzc2NjQyMDY2MDA4.SLFKCCBvfXUEObO0Li7Rxjvo8fd3T36XJVrQRhY1_Egg.MljQDmGX_wOtNa1foNGft6lALFehzqLjnj9e0-7dOtIg.JPEG/900_20260419_174020.jpg?type=w800" alt="Live Shrimp Container" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMTE0/MDAxNzc2NjQyMDY1MjM4.0KKDgjlVmlPtHTU_6Mf-cM5nk2aTb32nCLG6ZNw9SxUg.aojeulaPDvGTxCJ8yBFf_5NMFupyCu5FhVdMuDbfui8g.JPEG/900_20260419_174022.jpg?type=w800" alt="Shrimp Scoop Net" />
+<img src="https://img.sanjangboarder.com/posts/87/87d24ea19ac8ac7fe2954b7b.webp" alt="Live Shrimp Container" />
+<img src="https://img.sanjangboarder.com/posts/56/565de3d7bfa9526f00421d12.webp" alt="Shrimp Scoop Net" />
 </div>
 
 ​
@@ -138,7 +138,7 @@ Anglers reported that short pitching casts had produced no daytime activity, wit
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMjY0/MDAxNzc2NjQyMDY0Mzk0.O6_nUJis_QEE_wwUw9C1nd-F41pilhhn7mDBblYlEsog.lP3-ktQgjx8rG1pEa6h6Efpb4p2TtHELWg9k3Lokx7gg.JPEG/900_20260419_174346.jpg?type=w800" alt="Float cast near Net Cage" />
+<img src="https://img.sanjangboarder.com/posts/37/373c075f48081c940ba35362.webp" alt="Float cast near Net Cage" />
 </div>
 
 ​
@@ -148,7 +148,7 @@ After fishing both sides of the net cage without results, I took a break for din
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMTc1/MDAxNzc2NjQzNDIwNjQ2.WzZ6GAAKgx1Wai5McmNbOhqzOKSVN6UtNpoh0eQwZr0g.0l9oNSTWzhntIQF7jhguIRVCYTe-839nC3q_M7aSc58g.JPEG/SE-31e27636-3c49-11f1-8486-0fce5db51d23.jpg?type=w800" alt="Ramen Break" />
+<img src="https://img.sanjangboarder.com/posts/45/450a1d2090453c4e2bb9dca0.webp" alt="Ramen Break" />
 </div>
 
 ​
@@ -158,8 +158,8 @@ Casting from Net Cage No. 1 toward Bungalows S2, S3, and S4 while retrieving the
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMTUx/MDAxNzc2NjQyMDY1Mzgx.O_npJywt_JimHUTxy4msWtp6asB9I7g2rSz7GEWN--0g.k6_AagQ-Fjxfy3A7nq-_fhSgaUg6LiUKNbeMu7JRxAYg.JPEG/900_20260419_181747.jpg?type=w800" alt="Evening Sky over Pond" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMTQ4/MDAxNzc2NjQyMDY2MjUw.OFc2BhVe-eIxK-v1uVJxIIucoLEtb3GkVhS5N0MSsXQg.645EDZzqLDtS8j0A4R7y911wQ17qcwqa1dJTtVdE6lAg.JPEG/900_20260419_181746.jpg?type=w800" alt="Casting toward Reefs" />
+<img src="https://img.sanjangboarder.com/posts/24/24635a2b5b53a0674b49e0a5.webp" alt="Evening Sky over Pond" />
+<img src="https://img.sanjangboarder.com/posts/32/3289d932f676da6e25c696ed.webp" alt="Casting toward Reefs" />
 </div>
 
 ​
@@ -169,7 +169,7 @@ At Artificial Reef No. 2, I experienced a bite that took the shrimp. The active 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMjQ4/MDAxNzc2NjQzNTE3MjEw.aw-LxDBugvfgHe9r2Fd4Fcy5Aetl8uahzg96GTthvFwg.9BbGlekDW4L8ZkbiVizqNviw7Fswa9IGbH7fn94OK3Ig.JPEG/SE-31e55c69-3c49-11f1-8486-f51dc4d79277.jpg?type=w800" alt="Red Seabream Catch 40cm" />
+<img src="https://img.sanjangboarder.com/posts/88/8890410bf3bb38d5cf778b1e.webp" alt="Red Seabream Catch 40cm" />
 </div>
 
 ​
@@ -179,7 +179,7 @@ I targeted the remaining reef lines near the bridge without drawing a response, 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfNzAg/MDAxNzc2NjQyMDYyMzg2.CYv_ZpfAzh8Lmz_C-je4nnLhD1EyhhL4PR2DYAikueMg.cbOGvLj0IaS7pd9D42_V7m1kqGyump8o10lMz8oLoLcg.JPEG/900_20260419_195834.jpg?type=w800" alt="Night Pond View" />
+<img src="https://img.sanjangboarder.com/posts/4e/4e2942fa12ae4eb44b5c767c.webp" alt="Night Pond View" />
 </div>
 
 ​
@@ -199,7 +199,7 @@ The night stocking took place at 9:00 PM. Although I scheduled this Sunday trip 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMTI4/MDAxNzc2NjQyMDYzNzYw.sJufhm_gdV21kgqsOScIrFKmp-JlItOr1rsKLhVt1UUg.e4pqzmcnPl36dQCDwL69HyNS24QvDS11K0kvf7r0H64g.JPEG/900_20260419_205328.jpg?type=w800" alt="Night Float Visibility" />
+<img src="https://img.sanjangboarder.com/posts/1f/1f5b9d5f27e0a4d9bcfa77fd.webp" alt="Night Float Visibility" />
 </div>
 
 ​
@@ -214,7 +214,7 @@ The fish bit at depths between 1.0m and 2.0m. While local reports indicated a st
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfNjUg/MDAxNzc2NjQyMDYy│ODM2.d1YArLtTimv4-n1mhgqm-xpp9Mgis_IKhkfHV9Xm5RYg.O0mZ--ueentBVEyAqi7kMzBoBrT1C1BtWBHqudfL2usg.JPEG/900_20260419_214150.jpg?type=w800" alt="Landed Seabream" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfNTYg/MDAxNzc2NjQyMDY3MDE5.kWvaT5t6J9ypiVDiGgjlj0A_d-ytROfPzii4O3-pllkg.KXtfD7eazCtM46gQT_rO5V4D2o488XpZrNoFaoZFRr8g.JPEG/900_20260419_220432.jpg?type=w800" alt="Landed Rockfish" />
+<img src="https://img.sanjangboarder.com/posts/29/29fdb655a0fa462f75698c0b.webp" alt="Landed Rockfish" />
 </div>
 
 ​
@@ -224,7 +224,7 @@ With multiple anglers present, I remained at Net Cage No. 1. I secured a baselin
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMjU3/MDAxNzc2NjQzOTA1MTQ0.0NHOzyNo77GWPg_Itz5d3yeVhSS-I7cZiUhyunYN9HUg.D65EfLbc-p3O9rJY-pRDUkpv5w2Yb4p7YS6OVDcBKC0g.JPEG/SE-df35309f-3c49-11f1-8486-15d552af29a3.jpg?type=w800" alt="Bite Spots Map" />
+<img src="https://img.sanjangboarder.com/posts/a4/a49d1b46714b5d785cf4264f.webp" alt="Bite Spots Map" />
 </div>
 
 ​
@@ -234,8 +234,8 @@ I ended the session around 10:30 PM to prepare for work the next day. I secured 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfNTMg/MDAxNzc2NjQyMDYzNTk4.-6bVHtc2J0dbWnrKL6DtGrIF5hW1Vf7mB8Bz_hdAmMcg.aHipviAkjahmkTNYpA-ox5WINFJVIl_hnhsKBQG0P-Yg.JPEG/900_20260419_222437.jpg?type=w800" alt="Fish in Keeper net 1" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMTYx/MDAxNzc2NjQyMDY1NjA1.YXcw5iPnP5udQf9CIUs1A1mVcaCGG7XVBIo2-pi2nUgg.CVAv8BFgQe68RGCsaPdBKpltQsjcowbsKWpUqYL4Vbgg.JPEG/900_20260419_222905.jpg?type=w800" alt="Fish in Keeper net 2" />
+<img src="https://img.sanjangboarder.com/posts/b3/b3a6355767403239acc4327d.webp" alt="Fish in Keeper net 1" />
+<img src="https://img.sanjangboarder.com/posts/f5/f54d3527d8a1bdd3c3304f3a.webp" alt="Fish in Keeper net 2" />
 </div>
 
 ​
@@ -245,7 +245,7 @@ The final count was two red seabream and three rockfish. With optimal positionin
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMjMy/MDAxNzc2NjQyMDYyNDU1.YEj9YgS8d-GnJP0BN_OtngJXlW6Q1ZODmv3buUNo4tAg.Jmz1MdZ7d5g7WgbB1dSj-5D73Q_TPR-r4LbRDO3wCIMg.JPEG/900_20260419_223113.jpg?type=w800" alt="Final Catch Display" />
+<img src="https://img.sanjangboarder.com/posts/6f/6f7de3a68b2c96ff80c85d0b.webp" alt="Final Catch Display" />
 </div>
 
 ​

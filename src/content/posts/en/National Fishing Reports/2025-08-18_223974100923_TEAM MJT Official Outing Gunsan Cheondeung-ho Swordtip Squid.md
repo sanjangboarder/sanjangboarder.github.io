@@ -5,7 +5,7 @@ category: "National Fishing Reports"
 categoryNo: 17
 logNo: 223974100923
 source: "https://m.blog.naver.com/sanjangboarder/223974100923"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA4MTdfNTEg/MDAxNzU1NDM1NzU5NTQ2.9IjRyQBmTT0MfHs9ffOxiSsl-nVMgu0zXMyXmTHtVq8g.xIGVkT6o76roelKkSl8JG48mbbujK9ytVMNmVGnsZyAg.JPEG/900%A3%DF20250816%A3%DF132015.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/34/3469307064b8fa01ff911f8d.webp"
 description: "A group fishing outing report with TEAM MJT aboard Cheondeung-ho at Gunsan Port, targeting swordtip squid in mid-August 2025."
 lang: "en"
 ---

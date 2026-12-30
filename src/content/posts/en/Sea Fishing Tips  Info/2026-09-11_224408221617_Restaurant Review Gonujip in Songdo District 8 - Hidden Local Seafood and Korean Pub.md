@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 36
 logNo: 224408221617
 source: "https://m.blog.naver.com/sanjangboarder/224408221617"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjRfMTY1/MDAxNzg3NTQyNDQ0MjU1.SgMluLeRnRMqkQd8piFAsQlB7yoEhAyLHpUEpg30ZbQg.1SasgmvLmYkzoiMBlIfWgBuOmrJrR2X2GQt9_LPfApEg.JPEG/SE-67a76f88-9eed-11f1-a595-ab9df0df122d.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/8f/8fc476a22f84d1b18eae29d6.webp"
 description: "An authentic dining review of Gonujip in Songdo District 8, featuring fresh seasonal seafood platters, sea squirts, boiled pork bossam, and house complimentary side dishes."
 lang: "en"
 ---
@@ -31,7 +31,7 @@ The moment you sit down, an impressive spread of complimentary welcome dishes ar
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfMTQ4/MDAxNzg3NDg3NzkxNDY5.5dwMCM5C97a-Ca6AJJHa9b2dkGcn9FXGIMrZjP4vIqYg.W27TmzCkoKVAAdSoN0YHfD3ksCRscS9D-56-0tXD_HUg.JPEG/900_20260821_183901.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/e1/e111fcb15e46f4777c7f955c.webp" />
 </div>
 
 ​
@@ -41,7 +41,7 @@ The clear beef radish soup sets a high standard right away—savory, deeply flav
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfMjMy/MDAxNzg3NDg3NzkyMTIz.ZXFUtlKM25kyFtaPBPVPFRDRGj-WzDetKonQ6rNqSLQg.pD_wlU2958UwG1hiC9QkMsWKU72-WpOZoO1p2bAHvDsg.JPEG/900_20260821_183903.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/7f/7fb2bb32ff35126a3d9cc306.webp" />
 </div>
 
 ​
@@ -51,7 +51,7 @@ Between the savory sea snails and fresh cucumber salad, you could easily empty a
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfMjQ2/MDAxNzg3NDg3NzkzMjQ0.PSHSqByrJtD8Dvqqm0nkCfIQ0lgKzwdz0D4zCiJ2QN0g.EzqOCCUUd9LtHMjoV_7F892-6g2YMsfL335JtzkLPbYg.JPEG/900_20260821_183906.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/59/59dd14e9f063886ee8a6168f.webp" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfMTM0/MDAxNzg7NDg3NzkyODMw.wOqAWX-dk6x8w3kzUPfohxovaIpdprdrNeR-ixVILHog.Bvr3DqQmk7rTAjNYebPdeBV95vnEmLwNy75t7lccFYQg.JPEG/900_20260821_183904.jpg?type=w800" />
 </div>
 

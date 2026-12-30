@@ -27,7 +27,7 @@ As readers of my gear reviews know, I have always had a strong interest in ultra
 Last year, sub-40g rods made their initial debut. Entering 2026, several manufacturers introduced brand-new, remarkably lightweight rods specifically engineered for webfoot octopus and cuttlefish boat fishing.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfMjE5/MDAxNzg0OTc0NzU4OTM4.1DSggsW-CT0Dbo_Vbs1dA1vZzHk5F316l1_x_WhiByAg.GUOaMMooMwjv5WQCeXU5l3GtvqPC0o_oUiPv4V-UxRwg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/63/63c2075df6ee7e224605c738.webp" />
 </div>
 
 While multiple ultra-lightweight options exist in 2026, most come from specialized mid-to-small manufacturers rather than mainstream major brands. All the featured rods share one key feature: **titanium metal tips**. Here is a breakdown ordered by price point.
@@ -45,7 +45,7 @@ The Oslo 39g was among the first models to break the 40g threshold. Oslo excels 
 🔗 [Oslo Ultra-Lightweight Webfoot Octopus & Cuttlefish Rod 39g Review](https://blog.naver.com/sanjangboarder/224082146873)
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfMTg2/MDAxNzg0OTM1MDg0MjAx.o1WWF2DA5XY7--1tndoVvzDipeAbfl0tlNyxSJICarkg.tyj6s1LkwJhlOXQbN4o2RAQF4vaZrXH7_3xh5bHWjzIg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/00/0024114e86210ae3df8fd56d.webp" />
 </div>
 
 Originally available only in an 8:2 action, Oslo introduced a fast 9:1 action model (39gH) for 2026, which is a welcome addition.
@@ -55,13 +55,13 @@ Originally available only in an 8:2 action, Oslo introduced a fast 9:1 action mo
 **2. Blue & Fish Idaco OC 150 37g (~199,000 KRW)**
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfMjYx/MDAxNzg0OTM1NTg1MDI3.X3SOEIiMtlJHoM24jCRf6xRvvDNS-9tsR2xBrZtJIj4g.9Pm092aJo2Kr5JU5HRjl213VNdbBKYO9cJNzNdRoLw4g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/fd/fd4a4dca41b6f1abc0615963.webp" />
 </div>
 
 The Idaco OC 150 offers impressive specifications at a lower price point than Oslo. The blank uses Toray T1100G and 40-ton carbon fiber paired with Fuji guides. It features a crisp 9:1 action and includes a dedicated hard rod case.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfMjE0/MDAxNzg0OTM1NDM3NzA4.63_TOwvmREyB5V9pmZlS9QHnt0HpB8Ct3z5kUV14Ldog.husby0jAGAsJeMjvyg3zsZt0B0hc51-cfbsEBQSd4Zsg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/79/79f006102e8707c7ff5d072e.webp" />
 </div>
 
 ---
@@ -69,13 +69,13 @@ The Idaco OC 150 offers impressive specifications at a lower price point than Os
 **3. Kuroshio Sword of September 1-Piece 37g (~143,000 KRW)**
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfNDAg/MDAxNzg0OTM1ODkxMDEw.YcUP1FMOPtWCS0gUT8BzKCTqFKRrtuSuOd9XChVEXa0g.QgU9358IKBhKjfm2gMo5HlJu9ErD8YUJYGvoNVE4UwIg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/7a/7ae8d9391a0d1bc5020a1e27.webp" />
 </div>
 
 The Kuroshio rod utilizes M40X carbon fiber, offering the highest strength-to-weight rating among domestic Korean offerings at a competitive price. It uses an 8:2 action and LS Zirconium guides.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfMjQ0/MDAxNzg0OTM1ODQ4Mzg1.fDjFxJ5TuEEMnc1rbMEekiDpcPjFmPc4uNtPfy4Ruxsg.2-z5xwSQW6daQHkDJsTm5VheZ_BfyZ2n7g0HQv_UofEg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/09/09dc995afaee326a058740a2.webp" />
 </div>
 
 Notably, Kuroshio also offers a 2-piece model weighing just 40g (154,000 KRW), solving the portability challenge of 150cm 1-piece rods.
@@ -85,13 +85,13 @@ Notably, Kuroshio also offers a 2-piece model weighing just 40g (154,000 KRW), s
 **4. Leydun Eustass L150 37g (~$40 / ~50,000 KRW)**
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfOTMg/MDAxNzg0OTM1OTMxNjE1._RcoSNJ_bBInUgUdj3cxX26zR21J4j9V-AVW1sznKg8g.InA-dar33TsQURaHBaY26HUNu7pjW2kcVCt3o5gQq_Ug.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/7b/7bb6ec69823d87358c1c1cf8.webp" />
 </div>
 
 Available via AliExpress, the Leydun Eustass L150 offers remarkable budget performance. The manufacturer advertises Fuji guides, a titanium metal tip, and T1100G carbon fiber at a fraction of domestic prices.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfMjA%3D/MDAxNzg0OTM1OTQ0MzAy.A-ty-kMz8LdfbEFIAfA3RnK0i7Ko1uxjSoepRqp3VJUg.HVL-69Svx3TNga2F0OTJV3ixhqFjUSGthNdoCgvqHV0g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/5e/5ef146ade64c5b44831eb192.webp" />
 </div>
 
 ---

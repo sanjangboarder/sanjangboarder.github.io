@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224399344861
 source: "https://m.blog.naver.com/sanjangboarder/224399344861"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfMjE1/MDAxNzg4MDA1ODI4NDU1.FwWJGPWfWguyJDJn5SQs8ETwu9qvzAJM4ZyhbgQuOpwg.5FgMqtBCXJmItOKAHW2Eul_p-bvWfnKPGAIIAJVmU1og.JPEG/SE-87943049-a39b-11f1-9ce5-9154177a0fe6.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/76/76f31a88249c121e7524b172.webp"
 description: "A comprehensive review and measurement analysis of the JS Company 2026 Liberty Ocean S179ML boat spinning casting rod, weighing just 83.6g with optimal balance for onboard casting."
 lang: "en"
 ---
@@ -35,8 +35,8 @@ While sharing similar power characteristics to standard ML inshore lure rods, it
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfMjE1/MDAxNzg4MDA1ODI4NDU1.FwWJGPWfWguyJDJn5SQs8ETwu9qvzAJM4ZyhbgQuOpwg.5FgMqtBCXJmItOKAHW2Eul_p-bvWfnKPGAIIAJVmU1og.JPEG/SE-87943049-a39b-11f1-9ce5-9154177a0fe6.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfMjU0/MDAxNzg4MDA1ODE4Mjgw.pQJ4bDxtjS-uWNeQUqieu4uBTFxmc3D3NCmIcivEBmsg.PLBGXU7S867Qt4AHv7z1s3mZ1tthV6hTeQk4i6bfQ5wg.JPEG/SE-8796050a-a39b-11f1-9ce5-994a1fa3c71d.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/76/76f31a88249c121e7524b172.webp" />
+<img src="https://img.sanjangboarder.com/posts/a2/a20b0c396ca7eaab0ca481ba.webp" />
 </div>
 
 ​
@@ -46,7 +46,7 @@ Measuring individual sections and assembled length:
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfNyAg/MDAxNzg4MDA1Nzg1NDcy.TycasdYQJsBKCqzbt6MjZRjzYs9iZ8oVuACd1ip8BFkg.fxC2MimZuUZVV2QzRiYq11aM_JyBaLWBABN-mcN1Yk4g.JPEG/SE-8799877c-a39b-11f1-9ce5-051c0db362eb.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/bd/bd633436e7f372c134e35e90.webp" />
 </div>
 
 ​
@@ -58,9 +58,9 @@ Measuring individual sections and assembled length:
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfMTUg/MDAxNzg4MDA1NzQ3MDEx.s5hBofm3ZikgWMVbrg32bcWG9y35CrJHinC8kWeMNbMg.4_3SK4rBcJDH5uc4yLpavY09UFrX774QG-vyTsJQg30g.JPEG/SE-879ae70d-a39b-11f1-9ce5-f756afac2eed.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfNzMg/MDAxNzg4MDA1NzcwOTQz.YJZn-1ugb8CgbrIblVhVbhxVXEiCymmQi5d2LEst8Iog.h4_1danRjwbUhA5spY1GRvlW6--8U6IWO-56bMJXLV4g.JPEG/SE-bfa98b63-a2c1-470f-b883-7c3ebb8ca4af.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfMTk4/MDAxNzg4MDA1NzU3NDYy.bmJ2Pm8U6E-dMQy2TsbEbi6mHodJ8ErqTJH1Fe9kYa4g.GfUI5QOVremAQn_bU7iiYzP87w2vt0ojdsc_1rsxY3kg.JPEG/SE-879d580f-a39b-11f1-9ce5-f5703ddd0193.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c7/c787fdbf7849b3c72e07dae2.webp" />
+<img src="https://img.sanjangboarder.com/posts/a6/a61cee44a8773bdb4985b332.webp" />
+<img src="https://img.sanjangboarder.com/posts/c0/c0fe103a177d577550bbe3d0.webp" />
 </div>
 
 ​
@@ -70,8 +70,8 @@ Digital caliper measurements showed a **tip diameter of 1.631 mm** and a **butt 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfMjcx/MDAxNzg4MDA1NzExMzY0.SylxFPjyyRj4D7xIhsHujXPrLgwixU4Q2gfJh7Z47YUg.tI9bFy_oFKxYJK6JD81YOMCg2SL9wj_lkawMQ2cWhtwg.JPEG/SE-879f2bd1-a39b-11f1-9ce5-795147e2b2ca.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfMTAg/MDAxNzg4MDA1NzEwNzM1.t50mxeUa4pTfFQ5uZH_Qj26dtK8YLm1nUwCoagu-wYUg.qqRmssOnDtZ_RJNhQW6EoTccsceLBprGqzN1e8Bv7jwg.JPEG/SE-879e4170-a39b-11f1-9ce5-83e399953869.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d5/d5e5891a471bcf201780be64.webp" />
+<img src="https://img.sanjangboarder.com/posts/0e/0e8a1fa394f527689d9ff293.webp" />
 </div>
 
 ---
@@ -85,7 +85,7 @@ Given the short rear grip and rearward reel seat placement, I initially wondered
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfMjU3/MDAxNzg4MDA1NjkzNDc4.0kt_Lobv0u62LJLRAlSu4B_oXIMQAjGaYIDlxomLNuYg.W8Xp_8rmZyk3EyX1imraDIJoJhCniJxurGkFFr-eGFog.JPEG/SE-893b9e70-a39b-11f1-9ce5-013655175680.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c1/c126f1b471cf83bab3e294df.webp" />
 </div>
 
 ​
@@ -95,7 +95,7 @@ Once paired with a spinning reel, the balance point rests directly on the reel f
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDNfMTg5/MDAxNzg4MzkyNTczNDA5.dBaJ1fywneTldlVN7wiNWpcQqbYzAIcq24bahQJ-Wxsg.7DOuUXhpmsscE9zqAZipUb7KwevYFrb1ZLzTyq1XVEMg.JPEG/SE-893a8cff-a39b-11f1-9ce5-354b8abc93e2.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/63/63557488702246731407c4b2.webp" />
 </div>
 
 ---
@@ -109,8 +109,8 @@ According to manufacturer load tests, the blank bends with a smooth progressive 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfMjI0/MDAxNzg4MDA1NTc1Nzk3.evQiu58Je7i6Jf0kqQKIzVyb0AqZyVyxVui3HQxO6k8g.XsZa6orL4LhBJpITmubeKKYOGbyDbtJPYW4pXdLhYnAg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfNTgg/MDAxNzg4MDA1NTg2MTg1.ajCQFSVVl7u44K-2r8wchvkweipHMXoHvWknvl5wpn4g.MAQoSCsHqGRj8l76kGygn0oavHM8DDrwd-4vbyDFJk0g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b0/b02fd0e2d447b1227733accb.webp" />
+<img src="https://img.sanjangboarder.com/posts/d2/d2d887546de5a84af09ceedc.webp" />
 </div>
 
 ​
@@ -120,9 +120,9 @@ Manually flexing the rod confirms an ML to M inshore feel. With the manufacturer
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfMTEz/MDAxNzg4MDAyMzgzMDgy._M5QQfayC7NqbHB0623n3YXrCagOUE0IbAlkVD3xIjQg.3fGm2slkn6ip3KyVDuDqAnWn1LmQCh2HRHq2EI_AL4Ug.JPEG/900_20260829_190136.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfMjY1/MDAxNzg4MDAyMzkyMTIy.AKFiSDTxBpl0bMxAzRdwrMdSvFX2RnsE5By0i4APzbcg.pAidksdhMyhPIdtQ3FlIns72WHkvjyUgjLwssVRnxyEg.JPEG/900_20260829_190138.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfMTAx/MDAxNzg4MDAyMzkwNTM0.016o9D8S2kMn1woJubD4VYGQ9hizud1xyWA4IJC60rsg.Gf0C2JT58G5ZYjCshwJnHB8cJKWNkYir5Z9RuDCqXHQg.JPEG/900_20260829_190144.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/6c/6c1e21ab05e970fadddad91f.webp" />
+<img src="https://img.sanjangboarder.com/posts/2d/2d5fe0872cb6b0fb832cb4f2.webp" />
+<img src="https://img.sanjangboarder.com/posts/de/de525234ab839981c3f3bd7a.webp" />
 </div>
 
 ​
@@ -132,9 +132,9 @@ Pairing it with a matte black spinning reel creates a sleek, cohesive aesthetic 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfMiAg/MDAxNzg4MDA1NjYwMjU4.hSXraX_bXprE8XlZX3TbyI_ET_9nLjzbvKG-PyzdWukg.CKEt6b_H4vn-OrsuKNFCMXBl4X_JWCXWaOiQBjo1UD4g.JPEG/SE-87a74229-a39b-11f1-9ce5-c59f0776a4c6.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfOTIg/MDAxNzg4MDA1NjYwOTY1.GZhiaqK6DK8_fIavObg8RH-SbME1HpOV-kwcfKGcbLQg.p35rnLiu9OOB506S1S3QmmS-b9CFgShKHXHlE5O3p_wg.JPEG/SE-87a3bfb5-a39b-11f1-9ce5-9385007bfca8.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjlfODAg/MDAxNzg4MDA1NjU5NzAw.igagf8ErbstIVykUFIq0ivpw3EHE4VutZ9_A7d21YJwg.e0BLpP38Es8frlUP2KKa30XLXwsh42lBxyM53JvFP9Yg.JPEG/SE-87a67ed8-a39b-11f1-9ce5-6b10e8d80dc4.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/27/27ad9b745403a344d2689610.webp" />
+<img src="https://img.sanjangboarder.com/posts/de/de53010dc7b390e53428f434.webp" />
+<img src="https://img.sanjangboarder.com/posts/42/429bcc255c279b5028a76495.webp" />
 </div>
 
 ---

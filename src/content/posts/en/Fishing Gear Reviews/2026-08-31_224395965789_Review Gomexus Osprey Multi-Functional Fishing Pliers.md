@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224395965789
 source: "https://m.blog.naver.com/sanjangboarder/224395965789"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MzFfMjEz/MDAxNzg4MTQ5ODY0NDY3.17IdidTjFLeN9v21-ykhuOHyZbQbRMD72qSSNBGVU1Qg.Z0xJNYDp2kzBHAUQiSs5wXaWu_UWsAQaRycZwsHr8wIg.JPEG/SE-464f16d8-a28e-11f1-861f-65328d42e387.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/05/0523f06b114f087b860fd2a6.webp"
 description: "An authentic hands-on review of Gomexus Osprey Multi-Functional Fishing Pliers, featuring 316 Marine Grade Stainless Steel, replaceable Titanium braid cutters, and #1-#5 split ring jaws."
 lang: "en"
 ---
@@ -31,7 +31,7 @@ The rotating circular joint adopts **316 Marine Grade Stainless Steel**, while t
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MzFfMTc1/MDAxNzg4MTQ5MzEzNjAz.M6HKuV3AwqPO4Dx3czkeewTblpICy4bNve8Uswg5efMg.HCQxgwPX0hna48s0e5oPyqQddeaKldXsjYzvxd2PNm4g.JPEG/SE-46418235-a28e-11f1-861f-fd941fafa04b.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/63/63bc97f09291a420a9ee0d71.webp" />
 </div>
 
 ​

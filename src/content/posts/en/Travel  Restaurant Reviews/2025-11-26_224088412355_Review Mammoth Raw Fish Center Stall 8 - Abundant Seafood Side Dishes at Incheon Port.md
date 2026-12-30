@@ -5,7 +5,7 @@ category: "Travel & Restaurant Reviews"
 categoryNo: 35
 logNo: 224088412355
 source: "https://m.blog.naver.com/sanjangboarder/224088412355"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTExMjVfMjU1/MDAxNzY0MDQ2NDAxMDQz.xy004o3KPz-8KqfFlpTB77DzJVxiQUf5dii988A0hvog.NY1nDcryn_HJY0GlZdHg8BxUU80BqtswnK8aO2an4n4g.JPEG/900%A3%DF20251121%A3%DF191433.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/97/9777bf86439d8f426f0335b1.webp"
 description: "Hello, this is SanjangBorder. Today, I review Mammoth Raw Fish Center Stall 8 at Incheon Yeonan Pier, a venue noted for its extensive and fresh seafood side dishes."
 lang: "en"
 ---
@@ -27,7 +27,7 @@ I visited on a Friday evening. Despite the limited public transit access, the ce
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMjMz/MDAxNzYzOTUxNDYyMTM5.IRGxfTtw1Kz6nWEY1vaCybWEoJSE2yEA_HVpC8MNTdEg.6ZwkvVbzkLTDPBr8oYOzbf3hmMafRqF3cka76bsgrtIg.JPEG/900%EF%BC%BF20251121%EF%BC%BF195537.jpg?type=w800" alt="Mammoth Raw Fish Center exterior view" />
+<img src="https://img.sanjangboarder.com/posts/72/72dd8d348d9c96d9dfe692f4.webp" alt="Mammoth Raw Fish Center exterior view" />
 </div>
 
 ​
@@ -37,8 +37,8 @@ The interior layout features individual stalls equipped with their own live fish
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMjQg/MDAxNzYzOTUxNDY1ODQ2.BJrp9G5uktWJqPaqubys2Plh9IqbJxaratpq4RSmcJ8g.bFMno7LxDsoIk8A3RAKxtpuVvJMrxWYrZwO1c3Ijs-Qg.JPEG/900%EF%BC%BF20251121%EF%BC%BF190133.jpg?type=w800" alt="Interior live fish tank setup" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfNTcg/MDAxNzYzOTUxNDY3MjU5.kAK8NxRXD3wfU_ot82QzgXxSlVf0VaYmlGYkhUISKIUg.kmhbLd1Og_flz3dYqwvpwEgKg7ks8EdPJkG9Jy2-5JIg.JPEG/900%EF%BC%BF20251121%EF%BC%BF190131.jpg?type=w800" alt="Dining table area inside stall" />
+<img src="https://img.sanjangboarder.com/posts/8a/8a63b93c02e3e7e3f85d4c85.webp" alt="Interior live fish tank setup" />
+<img src="https://img.sanjangboarder.com/posts/66/6651940353f89edd1b959a66.webp" alt="Dining table area inside stall" />
 </div>
 
 ​
@@ -48,7 +48,7 @@ Our party of four ordered the **Assorted Raw Fish for 4 people**. The assorted p
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMjc2/MDAxNzYzOTUxNDY0MjQ4.V4vdmawq020RsHYoFX75249d8MzUPAxh3EMHCi_SYXgg.lU9LRPTIiw2s6zRssfmOqjqSrnHKpRSwNUYuyjKefR4g.JPEG/900%EF%BC%BF20251121%EF%BC%BF205403.jpg?type=w800" alt="Stall 8 menu board prices" />
+<img src="https://img.sanjangboarder.com/posts/a5/a58757f515d0f29160864a2f.webp" alt="Stall 8 menu board prices" />
 </div>
 
 ​
@@ -62,7 +62,7 @@ Slices of hot pepper, garlic, and seasoned dipping soybean paste were also serve
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjVfMTk1/MDAxNzY0MDQ1OTQ1NjI4.Gq2ngVcFSs05OvuxgVKVHdPUy1wQoyeH_3J47ML65LYg.AGeVQewwOm25Szk9ki2m_1RiqDBc3p666Fa113cK4gsg.JPEG/SE-97e4ff7d-c8dd-11f0-8ca6-f11622c77ce0.jpg?type=w800" alt="Jellyfish salad and side appetizers" />
+<img src="https://img.sanjangboarder.com/posts/f5/f56f9b5260b3b835d48d4989.webp" alt="Jellyfish salad and side appetizers" />
 </div>
 
 ​
@@ -73,7 +73,7 @@ These basic items are eligible for refills. However, after finishing the initial
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMTYw/MDAxNzYzOTUxNDYzYjg2.ymwSEaWheTMEhv67t4c_3thg9GZNEJPzYK37mh1Y1Psg.3EsbOGsStj3OH-JS2a590WJHkI3MpAEJ115xHMj5TPAg.JPEG/900%EF%BC%BF20251121%EF%BC%BF190158.jpg?type=w800" alt="Sliced peppers and makjang sauce" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfOTQg/MDAxNzYzOTUxNDY3NDUx.jZv0Z3n2VBDTb1ptUL55tmg4Cu6cMHRF95RlUFX-5JQg.NJiYaYF6yt1srZ0kCssyHf4W-XIEG74zyUy_pQl4fZQg.JPEG/900%EF%BC%BF20251121%EF%BC%BF190156.jpg?type=w800" alt="Sipping sauces close up" />
+<img src="https://img.sanjangboarder.com/posts/1c/1cd85fffa162262e52e22199.webp" alt="Sipping sauces close up" />
 </div>
 
 ​
@@ -83,7 +83,7 @@ Individual bowls of abalone porridge (jeonbok-juk) were served first, providing 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMTQ4/MDAxNzYzOTUxNDY0MzE0.jncl9C1TQm_FS9MjrDQFlwLBChXg3w8rt_nvShpvwYAg.FPb9T9ZZNEIurY0IMfzCeq7X6iSHMwUH773cnIwzWi4g.JPEG/900%EF%BC%BF20251121%EF%BC%BF190445.jpg?type=w800" alt="Abalone porridge starter" />
+<img src="https://img.sanjangboarder.com/posts/a7/a72515cee5a06c6808e80b51.webp" alt="Abalone porridge starter" />
 </div>
 
 ​
@@ -94,7 +94,7 @@ The first hot course was mussel soup (honghap-tang). Fresh mussels boiled in a c
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfNTkg/MDAxNzYzOTUxNDY2MDg3.xgpkPILF57xyRkZRW08talB_lLYL-aXEEHRKYsiOsQ4g.9h8htye6g5sb76aqR4s15mLZ7e6XxupGPZLR2qGjJmsg.JPEG/900%EF%BC%BF20251121%EF%BC%BF190449.jpg?type=w800" alt="Mussel soup bowl" /> (Wait! raw is `MjAyNTExMjRfNTYg` -> yes)
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMjEy/MDAxNzYzOTUxNDYyNDM0.qapgLTtnlBE2WKmqddhhGyXKlvzTPaEVb8c0__tQLN4g.DWoAL-2LuTGpHZofg7RpU6jU49E5eMQciI_ykjgmur0g.JPEG/900%EF%BC%BF20251121%EF%BC%BF190501.jpg?type=w800" alt="Mussels detailed close up" />
+<img src="https://img.sanjangboarder.com/posts/4d/4dcae626f2a792a1634e3a63.webp" alt="Mussels detailed close up" />
 </div>
 
 ​
@@ -104,7 +104,7 @@ We ordered soju, which was served ice-cold.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMTk3/MDAxNzYzOTUxNDY1Mjk5.5gRpgA7E5B_22m2BVxrsQ1drNdurIKGqnXYdhJnkgd8g.VG-pk42iLOHBeII8eFVAbGuamnbZqOmdljWsXt_MNY0g.JPEG/900%EF%BC%BF20251121%EF%BC%BF190530.jpg?type=w800" alt="Ice cold soju bottle" />
+<img src="https://img.sanjangboarder.com/posts/60/60d3df886ee82f63ba74103b.webp" alt="Ice cold soju bottle" />
 </div>
 
 ​
@@ -114,7 +114,7 @@ Following the soup, a rapid succession of fresh seafood courses began. For diner
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjVfMjU1/MDAxNzY0MDQ2NDAxMDQz.xy004o3KPz-8KqfFlpTB77DzJVxiQUf5dii988A0hvog.NY1nDcryn_HJY0GlZdHg8BxUU80BqtswnK8aO2an4n4g.JPEG/SE-97f41abe-c8dd-11f0-8ca6-e77727580590.jpg?type=w800" alt="Overall table showing various seafood plates" />
+<img src="https://img.sanjangboarder.com/posts/cb/cbea49f8ed0d9addc474966a.webp" alt="Overall table showing various seafood plates" />
 </div>
 
 ​
@@ -124,7 +124,7 @@ The corn cheese side dish was hot and sweet.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMjUy/MDAxNzYzOTUxNDYwNjk2.90-ISegU-NKdZpIuRN2wE2Y_W0IjshCC58P7DClASqkg.0ZsEkZIVeO5AhcKd6KBlsjjaR03-2fQLhL8GbhLGqIYg.JPEG/900%EF%BC%BF20251121%EF%BC%BF190451.jpg?type=w800" alt="Sweet corn cheese plate" />
+<img src="https://img.sanjangboarder.com/posts/04/04125be21658cb6f947cd6d0.webp" alt="Sweet corn cheese plate" />
 </div>
 
 ​
@@ -154,7 +154,7 @@ The shellfish selection continued with boiled conch. The pieces were medium-size
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfNDkg/MDAxNzYzOTUxNDY0NDUy.C0snAXXs4U3r05YFM3vJ5dwpm4IfM0IyWc0acVBFCRUg.kOwtZgZi1L7eXgDvJ6O1-HsV4ww0SEPHqqYht-AAftcg.JPEG/900%EF%BC%BF20251121%EF%BC%BF191352.jpg?type=w800" alt="Boiled conch pieces" />
+<img src="https://img.sanjangboarder.com/posts/d5/d568d68f28c740812f0d2460.webp" alt="Boiled conch pieces" />
 </div>
 
 ​
@@ -164,7 +164,7 @@ Next was raw abalone slices, which had a firm and crunchy texture.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfNjYg/MDAxNzYzOTUxNDY1MDcy.6W1fjBfK9c2pXf-rxkeZc0QIzzj_SWkvb8kf31neXaQg.CedZr2vLmzfoXw7lWSk_X-7lm0WeegLR7K7OzPqhU1sg.JPEG/900%EF%BC%BF20251121%EF%BC%BF191355.jpg?type=w800" alt="Raw abalone slices" />
+<img src="https://img.sanjangboarder.com/posts/1f/1f781ef31bed6e21d0ffc790.webp" alt="Raw abalone slices" />
 </div>
 
 ​
@@ -174,7 +174,7 @@ Raw pen shell scallop was also served. This was my first time consuming it raw; 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjVfMTY4/MDAxNzY0MDQ2Mzc2ODcx.JMpNscmSVhWo4nmkutcQes3yOPLNhba8098ivzSNbswg.cU17Pk4KTpGP_itXzI7fYWwhTsao6OA-0XpB4eLpAKIg.JPEG/SE-97f1d0cc-c8dd-11f0-8ca6-233124f7b63f.jpg?type=w800" alt="Raw pen shell scallop muscle slices" />
+<img src="https://img.sanjangboarder.com/posts/14/14217ff8f8dfded4bcaa0cbb.webp" alt="Raw pen shell scallop muscle slices" />
 </div>
 
 ​
@@ -184,7 +184,7 @@ Fresh sea cucumbers were served next, offering a crunchy texture and fresh ocean
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMjIg/MDAxNzYzOTUxNDYwOTM5.wsHPaUo40TGj4bpgOKQEX4yyHSk2k4H82mmC3ELpCO0g.p20vMPLCUgiPC54_FAABMSuqJptMMilKXWF0iJNKgW8g.JPEG/900%EF%BC%BF20251121%EF%BC%BF191357.jpg?type=w800" alt="Fresh sea cucumbers plate" />
+<img src="https://img.sanjangboarder.com/posts/98/98e2e956671e07f64a80959e.webp" alt="Fresh sea cucumbers plate" />
 </div>
 
 ​
@@ -204,7 +204,7 @@ Fresh sea squirts were served in generous cuts, adding to the variety.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMzAw/MDAxNzYzOTUxNDYyMDY2.1NbUYReO1lCAKPPdKf3rHAwDyjUHRcOAGgkd0Z2yR8Ig.vcNmOn8tYfbX1KQIvROdrCYhx0tkV9fSP9OgrPOyjlQg.JPEG/900%EF%BC%BF20251121%EF%BC%BF191411.jpg?type=w800" alt="Sea squirts plate" />
+<img src="https://img.sanjangboarder.com/posts/62/627136f76bd259442574a8d3.webp" alt="Sea squirts plate" />
 </div>
 
 ​
@@ -214,7 +214,7 @@ Chopped live octopus (nakji-tangtangi) was also included. The octopus was active
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMTgg/MDAxNzYzOTUxNDY3MDc0.3E3u9n8Iqe1Ifji9FtHT6Jy4z3cbktylhDmacqvvcJwg.nRjgS0W5OzMkp-zLX8hVeiqY1-q1E5d72AuAYrXILhgg.JPEG/900%EF%BC%BF20251121%EF%BC%BF192657.jpg?type=w800" alt="Live octopus nakji-tangtangi plate" />
+<img src="https://img.sanjangboarder.com/posts/c1/c1fcc9b14723628c1a863906.webp" alt="Live octopus nakji-tangtangi plate" />
 </div>
 
 ​
@@ -228,7 +228,7 @@ The platter contained rockfish belly slices and flatfish fin meat (engawa), alon
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjVfMjgy/MDAxNzY0MDQ2NzY4MzA5.FD_WLGbZX_4iBBbZsTa_UnK4Sf-khdtZEseSfYZJtQcg.ch4GPBloptzitvpAYs3Zj7IUWQ7ucd1EwZQTxMiaBLcg.JPEG/SE-98030ee2-c8dd-11f0-8ca6-f141171f1340.jpg?type=w800" alt="Assorted Raw Fish platter" />
+<img src="https://img.sanjangboarder.com/posts/c4/c445d7350fe548095cfbb2be.webp" alt="Assorted Raw Fish platter" />
 </div>
 
 ​
@@ -239,7 +239,7 @@ Seasoned sushi rice was provided, allowing us to construct custom flatfish and r
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMTQx/MDAxNzYzOTUxNDU5Njk4.4JOKQTT6w2G899ATV11xuD_1De8TZ866cnZghiFVhpMg.TVxZlcLxpA9ZBtCu5hKXZSGKS9vTlPJ3lePMrHZOI8cg.JPEG/900%EF%BC%BF20251121%EF%BC%BF201522.jpg?type=w800" alt="Seasoned sushi rice bowl" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMjE4/MDAxNzYzOTUxNDYwODY2.XQSmGKScXomV43u7beEaG-bgvOcuX5D66RuOxn23Nyog.Icb45hb-W8gz_Z6fDR6vfXXihPLe0WAGP-nNpCxl3v0g.JPEG/900%EF%BC%BF20251121%EF%BC%BF194433.jpg?type=w800" alt="Lettuce wraps and dips" />
+<img src="https://img.sanjangboarder.com/posts/6a/6a52e0dd477112ae75eab51f.webp" alt="Lettuce wraps and dips" />
 </div>
 
 ​
@@ -253,7 +253,7 @@ Diners can select between a mild clear fish soup (jiri) and a spicy stew (maeunt
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMjYx/MDAxNzYzOTUxNDYzNDU2.EpKGBlJ_DGdRNtfe1TRL_y57BDoo1veeL-M87WE5wFQg.Wt_fmqXCRoytyUgyYBp6gf67eNr6sL3LAzl4OjM2t6gg.JPEG/900%EF%BC%BF20251121%EF%BC%BF202007.jpg?type=w800" alt="Maeuntang stew boiling in pot" />
+<img src="https://img.sanjangboarder.com/posts/4e/4ec19e189f7919442b9dd21d.webp" alt="Maeuntang stew boiling in pot" />
 </div>
 
 ​
@@ -267,8 +267,8 @@ The dish featured high-quality blue crab rather than smaller stone crabs. The cr
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMjUx/MDAxNzYzOTUxNDY3ODc0.nWoJDzVMUmxhE_REjSszRjCpb2S08caRCnDWqX5Wgnsg.R0aZ09-eBZsqrNL3cuNILi5Rl8BvUidJbqTDj4amhEsg.JPEG/900%EF%BC%BF20251121%EF%BC%BF202239.jpg?type=w800" alt="Soy marinated blue crab plate" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMjY5/MDAxNzYzOTUxNDYxNjk5.Z86h9ftUtoRNKFTXAO7EL27bK7nbfilLdLKo40i9848g.o2qGEd61XXVH8mQ1oBwnCRzijyOUdphZqTTqUE274tMg.JPEG/900%EF%BC%BF20251121%EF%BC%BF202019.jpg?type=w800" alt="Blue crab body pieces" />
+<img src="https://img.sanjangboarder.com/posts/b7/b70a796b6362151a4c83100b.webp" alt="Soy marinated blue crab plate" />
+<img src="https://img.sanjangboarder.com/posts/54/54fd9cc52e22da01eb542b8b.webp" alt="Blue crab body pieces" />
 </div>
 
 ​
@@ -278,7 +278,7 @@ Some soy-marinated crabs can have a strong fishy odor, but this preparation was 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMjEg/MDAxNzYzOTUxNDY1NjY1.pQtzCEqJ5e629EJGcU9Ej7anliZYK-FezX5YC_JsVPgg.9JTPTkXZzt3cer_zGqId8uG0YdE6Jo3elb3MkdzaFaMg.JPEG/900%EF%BC%BF20251121%EF%BC%BF204151.jpg?type=w800" alt="Mixing rice inside crab shell" />
+<img src="https://img.sanjangboarder.com/posts/25/25459beb851d54ef2e47bcfa.webp" alt="Mixing rice inside crab shell" />
 </div>
 
 ​

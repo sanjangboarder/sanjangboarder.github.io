@@ -5,7 +5,7 @@ category: "Travel & Restaurant Reviews"
 categoryNo: 39
 logNo: 224387473292
 source: "https://m.blog.naver.com/sanjangboarder/224387473292"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfMTMx/MDAxNzg3NDY1NDY2MTYy.EzNisLIxFn-pA--CetQbMz5dsJ-Ohzu8g_SGK6RWbPYg.LStPpp6KxcFwFDxxuJr05qJbo20tL8CTMmZHMjixJmYg.JPEG/SE-f411f249-9892-11f1-8178-678ea3f6542a.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/7d/7da10fc56e4039311bc3a3c4.webp"
 description: "An authentic personal review of Donghae Squid Bossam, a legendary local favorite spicy squid restaurant in Anyang Ilbeonga with over 20 years of history."
 lang: "en"
 ---

@@ -5,7 +5,7 @@ category: "National Fishing Reports"
 categoryNo: 17
 logNo: 224028632050
 source: "https://m.blog.naver.com/sanjangboarder/224028632050"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMTI1/MDAxNzU5MzA3Mjk2Nzky.G5OvPCvhpr4khJps20c5uRHWbZx_XqpcNmOyQr47k7Qg.G4d3Sv5Wa5Kqreykib0WSpDf4aHgMTY4LTyxHKf9R_og.JPEG/900%A3%DF20250930%A3%DF155916.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/cf/cf1103bc47fe6d510dbf34ec.webp"
 description: "Hello, this is SanjangBorder. Today, I share my report from the fifth cuttlefish boat fishing outing of the season aboard the Island-ho in Daeyado."
 lang: "en"
 ---
@@ -27,7 +27,7 @@ The Island-ho office operates a diner serving breakfast. The house-style set mea
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMzkg/MDAxNzU5MzAyMDk2NjAy.PgzHXvso76kc4HNbfUttnpCCOGci2LM54EZMcbGE4uYg.2opcbwRP0MPX79cvyVO21ZrVYe_GGE4inSVY2f8StrYg.JPEG/900%EF%BC%BF20250930%EF%BC%BF033848.jpg?type=w800" alt="Office building exterior" />
+<img src="https://img.sanjangboarder.com/posts/08/086c0f485f9253e7eaca02b8.webp" alt="Office building exterior" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMjk0/MDAxNzU5MzAyMDk4MDgz.IWRPVh83tm2YsFcF9SLwy6ZIFctpnYTkgJ1nc7D080g.JCb07RnNfA_ueuZi5Nfh0z8kZZNBney2KOCFRKeAixgg.JPEG/900%EF%BC%BF20250930%EF%BC%BF033134.jpg?type=w800" alt="Set meal side dishes" />
 </div>
 
@@ -38,7 +38,7 @@ The meal includes nine side dishes, soup, and fried eggs. My appetite was limite
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMTU2/MDAxNzU5MzA1NjMwNzI2.e0f2zicvgQJplvjzfzGmBsuU5PrWJm6RSM48yXW04J8g.dVbiwPkqh4lJ1tXfod3zHeHyzSpPCgHAcuxv8XJ9YN8g.JPEG/SE-74da7f12-9e94-11f0-be64-8f79b041a156.jpg?type=w800" alt="Diner dining room" />
+<img src="https://img.sanjangboarder.com/posts/d7/d7d422e5245443812b9821c4.webp" alt="Diner dining room" />
 </div>
 
 ​
@@ -52,7 +52,7 @@ Because the cabin lacked seating space during the run, I sat on the deck, which 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfNSAg/MDAxNzU5MzA2MDA0MzMy.MJHItHADNrIp8VLeAQLpr1kUijAbYgqlqT9kaC2slCQg.WbkmFhFhBmmEKTI25Rdw9aUZPgVB_87Cf_fgVYObpHkg.JPEG/SE-74e04b79-9e94-11f0-be64-21b5bcf45d8b.jpg?type=w800" alt="Sun rising over Heukdo Island" /> (Wait! raw is `MjAyNTEwMDFfNSAg` -> yes)
+<img src="https://img.sanjangboarder.com/posts/b0/b0615fcf68a678caec3b6fde.webp" alt="Sun rising over Heukdo Island" /> (Wait! raw is `MjAyNTEwMDFfNSAg` -> yes)
 </div>
 
 ​
@@ -81,8 +81,8 @@ I paired the Aomax Pattern Black with the Doyo Coba 3. For deep-water cuttlefish
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMTE1/MDAxNzU5MzAyMDkzNzE3.FbkMTAJ2UM2MPRT_8pJaBYsguy1R7RBMiQzr2GHEFoAg.p3xx52lVE0iX35to3M-dplaTZB8cUUXdxdlLLqD0pWAg.JPEG/900%EF%BC%BF20250930%EF%BC%BF105857.jpg?type=w800" alt="Rod and baitcast reel on holder" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMTgz/MDAxNzU5MzAyMDk3NzEx.gAGcXKyznohWTghYEPJpI98-PMUxhkX-ODc8dCgUptAg.v9h95BeQIVavRxw1rOgpUJ2zpT1YqNVwO9eD84bar_Ig.JPEG/900%EF%BC%BF20250930%EF%BC%BF105852.jpg?type=w800" alt="Electric reel and rod combo" />
+<img src="https://img.sanjangboarder.com/posts/bd/bd2f781d854d381692d46cf1.webp" alt="Rod and baitcast reel on holder" />
+<img src="https://img.sanjangboarder.com/posts/d6/d65d04afbec053c728dfd926.webp" alt="Electric reel and rod combo" />
 </div>
 
 ​
@@ -92,7 +92,7 @@ I prepared various jigs for the session. Because the bite was slow, I rotated th
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfOTcg/MDAxNzU5MzA1OTM3OTUz.XWEdTKcRm02h-gGWtsT7oFaeNAvN5ccaIwt71WMwWx8g.8B2uX7D67o8xU-z3BPrWdLRFTOYnBHAoULMI5JmRctQg.JPEG/SE-74dcf015-9e94-11f0-be64-cd5f85241751.jpg?type=w800" alt="Selected cuttlefish jigs tray" />
+<img src="https://img.sanjangboarder.com/posts/e6/e65209770a478c958a143746.webp" alt="Selected cuttlefish jigs tray" />
 </div>
 
 ​
@@ -102,8 +102,8 @@ The deep-water cuttlefish fishery near Shinjindo was less active than last year.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMTg1/MDAxNzU5MzAyMDk0NTgx.D30oAmZE9vn8qF7vOdUWYbYCMUQAQSWrUjLjsbHto8Mg.DkdojnnAC5Grb23idUXOpHhxTVgv-coIjB4rRdqX4nQg.JPEG/900%EF%BC%BF20250930%EF%BC%BF120603.jpg?type=w800" alt="Boat listing on drift" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMTI4/MDAxNzU5MzAyMDk4MTA5.HhP36hNBthuDNQi0XU4Z47JOz4J6K1YYs3kYzujB0Tcg.LrgpjgCqjStuEmknr2F3qDZ4CotK5L7q5G32HFxcqTUg.JPEG/900%EF%BC%BF20250930%EF%BC%BF110523.jpg?type=w800" alt="Calm open sea view" />
+<img src="https://img.sanjangboarder.com/posts/a7/a7a64d5751d2a040ea50e160.webp" alt="Boat listing on drift" />
+<img src="https://img.sanjangboarder.com/posts/49/49fcda293dfa53fabb21798f.webp" alt="Calm open sea view" />
 </div>
 
 ​
@@ -117,8 +117,8 @@ Because the bite was slow, the electric reel setup lacked feedback. I relied pri
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMTQz/MDAxNzU5MzAyMTAxMDIx.AOC0xoBlT0BdM47GifdTPtPE-qJ6zYF3k_f8DF__RlIg.Bn4lzxbwMtqxC3a5wGfhasens9e4_IEipLG5lN8woz0g.JPEG/900%EF%BC%BF20250930%EF%BC%BF093811.jpg?type=w800" alt="Large cuttlefish held up by angler" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMTE0/MDAxNzU5MzAyMDk2MDE3.Htnc0QIjIEx4dck1WG2VqBcPHKMP5PMa2mVXLxrHA5cg.jpFYu91NEuEtdLgetXFnlVpeQoUAJ1ObKapkfwPXz3Qg.JPEG/900%EF%BC%BF20250930%EF%BC%BF155923.jpg?type=w800" alt="Cuttlefish squidding water" />
+<img src="https://img.sanjangboarder.com/posts/e3/e398b59c079661cf62bdfcba.webp" alt="Large cuttlefish held up by angler" />
+<img src="https://img.sanjangboarder.com/posts/20/209c419e0ca41f705ca44ff5.webp" alt="Cuttlefish squidding water" />
 </div>
 
 ​
@@ -128,7 +128,7 @@ My spot was on the left deck forward of the cabin. On this day, the boat drifted
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMjEg/MDAxNzU5MzA2ODg3NjUx.OoW2pzD1j8S1uDPVzngkFKYRkpwUepY8Fh4YXigeBucg.wPIvrWqxRr6OrSN-QM3KUS-G13QCrkY45hBQAsY_fS8g.JPEG/SE-74e15cea-9e94-11f0-be64-a91b321e8971.jpg?type=w800" alt="Cuttlefish landed on deck" /> (Wait! raw is `MjAyNTEwMDFfMjEg` -> yes)
+<img src="https://img.sanjangboarder.com/posts/ae/ae6d28d232851183c3a00075.webp" alt="Cuttlefish landed on deck" /> (Wait! raw is `MjAyNTEwMDFfMjEg` -> yes)
 </div>
 
 ​
@@ -138,7 +138,7 @@ Because counts were low, the captain moved frequently to locate active groups, r
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfNTIg/MDAxNzU5MzAyMDk0MzY3.G2c46nszRjA6wdHKvBNd5-ZA_FW6M426Ejbm-GcL3Ykg.G-N8wTOo0nxosptXtejuM8Q-JZdozkaJ567srSMlGUcg.JPEG/900%EF%BC%BF20250930%EF%BC%BF120615.jpg?type=w800" alt="Drifting boat perspective" />
+<img src="https://img.sanjangboarder.com/posts/b0/b051e84d0591e7a2b7755614.webp" alt="Drifting boat perspective" />
 </div>
 
 ​
@@ -148,7 +148,7 @@ After recovering from motion sickness and eating lunch, I resumed fishing in the
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMjQ2/MDAxNzU5MzAyMDk1Nzk5.lmaJPJuG_ftKmSTv_7GJmcgPTDE8Ef5mQasmxK2Y3q4g.xZxbT57rPCNX6nqHmq7PmRmb6mjLspuf8scsNWpBoEog.JPEG/900%EF%BC%BF20250930%EF%BC%BF123705.jpg?type=w800" alt="Lunch soup bowl detail" />
+<img src="https://img.sanjangboarder.com/posts/bf/bfa85d7cd7cde402317aa006.webp" alt="Lunch soup bowl detail" />
 </div>
 
 ​
@@ -158,8 +158,8 @@ No single jig design dominated the session, though most patterns produced at lea
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfNTYg/MDAxNzU5MzAyMDk4MjYz.MnYZJRyA3FUsjkRF9dtOL6CEF7tvxBCuSn0vd5UWiXQg.OLh7KgFHAK_VPNfOJRCeFkaFOkSZgmmOEqe8YCr_A74g.JPEG/900%EF%BC%BF20250930%EF%BC%BF142154.jpg?type=w800" alt="Shrimp imitation jig rigged" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMjQy/MDAxNzU5MzAyMDk5Mzgx.nXaVm9P43ZRrejKrdP1VPja4vp1H4vnnj45bcVCb8AYg.blXiRXXC0LpRRT6SFbC9tmrjxO9FEAv_Xqi5oGjEjlUg.JPEG/900%EF%BC%BF20250930%EF%BC%BF153813.jpg?type=w800" alt="Cleaned cuttlefish held in hand" />
+<img src="https://img.sanjangboarder.com/posts/a5/a5488b42044e3718c8d8b0fe.webp" alt="Shrimp imitation jig rigged" />
+<img src="https://img.sanjangboarder.com/posts/d0/d070964a7a0ea797ea06580c.webp" alt="Cleaned cuttlefish held in hand" />
 </div>
 
 ​
@@ -169,7 +169,7 @@ Here is the jig rotation from the afternoon. While purple patterns are often use
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMTk4/MDAxNzU5MzA3MjAzNDM1.2QLivcUXpxrskk4FH2YrdQSmJ4TxT-oQwvJk8kMTgKkg.Hvs4f5fJZDHofOHluUVLA3CeRixxKBDIkiHnzqSnXO0g.JPEG/SE-74e5f0cf-9e94-11f0-be64-2356f7d78217.jpg?type=w800" alt="Jig box containing squid metal patterns" />
+<img src="https://img.sanjangboarder.com/posts/9a/9a77c960ee0383a010c138a0.webp" alt="Jig box containing squid metal patterns" />
 </div>
 
 ​
@@ -179,7 +179,7 @@ The transit back to Daeyado is long. The captain extended the session until 4:00
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfNDAg/MDAxNzU5MzA3MzM5Mjk0.yi5L6jNdD3LKUtYEaXMpN3zre4XZcoDSNpCBw4eifi8g.xBeNq9jji3G_hYb289T6kLvgkzX4RlsKsOZR6UotUjAg.JPEG/SE-74e6b420-9e94-11f0-be64-3708bf71f6e0.jpg?type=w800" alt="Cleaned cuttlefish catch display" />
+<img src="https://img.sanjangboarder.com/posts/2e/2e57ec818bcd5f212f3f0a09.webp" alt="Cleaned cuttlefish catch display" />
 </div>
 
 ​
@@ -193,8 +193,8 @@ The top count on board was approximately 60 cuttlefish, indicating I need to adj
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMTI1/MDAxNzU5MzA3Mjk2Nzky.G5OvPCvhpr4khJps20c5uRHWbZx_XqpcNmOyQr47k7Qg.G4d3Sv5Wa5Kqreykib0WSpDf4aHgMTY4LTyxHKf9R_og.JPEG/SE-74e83ac2-9e94-11f0-be64-f3dc1a0a4ca1.jpg?type=w800" alt="Sorted cuttlefish in basket" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMTMw/MDAxNzU5MzAyMDkzODU4.3yogdssaQPz_RSXF53LayFivbILCDHOV_cvrCv3aipgg.b0NhHAoQtVFGeS10mGju5o7FUyoXAfHbnmEoAnCHe8Qg.JPEG/900%EF%BC%BF20250930%EF%BC%BF155817.jpg?type=w800" alt="Washing down deck station" />
+<img src="https://img.sanjangboarder.com/posts/59/59338f601030643c814558cc.webp" alt="Sorted cuttlefish in basket" />
+<img src="https://img.sanjangboarder.com/posts/91/91534731e14414e1a0173784.webp" alt="Washing down deck station" />
 </div>
 
 ​
@@ -204,7 +204,7 @@ We returned to Daeyado Port within two hours. While the results were lower than 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMjM2/MDAxNzU5MzAyMDk2Nzk2.T-iLLkjvvG2E_x1qGm-U2R5FX5qOzvGFI0lRSEU2A2Yg.85RdjxcKQXfp1BWexx1mT7ztS7JSTigIXo-3kwi3Ep4g.JPEG/900%EF%BC%BF20250930%EF%BC%BF180156.jpg?type=w800" alt="Island-ho boat docking at port" />
+<img src="https://img.sanjangboarder.com/posts/94/94fa7a942968b806d73745fb.webp" alt="Island-ho boat docking at port" />
 </div>
 
 ​
@@ -214,8 +214,8 @@ Despite the modest catch, the outing with our club members was enjoyable.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMTAz/MDAxNzU5MzAyMDk5ODg0.Jn_TLweDo3DP829HfI5iBWrnFer6HHEksE6BkbvRyF8g.7RbAEEYg8A4ARVb72w5vishK3mWAlDrdLagOYWo2ytwg.JPEG/900%EF%BC%BF1759290572663.jpg?type=w800" alt="Club members sorting prizes" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMTQ0/MDAxNzU5MzAyMDk2Mzgx.eyEICtZSILWJgQqauhCxP6ZrZWnC0eywnAKzNkhSUU0g.pDSHf-7tz2UFY4q7_3D8envND1oiUX46gtiOUBBVpdYg.JPEG/900%EF%BC%BF1759290592496.jpg?type=w800" alt="Prizes arrayed on table" />
+<img src="https://img.sanjangboarder.com/posts/ac/ace106e3e7974dbb72e6cd56.webp" alt="Club members sorting prizes" />
+<img src="https://img.sanjangboarder.com/posts/a2/a29b71f42ff16ce5c73f9292.webp" alt="Prizes arrayed on table" />
 </div>
 
 ​
@@ -226,20 +226,20 @@ After docking, we held our club event, "Beat SanjangBorder", distributing prizes
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfODAg/MDAxNzU5MzAyMDk5MDkz.wDjpwc-h_ff6o1dOWqz83vkfb-hBJDumyxFnBoFQpH4g.-RN5shfZMd3oM1YuIvnaHXjH952idiT_4jkD-T842fAg.JPEG/900%EF%BC%BF1759290603000.jpg?type=w800" alt="Members posing with prizes" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMjIy/MDAxNzU5MzAyMTAwNDI5.SIuqtdnM-4iaTLVyvPYRjW57XZmkZ2pthlm29lwrOV4g.13JCdz40PcrGC42XND2Y7dw_BSErn2rvttjKtaBf5J8g.JPEG/900%EF%BC%BF1759290706220.jpg?type=w800" alt="Angler holding prize rod" />
+<img src="https://img.sanjangboarder.com/posts/36/369989955dfecab176f3aa96.webp" alt="Angler holding prize rod" />
 </div>
 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMjky/MDAxNzU5MzAyMDkzODQz.uU5_gei8uWktCmMfcnCd7QCWfYS3S3PXQsTl1Iozb-0g.BOGU-DT5O2TzOjy-ysgDvreTM4wCh3NLGENbHOihV1Ag.JPEG/900%EF%BC%BF1759290697664.jpg?type=w800" alt="Angler holding prize bag" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMjYy/MDAxNzU5MzAyMDk0OTA0.dV93UQM8m8gBgTbWMPY7LjUaK5BUd9pEdWDJQc19otQg.v6vZ8pwYa3WDN4oXjRc4L_l8adZ6d5-HCb9qX3a4YRsg.JPEG/900%EF%BC%BF1759290672797.jpg?type=w800" alt="Angler holding tackle box" />
+<img src="https://img.sanjangboarder.com/posts/9c/9cb5349e340b19165c318e80.webp" alt="Angler holding prize bag" />
+<img src="https://img.sanjangboarder.com/posts/cb/cb37ff45127dbd70ecf00545.webp" alt="Angler holding tackle box" />
 </div>
 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfNjMg/MDAxNzU5MzAyMTAwMzIx.jcCYtLocfy7DxMZ_5gsKlJ-RLvHazzuASjqjXkTlHP4g.FADJ-0073LmODCUZZb-dScojEgMeu3xJqA5vfuaG7WUg.JPEG/900%EF%BC%BF1759290679433.jpg?type=w800" alt="Angler holding cooler box" />
+<img src="https://img.sanjangboarder.com/posts/47/47ba9f3504e5dedfeb7723f9.webp" alt="Angler holding cooler box" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDZfNiAg/MDAxNzU5MzAyMDk5OTc6.OC9a_yTLzgqGLpjU8NVqOHg_jiIbkXqrJp_9DdtodNkg.oV5UHTr2fJVF_-9GS93--0ZO4-19FCH5DmA23a3mXTsg.JPEG/900%EF%BC%BF1759290691367.jpg?type=w800" alt="Angler holding accessories box" /> (Wait! raw is `MjAyNTEwMDFfNiAg` -> yes)
 </div>
 

@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 224220520902
 source: "https://m.blog.naver.com/sanjangboarder/224220520902"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfNzkg/MDAxNzczNTc1OTAxMTky.QPwnhViMKipxnRdSXomvABxp6Oq8iPUWyJysQgXsPUYg.km3xhYP3TPUj6OnkehxfTE4R3zVkz5uzdlj26sNw1nEg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/d3/d3c7d7f6f7ee4b7438bcfc12.webp"
 description: "Hello, this is SanjangBorder. Today, I present an in-depth comparison of saltwater fishing rod lineups (Lure, Float, Boat, Surf) across 5 major Korean brands: JS Company, Banax, N.S, Aomex, and HDF."
 lang: "en"
 ---
@@ -36,7 +36,7 @@ This survey covers five leading Korean brands. I focused on rods currently marke
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMTAx/MDAxNzczNTc1ODY0OTgx.yy8j4OyjQeYQSQvK6ZrLMEIK9OAtmGVKd0mlcCzW_eog.0iI7eVYBJlPecxrpBos0tmBHh6XakxYBu6fEWN2HwmEg.PNG/image.png?type=w800" alt="Total rod counts chart" />
+<img src="https://img.sanjangboarder.com/posts/b0/b09ece6cd6ef614edacacbf3.webp" alt="Total rod counts chart" />
 </div>
 
 ​
@@ -63,7 +63,7 @@ In my opinion, JS Company designs some of the most visually appealing blanks in 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMjAy/MDAxNzczNTc1OTM0NDM1.cM9o3jx6jWMRrAfv5JBLa64z8HIb4bGURSes7HJyRwcg.pesgZeJODtjRCRCnSffedLaFBmmiBI-bSsgEZy_XmgYg.PNG/image.png?type=w800" alt="JS Company rod proportions" />
+<img src="https://img.sanjangboarder.com/posts/cc/cc10ae4a71ab979be98ce21e.webp" alt="JS Company rod proportions" />
 </div>
 
 ​
@@ -90,7 +90,7 @@ Banax is one of the few domestic brands that maintains a complete portfolio acro
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfNTIg/MDAxNzczNTc1OTYxMjE1.vWs7wfMzpvEiO5_Dpkb8-Hnf9ewfQ3jJv5Thil-4Xfog.gDto7PvKS-zZ2DIZPQuViqh0C9cHrQsf6_6MBc0t_8wg.PNG/image.png?type=w800" alt="Banax rod proportions" />
+<img src="https://img.sanjangboarder.com/posts/9c/9c88e4ef225da7ee6f8b90b6.webp" alt="Banax rod proportions" />
 </div>
 
 ​
@@ -140,7 +140,7 @@ They offer products from entry-level to higher-spec brackets, and represent a br
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfNDIg/MDAxNzczNTc2MDIwMjU1.qQPS1HI5GBeJsl9Nae_pf-sUIPvMolflBThkCYyt3hog.dZ5bWct20N0OeXma2pBzXiVUvahhEpzsH8tlGLnuxEog.PNG/image.png?type=w800" alt="AOMEX rod proportions" />
+<img src="https://img.sanjangboarder.com/posts/3f/3f97a4fc1fe3c503a8c8103a.webp" alt="AOMEX rod proportions" />
 </div>
 
 ​
@@ -161,7 +161,7 @@ Haedong is widely recognized for its "Charisma" line of hard coolers. They opera
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfODAg/MDAxNzczNTc2MDQ0OTA3.F3dt4IkKDp-ArJzwcOMSllWlR5-TR2QU-SGjyTgCvX8g.phcCuOyBO01K0lSJUYY_ZjfbFmygKc9-fzgLah-ogdog.PNG/image.png?type=w800" alt="HDF rod proportions" />
+<img src="https://img.sanjangboarder.com/posts/d9/d939ae59bd4d7491d94c1484.webp" alt="HDF rod proportions" />
 </div>
 
 ​
@@ -175,7 +175,7 @@ I compiled this brand data into comparative infographics to show total productio
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMjgw/MDAxNzczNTc1ODc3NDc2.ULKskCZTHRLUn2R8SlUdQ5Y-bcDSv_g3xPuzGRkEi7kg.Y_8uYJJgzNoLl3IaAT7eejnEzTBe_MZ6AZVXWPdwnEQg.PNG/image.png?type=w800" alt="Comparative Category Share" />
+<img src="https://img.sanjangboarder.com/posts/ef/ef20f56669951340433f8bed.webp" alt="Comparative Category Share" />
 </div>
 
 ​
@@ -189,7 +189,7 @@ Regarding total rod model counts, Banax is significantly larger than its competi
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMTYw/MDAxNzczNTc1ODg3MzM0.vnv42qQ2aZHigpt9-qyfBSdo7-xx0CG-ffW_noDttIkg.lkyiuj3lGc5YY8Av4htfPHQEUaYIIeeSasgWnH1Zk1Qg.PNG/image.png?type=w800" alt="Total rod count comparison" />
+<img src="https://img.sanjangboarder.com/posts/b4/b4188ac75ea479ade4a2a2e5.webp" alt="Total rod count comparison" />
 </div>
 
 ​
@@ -199,7 +199,7 @@ The chart below summarizes the characteristics of each brand, presenting an obje
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfNzkg/MDAxNzczNTc1OTAxMTky.QPwnhViMKipxnRdSXomvABxp6Oq8iPUWyJysQgXsPUYg.km3xhYP3TPUj6OnkehxfTE4R3zVkz5uzdlj26sNw1nEg.PNG/image.png?type=w800" alt="Brand highlights summary" />
+<img src="https://img.sanjangboarder.com/posts/d3/d3c7d7f6f7ee4b7438bcfc12.webp" alt="Brand highlights summary" />
 </div>
 
 ​

@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 224344831148
 source: "https://m.blog.naver.com/sanjangboarder/224344831148"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTYz/MDAxNzgzODYzMjQzMzg2.qOMDBowYgnKjD0gtw6KdCv0teFMew8luPgEEbTH4oekg.yN81z3evILXDI9IqhoLJr8J-ZFoNrsor-iKn2Me09wwg.PNG/smEditorImage.png"
+thumbnail: "https://img.sanjangboarder.com/posts/f8/f84ad976f901077e11c9fc52.webp"
 description: "Hello, this is SanjangBorder. Have you ever seen people fishing in the Han River? While it is commonly believed that fishing is banned throughout the Han River, only about 53% of its length is restricted. You can find excellent fishing spots within a 5-minute walk from parking spaces. In this post, I detail Han River fishing spots, targeting species, essential rules, and fine structures."
 lang: "en"
 ---
@@ -19,7 +19,7 @@ Have you ever spotted people fishing along the Han River? While it is easy to as
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfODUg/MDAxNzgzODYyODExODI0.tt9HrP2YE09LejB1AFv9c3--cbTCqZX2XEgTmGGw1OEg.Q_K2Ih4lSNO8vITBG4B1lcROQLLCFCbe19gmCjvpubog.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/07/07d8fe41642253d8af06f2a6.webp" />
 </div>
 
 In this post, I will organize and summarize the best Han River fishing spots, target species, and essential safety guidelines.
@@ -41,7 +41,7 @@ Seoul officially permits fishing in surprisingly many areas. In general, fishing
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMjIg/MDAxNzgzODYyODI3MjUy.yDyGfCXU0lDqwHp7fyI3NpYCCzyGgo0SbtepqrG8oh4g.OVnQibLSwod_QGDDM5oTIOvfgsbfb4s2xH7jEAFAlggg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/e1/e13a3f64db68d86b16e04cc5.webp" />
 </div>
 
 In the maps below, the restricted no-fishing zones are marked in red. You can view the images in full size to easily verify them:
@@ -49,9 +49,9 @@ In the maps below, the restricted no-fishing zones are marked in red. You can vi
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTY1/MDAxNzgzODYzMTk5MDQx.Zs9pHvUU8OJPuSZalRZAN2EglcNtzkxCCLXgYrTvH24g.Py-Wo0qeJbU38OpFrhx1GuASzVZwjxxe7sljkN76waog.PNG/SE-398931f9-7d1d-4ffc-a38e-d8ed68607310.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTIw/MDAxNzgzODYzMjE5NDA1.8cnZM96PvBMpQpV3AkHLK5OTxsjm6KHqNC7t4ANeDyAg.fHMipL5-eLR3a4jbmYv1rTVNRAWoY6W6j54Pmgs8n2sg.PNG/SE-a5e260bb-c47a-41cf-9880-8486e2b9ce3a.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTYz/MDAxNzgzODYzMjQzMzg2.qOMDBowYgnKjD0gtw6KdCv0teFMew8luPgEEbTH4oekg.yN81z3evILXDI9IqhoLJr8J-ZFoNrsor-iKn2Me09wwg.PNG/SE-ab1c0e07-8a48-4b02-912a-63ecd477bf75.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/61/618b135d7dda1154727753e0.webp" />
+<img src="https://img.sanjangboarder.com/posts/7c/7cf489d9f3b2e052f729d894.webp" />
+<img src="https://img.sanjangboarder.com/posts/2e/2e1bc1235354903aa0f45edd.webp" />
 </div>
 
 ---
@@ -67,7 +67,7 @@ Han River fishing spots are generally divided into **Official Fishing Platforms*
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTUx/MDAxNzgzODYyODg1NTQ0.OglbRkdkBq8KurvYKYZORUeB-5skeQooB_E3zQrVG4cg.kUyxJr5LZtjvdx1zd6Zyqe6whHBhuG0t71rwJIB2Okkg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f0/f0cac0f0b751513f4182b8dc.webp" />
 </div>
 
 The most famous official platforms are located in the **Mangwon District** and on **Banpo Seoraeseom Island**. Wild zones refer to most other permitted locations, including the Yongsan Seobinggo embankment, Jamsil E-Cruise shoreline, and Ichon Geobukseon (Turtle Ship) Pier.
@@ -75,7 +75,7 @@ The most famous official platforms are located in the **Mangwon District** and o
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMjgw/MDAxNzgzODYyODczOTk3.60V20ZL-3NG8bmecEcJx5mEmzAY-uLTb-JtLswLbsQQg.217B1XOBS6el0MLYpol6gTNKMrTtRRnTavznsSF1kskg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c4/c4c45cd45aac25b4c58120e1.webp" />
 </div>
 
 *   **Mangwon District Official Platform**: You can easily navigate there by setting your GPS to the Mangwon Han River Park Information Center.
@@ -87,8 +87,8 @@ It is free to use and accommodates about 20 anglers. It is a floating pontoon-st
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfODkg/MDAxNzgzODU5MTcxMzg3.dVrP3PgQdljzUycVftWa2yfEeMxBgQ0-tQCHPYM3a6Ig.UNb_wXb_KuZtHMIkt5u9HrdFCwtdXkXqjWVLbZNzRbwg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTEg/MDAxNzgzODU5MTgwMzgw.YIbmcNRtoLbSD43c6xsn9EpquBsiOUawREoRWr1BfiMg.z5DFgTLZn7R_vDP9-ciQsVo4HPAcXho1-VDQRnhqd0wg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/e9/e95291a9b13fc0e5f573e42d.webp" />
+<img src="https://img.sanjangboarder.com/posts/cc/cc0edf16f036e653dc2cb54e.webp" />
 </div>
 
 ​
@@ -102,8 +102,8 @@ The area is optimized for freshwater float fishing setups, though you are limite
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTI4/MDAxNzgzODU5MjExMDcz.iLEjNpSxVITSfAJtPdXh-T-52uEZReXts-5LfwfG0mAg.gmDlk004uf9DPa7J2UBvDaTC2WYhQUW6ZrMxpxNVrYYg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTk3/MDAxNzgzODU5MjAzOTIx.xH8qFylt8an1GvT4NlX_L2ij3z5kgLWPmBNAuo730PQg.SRiyR8mlL6hLZoImNZqxPyt2TRDEJcsrsQlq5ETazB8g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/e4/e42cb671747df10ff088269b.webp" />
+<img src="https://img.sanjangboarder.com/posts/9b/9b19830f2d3bf8b2d8548319.webp" />
 </div>
 
 For the Seoraeseom spot, timing is key. Tide times at Incheon/Ganghwa impact this area roughly 3 hours later. At low tide, the water level drops significantly, requiring you to move further out to the main current. The best window is from high tide to +6 hours. High tide here peaks roughly 3 hours after Incheon's high tide, so plan your trip around that window.
@@ -111,7 +111,7 @@ For the Seoraeseom spot, timing is key. Tide times at Incheon/Ganghwa impact thi
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTk5/MDAxNzgzODYyOTkyMzYx.j7X8XZLjcdo58YGs00g57Nq300Ue8ueCeZtMgYSP2kMg.Pf65uKa2-eptg5FKEsQ6cfN7en-fTfIzWdcXr8A517Ug.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f0/f08a1a235d0c74f54f375b0c.webp" />
 </div>
 
 ​
@@ -125,7 +125,7 @@ Walk toward the Tancheon River junction (Cheongdam Bridge direction); a 1km stre
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTk1/MDAxNzgzODYyOTM4ODM0.3EfbxKXmg3s-_82hMOHNNsFM2ePzpoLBFu4sUT-Byo0g.cdbDXA3UE7y4q245bBzHeTqKjpShHL6wf8WeKlzj7A0g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/70/70623cd4aff647ea24e71a55.webp" />
 </div>
 
 ​
@@ -139,7 +139,7 @@ The area stretching from the pier toward Dongjak Bridge is the permitted fishing
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMjcw/MDAxNzgzODYyOTUyMjYy.GCBqIxzNLzuh6WAvaek97EKvRjWGvDyxvmayImxUCjYg.3ZoZrlHLTGOFzuZHSo_rDq0v60TW00sCS6-kVdJbXoEg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/1b/1b50719ac3cd5067849015b9.webp" />
 </div>
 
 ​
@@ -153,7 +153,7 @@ Because this stretch is so long, you can fish comfortably without crowding. Larg
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMjQ3/MDAxNzgzODYyOTYzMzQ2.dOtAwr_FnooVh_-43xtKLZ09jlWgThRqyV9vvZuy36wg.QPJHAREnCrBL0xlogtoXtLzC23mvwjTZWxxRBuoEMY0g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/70/706fbc7d633839f4b0426bab.webp" />
 </div>
 
 While I've highlighted 5 major spots, there are many other highly accessible shorelines like Ttukseom, Banpo, and Yanghwa Bridge where you can enjoy a quick 2-3 hour session. Refer to the maps above and explore different shorelines to find your own secret spot.
@@ -169,7 +169,7 @@ The species you can target in the Han River vary. For lure fishing, skyagers, ma
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTEw/MDAxNzgzODYyOTc4MzQy.reSo7FeJyPEXr9n9syMqkHEVLBp1VHaeMwz4zhf81Ugg.kq_jZkXCbZkwgwH4B-cHSbmYKYBuQr__zyQ_B0Gzn2sg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ed/ed2f734db43c8bddc7fc7060.webp" />
 </div>
 
 ​
@@ -179,7 +179,7 @@ Here are critical rules for Han River fishing that you must follow to protect th
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTg3/MDAxNzgzODYyODM4OTUw.pAcstSIY87zyIRNJh42U8AafoUnizDHVuvtOG-MMvN8g.70yYRFYxAC67YANUAT7r8Co5Def6z4gaa-7IwT3rXrkg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/3f/3fa36284517ddb7f1b53d8c4.webp" />
 </div>
 
 *   **🚫 No Entry in Restricted Zones**: Fishing is strictly banned under or near bridges, along high-traffic bicycle paths, and around boat docks. Always look for no-fishing signs.
@@ -195,7 +195,7 @@ Violating these rules carries hefty fines, so please play by the rules:
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTYx/MDAxNzgzODU5MTA3NDU1.B8k49PxaIu3j7DRotR7VrH5bXzFRikdg9UlpNRfk9hkg.OBye9r-UIksoqYvFzVt5_8f9zR68tpeAZjphbv8u7oUg.PNG/SE-515ea162-87ea-48d6-9ea8-d1f7e38d7919.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ec/ec86d53df5383d1d6ee5789f.webp" />
 </div>
 
 | **No.** | **Prohibited Activity** | **1st Offense Fine** | **2nd Offense Fine** | **3rd Offense Fine** |
@@ -220,7 +220,7 @@ The main lure targets are skyagers (predatory carp), mandarin fish, barbel steed
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMjQz/MDAxNzgzODYzMDA1MzI4.S4oHfByWjS6ansrJsblOIpjhlpztTyaT-ZI264_oy7Yg.RKus94uhlkoVfvseC98aVdSSFH7MNHeVheqDRm9J1bMg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b8/b8b6fcc9dab663268c952a35.webp" />
 </div>
 
 Enjoy your fishing trip to the Han River, stay safe, and respect the regulations! 🐟
@@ -228,7 +228,7 @@ Enjoy your fishing trip to the Han River, stay safe, and respect the regulations
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfODYg/MDAxNzgzODYzMTUyMDc4.sq3dMHGjNuSZQLvHSaK2viqJkvzfSQrntGWM2SBgnM4g.69EoN_UNONIFTd4E22lp9VUyykJpP0Ie2EHI4q9zdEcg.PNG/%ED%95%9C%EA%B0%95_%EB%82%9A%EC%8B%9C_%EA%B0%80%EC%9D%B4%EB%93%9C_%EB%B0%8F_%EC%88%98%EC%B9%99.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ec/ec61123ef786ff9ac7195594.webp" />
 </div>
 
 ​

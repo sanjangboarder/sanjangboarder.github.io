@@ -5,7 +5,7 @@ category: "Travel & Restaurant Reviews"
 categoryNo: 35
 logNo: 224319497060
 source: "https://m.blog.naver.com/sanjangboarder/224319497060"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTZfOTkg/MDAxNzgxNTg3MDUxOTk0.cCB0WeweS-WBZrij4oh58lbu0reQdutGhHGA9GTlKDEg.rGvIiR52_JW_Kh6fbhNQUgdqN-x0s78hEgf9bSp_DD8g.JPEG/900_20260613_134713.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/cc/cc9aeaebf4f97091dc89bd4f.webp"
 description: "Hello, this is SanjangBorder. During a recent visit to a furniture fair at Songdo Convensia, my wife and I stopped by Samgyori Dongchimi Makguksu for lunch. Known for its refreshing, ice-cold dongchimi (water radish kimchi) broth and custom-rigged buckwheat noodles, today I review their signature makguksu and buckwheat pancakes."
 lang: "en"
 ---
@@ -19,7 +19,7 @@ Last week, a furniture fair was held at Songdo Convensia. After exploring the ex
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTVfMTM2/MDAxNzgxNTA0MjY4NTI2.3JuEkRj0nQTlgv25SjHNnDf7ffC8hXI8GsU_e3AlMF4g.RI9ga3RW2ZSCwNxBxH4zLBG25E9xyv19_PeCVUpDRNYg.JPEG/900_20260613_133224.jpg?type=w800" alt="Samgyori Dongchimi Makguksu Entrance" />
+<img src="https://img.sanjangboarder.com/posts/7d/7ddab2530abd133b7e937e4a.webp" alt="Samgyori Dongchimi Makguksu Entrance" />
 </div>
 
 ​
@@ -42,7 +42,7 @@ The interior is clean. It has been about two or three years since I first notice
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2RVfMjA5/MDAxNzgxNTA0MjY2NzIw.lx0StNoYOH2I9RlEVuPte79iISd4BFzBYUnmPXqPy1og.rJb0Zt94dTpLw_VPA9zE3Bs-dXD8SwmhL8O7VUy4poog.JPEG/900_20260613_133943.jpg?type=w800" alt="Restaurant Interior 1" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTVfMTAg/MDAxNzgxNTA0MjY4Njk0.BReTvPrf3PfsrcC9iwpN6WUDSrqhEbPcvUGQIJ-ArDsg.zU099az4wYzi64kuL-DspUhf-1rBfurgitBJBoNYr8Ag.JPEG/900_20260613_133942.jpg?type=w800" alt="Restaurant Interior 2" />
+<img src="https://img.sanjangboarder.com/posts/da/da414a0b89d47a99c5d2802a.webp" alt="Restaurant Interior 2" />
 </div>
 
 ​
@@ -56,8 +56,8 @@ See the menus below:
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTZfNjkg/MDAxNzgxNTg2OTU4OTE5.qUfajq1WDZNogpw6Ep3Nb15lFSXSPYxrMXlu2QtK8Mgg.n41bgwrdfVaXfQGwR06rpyDvpJM7MMGpN7qHuOJqkn0g.JPEG/SE-e56d6eff-6881-11f1-9143-7b99eeeaef21.jpg?type=w800" alt="Menu 1" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTZfMTYy/MDAxNzgxNTg2OTU2NjI3.ngUVdqy-BPlVOhWBfcUP4T13HI2bF3q4dwOhZQX1zNQg.kbb6fnRzssjJGvZCgTImpUPsMu0gmgOsv3YUUqGQzFog.JPEG/SE-e56e3250-6881-11f1-9143-4fb504ed3fd2.jpg?type=w800" alt="Menu 2" />
+<img src="https://img.sanjangboarder.com/posts/f5/f5d3bae04a78085a815ec96f.webp" alt="Menu 1" />
+<img src="https://img.sanjangboarder.com/posts/89/8938d650ad53bb239746234e.webp" alt="Menu 2" />
 </div>
 
 ​
@@ -67,8 +67,8 @@ The tables are set up with digital ordering tablets, and instructions are posted
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTVfNjQg/MDAxNzgxNTA0MjY3NDc1.bZqMzhM_UDT2gpQTiVBj8_riVWQaDJDgDTks2XhwG7sg.lQZvEYe0mKpWFUANn2P_GB-ZVaFlFbcrAO4dEQxzxfEg.JPEG/900_20260613_133949.jpg?type=w800" alt="Table Setting 1" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTVfMTYx/MDAxNzgxNTA0MjY5Njk0.lvSvhHGGMcQF7tp0PQW4diycWi4ZRBe-_sXbUMs4hA0g.dyn66ge0y8_5e2SEcmGpjQ3sm9xp7WafdIDfhuXFy2wg.JPEG/900_20260613_133956.jpg?type=w800" alt="Table Setting 2" />
+<img src="https://img.sanjangboarder.com/posts/b1/b1cdc223b0c6e262544e2629.webp" alt="Table Setting 1" />
+<img src="https://img.sanjangboarder.com/posts/e8/e878d81650aba0d468a34d9c.webp" alt="Table Setting 2" />
 </div>
 
 ​
@@ -88,7 +88,7 @@ Instead of serving three pre-made noodle varieties, they serve a standard plate 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTZfMjM2/MDAxNzgxNTg2OTgwNDAy.QeCaf5WwgWyHjul9auc8dDAgMLCZ3vE8D6yMN6gVUMEg.uWYA67oPpJN4t76E3CZ3M1dd7CAm8-3tXDqUKfqvUF8g.JPEG/SE-e56f1cb1-6881-11f1-9143-2ba110852607.jpg?type=w800" alt="Condiments 1" />
+<img src="https://img.sanjangboarder.com/posts/51/51f1901f1f63b65b6a75151f.webp" alt="Condiments 1" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTZfNDYg/MDAxNzgxNTg2OTc5Mjgz.952QpV1YmV9K9SGQYqIBpXolyaOsQHO5tcWPYk7zcJUg.i5k0UdgHprjnsN-zMWnjIA2HUf3mnBKMfcqxRgBPkZ0g.JPEG/SE-e5727814-6881-11f1-9143-8912aa798aff.jpg?type=w800" alt="Condiments 2" />
 </div>
 
@@ -103,7 +103,7 @@ The basic side dishes consist of the dongchimi broth and two side dishes. We als
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTZfMTMz/MDAxNzgxNTg3MDE3NzY3.wli2ghGh3el7fGd3gG2PdVn5gioz__U4KzAs-I860h0g.ZifGGrA6cSguE3lBsBtqC5N9P8XQVnfeqQS_qIWV6iAg.JPEG/SE-e5749af6-6881-11f1-9143-0fa81573efc9.jpg?type=w800" alt="Dongchimi Broth" />
+<img src="https://img.sanjangboarder.com/posts/46/46a4d7e80fcea64c9ed1c471.webp" alt="Dongchimi Broth" />
 </div>
 
 ​
@@ -114,7 +114,7 @@ Given the restaurant's name, the dongchimi broth is its core strength. Tasting i
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTVfMTg0/MDAxNzgxNTA0MjExMjkx.kBHygxxvw2qT1U1h2A6X94XW608AR-nL0ncu0_2OOQMg.EueveRc4dwv2-7VSxnCGCkSfAqPV3nX79NnEaUdSqTYg.JPEG/900_20260613_134258.jpg?type=w800" alt="Yeolmu Kimchi" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTZfMjg3/MDAxNzgxNTg3MDMyNTk3.ttf4GHw7mB6iVBM8hi3S9oZzKw922DmB-lw-bhpBHwsg.w0Zc93TvSGYOEIAWECF0Q4J4S6zNV6l-Nmp_vuTDu5Mg.JPEG/SE-e576bdd8-6881-11f1-9143-49fc24dee982.jpg?type=w800" alt="Pickled Radish" />
+<img src="https://img.sanjangboarder.com/posts/8a/8aa43c94c571ccad77cc908e.webp" alt="Pickled Radish" />
 </div>
 
 ​
@@ -124,7 +124,7 @@ The *yeolmu-kimchi* (young summer radish kimchi) tasted house-made, while the pi
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTVfNjAg/MDAxNzgxNTA0MjY4ODk5.8165PZwfLFw3TB1mz49sIhlNU0SCbYEKokaJKfZHWIYg.knyCua_aKz8CfT9hOHb_0QK458_z4YNWuAf8j3Xgqqgg.JPEG/900_20260613_134329.jpg?type=w800" alt="Sauces" />
+<img src="https://img.sanjangboarder.com/posts/24/244e31b710c64af46513ab7d.webp" alt="Sauces" />
 </div>
 
 ​
@@ -134,7 +134,7 @@ To customize the noodles, mustard, vinegar, and perilla oil are set on the table
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTVfMTAx/MDAxNzgxNTA0MjY5NTEw.PndWcj5fV0pLb5ey-fs2SJbi90xXSB7p_fUXan_xKXog.HsSBUJIt6mT99JBqNMg770lXyeOXD8S-2IRWa8pY6hYg.JPEG/900_20260613_134603.jpg?type=w800" alt="Noodle Bowl" />
+<img src="https://img.sanjangboarder.com/posts/fd/fdda5777e754f0b96fe01fc0.webp" alt="Noodle Bowl" />
 </div>
 
 ​
@@ -144,7 +144,7 @@ The buckwheat noodles arrived topped with ground perilla seeds, sesame seeds, an
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTZfOTkg/MDAxNzgxNTg3MDUxOTk0.cCB0WeweS-WBZrij4oh58lbu0reQdutGhHGA9GTlKDEg.rGvIiR52_JW_Kh6fbhNQUgdqN-x0s78hEgf9bSp_DD8g.JPEG/SE-e57ab57b-6881-11f1-9143-ffe4b6b9093d.jpg?type=w800" alt="Assembling Noodles" />
+<img src="https://img.sanjangboarder.com/posts/1f/1f9ff8b3355e52cc09349f56.webp" alt="Assembling Noodles" />
 </div>
 
 ​
@@ -162,7 +162,7 @@ While eating, I realized I should have set aside some noodles to mix with perill
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTVfMjE2/MDAxNzgxNTA0MjcwNTc5.nfJjeGKRx2qe9RgR_vVQHAJqnRNUCIikwhKwzqdtBmMg.SQLAzXfypJ5BfzSMVIDHDfj6dN2phrbzxRR35Th3zD8g.JPEG/900_20260613_134812.jpg?type=w800" alt="Hoe Makguksu" />
+<img src="https://img.sanjangboarder.com/posts/0c/0c5a23b96165c33eca2f5e9c.webp" alt="Hoe Makguksu" />
 </div>
 
 ​
@@ -187,7 +187,7 @@ As a fan of spicy mixed noodles (bibim-style), I found the Hoe Makguksu more sat
 
 <div class="image-grid">
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTZfMTEw/MDAxNzgxNTg3MTA1ODgz.SB08FmL2VRNzYqohXpKs8EIwdWfIij2WeR0o3w29d_og.2mva17wRyG2v6pIyyKZCp6dBCfjsNoOjFlyfE5iRZB0g.JPEG/SE-e5aac633-6881-11f1-9143-c7434d21055f.jpg?type=w800" alt="Buckwheat Pancake" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTVfMTQ2/MDAxNzgxNTA0MjcwODY3._L8uy7qaR9UB2zj2Cg5WEYOc-5vpF1J7KyHW01pas1Eg.qKJ2zIQZOQhnCzyPZAWLMKAybtFpaD7FI9pkXh_qMosg.JPEG/900_20260613_135022.jpg?type=w800" alt="Pancake Detail" />
+<img src="https://img.sanjangboarder.com/posts/e5/e5001d15a8116281cfe9f238.webp" alt="Pancake Detail" />
 </div>
 
 ​
@@ -197,7 +197,7 @@ Next is the buckwheat pancake.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTVfMjQ3/MDAxNzgxNTA0MjcxNTkw.EveQJfEFvUrKxBKnofg_9wux_OpiNPCEt0UrL4Dbf2sg._XYlFuNHpOiPkODomME_7kl4uwpDGwQYx_nBkYlt7wwg.JPEG/900_20260613_134722.jpg?type=w800" alt="Pancake Served" />
+<img src="https://img.sanjangboarder.com/posts/f5/f5c8a29bd021845dd07438a1.webp" alt="Pancake Served" />
 </div>
 
 ​
@@ -207,8 +207,8 @@ It retains the mild, earthy flavor of buckwheat, and the soft texture paired wel
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTVfMTk5/MDAxNzgxNTA0MjcwNTgz.bHAlcwgaKmJtr0APR6oRss4tlEzvIllOc9LjS6Cn4KAg.oxTVDDnAey8agIAolyELQ367bBwpPYTXga9EYK7CjJMg.JPEG/900_20260613_134724.jpg?type=w800" alt="Pancake Eating 1" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTVfMzQg/MDAxNzgxNTA0MjcwMzg5.U1bmjjwb5HF-hZYYgg9pJ3pcUDVXJwx6CpvNPufSKtcg.xfKvEu4upkagYV5xhHkXVVA4refiS5yiM_7IcW3QKWsg.JPEG/900_20260613_134726.jpg?type=w800" alt="Pancake Eating 2" />
+<img src="https://img.sanjangboarder.com/posts/f6/f6fd258838b41a501faa70b8.webp" alt="Pancake Eating 1" />
+<img src="https://img.sanjangboarder.com/posts/52/52afc7b88221313dd4a8bbff.webp" alt="Pancake Eating 2" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTVfNTIg/MDAxNzc0NzM0NjQ1NzIx.YlXe1bn7VJeuEs_pVWmZVsEGN1jn7IxL4J_XOVgThsog.Mpa7TGEtZNk10kXXvPGSta3QNsJ7ziOX7jCsu47INgQg.JPEG/900_20260613_135052.jpg?type=w800" alt="Pancake Finished" />
 </div>
 

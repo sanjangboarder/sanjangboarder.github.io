@@ -5,7 +5,7 @@ category: "Foraging & Crab Collecting"
 categoryNo: 48
 logNo: 224218210924
 source: "https://m.blog.naver.com/sanjangboarder/224218210924"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfOTEg/MDAxNzczNTc2ODg1NTg0.nZtj5c17SmQJvWKXMndA4FUDNOAvM2g8wWruhCqQRrYg.a2o9ruKM-myfQsdw5WZHbQMwBa4hYVWMkNkqP_64n9Ig.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/23/234fb7659c00ed2463a1e70d.webp"
 description: "Hello, this is SanjangBorder. Today, I present a guide for low-tide marine foraging in the Incheon region during March and April 2026. I cover water temperature rises, spring tide heights, and target species like conch and octopus."
 lang: "en"
 ---
@@ -29,7 +29,7 @@ The 2025 water temperature pattern matches the current 2026 trend. Temperatures 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMjA0/MDAxNzczNTc2NjMzNTg3.hZNPctjJ9QAHR2fufRhmBC636Whq6vmP-VU4vdHL9sAg.eQUD9F496WzfKuihCOfhyiEYbF1bEu0ZLw-gCLVTjtog.PNG/image.png?type=w800" alt="2025 Water Temp comparison" />
+<img src="https://img.sanjangboarder.com/posts/fa/fa11da5f7645aff1d979380c.webp" alt="2025 Water Temp comparison" />
 </div>
 
 ​
@@ -39,7 +39,7 @@ This indicates that marine life will soon start moving in the low-tide zones of 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfOTEg/MDAxNzczNTc2ODg1NTg0.nZtj5c17SmQJvWKXMndA4FUDNOAvM2g8wWruhCqQRrYg.a2o9ruKM-myfQsdw5WZHbQMwBa4hYVWMkNkqP_64n9Ig.PNG/image.png?type=w800" alt="Tide height graph" />
+<img src="https://img.sanjangboarder.com/posts/23/234fb7659c00ed2463a1e70d.webp" alt="Tide height graph" />
 </div>
 
 ​
@@ -53,7 +53,7 @@ However, water temperatures during early March are too low to find active marine
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMTk5/MDAxNzczNTc2MjcyNTMz.XdAxCfVAyHwXvmCaimto0AtVYAHPdqHB5gtr2hcZmUIg.vbNiI9G-heFQs0CL0dgVlsiogOTSvGcgm5DKXwjfjZog.PNG/image.png?type=w800" alt="March early tide table" />
+<img src="https://img.sanjangboarder.com/posts/ec/ec47d1a56d8d80e1f6a186c9.webp" alt="March early tide table" />
 </div>
 
 ​
@@ -63,7 +63,7 @@ A reasonable tide window occurs during the upcoming weekend. Specifically, the l
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMjcz/MDAxNzczNTc2MzI1MzQy.RQWsg2li7-7kM2-OQlRI_r6j0oePgHDtUaaz9K-8djAg.lW2gu0YD1CWt778JNZMrx33a11jKI7oaXFoa25kkk58g.PNG/image.png?type=w800" alt="March late tide table" />
+<img src="https://img.sanjangboarder.com/posts/42/42265b38c9251b8b8b8f62fc.webp" alt="March late tide table" />
 </div>
 
 ​
@@ -77,7 +77,7 @@ On April 2, the lowest low tide level is around 27cm to 28cm. While foraging is 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMjY4/MDAxNzczNTc2MzQ5NzA0.Q_STFoeNn-uxx9q7X_37RtIPKfKKi07iUo7faJohs3Yg.Pw8luD78IzoKpTd-y_r-AtuNkJ4WCNdPDwgxMONTxOEg.PNG/image.png?type=w800" alt="April early tide table" />
+<img src="https://img.sanjangboarder.com/posts/19/19e85f839d9bc558271ebba6.webp" alt="April early tide table" />
 </div>
 
 ​
@@ -87,7 +87,7 @@ The peak tide window for April occurs on Friday night, April 17, when the low wa
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfNjgg/MDAxNzczNTc2MzkzNTU3.1D1nj05i046B_XE_vA6kOu6lzV1wKrvbyj8_uVaHcrQg.dLJ2ItJggLqLZo9AJ5N-B3Ns_RB7RBuTqhjLWL5196Yg.PNG/image.png?type=w800" alt="April late tide table" />
+<img src="https://img.sanjangboarder.com/posts/d9/d966af1085b716852be16f59.webp" alt="April late tide table" />
 </div>
 
 ​
@@ -101,7 +101,7 @@ While daytime foraging is safer on the West Sea sand flats, nighttime foraging t
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfNzMg/MDAxNzczNTc2NDkyMjE4.8BWMPSKkWHlt2h8sydV_Gl-Za-eggcOuIFrrV2xpw9wg.zFldT3lDlhAhc2yajmYsn1f8HHcId9ThzGn5wIc8Od0g.PNG/image.png?type=w800" alt="Foraging schedule calendar" />
+<img src="https://img.sanjangboarder.com/posts/6b/6b1140d1f7ba53348f1d4e84.webp" alt="Foraging schedule calendar" />
 </div>
 
 ​
@@ -115,7 +115,7 @@ Spring foraging in the Incheon region is less crowded, and many visit to enjoy t
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMTI4/MDAxNzczNTc2NTg3Mzgx.-ZbkXEr5gMQyf0JV6aqtMmlT2_RaZphJPj0VIenGG7Qg.bI_gQ54bNfVeiHDoLWJ08hYdeXSI5gSIJR28VGMx3pIg.PNG/image.png?type=w800" alt="Safety gear briefing" />
+<img src="https://img.sanjangboarder.com/posts/f6/f6c3c583f783ac6c34c02569.webp" alt="Safety gear briefing" />
 </div>
 
 ​
@@ -129,7 +129,7 @@ I plan to start my 2026 foraging sessions at Seonnyeo Rock in Yeongjongdo and Ha
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjNfMjUw/MDAxNzc0MjI1OTI5NzM0.SaI4avp6M4IHm5kC4P0fY6WPBW-CSTzTn2j59F-_vYwg.58Q06xz9BQiA4NZ3nQsw61-5ruJXb5N7cQBIQpmHAzog.JPEG/SE-9a4263b1-264f-11f1-bd05-3de175704e95.jpg?type=w800" alt="Hanagae Beach catch check" />
+<img src="https://img.sanjangboarder.com/posts/66/66b6ebd5d37ac78fcc243b1d.webp" alt="Hanagae Beach catch check" />
 </div>
 
 ​

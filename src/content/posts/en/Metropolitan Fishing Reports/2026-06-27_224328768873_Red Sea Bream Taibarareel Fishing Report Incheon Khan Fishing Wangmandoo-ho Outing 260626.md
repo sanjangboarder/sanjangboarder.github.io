@@ -5,7 +5,7 @@ category: "Metropolitan Fishing Reports"
 categoryNo: 32
 logNo: 224328768873
 source: "https://m.blog.naver.com/sanjangboarder/224328768873"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA2MjdfMjQ2/MDAxNzgyNTI2MzY5ODQ2.uaFQ3u28Ef8h1BQJ_ZIfHhn_Or4nIZsvvCf-BwQMTlQg.Z3I3BS65osulclWu2PmuVDfaqJ9oUjUyB_XVrx1r9zUg.JPEG/SE-741f72fe-71c5-11f1-9404-693784a45548.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/a7/a72b9d358f583ce962ba0a9d.webp"
 description: "A saltwater charter fishing report targeting Red Sea Bream (참돔) out of Incheon Yeonan Pier aboard Khan Fishing's Wangmandoo-ho with AOMEX rod testing."
 lang: "en"
 ---

@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 36
 logNo: 224398208442
 source: "https://m.blog.naver.com/sanjangboarder/224398208442"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDJfMjU1/MDAxNzg4MzA4NjY0MDE2.is8nieS_gZ5Dpx6qaC327j17g6Qxs7HO5tCdmyv0z54g.LPHIg3WLai-muBLnEJX8WWCL2-b-M6AKg4WzxSlIi0Ag.JPEG/900_20260901_181501.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/5c/5c130a232b7a90295328421f.webp"
 description: "A trip report logging opening day September 1st, 2026 webfoot squid boat fishing aboard Valkyrie 7 from Ocheon Port, landing 142 squid and 22 cuttlefish."
 lang: "en"
 ---

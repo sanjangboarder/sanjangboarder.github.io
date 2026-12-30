@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 223939439804
 source: "https://m.blog.naver.com/sanjangboarder/223939439804"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA3MTlfOTAg/MDAxNzUyODk3NDEyOTEy.2wqxti2lW9wOOteCIOfs4M-gfGBQIbSpF34wXSuukckg.Gpj7P5q_sUqifFbSaf7Pd0-R31Ksj4J_WxtuBwAgmxog.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/b5/b59fb9911bb8a0273d779916.webp"
 description: "A buyer's guide reviewing Tier 1 sub-50g ultra-lightweight webfoot octopus and cuttlefish fishing rods for the 2025 season."
 lang: "en"
 ---

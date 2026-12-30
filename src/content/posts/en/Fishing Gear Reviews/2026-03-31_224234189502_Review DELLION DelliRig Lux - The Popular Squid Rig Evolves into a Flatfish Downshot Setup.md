@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224234189502
 source: "https://m.blog.naver.com/sanjangboarder/224234189502"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMjI1/MDAxNzc0ODM4MDg5NDM2.op1qvjCJdrHiSrTzLbdB5JgiIVvB91aWCAiFzWJvKwcg.t4SgedmR-yQ7NZsM-17xT50dg8ibbxuhynZ1F0yofgMg.JPEG/900%A3%DF20260327%A3%DF093113.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/64/6486ee27a73eaf9f17050a9f.webp"
 description: "Hello, this is SanjangBorder. Today, I review DELLION's new DelliRig Lux (DELLIRIG LUX) flatfish downshot rig, manufactured by Tulbo Fishing. Known for their popular sliding squid rigs, this new model brings their patented ABS adjustable height system to the 2026 large halibut season, featuring interchangeable straight and wide-gap hooks."
 lang: "en"
 ---
@@ -115,8 +115,8 @@ Interchangeable hooks make modifying the rig straightforward.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzFfMjg5/MDAxNzc0OTUxNjcyOTcy.KEuX1HsDUjihuCx0vF577Etg-tzPLa2JJHjH3xoeBkog.JkuMXK6wMzcRG2lxP8B4QmAYz5bH4omLB-5inMOuuYgg.JPEG/900%EF%BC%BF1774951646709.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzFfNzkg/MDAxNzc0OTUxNjczNTM0.xEw9WpemSoFSGQArAK9zgga4SMxLOLJz1ChCnWAKyjIg.-S8C6UGnnh_TofNPuhLBcG4YGFFFM5s7gUcPSFjtZ5kg.JPEG/900%EF%BC%BF1774951660500.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/a5/a5d38bbbb14a4b3386fe0c9f.webp)
+![](https://img.sanjangboarder.com/posts/18/18690b9e0605852bbb6dd851.webp)
 
 ​
 

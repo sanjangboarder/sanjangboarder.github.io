@@ -5,7 +5,7 @@ category: "IT, Software & Drones"
 categoryNo: 38
 logNo: 224390703021
 source: "https://m.blog.naver.com/sanjangboarder/224390703021"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfOTkg/MDAxNzg3NDg3NjYxOTM1.JZ6QaANJPWohR4RRA8ASSY5iRd-J_o2o5JgyHwP5vesg.r-QtnguyqcXKAI_84cYx21IvmVDwAkarovxXXtkNQUYg.JPEG/900_20260822_162840.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/4d/4d5a7d031b7469e1e9b1e675.webp"
 description: "An authentic installation review of the JUPAZIP Qi22 MagSafe wireless car charger on a Santa Fe MX5, testing wireless charging speeds up to 20W with the Galaxy Z Fold8."
 lang: "en"
 ---
@@ -31,8 +31,8 @@ Rather than clipping the mount into air vents, I attached it to a dedicated head
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfOTkg/MDAxNzg3NDg3NjYxOTM1.JZ6QaANJPWohR4RRA8ASSY5iRd-J_o2o5JgyHwP5vesg.r-QtnguyqcXKAI_84cYx21IvmVDwAkarovxXXtkNQUYg.JPEG/900_20260822_162840.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfMjky/MDAxNzg3NDg3NjYwMTIy.bXXBtFfgecjrOCMYjhqFm9fVN7cqqik-P1ujHMKNSGIg.PpGJKXFCfhJtjKgjAKC2cxqxSo2U78QVbmgKi5CfEoMg.JPEG/900_20260822_162842.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/4d/4d5a7d031b7469e1e9b1e675.webp" />
+<img src="https://img.sanjangboarder.com/posts/0b/0b50e8e53b21e4a45408f5fe.webp" />
 </div>
 
 ​

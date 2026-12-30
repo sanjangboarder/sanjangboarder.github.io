@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224141417590
 source: "https://m.blog.naver.com/sanjangboarder/224141417590"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjAxMTBfMjI3/MDAxNzY4MDA5OTY2NDI0.OJB4JkKmZ7X6aL9Z9_acR-dHlzG72-krevlPQRFty3Eg.FBt_71WFhTR1PXlo4qPjOQVYbYgUudh6EEbecHn8ziYg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/1a/1a5794d03fc022daef639ae7.webp"
 description: "Hello, this is SanjangBorder. Today, I share an exclusive joint-purchase deal for the GOSEA Smart Fish Scanner (GSF-E01), a highly effective portable sonar device for trout and smelt ice fishing."
 lang: "en"
 ---
@@ -31,7 +31,7 @@ The exact group purchase price can be verified via the link at the bottom of thi
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMTBfMjk1/MDAxNzY4MDA4ODQ3OTAz.enJmgxlWqSTLyi60wwNgbiQA-fND0e1vgPMt6s0H_lcg.mmAd_PE9QZk1L0ZshvMRts1NjIjP3Iyg557NZ4UfwNUg.PNG/SE-4c472350-1dc7-4d53-84b4-d1762afacea3.png?type=w800" alt="GOSEA Fish Finder joint purchase discount banner" />
+<img src="https://img.sanjangboarder.com/posts/d8/d8995f37a9c9b9ed5d0ccbf3.webp" alt="GOSEA Fish Finder joint purchase discount banner" />
 </div>
 
 ​
@@ -53,7 +53,7 @@ The Hwacheon Mountain Trout Ice Fishing Festival opens today. Reviewing last yea
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMTBfMjYw/MDAxNzY4MDA4OTkxMzcz.U_syYMqa6amhazs4f1B8ixwIHGKOQFNqho-RxFEXghUg.5oKKrIk77q0V1HocwbKOVPuY5k6w_5J1RTTje_ahByIg.PNG/image.png?type=w800" alt="Crowds gathered at Hwacheon Mountain Trout Festival" />
+<img src="https://img.sanjangboarder.com/posts/07/071aa3e9d05f8dfbf9ed8110.webp" alt="Crowds gathered at Hwacheon Mountain Trout Festival" />
 </div>
 
 ​
@@ -63,14 +63,14 @@ In these crowded conditions, the GOSEA Fish Finder proves its utility. Operation
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMTBfMjkg/MDAxNzY4MDA5MTk1Mzgx.oMXD8o5tcqC4GsIi1MVCrRLAxBsGYdZB228SyFNSUfkg.IkiXkngaTCJUhUbC6rIEY6MNI-6SCU3q4R5FrMbl0PYg.PNG/image.png?type=w800" alt="Fish finder unit inside orange case" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMTBfMjI3/MDAxNzY4MDA5OTY2NDI0.OJB4JkKmZ7X6aL9Z9_acR-dHlzG72-krevlPQRFty3Eg.FBt_71WFhTR1PXlo4qPjOQVYbYgUudh6EEbecHn8ziYg.PNG/image.png?type=w800" alt="Lanyard attachment configuration" />
+<img src="https://img.sanjangboarder.com/posts/60/6053ee7b0a122ae2c4e35025.webp" alt="Fish finder unit inside orange case" />
+<img src="https://img.sanjangboarder.com/posts/1a/1a5794d03fc022daef639ae7.webp" alt="Lanyard attachment configuration" />
 </div>
 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMTNfMjQ1/MDAxNzY4Mjk4Mjc5NTA0.GYXCnFsVFTJoHosJnJB1tQeq-0N4OdIRUx7Yl6N9e-sg.n-tVfBU4uPlUGUjr536DvSeS8MLzQen37mnVCHWemsIg.JPEG/900%EF%BC%BF1768298233562.jpg?type=w800" alt="Sonar transducer unit close up" />
+<img src="https://img.sanjangboarder.com/posts/c3/c3b5356d1cb76bc4221d484d.webp" alt="Sonar transducer unit close up" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMTNfMTA3/MDAxNzY4Mjk4BzgxNjQ.V-YdVgRzIuiIlM-8nFMaLKYRqEu2jW6q6l3EwBDEx4gg.GJ7jU-SOSwZnyskjzClYAr20yvegUYXGy1GiokGoYKMg.JPEG/900%EF%BC%BF1768298233223.jpg?type=w800" alt="Transducer floating in ice hole" /> (Wait! raw is `MDAxNzY4Mjk4MjgwMTY4` -> yes)
 </div>
 
@@ -85,8 +85,8 @@ As a tactical tip: trout tend to gather near the outer boundary fences of the fe
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMTBfMTMw/MDAxNzY4MDA5MDQ0MTcx.OPuKWRc1wEYuh6SvtBEynDvr8canDTjC7VxvNi9tZFog.zr0PI8lDD18XkjO3JMz9X9rHKHjekY9CQGFxE0cJs7wg.PNG/image.png?type=w800" alt="Mobile app display scanning fish schools 1" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMTBfMTg3/MDAxNzY4MDA5OTk5NzE1.SANkR46mZ9Ozd_W8BxlKDSG2IXMuTeioGn1QAs8BL3Mg.4Bge2B1CJtgXH-ZBJx-TLWau49qOznHOh0egZ74wjacg.PNG/image.png?type=w800" alt="Mobile app display scanning fish schools 2" />
+<img src="https://img.sanjangboarder.com/posts/92/9233695ae9c541bb772ffe1e.webp" alt="Mobile app display scanning fish schools 1" />
+<img src="https://img.sanjangboarder.com/posts/23/23329f5ea24a66d4bb1f091d.webp" alt="Mobile app display scanning fish schools 2" />
 </div>
 
 ​
@@ -96,7 +96,7 @@ For smelt ice fishing, you will note many experienced anglers using portable son
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMTBfMTg5/MDAxNzY4MDEwNDM2NTM4.daCGR-SWLkiNg2xh9-MBL4iKXrKeO9Q5xrWqdoRsm04g.lRoYKHxCixvsFKGY3wmzoI8yTeurJMAP8uCVqc2UEacg.PNG/image.png?type=w800" alt="App showing deep water smelt school cruising" />
+<img src="https://img.sanjangboarder.com/posts/ee/eebf01a6e9dac673b4300131.webp" alt="App showing deep water smelt school cruising" />
 </div>
 
 ​

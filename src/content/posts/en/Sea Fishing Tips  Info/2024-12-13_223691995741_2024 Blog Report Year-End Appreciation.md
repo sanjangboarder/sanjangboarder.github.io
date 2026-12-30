@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 223691995741
 source: "https://m.blog.naver.com/sanjangboarder/223691995741"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNDEyMTNfMTA3/MDAxNzM0MDUwNzEzNDMx.CWLQLxJEE_achibzQjGeg0WPrb7vAeB-Fa4DaF7s6nMg.W27lvwee0FOvJAD9fXxfGMHwTs9MlpJzQnhythwum70g.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/fb/fb00c987d795d75831df6f9b.webp"
 description: "A year-end reflection and thank you message to all readers and fellow anglers who visited the SanjangBorder blog in 2024."
 lang: "en"
 ---
@@ -22,7 +22,7 @@ As 2024 comes to a close, I would like to express my deepest gratitude to all th
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDEyMTNfMTUw/MDAxNzM0MDUwNzEzNTkz.TB8TYxfoncixCUb1p-kqx_ep0Q9rm7kprdYTl8EJ4Ykg.l3W4sAI0jDR2Tg3IIdPOu2wL95xssvxU1t27RvINmWUg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/65/65a6787f8e69ad929bf0a763.webp)
 
 ​
 

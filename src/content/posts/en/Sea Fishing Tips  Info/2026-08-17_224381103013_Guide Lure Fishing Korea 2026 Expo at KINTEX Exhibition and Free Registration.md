@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 36
 logNo: 224381103013
 source: "https://m.blog.naver.com/sanjangboarder/224381103013"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTdfMTMz/MDAxNzg2OTI5NDA1NjQ3.qq7VS41ERbOiqNMfgcvxupLNU54lrCWwoiX2glk6Ht4g.VEK7YAmYqlssLY1WvPB45hdZSlSL8Zt1kmZAo6UJ_sIg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/cc/ccd5f0db2dda96d274465cfa.webp"
 description: "A complete detailed guide for Lure Fishing Korea 2026 held at Goyang KINTEX, covering exhibition details, pre-registration perks, booth layouts, gear discounts, and event contests."
 lang: "en"
 ---
@@ -21,7 +21,7 @@ Hello, this is SanjangBorder.
 Only one final fishing expo remains among those held in the Seoul Metropolitan Area in 2026. Every year, three major fishing expos take place across Incheon Songdo and Ilsan KINTEX. Up until last year, the fishing show at Songdo, Incheon was held in August, but this year the Lifestyle Fishing Expo at KINTEX, Ilsan shifted to August, making it the latest expo of the year.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTdfMTMz/MDAxNzg2OTI5NDA1NjQ3.qq7VS41ERbOiqNMfgcvxupLNU54lrCWwoiX2glk6Ht4g.VEK7YAmYqlssLY1WvPB45hdZSlSL8Zt1kmZAo6UJ_sIg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/cc/ccd5f0db2dda96d274465cfa.webp" />
 </div>
 
 ​
@@ -41,7 +41,7 @@ The official title of the expo is **2026 Lifestyle Fishing Expo**, registered in
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTdfMTE5/MDAxNzg2OTI5NTE4MDIw.LZAKULZYEYzK0oERLXy3iyuYr3WU43WbgebPDdwkK3og.FmCYENj10RvRQdTlNhi_WYbxvXzy71AQOL7DpiRfciIg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/25/25bb3920fb4a35d8876adbb2.webp" />
 </div>
 
 ​
@@ -55,7 +55,7 @@ If you complete pre-registration by **August 20th**, free admission is guarantee
 Below is the link to the official website where you can apply for pre-registration and check detailed announcements:
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTdfMTU3/MDAxNzg2OTQxOTc5NDAy.9HlnJSRhunjnDF0bzh6WJQDOA1KeKdiVYHW1SUnJoBMg.0iYrL0keUebZps3kaAs8UBWgFAJJjb91MvzXyaLEt9Ig.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/79/797e4395a62821a13dfa0127.webp" />
 </div>
 
 🔗 [Lifestyle Fishing Expo Official Site](https://www.fishing-korea.com/main)
@@ -69,7 +69,7 @@ Among domestic fishing expos held in Korea, the Lifestyle Fishing Expo ranks abo
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTdfMTI3/MDAxNzg2OTI5Mzg1MTk5.LQCJ6CWcpbaZxj2g_onBPEFywUqLVvoQ89LMv0f6p0Eg.1VbcAQZUj4BrqODsqdYqpQu94Hdi5od7NMEMFqoWROEg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/00/00b448c68ac68cd6ce7ea47f.webp" />
 </div>
 
 Below is the participating company booth map layout. Several tackle companies that didn't appear at the Incheon show can be seen. Most notably, **AOMEX**, which has been releasing very impressive new rods lately, is positioned along Row 1.
@@ -83,7 +83,7 @@ Also, **Pro Fishing**, a major Daiwa distributor, built the largest booth as usu
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTdfMjYy/MDAxNzg2OTI5MzQxMTkx.GaXMSwVb2Bpy5U1knwOEuvDGS7736e5tX8Gk72raD7Mg.p2_AEN3t7q6DEWiYinfWocxfwdtVyXtvO6AiPMNROQUg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/2b/2bbdc6afdf09802ae0952e1c.webp" />
 </div>
 
 With the webfoot octopus season launching September 1st, visiting this show allows you to inspect squid rods sold by AOMEX, OSLO, Rod Production, and Choi-Pro FS.
@@ -97,7 +97,7 @@ I also gathered discount sales news at this '26 show: Pro Fishing offers 10~15% 
 Additionally, Choi-Pro FS, famous for 9:1 squid rods, is running a sale on the **A1 110g ultra-lightweight reel** created in collaboration with Cureman.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTdfMjA5/MDAxNzg2OTI5MzY0NzQ5.fJI1rJIesCf6GZ1wTxom4U8-AwQkEZ4I2bUJwg8g4hIg.iei2eFvsEhFrA6kT_2aAfaNO8v13JHgp4cl_fUU_E8kg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d5/d5ef643cc6786223a53a4abe.webp" />
 </div>
 
 ​
@@ -111,7 +111,7 @@ Events also take place daily inside the exhibition Experience Zone. Timing your 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTdfMTEx/MDAxNzg2OTI5MzcxNTY5.yPlxQc9H84L4_MQ5sIGvpO8UFIymVlzjr91KRGB3nlEg.RuW-AwUoNJCVNkYn4ly_AeRghmIEfn-_0FYtONTLMN0g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c1/c1a7625ad89ffc20f32f2d6d.webp" />
 </div>
 
 There is also a Stamp Rally event. Collecting 3 or more stamps and entering gives you a chance at raffle prize drawings.

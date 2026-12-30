@@ -5,7 +5,7 @@ category: "IT, Software & Drones"
 categoryNo: 33
 logNo: 224137831510
 source: "https://m.blog.naver.com/sanjangboarder/224137831510"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjAxMDJfMTE1/MDAxNzY3MzU5MTY3MTk2.QuZDi1bdPNsHSqUCo1Aqqj6zCJipVmvkKimAPBsExSIg.TSEhqWh2OsKBVCEXtb6v1oHEnjyTcUApVu7smO0Zxlog.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/43/438ea6f4a6fec8a5d31a0290.webp"
 description: "Hello, this is SanjangBorder. Today, I summarize the mandatory legal regulations and safety requirements for flying drones (ultra-light flying devices) in South Korea as of 2026."
 lang: "en"
 ---
@@ -35,7 +35,7 @@ This guide summarizes the legal regulations and procedures required for operatin
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMDJfMTE1/MDAxNzY3MzU5MTY3MTk2.QuZDi1bdPNsHSqUCo1Aqqj6zCJipVmvkKimAPBsExSIg.TSEhqWh2OsKBVCEXtb6v1oHEnjyTcUApVu7smO0Zxlog.PNG/image.png?type=w800" alt="Drone flight safety rules overview" />
+<img src="https://img.sanjangboarder.com/posts/43/438ea6f4a6fec8a5d31a0290.webp" alt="Drone flight safety rules overview" />
 </div>
 
 ​
@@ -49,7 +49,7 @@ Before flying, you must verify your drone's weight (maximum takeoff weight or MT
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMDJfODMg/MDAxNzY3MzU5MTgxODQ1.9FqwnUNuAQdG-0OjxPX99ANFCE9gw78aTHuHqWOZ8TQg.Rf0UOX_QUFAadSIQdziEAzBAsvhyfLaUdrL03He_fRgg.PNG/image.png?type=w800" alt="Drone weight classification categories" />
+<img src="https://img.sanjangboarder.com/posts/5a/5a3838de7b7e4bfdb22e2fa1.webp" alt="Drone weight classification categories" />
 </div>
 
 ​
@@ -158,7 +158,7 @@ Violating the rules below can result in administrative fines of up to 2,000,000 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMDJfMTcz/MDAxNzY3MzU5MjE0MDE5.lXvMIH8nbvMOPbjUsAwsXDRHE5X_Gy742QHHktoMcn0g.dK_o74Krx6epMCTy6wiBfYCHrOb8phty7-E4GYwusGwg.PNG/image.png?type=w800" alt="Pilot safety rules icon set" />
+<img src="https://img.sanjangboarder.com/posts/10/10a666ae3d0bd88c0d60da74.webp" alt="Pilot safety rules icon set" />
 </div>
 
 ​
@@ -188,7 +188,7 @@ Violating the rules below can result in administrative fines of up to 2,000,000 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMDJfMjg0/MDAxNzY3MzU5MjYyOTY2.SsOOKGUTEMtVvtQ9rzheWU3yEC-G7kfORtlY2_9LRI8g.Ugw9MlsyLcxvtqbhBYEHSA8lEs6wqQFYt8648DBSIBgg.PNG/image.png?type=w800" alt="Safe flight pilot checklist icon" />
+<img src="https://img.sanjangboarder.com/posts/67/67c4a08990e354dda2f9733f.webp" alt="Safe flight pilot checklist icon" />
 </div>
 
 ​

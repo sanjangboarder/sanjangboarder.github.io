@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 223983895441
 source: "https://m.blog.naver.com/sanjangboarder/223983895441"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjZfMjYy/MDAxNzU2MTgyMDE4MzQ3.JH4tEC219_RHRel9LcYHeYWCufbiDHwySoux8BXOnH8g.TnwbvK03IF-gHBjpOdiut5tZuVN7wBlsboiYZw77KoYg.JPEG/900%A3%DF20250824%A3%DF184100.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/6a/6a653327ae92a3c580bf0113.webp"
 description: "A detailed review of the Minnow-style E-TEC Horizontal Floating Egi lure, analyzing its realistic minnow profile, balance weight system, and field performance."
 lang: "en"
 ---

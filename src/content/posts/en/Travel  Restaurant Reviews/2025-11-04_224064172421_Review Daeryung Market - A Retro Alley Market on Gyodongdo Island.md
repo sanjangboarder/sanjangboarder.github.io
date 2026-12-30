@@ -5,7 +5,7 @@ category: "Travel & Restaurant Reviews"
 categoryNo: 35
 logNo: 224064172421
 source: "https://m.blog.naver.com/sanjangboarder/224064172421"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTExMDNfMjM3/MDAxNzYyMTM4ODgyMzU1.D7Ixvcb2HJQS_jCMKf6aXjwUhJxXmXrnbQsk1-qPbH0g.2QNMAcWZ-d-VPCk_0NvwX0RFpGptSxXCNRwU2ei5YD8g.JPEG/900%A3%DF20251031%A3%DF115824.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/14/149f4c3383942a9bcc19fac8.webp"
 description: "Hello, this is SanjangBorder. Today, I share my tour of Daeryung Market, a retro traditional market located on Gyodongdo Island next to Ganghwado Island."
 lang: "en"
 ---
@@ -31,7 +31,7 @@ A sign marking "Daeryung Market" stands at the entrance. The overhead utility po
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMDNfMjM3/MDAxNzYyMTM4ODgyMzU1.D7Ixvcb2HJQS_jCMKf6aXjwUhJxXmXrnbQsk1-qPbH0g.2QNMAcWZ-d-VPCk_0NvwX0RFpGptSxXCNRwU2ei5YD8g.JPEG/900%EF%BC%BF20251031%EF%BC%BF115824.jpg?type=w800" alt="Daeryung Market entrance alleyway" />
+<img src="https://img.sanjangboarder.com/posts/51/51cb41198a8c4dfd51869b96.webp" alt="Daeryung Market entrance alleyway" />
 </div>
 
 ​
@@ -41,8 +41,8 @@ The cafes leading to the entrance feature vintage designs and outdoor props. Man
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMDNfMSAg/MDAxNzYyMTM4ODc5NTA1.vU4kySnYnM0kTBHHfXz8OZlfIu8DdyUDd1YTfrHGGf4g.SOULgVpIdCSIky99fC1-qeu2MdqPKFm3HNfrCJSw4aEg.JPEG/900%EF%BC%BF20251031%EF%BC%BF115741.jpg?type=w800" alt="Vintage cafe exterior" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMDNfMjEy/MDAxNzYyMTM4ODgxNTY4.NR6l7XutAbySAXFs1Furm5Wwgsz5R5Z6CffnnFu-r2og.dmqZpayOJRBZliAvMzOwAA6C0gSgwRRZuJZt4WtIHswg.JPEG/900%EF%BC%BF20251031%EF%BC%BF115745.jpg?type=w800" alt="Retro storefront decorations" />
+<img src="https://img.sanjangboarder.com/posts/10/10c8c9c6078ffb33b84f1bcd.webp" alt="Vintage cafe exterior" />
+<img src="https://img.sanjangboarder.com/posts/b0/b0b26ee6a4fcb718eb545bb3.webp" alt="Retro storefront decorations" />
 </div>
 
 ​
@@ -52,7 +52,7 @@ Near the entrance, vendors sell duck eggs and eggs packaged in traditional straw
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMDNfNzUg/MDAxNzYyMTM4ODgxNDI4.d2LtKoPulkO1OioP9oUNQkDhAx6QarXYQWJ-000ajUgg.FUERLmvKWae44c98cx0CT98y9sQfxQ3qxTbC7oMDaFog.JPEG/900%EF%BC%BF20251031%EF%BC%BF125654.jpg?type=w800" alt="Eggs packaged in straw wrappers" />
+<img src="https://img.sanjangboarder.com/posts/ad/ad878df16437929af550bb34.webp" alt="Eggs packaged in straw wrappers" />
 </div>
 
 ​
@@ -62,7 +62,7 @@ Ganghwado Island produces approximately 70% of South Korea's salted shrimp (saeu
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMDNfMjcg/MDAxNzYyMTM4ODgwNjgz.-UWyHhRfrbgaK2X_Z4zV37Uyklyx4nHn5gfcd40mqH0g.3PrP-KwVfVAWuuq9RWjS86lTwichuMU3_vSdlNJETegg.JPEG/900%EF%BC%BF20251031%EF%BC%BF115903.jpg?type=w800" alt="Salted shrimp barrels on display" />
+<img src="https://img.sanjangboarder.com/posts/9e/9ef7c31e5d8fa6387384802c.webp" alt="Salted shrimp barrels on display" />
 </div>
 
 ​
@@ -72,7 +72,7 @@ While Daeryung Market preserves a retro layout, many shops cater to tourists by 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMDNfMTEz/MDAxNzYyMTM4ODgxNzQx.ff2rQ8N7iFZAZtrpz7ZMa_eRa5FhizA3-moCmyxOCtEg.nqSyuQfb-TKgUIuooeUuRqgpTQwaaQF8uIsuuC3KEF0g.JPEG/900%EF%BC%BF20251031%EF%BC%BF115909.jpg?type=w800" alt="Traditional rice snacks stall" />
+<img src="https://img.sanjangboarder.com/posts/a2/a2b34278f710fa3c8262a40a.webp" alt="Traditional rice snacks stall" />
 </div>
 
 ​
@@ -82,7 +82,7 @@ Several shops sell Gangajitteok (puppy rice cake), which is similar in texture t
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMDNfMzIg/MDAxNzYyMTM4ODgyNTg2.F_r_pYXtzYVFeMx7Yhl3By_W0dyNTTP4mAkicv9gnH8g.RDH6vs0EZO9_8-BNF22jKVRKSUF4RJlnfYzAQVlpisYg.JPEG/900%EF%BC%BF20251031%EF%BC%BF115958.jpg?type=w800" alt="Gangajitteok storefront" />
+<img src="https://img.sanjangboarder.com/posts/52/521b723611f0de81c1b987ea.webp" alt="Gangajitteok storefront" />
 </div>
 
 ​
@@ -102,7 +102,7 @@ Sweet potatoes and turnips are notable agricultural products of Ganghwado. Turni
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMDNfMjUg/MDAxNzYyMTM4ODc5Nzgy.-T-amUkRuG6vPhowVaGDJPIqqF6mxTtMS9YycXNEiOYg.QPPboqzpeD8AbYkzojiXqR9kDLdfDRvl-CT0Ynl1qMQg.JPEG/900%EF%BC%BF20251031%EF%BC%BF120013.jpg?type=w800" alt="Turnip kimchi jars on sale" />
+<img src="https://img.sanjangboarder.com/posts/c8/c83fab8c4b25118361d966cf.webp" alt="Turnip kimchi jars on sale" />
 </div>
 
 ​
@@ -112,8 +112,8 @@ The market atmosphere differs from standard rural markets. Because the inventory
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMDNfNDIg/MDAxNzYyMTM4ODc4NTk0.Om2gThqWLFwMJb5YezAktGZBlz6xbBb5RuQ2MDYbceUg.C8VgpupWMt_0A-iA5iQg87Rp_itwbwwfs6I9J4ibJO4g.JPEG/900%EF%BC%BF20251031%EF%BC%BF120104.jpg?type=w800" alt="Alleyway with retro signs" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMDNfMjM2/MDAxNzYyMTM4ODgxMzY2.57QT29F3A7bsNUwfQ7JXpBSU_l-lyxHplUCjQJ6a6k4g.y7LLE-Ki4ZAF7BR81D-_BaYdLnqHs1ZtZAYXZCmqfaIg.JPEG/900%EF%BC%BF20251031%EF%BC%BF120437.jpg?type=w800" alt="Wall murals and old barbershop sign" />
+<img src="https://img.sanjangboarder.com/posts/57/57aab3cb192954695bd205ed.webp" alt="Alleyway with retro signs" />
+<img src="https://img.sanjangboarder.com/posts/e4/e4a6a180065fdde792e73886.webp" alt="Wall murals and old barbershop sign" />
 </div>
 
 ​
@@ -123,14 +123,14 @@ The market alleys provide several backdrops for photography.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMDNfNTMg/MDAxNzYyMTM4ODc5NDkx.v0EpbtqNbH2lZkTm_muQAXnZD9oHyKYK55U0HVdKpvEg.REOjOOA4SS2fTgKA-2OtL8RdAWakVJsNygQLcPClyukg.JPEG/900%EF%BC%BF20251031%EF%BC%BF120637.jpg?type=w800" alt="Swallow nest display on eaves" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMDNfMTY2/MDAxNzYyMTM4ODgwODk3.eBkwhRuP1cK1YpmjnsGJ9mvALPRAgWwz6WqWftN73hQg.JUFHYF4ZgLyXJ99XnMRIHk2WMsUVnnJ14XHYiybIcn8g.JPEG/900%EF%BC%BF20251031%EF%BC%BF120658.jpg?type=w800" alt="Old cinema billboard mural" />
+<img src="https://img.sanjangboarder.com/posts/e8/e8d3f73d39ba68b32921c62e.webp" alt="Swallow nest display on eaves" />
+<img src="https://img.sanjangboarder.com/posts/01/01e39e61b57f03d74ff76611.webp" alt="Old cinema billboard mural" />
 </div>
 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMDNfNzcg/MDAxNzYyMTM4ODc4NzI0.mZwfDMfVJyvX3RmtONDbQ07Pn3ZJrvskKgwfJuE0nqwg.L8sOe_0xUfvgn9G1-I8b_R6Qs1aq8Dqpl6EzpZrgOD4g.JPEG/900%EF%BC%BF20251031%EF%BC%BF125052.jpg?type=w800" alt="Retro pharmacy storefront" />
+<img src="https://img.sanjangboarder.com/posts/40/409b3d88e5049f283a18833c.webp" alt="Retro pharmacy storefront" />
 </div>
 
 ​
@@ -144,7 +144,7 @@ While the prices are moderate, this is a viable alternative if you bypass the pu
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMDNfOTMg/MDAxNzYyMTM4ODgwNTcy.qWsZClWvcWFEkeYOqAVezlB7Ixa1j8MoN9JGjuRRTO0g.BU4EEJYCAd5XkCyeS6kaOYSw3rnyqelTDWVzDfT-6Xgg.JPEG/900%EF%BC%BF20251031%EF%BC%BF124704.jpg?type=w800" alt="Rice cake display tray" />
+<img src="https://img.sanjangboarder.com/posts/28/284d33b637f7fbfe3b1f744d.webp" alt="Rice cake display tray" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTZfMTM1/MDAxNzYyMTQyMDY0OTcy.oN3vSAMotuqJDDVdbgNBFFKZGc7dOrmDEXbJFiHp7Yog.zyTIQm02V91wtCvIUoweD9BA1NgdILCziUMEHYgiA-gg.JPEG/SE-5d2aa6ee-b861-11f0-8840-a1c01c6d6239.jpg?type=w800" alt="Freshly cut persimmon rice cake" />
 </div>
 

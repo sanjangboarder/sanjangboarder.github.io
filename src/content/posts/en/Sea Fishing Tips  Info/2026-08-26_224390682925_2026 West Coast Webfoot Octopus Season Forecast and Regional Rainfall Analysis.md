@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 36
 logNo: 224390682925
 source: "https://m.blog.naver.com/sanjangboarder/224390682925"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjVfMzAg/MDAxNzg3NjYzMTUwMDI0.NNzSIWoqyt-xlsMK2gYIwkbTJGo0RZgqx43k-SV0OPUg.HIB-4h10RDTy1Nd2_hcZH19Ro-ZgIY0jyhncvFokRRsg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/1c/1c885875bf0cc61fef455299.webp"
 description: "A detailed forecast analyzing 2026 West Coast Webfoot Octopus catches based on May to July rainfall data, sea water salinity, temperature trends, and regional port prospects."
 lang: "en"
 ---
@@ -31,7 +31,7 @@ Cephalopods are extremely vulnerable to low salinity caused by heavy freshwater 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjVfMTM0/MDAxNzg3NjYzNTM3NTY3.7Y8ho543VOqrm0_h_jRwFWrRaa1w43Vgs7zrSOgF7dQg.9DO6AP5DQb8aF1NgQBrJejEzIXlygDnKcj3dmndvTUAg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d3/d35cbae7345cb4f9408c9e7c.webp" />
 </div>
 
 ​

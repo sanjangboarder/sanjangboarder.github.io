@@ -5,7 +5,7 @@ category: "Travel Information"
 categoryNo: 57
 logNo: 224468387955
 source: "https://m.blog.naver.com/sanjangboarder/224468387955"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMTY5/MDAxNzk0MDM2OTAwNzAw.xuh67tL1dum24I92JDAfuNDVZGJ_i0vsF_NNNO-EUscg.D6IvpMHgJ_wagrDkeauwZHhDb_rcMpmgMucWN5BOiKog.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/1e/1e951664fe4d1d91d034e479.webp"
 description: "Comprehensive food guide to 7 reliable chain restaurants in Osaka. Featuring Ichiran, Kinryu, Kamukura, CoCo Ichibanya, Sushiro, Yayoi-ken, and Tsurutontan."
 lang: "en"
 ---
@@ -32,8 +32,8 @@ While exploring renowned standalone indie eateries is fantastic, knowing these r
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfNzgg/MDAxNzk0MDM2MzI3Mjkw.DFOLgm_A5vButJuW1FcjmOUzTPF3IRDXeRT7v06wsncg.2VcjHsim6kCTK8aEfBQbnD05VfFbeCEY0dXpjW__e0Qg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMTM3/MDAxNzk0MDM2MzQ5NzMz.DUiAjmUms5xSriWl_NW6uMEuIJH_69bHvD260mCUwJgg.gFiOcklN3Rr3LtxvfE85oFnVVAoGjfM58Id8oSNamhAg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/6f/6f8ae6bffef482e3de6b4bcd.webp" />
+<img src="https://img.sanjangboarder.com/posts/12/1230e13369165d76dcaf0aac.webp" />
 </div>
 
 The very first name that comes to mind when discussing Japanese ramen, and an essential rite of passage for Osaka visitors, is Ichiran Ramen.
@@ -44,8 +44,8 @@ Built upon a rich pork bone (tonkotsu) broth base, it has virtually none of the 
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMTkw/MDAxNzk0MDM2NDI0NDc2.cUgJ7E-rcNaxdLog10q-YiJyhMw0--KTMYwjP0i0JY4g.WoB3gv4Q-OjcnXe4bNQ5lh28iq542Cl3uKHIcWUrYJQg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMjMx/MDAxNzk0MDM2MzkzNDc0.ST8FVTGUrjDqRv500EsIJsxnhqkmIa_-BGxd1AWLGp4g.Ln0Xpf6rwwwFiJcePvXRvgxKdLdjh4--IsC6WxIOK3Ug.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/84/84648d1e623606d5bfe4f389.webp" />
+<img src="https://img.sanjangboarder.com/posts/03/034293754ea7e461808ce7ca.webp" />
 </div>
 
 ​
@@ -64,8 +64,8 @@ Its unique "taste concentration" partitioned booths resemble a library study car
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMjgz/MDAxNzk0MDM2NTMyMjk0.RAl1cgPJHHUvb73xzQHobosLKKkXhpGOVGkwvBkXI68g.VyQM_MzMTRZ6LG-q5MNurxqgWFEHk_yMwKjU723fofAg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMjI3/MDAxNzk0MDM2MjQ3ODkx.3j8Kp23xv1hDsgT7fNQL-vvowQ2eg8RhVFzH9wjL8oQg.IBDfl5txSpFIDtZibO4Gr0V1321qe-do_fxNSUktFnwg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f3/f344cb09546f41bffaab234f.webp" />
+<img src="https://img.sanjangboarder.com/posts/b2/b2826a604ed5df7d96d52eff.webp" />
 </div>
 
 ​
@@ -78,8 +78,8 @@ While Ichiran is thick, dense, and concentrated, Kinryu offers a notably lighter
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfNTMg/MDAxNzk0MDM2NTQ1NDc5.R1qS_c1_b1PehDrGjq8IYCrbC9IZ-vFkH7hSn3u8x2Yg.fjMGiJ1UhBDtSnmq8H38x-SeU4GpgkqYCoJOICFGOPEg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMjAz/MDAxNzk0MDM2NDc1NjA5.LPo4blCnvZdnbjVlTj2VCIlkJF9Dq90PRj9tRy2i7Skg.q9FF804kntDhoyu46OwthYVuXB7HBTVWJNtBMiJcwmcg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/bb/bb5024d4b33b2468c85b5a40.webp" />
+<img src="https://img.sanjangboarder.com/posts/b5/b52240c8a99fb1774e609d62.webp" />
 </div>
 
 ​
@@ -96,8 +96,8 @@ The standout highlight of Kinryu is its complimentary self-service bar counter. 
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMjIy/MDAxNzk0MDM2ODM2MjA3.z-vPebVeUC0-Sd-0pBaF_-Vwmq85-2oIYYz0tlfcieQg.6nmMyUPxqpHAr6E0J-SvcMwVMT4XwL6drS21b5i5Lt0g.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMjcw/MDAxNzk0MDM2NzYxMDUx.kOpTRA8LOGcuABDweOxT1o-d-egKxn9vAXv1aJsV8Xgg.g9t2e-jr93bHFgxjnjRg9R64AFgRLaELQNKqpeixeCUg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f2/f2ca3361e0bf3d3605e12307.webp" />
+<img src="https://img.sanjangboarder.com/posts/85/854a8f8167eeb2bca39c7448.webp" />
 </div>
 
 ​
@@ -110,8 +110,8 @@ When traveling in Japan, continuous meals of rich tonkotsu broth can eventually 
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMTg0/MDAxNzk0MDM2ODEzOTY2.5e0SzSI96V_hVY4wjRll4BrTtIN5B_HJwiE2m5PjOtAg.blCaYWlL3Nhh2K4nWgzIYpAnHncFuw6Lwv62rYQOaq0g.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMTYx/MDAxNzk0MDM2NjM5NTY3._Sg60CiW5TP6_FrmnqZf1B9TOpMW_5zWa1eBl9xrjeog.by6VVLeQY8aHdQwGoaKuh8Bskq6zkdBKHTzRzcfjxOAg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/39/39c0e4e489e498c98ebd1f35.webp" />
+<img src="https://img.sanjangboarder.com/posts/14/1400b60d0be24ded66a5b83a.webp" />
 </div>
 
 The signature bowl is aptly named "Oishii Ramen" ("Delicious Ramen"). Taking a spoonful of the broth brings an instant wave of sweet, natural vegetable umami that comforts the stomach much like a clear hot pot or shabu-shabu. Stirring in the complimentary spicy chive condiment midway through introduces a delightful flavor transformation. For thawing out during a chilly late-January winter trip, this soup is hard to beat haha.
@@ -126,8 +126,8 @@ The signature bowl is aptly named "Oishii Ramen" ("Delicious Ramen"). Taking a s
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMTY5/MDAxNzk0MDM2OTAwNzAw.xuh67tL1dum24I92JDAfuNDVZGJ_i0vsF_NNNO-EUscg.D6IvpMHgJ_wagrDkeauwZHhDb_rcMpmgMucWN5BOiKog.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMTcg/MDAxNzk0MDM2ODc5Mzg4.iYWACDvfDwa-63NHvpMlKl-a_J6ILCil4HV9O2owKa0g.pgd_av4UroaV86UHg5OIP_p-UYgegdX5i_IHBmgjqbMg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/1e/1e951664fe4d1d91d034e479.webp" />
+<img src="https://img.sanjangboarder.com/posts/5f/5fc82187c82680521f1c0cfc.webp" />
 </div>
 
 ​
@@ -150,8 +150,8 @@ A great practical travel tip: if your hotel does not include breakfast, CoCo Ich
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMTMg/MDAxNzk0MDM2OTcyNTU5.c-hOWETpuXZFdN7llNNqSxf2W6jqG_yi936Am2AWyjgg.pbWFX2hUxO7lQJwj0Tg2yJbFe3ThZiReJW_LavB5Hr0g.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMTkw/MDAxNzk0MDM3MDc0NDQw.NVJUbCw5pVF2HMr8OpR748O2Ha2kwnAzdCf9pNcStgog.lww6KD9eqmgU2s6UDp8DUxoH65wCFbviFoY-MS6YBj4g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d0/d0b74477a97ff3d5e387ee28.webp" />
+<img src="https://img.sanjangboarder.com/posts/5a/5ac75755257bb7048c1b7843.webp" />
 </div>
 
 No trip to Japan is complete without sushi, yet when premium omakase reservations or lengthy lines at Kuromon Market feel overwhelming, revolving sushi giant Sushiro delivers the highest level of satisfaction.
@@ -174,8 +174,8 @@ Tablets at each booth provide comprehensive multilingual support, so you can ord
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMjU5/MDAxNzk0MDM3MTM2NjI3.vMsoChoImhxMCRyYUqA1pSG_gb0HsyvzEEAO03P-QjQg.g3NRpQu1phE7sYj9pMQHDI7k8OENmubBNlBnzFyk5ckg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMTkw/MDAxNzk0MDM3MTc3MjE5.Md61OcCKMnDfYLFoKcgC9h1h-TRYDeWoOa2aJ4equ_sg.jrSLAcYlkW6DujQXaAIfsUAzhLhNPNYwmSxiU4dYD2Qg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/02/02fca309be684ca4575b78e7.webp" />
+<img src="https://img.sanjangboarder.com/posts/fa/fa3cefac5ed6aba3b5382f9b.webp" />
 </div>
 
 ​
@@ -188,8 +188,8 @@ From grilled salted mackerel or salmon sets to ginger pork (shogayaki), chicken 
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMzEg/MDAxNzk0MDM3MTk5MjI4.TmVAavejnLd7dIDzsLrcdPXzz4A2nzylM6hHf91YrA8g.wvcr3RzAhE42k4PPBQ-9dFRt5PuvHXdhWLu-Z7itui4g.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfNDQg/MDAxNzk0MDM3MTkyNzIy.ZXJzs-RlB1ag66mqcUutBgvxgynljqWoI7x9_2ZmmgMg.uNKEJTM0g6Xqj8BTAMJUs2eJOv9iqFny9ryZVqi3TlQg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/06/06552a8797849136d4e17b12.webp" />
+<img src="https://img.sanjangboarder.com/posts/dd/dd6ae698eeb43641707e2cc1.webp" />
 </div>
 
 The paramount reason for Yayoi-ken's immense popularity is its automatic rice refill machine and hot dashi broth dispenser. Ordering any set meal grants you unlimited refills of premium, fluffy Japanese white rice at the push of a button. Toward the end of your meal, dispensing a small scoop of rice, topping it with complimentary pickled radish, and pouring hot dashi broth over it creates a soothing *ochazuke* that is simply heavenly on a cold morning.
@@ -204,8 +204,8 @@ The paramount reason for Yayoi-ken's immense popularity is its automatic rice re
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfODQg/MDAxNzk0MDM3MjY1MDIw.IfdxcBmt-KkuGDr8x4KQZgxcYeh3HRezWO1hvhkfKjEg.9uxSeb3noDFNRHg1MukJ2BUz-_r7tMXF8Ouj4bUyBcUg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMzkg/MDAxNzk0MDM3MjQyNzM2.bmNIMH2M6Y7pgkvbW-qkSzg5BTn3_RXiHfO0WK_jRrUg.ubR6tfjKEyZrMcVhvfzqHob2tP7MH6_MV-ZCwp3YT0Yg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/3b/3b8c4f8aa132173ecb7752ec.webp" />
+<img src="https://img.sanjangboarder.com/posts/b0/b0cebae8e0194aac5e9d025e.webp" />
 </div>
 
 ​
@@ -222,8 +222,8 @@ Beyond visual spectacle, the newly kneaded and freshly boiled udon noodles boast
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMTM3/MDAxNzk0MDM3MzU1Mjkz.PboMOI4w2yZ7jAKpythYjlxxQuI1zcTZ5KBrXmi-k-4g.H4Qii67tyE8N0OUFNOoyRfYWX0ULFVtryOvrgzNoXA4g.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjExMDdfMzIg/MDAxNzk0MDM3MzYwNDA4.JWMLrcHsMdxUSlQZKbNcM2RAYjb8DktHE00KcgcOSSog.zVaSYLn5hQukMAdMUX7yXQ-V4ZNmX3JUBpDcmI_6q0og.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/97/97ee186ccf6ef0fb7664616b.webp" />
+<img src="https://img.sanjangboarder.com/posts/e5/e57714d8a3d543059f182f8c.webp" />
 </div>
 
 An insider tip: Tsurutontan allows diners to select anywhere from 1 to 3 noodle bundles (in 0.5 increments) completely free of extra charge. Hearty eaters can order 2 or 3 portions for the regular base price, guaranteeing an incredibly filling meal.

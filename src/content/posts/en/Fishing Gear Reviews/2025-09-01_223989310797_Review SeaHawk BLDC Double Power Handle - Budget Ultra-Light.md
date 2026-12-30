@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 223989310797
 source: "https://m.blog.naver.com/sanjangboarder/223989310797"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjlfNjAg/MDAxNzU2NDQ3MTQ1NzE0.4L7Ijq6iD8p49ZWZYbUEgUJtT27u3s_T0SyhU4RrW_cg.4cPeoZmG3bKqpmc7tUArT1anZ7MbwMZDiDGUwMxAUIog.JPEG/900%A3%DF20250824%A3%DF175929.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/73/731d699e239bfccf10eef72e.webp"
 description: "A review and installation guide for the SeaHawk BLDC Double Power Handle, an affordable aluminum-carbon tuning handle for baitcasting reels."
 lang: "en"
 ---

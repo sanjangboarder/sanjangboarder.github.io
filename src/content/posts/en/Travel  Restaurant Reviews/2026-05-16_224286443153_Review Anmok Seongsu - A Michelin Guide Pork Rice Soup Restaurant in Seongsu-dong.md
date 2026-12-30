@@ -5,7 +5,7 @@ category: "Travel & Restaurant Reviews"
 categoryNo: 35
 logNo: 224286443153
 source: "https://m.blog.naver.com/sanjangboarder/224286443153"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTQ2/MDAxNzc3ODc4NTcxODY4.tkHmvTjH5AMpQpW7g2DvHWxynVwjbGoyOYg74Ymwtxgg.5FiQ80hT1XQwBeWZi7qDObNnMnV7UZzhbbSWicQS21Ag.JPEG/900_20260424_110259.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/11/11342d2278e3da67d4c5e41e.webp"
 description: "Hello, this is SanjangBorder. Today, I share my visit to Anmok in Seongsu-dong, a trendy pork rice soup (Dwaeji-gukbap) restaurant featured in the Michelin Guide Seoul. I review its modern interior, rich broth, boiled pork jowl (suyuk), and signature pickled chili."
 lang: "en"
 ---
@@ -31,7 +31,7 @@ Instead of a standard sign, the awning displays "Anmok x Boksundoga." The exteri
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTQz/MDAxNzc3ODc4NTcxODQ4.3qrEJ1_Z2tx7bOB6TrT0v_E3hMBi4AmRBcalacpDF6wg.Qvc_PNNOuASYT6lwxjM69w5mdMxqz5RREnfcXGjxcw0g.JPEG/900_20260424_112339.jpg?type=w800" alt="Anmok Storefront Awning" />
+<img src="https://img.sanjangboarder.com/posts/b0/b09acc23bd452bb7c3b47ef5.webp" alt="Anmok Storefront Awning" />
 </div>
 
 ​
@@ -41,8 +41,8 @@ I visited on a Friday morning. Expecting a line, I arrived shortly after 11:00 A
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjMx/MDAxNzc3ODc4NTY5MDEx.H6RI7spnM0jCvYr4oK4l1We6JmsCi0fzA5Bywc_w0Nkg.MjKiwwJgOS2HtjIcuGZck3J9fXmMjKnRjQciivzfZ58g.JPEG/900_20260424_112341.jpg?type=w800" alt="Michelin Guide Plaques" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMzMg/MDAxNzc3ODc4NTc0NTE4.YDL0WRwgJVEO9Ji_tU8UaEvd38R6kJuwjrIxB6eBnZwg.cmDZlWNdF7ExbM5mtxkq6Yt9aPDK30urulBJcRVtxFQg.JPEG/900_20260424_105617.jpg?type=w800" alt="Dining Room View" />
+<img src="https://img.sanjangboarder.com/posts/d2/d2d1a40a05d0ee69cd7a87a2.webp" alt="Michelin Guide Plaques" />
+<img src="https://img.sanjangboarder.com/posts/4d/4ddf2027e510f2d8fa7f28c4.webp" alt="Dining Room View" />
 </div>
 
 ​
@@ -56,8 +56,8 @@ Notably, about half of the customers on deck were international tourists.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMzYg/MDAxNzc3ODc4NTcyNjY2.ciazgHfgtpxDkeqgipd3kVWEDrsIgOIcgCtpVmHwEbEg.al0KSIYgqj6TUB4t6b6l8lL_LbOqw2zvZ0CUrQAAyP8g.JPEG/900_20260424_105628.jpg?type=w800" alt="Counter Seating" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMzMg/MDAxNzc3ODc4NTY5OTk0.9J9QmNX6wgfYt4ClWPtI38jmeVYDkKlAQzLVvQpKQN0g.cXiOcsoKvLhvkn1A4WYRHMLaoVFQHorBgXyoCuYkQyEg.JPEG/900_20260424_105626.jpg?type=w800" alt="Table Seating" />
+<img src="https://img.sanjangboarder.com/posts/78/78f439a4e51c68b54bf38da3.webp" alt="Counter Seating" />
+<img src="https://img.sanjangboarder.com/posts/45/455761e0328c8aac242f7069.webp" alt="Table Seating" />
 </div>
 
 ​
@@ -67,7 +67,7 @@ My wife and I sat at a two-person table, which was compact. Orders are placed vi
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTY2/MDAxNzc3ODc4NTY5MDU2.VelcNgjBXNXDEkxdQrG4uFbPywgifUsRzfWSDrLIImIg.ohlMMCVTZyy_w5h3tIeVDJp7k96ZU-Qmg2suNhdPY00g.JPEG/900_20260424_105634.jpg?type=w800" alt="Tablet Menu Order" />
+<img src="https://img.sanjangboarder.com/posts/e1/e1181ec298d430c0e0bec5a3.webp" alt="Tablet Menu Order" />
 </div>
 
 ​
@@ -77,7 +77,7 @@ The restaurant provides a self-service side bar. Although basic sides are served
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjk2/MDAxNzc3ODc4NTY5MDQ5.iwOR68BUuZ5GWs0DBOBpEHsaQNf8vif7EIVc-ZnX9Yog.WR-PqNxinVY77H8RtpEihvpfiqOPUqrN6PXW9rGAhM4g.JPEG/900_20260424_105624.jpg?type=w800" alt="Self Bar Condiments" />
+<img src="https://img.sanjangboarder.com/posts/73/736eef858c5a29248657b746.webp" alt="Self Bar Condiments" />
 </div>
 
 ​
@@ -87,7 +87,7 @@ The selection is standard, but the pickled chili pepper (*chili jangajji*) on th
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTVfMTg0/MDAxNzc4ODIyOTEyMTI2.W3vqZBUnhYn74OHys4XCwCmM2CFAwobF9d1JwUDc_K8g.j-3-6hTCuZS3lK9qJFAIQo-C3DoCwKfWB1HJzEO8mx0g.JPEG/SE-30996756-4788-11f1-9824-43fd736a9a63.jpg?type=w800" alt="Side Dishes Close-up" />
+<img src="https://img.sanjangboarder.com/posts/da/dab7bd856fe6c98c5760bd64.webp" alt="Side Dishes Close-up" />
 </div>
 
 ​
@@ -97,7 +97,7 @@ This is the basic side layout. I fetched the green chili peppers from the self-s
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfNjkg/MDAxNzc3ODc4NTczNTE1.V84g7zt-4sZ5B1KimUc5RfxszybIaNGeQFFcHO5Mzjsg.69VZsIewZ6h-TkU3Ibjn4RMVRd5zzUh9avbdUMg6GzAg.JPEG/900_20260424_105957.jpg?type=w800" alt="Table Side Dishes" />
+<img src="https://img.sanjangboarder.com/posts/3d/3d0e89fbceeeaf3bb9723c99.webp" alt="Table Side Dishes" />
 </div>
 
 ​
@@ -107,8 +107,8 @@ The condiments include minced garlic, chives (*jeongguji* in Gyeongsang dialect)
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjAw/MDAxNzc3ODc4NTczMzg1.3GM7r8qAmAIWgbc4Cn2YHGNcH7BZ7IrYiSyog4slGF8g.zmYoRUYVppsydpdjOKhb8WQF7wfJhcTemyHeZpODM5gg.JPEG/900_20260424_105848.jpg?type=w800" alt="Kimchi Dish" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjY3/MDAxNzc3ODc4NTczNTg1.w9EnoGi-G2eScoA1OFsN3o5kagxewVxQUJ70V-Gbz48g.YmirLgWmCUoEhj6J9jlyVe6rh9wVP2wd8-Pz_auHsasg.JPEG/900_20260424_105850.jpg?type=w800" alt="Radish Kimchi" />
+<img src="https://img.sanjangboarder.com/posts/50/50987741f36843d8c38398da.webp" alt="Kimchi Dish" />
+<img src="https://img.sanjangboarder.com/posts/e8/e851c18944f1299577af047e.webp" alt="Radish Kimchi" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjAx/MDAxNzc3ODc4NTcwOTUx.Xyar-4nwxt0gjh_EoM8RMeXmCsLdbWdE1_jA8sP5kKAg.ubTj_xwdx4ULsvXsE86w2dwbipT7Q8My4mNstsPTE5kg.JPEG/900_20260424_105959.jpg?type=w800" alt="Chives and Garlic" />
 </div>
 
@@ -119,7 +119,7 @@ My favorite side was the pickled chili pepper. It is pickled in fish sauce, prov
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTc5/MDAxNzc3ODc4NTczNDgy.9cYLI-bmvfye7impK6mZqFxKiABXsftJ0FOCMtJQHp8g.LFZtpoOWRmJOn__g5Gj3osNBITSngclmNlXJ-Vs9CAog.JPEG/900_20260424_110751.jpg?type=w800" alt="Pickled Chili Pepper" />
+<img src="https://img.sanjangboarder.com/posts/e8/e8b6a6d7d0bfa9e1a9bb40de.webp" alt="Pickled Chili Pepper" />
 </div>
 
 ​
@@ -133,7 +133,7 @@ The 1-person set is shown below, featuring pork rice soup and boiled pork jowl.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTQ2/MDAxNzc3ODc4NTcxODY4.tkHmvTjH5AMpQpW7g2DvHWxynVwjbGoyOYg74Ymwtxgg.5FiQ80hT1XQwBeWZi7qDObNnMnV7UZzhbbSWicQS21Ag.JPEG/900_20260424_110259.jpg?type=w800" alt="1-Person Set Meal" />
+<img src="https://img.sanjangboarder.com/posts/11/11342d2278e3da67d4c5e41e.webp" alt="1-Person Set Meal" />
 </div>
 
 ​
@@ -143,9 +143,9 @@ The boiled pork jowl is served warm in broth. Boiled pork jowl is rich, and it p
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTUx/MDAxNzc3ODc4NTY5MDU5.Ho4YU_kadLNLlcDdwza41mPfRkGglO3h0pYxzSxg0Ekg.yjKA_lfw4DiXVwwU9ZrfWYjOdiEw8Yb9Nt5ADKtqKKcg.JPEG/900_20260424_110301.jpg?type=w800" alt="Boiled Pork Jowl close-up" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfOTkg/MDAxNzc3ODc4NTc2Mzc3.iH8ZG99GWkAoh5D2hTxigMM7dMJ7hoqUaT7xegNCT6og.k4iw5_2MqEA9GnGL4JoHxsjaYmc8Cjb_JO6XYUrvqBYg.JPEG/900_20260424_110435.jpg?type=w800" alt="Pork Jowl with Chives" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjA4/MDAxNzc3ODc4NTcwMjA3.GZjvh7WrGARdrLMquN8Id_VkKOBCYEeSoSaDq4Osuccg.eAJH1bfdFPRCQMNfEFCxqdA3v5xZvus3NYiMl8B2DI8g.JPEG/900_20260424_110833.jpg?type=w800" alt="Pork Jowl dipping" />
+<img src="https://img.sanjangboarder.com/posts/66/6602d838ef5db490dbd6f9fc.webp" alt="Boiled Pork Jowl close-up" />
+<img src="https://img.sanjangboarder.com/posts/40/405279421c6d53b020536850.webp" alt="Pork Jowl with Chives" />
+<img src="https://img.sanjangboarder.com/posts/eb/eb3594f4a28886e8d159cf74.webp" alt="Pork Jowl dipping" />
 </div>
 
 ​
@@ -159,8 +159,8 @@ The broth is opaque and white, indicating a long-simmered, rich soup profile.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTQw/MDAxNzc3ODc4NTcxMDU2.dGFhV8cbYdDEOiy0yzwNLIZuOyF-c2ZcQPt1znrjTu8g.xBboeA14UTy2s8D9AkNVADJjs5QYA2eSu0HEOJRcN3Qg.JPEG/900_20260424_110304.jpg?type=w800" alt="Pork Rice Soup Bowl" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTIz/MDAxNzc3ODc4NTcwOTU4.iYNW-r5GJC_SqbSFKhXoZMampqSg3jFwoRXDSDban-Ug.Qf22TsRRfuMP0OcVdXS-kR_ClalYrwuzrPFCvG09d20g.JPEG/900_20260424_110401.jpg?type=w800" alt="Stirring the Soup" />
+<img src="https://img.sanjangboarder.com/posts/cf/cfefad1b79add03e1003b669.webp" alt="Pork Rice Soup Bowl" />
+<img src="https://img.sanjangboarder.com/posts/8e/8e8810d4220c5bfd06718dc1.webp" alt="Stirring the Soup" />
 </div>
 
 ​
@@ -170,8 +170,8 @@ They serve a soy-based dipping sauce that matches the pork. The head meat and sh
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjU0/MDAxNzc3ODc4NTc0MjY1.DvH_PUKbvzW8wdeQRPw8V0QmjjJUyHWOVmUg4gtCBbMg.9TLMDaCc684waaWMoOsJQrF0zL8lBtgXPp470z8pveog.JPEG/900_20260424_110316.jpg?type=w800" alt="Meat Slice Close-up" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTgz/MDAxNzc3ODc4NTc1NzYz.LIpANTigpBp_gzN2znI2qwdEflasJkO0xhUrpEFjX0Qg.5244YuTiLnUFifuJLEsHNoW2LP634BxvHy0t1x0NTr0g.JPEG/900_20260424_110305.jpg?type=w800" alt="Adding Chives" />
+<img src="https://img.sanjangboarder.com/posts/dd/ddc6c96a8b423ea3ed122dda.webp" alt="Meat Slice Close-up" />
+<img src="https://img.sanjangboarder.com/posts/bd/bd1e70d8c8ead94701d1f086.webp" alt="Adding Chives" />
 </div>
 
 ​
@@ -181,7 +181,7 @@ While I prefer clear broths with thick cuts of meat to pair with garlic and ssam
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTY4/MDAxNzc3ODc4NTcyNTk2.wMTVVYKBfVcrygHznCrlS6Hshhr4VvTY06xsAG7zAskg.dP0-IebEuBTobukNN_ExVjO8saiybxUwpEjzF070_EYg.JPEG/900_20260424_112021.jpg?type=w800" alt="Empty Bowl" />
+<img src="https://img.sanjangboarder.com/posts/86/8636cb8a2739469a49a137a0.webp" alt="Empty Bowl" />
 <img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTcw/MDAxNzc3ODc4NTcxODA4.cwyXG9A8VOmgN0PpExXe7ZPSEUpuPiRxbjrkng83T6cg.7YF-UKLhGCkGDhWgkqB5hR01-ENxva5gX9_mu0hxCtkg.JPEG/900_20260424_110320.jpg?type=w800" alt="Rice Mix" />
 </div>
 
@@ -192,7 +192,7 @@ Next is the Seasoned Chilled Pork. It features chilled pork shoulder sliced thin
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjEy/MDAxNzc3ODc4NTc1NDM3.VtkmY2KuSseikZ5cjvEqXLj4aALCVSBgEw8FZAilgzUg.03oA71DKcHN_CcVEWbCBYUT7DfDLIDgPULSfa52t030g.JPEG/900_20260424_110533.jpg?type=w800" alt="Seasoned Chilled Pork" />
+<img src="https://img.sanjangboarder.com/posts/1a/1a897e64dfcdd84228322bfa.webp" alt="Seasoned Chilled Pork" />
 </div>
 
 ​
@@ -206,7 +206,7 @@ The pork is chilled to facilitate thin slicing.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTcz/MDAxNzc3ODc4NTc0NjM3.BYTM6sTcXI5Axzw1x40sFkEgBXQv6RshbFgcrn8tyAUg.nH2bxcwyBd0aJWQLtFwIMAE7J9KUa5qWW1yIqWk2Nz0g.JPEG/900_20260424_110535.jpg?type=w800" alt="Pork wrapped in Chives" />
+<img src="https://img.sanjangboarder.com/posts/1f/1fde8f754debd8f6c4070840.webp" alt="Pork wrapped in Chives" />
 </div>
 
 ​
@@ -216,8 +216,8 @@ The seasoned chives are tasty on their own, and work well when wrapped around th
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjI5/MDAxNzc3ODc4NTcxNzUw.BtOuFfuj6pYol1pQZFnEVDGuCizBqlS63AlWNINZQIgg.lR85YW7maJ4nJIxk3im7Nbs6HUnQlSTLtgkLkexp5kYg.JPEG/900_20260424_110543.jpg?type=w800" alt="Close-up Chilled Pork" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTVfMjA3/MDAxNzc4ODIyOTY5ODQ1.FHanQSlbr-o8BIQs0fZw5a5ZVIvRtXN_kgNqSiTtB8sg.z_xvPstbcs5jDqPIu5q1ZUFiJOlPiCcpn0p9O6gRrG0g.JPEG/SE-30a8d0b3-4788-11f1-9824-35fff963382f.jpg?type=w800" alt="Dipping sauce" />
+<img src="https://img.sanjangboarder.com/posts/58/58ae1f7170de523e300eb888.webp" alt="Close-up Chilled Pork" />
+<img src="https://img.sanjangboarder.com/posts/93/9372ece1d0346eee8e8a0891.webp" alt="Dipping sauce" />
 </div>
 
 ​
@@ -231,8 +231,8 @@ Arriving early is recommended.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTUy/MDAxNzc3ODc4NTcwMDM3.9CCFaHjiWMMKCahv1ysBRNpCGEwOkNQdF8UL--5DKn8g.CoFiKNXqRzx9gTSCVj3n828FbCUDMA6zTFYGOp-6s0Yg.JPEG/900_20260424_112335.jpg?type=w800" alt="Waiting Area" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjI5/MDAxNzc3ODc4NTcwMTQx.mayWCLosclxAwpOgKXEkaUXlWQx1R7O7SaddADOgJ_gg.VR_2kmeeYJiWUiPhpz0u65mGj6yqEj-VcRoLN1mUqQ4g.JPEG/900_20260424_112325.jpg?type=w800" alt="Waitlist Screen" />
+<img src="https://img.sanjangboarder.com/posts/2e/2ed556696cb5d6bd997cb80d.webp" alt="Waiting Area" />
+<img src="https://img.sanjangboarder.com/posts/05/05bc56919dadf1a88f13890e.webp" alt="Waitlist Screen" />
 </div>
 
 ​
