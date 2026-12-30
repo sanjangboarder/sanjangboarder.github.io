@@ -2,7 +2,7 @@
 # ==============================================================================
 # Hourly Web Journal Rewrite Scheduler (cron-safe)
 # - Runs 10 Korean posts per hour in priority cascade:
-#   en-paired -> 2025-2026 -> 2022-2024 (keeps noindex: true, skips <700 chars)
+#   en-paired -> 2025-2026 -> 2022-2024 (sets noindex: false + R2 WebP, skips <700 chars)
 # - Uses flock to prevent overlap, pause file kill-switch, validate_posts.py gate,
 #   and safe post-only commit/push.
 # ==============================================================================
@@ -66,7 +66,7 @@ if [ "${DRY_RUN}" -eq 1 ]; then
         --wave auto \
         --limit "${BATCH_LIMIT}" \
         --model "${MODEL}" \
-        --keep-noindex \
+        --index-rewritten \
         --min-chars 700 \
         --dry-run
     exit $?
@@ -80,7 +80,7 @@ echo "[${TIMESTAMP}] [START] Hourly batch limit=${BATCH_LIMIT} model=${MODEL}" >
     --wave auto \
     --limit "${BATCH_LIMIT}" \
     --model "${MODEL}" \
-    --keep-noindex \
+    --index-rewritten \
     --min-chars 700 \
     --min-weekly-quota "${MIN_WEEKLY_QUOTA}" \
     --min-5h-quota "${MIN_5H_QUOTA}" \
@@ -94,7 +94,7 @@ if [ -n "${CHANGED_POSTS}" ]; then
     if .venv/bin/python engine/validate_posts.py >> "${LOG_FILE}" 2>&1; then
         COUNT="$(printf '%s\n' "${CHANGED_POSTS}" | grep -c '.' || echo 0)"
         git add -u src/content/posts/
-        git commit -m "chore(content): rewrite ${COUNT} Korean posts to Web Journal Edition (noindex)" >> "${LOG_FILE}" 2>&1 || true
+        git commit -m "chore(content): rewrite ${COUNT} Korean posts to Web Journal Edition" >> "${LOG_FILE}" 2>&1 || true
         echo "[$(date '+%Y-%m-%d %H:%M:%S KST')] [COMMIT] Committed ${COUNT} rewritten post(s)." >> "${LOG_FILE}"
     else
         echo "[$(date '+%Y-%m-%d %H:%M:%S KST')] [ERROR] validate_posts.py failed; skipping commit/push." >> "${LOG_FILE}"
