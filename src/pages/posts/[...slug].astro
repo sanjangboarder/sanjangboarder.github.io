@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import Giscus from '../../components/Giscus.astro';
+import { resolvePostThumbnails } from '../../utils/thumbnail';
 
 // 모든 포스트를 가져와서 경로(slug) 생성
 export async function getStaticPaths() {
@@ -38,9 +39,10 @@ if (!postDescription || postDescription.length < 30) {
 } else if (postDescription.length > 160) {
   postDescription = postDescription.slice(0, 157).trim() + '...';
 }
+const { primary: ogImage } = resolvePostThumbnails(post.data.thumbnail, post.body);
 ---
 
-<Layout title={post.data.title} description={postDescription} image={post.data.thumbnail} lang={post.data.lang || 'ko'} noindex={isNoIndex}>
+<Layout title={post.data.title} description={postDescription} image={ogImage || undefined} lang={post.data.lang || 'ko'} noindex={isNoIndex}>
   <main class="post-container">
     <div class="article-topbar">
       <a href={isEn ? "/en/posts/" : "/posts/"} class="back-pill">

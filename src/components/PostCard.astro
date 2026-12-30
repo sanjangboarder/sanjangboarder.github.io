@@ -1,8 +1,11 @@
 ---
+import { resolvePostThumbnails } from '../utils/thumbnail';
+
 interface Props {
 	href: string;
 	title: string;
 	thumbnail?: string;
+	body?: string;
 	category?: string;
 	date: Date;
 	lang?: 'ko' | 'en';
@@ -14,6 +17,7 @@ const {
 	href,
 	title,
 	thumbnail = '',
+	body = '',
 	category = '',
 	date,
 	lang = 'ko',
@@ -21,8 +25,8 @@ const {
 	priority = false,
 } = Astro.props;
 
-const thumbUrl = thumbnail.trim();
-const hasThumb = thumbUrl.startsWith('http') || thumbUrl.startsWith('/');
+const { primary: thumbUrl, fallback: fallbackUrl } = resolvePostThumbnails(thumbnail, body);
+const hasThumb = Boolean(thumbUrl);
 const isPstatic = thumbUrl.includes('pstatic.net');
 const formattedDate =
 	lang === 'en'
@@ -43,7 +47,8 @@ const formattedDate =
 					loading={priority ? 'eager' : 'lazy'}
 					decoding="async"
 					referrerpolicy={isPstatic ? 'no-referrer' : undefined}
-					onerror="this.style.display='none';"
+					data-fallback={fallbackUrl || undefined}
+					onerror="if(this.dataset.fallback && this.src !== this.dataset.fallback){var f=this.dataset.fallback;this.dataset.fallback='';if(f.indexOf('pstatic.net')!==-1){this.referrerPolicy='no-referrer';}this.src=f;}else{this.style.display='none';}"
 				/>
 			)}
 			{showCategory && category && (
