@@ -1,14 +1,16 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import PostCard from '../components/PostCard.astro';
 import { getCollection } from 'astro:content';
 
-// 게시글 데이터 가져오기 (최신순 12개, Sample 및 영어 포스트 제외)
+// 게시글 데이터 가져오기 (색인 허용된 최신순 12개, Sample 및 영어 포스트 제외)
 const allPosts = await getCollection('posts');
 const koPosts = allPosts.filter(
   post => post.data.category !== 'Sample' && (!post.data.lang || post.data.lang === 'ko')
 );
 const koPostsCount = koPosts.length;
 const latestPosts = koPosts
+  .filter(post => !post.data.noindex)
   .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
   .slice(0, 12);
 ---
@@ -70,23 +72,17 @@ const latestPosts = koPosts
 
 			<div class="posts-grid">
 				{latestPosts.length > 0 ? (
-					latestPosts.map((post) => (
-						<article class="post-card">
-							<a href={`/posts/${post.slug}/`} class="card-link">
-								<div class="card-content">
-									<div class="card-meta">
-										<span class="category-tag">{post.data.category}</span>
-										<time class="card-date mono tabular-nums">{post.data.date.toLocaleDateString('ko-KR')}</time>
-									</div>
-									<h3 class="card-title">{post.data.title}</h3>
-									<p class="card-desc">{post.data.description}</p>
-									<div class="card-footer">
-										<span class="read-more">자세히 읽기</span>
-										<span class="arrow-icon" aria-hidden="true">→</span>
-									</div>
-								</div>
-							</a>
-						</article>
+					latestPosts.map((post, idx) => (
+						<PostCard
+							href={`/posts/${post.slug}/`}
+							title={post.data.title}
+							thumbnail={post.data.thumbnail}
+							category={post.data.category}
+							date={post.data.date}
+							lang="ko"
+							showCategory={true}
+							priority={idx < 3}
+						/>
 					))
 				) : (
 					<div class="no-posts">
@@ -350,121 +346,8 @@ const latestPosts = koPosts
 
 	.posts-grid {
 		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+		grid-template-columns: repeat(3, minmax(0, 1fr));
 		gap: 1.25rem;
-	}
-
-	.post-card {
-		height: 100%;
-		background: var(--p-surface);
-		border: 1px solid var(--p-border);
-		border-radius: 16px;
-		overflow: hidden;
-		transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
-	}
-
-	.post-card:hover {
-		transform: translateY(-2px);
-		border-color: var(--p-border-hover);
-		box-shadow: var(--p-shadow-md);
-	}
-
-	.card-link {
-		display: flex;
-		flex-direction: column;
-		height: 100%;
-		text-decoration: none;
-		color: inherit;
-	}
-
-	.card-content {
-		padding: 1.5rem;
-		flex: 1;
-		display: flex;
-		flex-direction: column;
-	}
-
-	.card-meta {
-		display: flex;
-		justify-content: space-between;
-		align-items: center;
-		gap: 0.75rem;
-		margin-bottom: 0.9rem;
-	}
-
-	.category-tag {
-		font-size: 0.7rem;
-		font-weight: 600;
-		color: var(--p-accent);
-		background: var(--p-accent-soft);
-		border: 1px solid var(--p-accent-border);
-		padding: 0.16rem 0.5rem;
-		border-radius: 6px;
-		max-width: 170px;
-		overflow: hidden;
-		text-overflow: ellipsis;
-		white-space: nowrap;
-	}
-
-	.card-date {
-		font-size: 0.75rem;
-		color: var(--p-muted);
-		flex-shrink: 0;
-	}
-
-	.card-title {
-		font-size: 1.12rem;
-		font-weight: 700;
-		line-height: 1.45;
-		margin-bottom: 0.65rem;
-		color: var(--p-text);
-		transition: color 0.14s ease;
-		word-break: keep-all;
-	}
-
-	.post-card:hover .card-title {
-		color: var(--p-accent);
-	}
-
-	.card-desc {
-		color: var(--p-secondary);
-		font-size: 0.88rem;
-		line-height: 1.6;
-		margin-bottom: 1.25rem;
-		display: -webkit-box;
-		-webkit-line-clamp: 2;
-		-webkit-box-orient: vertical;
-		overflow: hidden;
-	}
-
-	.card-footer {
-		margin-top: auto;
-		display: flex;
-		justify-content: space-between;
-		align-items: center;
-		padding-top: 0.9rem;
-		border-top: 1px solid var(--p-border);
-	}
-
-	.read-more {
-		font-weight: 600;
-		font-size: 0.78rem;
-		color: var(--p-muted);
-	}
-
-	.arrow-icon {
-		font-size: 0.9rem;
-		color: var(--p-muted);
-		transition: transform 0.14s ease, color 0.14s ease;
-	}
-
-	.post-card:hover .read-more,
-	.post-card:hover .arrow-icon {
-		color: var(--p-accent);
-	}
-
-	.post-card:hover .arrow-icon {
-		transform: translateX(3px);
 	}
 
 	.no-posts {
@@ -504,6 +387,10 @@ const latestPosts = koPosts
 	}
 
 	@media (max-width: 900px) {
+		.posts-grid {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 1rem;
+		}
 		.tide-feature-banner {
 			flex-direction: column;
 			align-items: flex-start;
@@ -529,6 +416,9 @@ const latestPosts = koPosts
 		.hero-desc {
 			font-size: 0.92rem;
 		}
+	}
+
+	@media (max-width: 560px) {
 		.posts-grid {
 			grid-template-columns: 1fr;
 		}
