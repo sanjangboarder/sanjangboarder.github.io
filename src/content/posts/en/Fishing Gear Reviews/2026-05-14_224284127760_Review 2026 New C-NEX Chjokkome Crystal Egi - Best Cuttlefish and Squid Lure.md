@@ -38,7 +38,7 @@ This is likely the first time a completely clear color has been introduced under
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTNfMjYg/MDAxNzc4NjQ1ODYzOTA4.YNYb4sJFSINMeKJSkqMBhDgzOJyD1EthoXKWy_uyYjIg.3e8vdH3kQXdFO5GxaVCdHNQdiJwu8XYMxF-hDiN_h00g.JPEG/SE-d1b31172-4e80-11f1-aa40-718336aa7dfb.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/3a/3a4b1687906ed34db2060430.webp)
 ![](https://img.sanjangboarder.com/posts/26/268e524867107f15d61725ed.webp)
 
 ​
@@ -77,8 +77,8 @@ The nose swivel quality is excellent. It rotates smoothly to prevent line twists
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTNfMjA5/MDAxNzc8NjQ1MDY0NzU3.HxXYQnkxs-Stiu1euq7kvKB6NBZEARth-5j7SORcRJYg.s-If5GbSZPMhBPV8rjooMNHFYK94NQzqr0ZsNtMilYwg.JPEG/900_20260510_214548.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTNfMjg5/MDAxNzc8NjQ1OTA2NTA3.eQG_e-evrIGWmBbNxB3X-tqvzPowNFLIKBVG7uHVSvkg.dz63PLLixI_79yn2GaXM7bTnpGOCPYIYLeSdjlpdUvwg.JPEG/SE-d1ca6a16-4e80-11f1-aa40-a5a701483113.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/be/be693459e961fd8b72a94c3f.webp)
+![](https://img.sanjangboarder.com/posts/36/3606e3bde183fe4655c331e4.webp)
 
 ​
 
@@ -86,7 +86,7 @@ The belly section is completely transparent, providing a clear view of the inter
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTNfMjky/MDAxNzc4NjQ1OTIwODMy.VAukpJfanvycmjW2LH8JPJxpCsN37jUqqvXPyINgyWkg.qpWbq-qhoHbUPYJ8C_mJKAe93711rC0rox-MWDrzNZ8g.JPEG/SE-d1c70eb3-4e80-11f1-aa40-b923de7edef4.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/ae/aef3e735cf77b2c0702d3551.webp)
 ![](https://img.sanjangboarder.com/posts/5b/5b304bbbd71a45bcc3d6b233.webp)
 
 ​
@@ -122,7 +122,7 @@ I previously introduced this color during a single-item promotional sale, and it
 ​
 
 ![](https://img.sanjangboarder.com/posts/e5/e579ecd43aaa1a535e13d51e.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTNfMTg3/MDAxNzc8NjQ1OTY1NTk3.OjCk-XSO6XlPM7WbWKGy1BedrRdr2Jgwhf6CafGx7lQg.k3iXfPL1-ydcIbjiSv85fQDH0qLYOD4OccD9pZw1mgsg.JPEG/SE-d1ba3d69-4e80-11f1-aa40-ff39efe3139e.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/32/32835727af968c4e038109d9.webp)
 
 ​
 
@@ -219,7 +219,7 @@ Below are the 5-piece packs under UV light. The Green Luminous model shows a str
 ​
 
 ![](https://img.sanjangboarder.com/posts/c5/c5acba4a623271567a74f92a.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTNfMjMy/MDAxNzc4NjQ1ODAwNjMw.xUPd1WZlXlsVcwnP8vuVS0ejvpGJdaqwqcUBEBsmZmsg.ph8km9zRqf5c5hBjdSIpr4yaIKj3_FUeiVhPn8koqtsg.JPEG/SE-d1d9fa87-4e80-11f1-aa40-73417c9c9b0c.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/e8/e82b5173ab8cc99c97d214c1.webp)
 
 *UV Keimura test (UV light sourced from the left).*
 

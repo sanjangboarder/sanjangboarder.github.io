@@ -6,7 +6,7 @@ categoryNo: 17
 logNo: 224453289932
 lang: "en"
 source: "https://m.blog.naver.com/sanjangboarder/224453289932"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfNCAg/MDAxNzkyOTIwNTkwMjQ3.fkLadk1aJJAWD1kdDvYtCw9XwJY9_zTvDJzYe0FR8pQg.93CbqMDqtQjcVxRjLCd5Rz10KJNkqKGd98Er3KU-E28g.JPEG/900_20261024_161530.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/f9/f9d33344b7797a499ea77de8.webp"
 description: "Ocheon Port boat fishing report aboard Valkyrie 7 targeting Taean Geoyado. Analyzing sudden water temp drops, Yo-Zuri tinsel L6 egi tactics, and cold bites."
 ---
 
@@ -137,8 +137,8 @@ After about two hours of patience, tidal currents finally aligned, and the egi s
 My final catch tally finished at 33 webfoot octopuses and 30 cuttlefish—ranking as my second-lowest haul of this entire season. While counts were humble, late-October individual specimens have grown noticeably hefty, yielding respectable overall biomass. The primary culprit for the slow bite was undoubtedly the midweek gales that churned bottom sediments combined with a sharp dip in water temperatures. As water temperatures approach 15°C, cuttlefish initiate their southward migration, causing hot spots to shift rapidly across the West Coast.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfNCAg/MDAxNzkyOTIwNTkwMjQ3.fkLadk1aJJAWD1kdDvYtCw9XwJY9_zTvDJzYe0FR8pQg.93CbqMDqtQjcVxRjLCd5Rz10KJNkqKGd98Er3KU-E28g.JPEG/SE-0a267ff7-d012-11f1-8cf5-ff79eb5ba6fc.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjEwMjVfMjg0/MDAxNzkyOTIwNjAwMTE4.4vr7UOUs-IYQdwOndeb3xT4VwZxLlNVX7oXo5pmq858g.zbJohT3j8Pkv2YzOZwXyPgkn70JLvNILx_WPslX6y2cg.JPEG/SE-0a279168-d012-11f1-8cf5-2d908abddf23.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/38/38d1e901bdf80b3e241b88de.webp" />
+<img src="https://img.sanjangboarder.com/posts/58/581340ee0f4be846f8edeaaa.webp" />
 </div>
 
 Operating so far north from Ocheon Port, we docked just before 6:00 PM. The lengthy voyage back allowed for a restorative nap in the heated cabin, refreshing our energy after a demanding day.

@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224369694519
 source: "https://m.blog.naver.com/sanjangboarder/224369694519"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDZfMjY3/MDAxNzg1OTc4ODMwOTQ3.-QKQGl1RyCKgU2AQPnmZkD82AFl-tC_Pgo4QvjDxgIUg.YK7sPLSI832KLE1m7kBNGq549IIoPS_3PPJCNR-ELAgg.JPEG/SE-6d4c8dd4-8f13-11f1-95a5-e77cb6234247.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/ad/adaf4913ab4822c67a2b8670.webp"
 description: "A hands-on review of the 153 Craft Double-Hook Reverse Jighead (5g/11g/15g) and 3-inch Dakkosyeo UV soft worm designed to eliminate short-bites from cutlassfish."
 lang: "en"
 ---
@@ -22,7 +22,7 @@ When targeting juvenile cutlassfish (풀치) at night, missed hooksets and short
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjY3/MDAxNzg1OTc4ODMwOTQ3.-QKQGl1RyCKgU2AQPnmZkD82AFl-tC_Pgo4QvjDxgIUg.YK7sPLSI832KLE1m7kBNGq549IIoPS_3PPJCNR-ELAgg.JPEG/SE-6d4c8dd4-8f13-11f1-95a5-e77cb6234247.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/3e/3ef19c01e7396412db8270f3.webp)
 
 ​
 
@@ -40,11 +40,11 @@ Predatory cutlassfish often attack the head or mid-section of prey rather than t
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjg3/MDAxNzg1OTc0NTU2ODUx.giRTM6_ng_OWnnBvdvUhh5RVKXCT44_wVW0j0SZwMeMg.mft8FpWFz8EJ_wsd_SEjJu3xuEK_jn6-E1qvyLt0EDkg.JPEG/SE-6d2ca9ad-8f13-11f1-95a5-e7ff5fdbcd5d.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjcx/MDAxNzg1OTc0NTgwMDM5.pcwVsPMdMLrKGzuMjUqH54LcJQOhwywTcCtGgtxT0vYg.pFoGFQRvT86B2gXkDwSoKZx3AfiyRk95SOnTt0iT8swg.JPEG/SE-6d2d6cfe-8f13-11f1-95a5-551184963753.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTQ1/MDAxNzg1OTc0NTgwMTkx.oagvMlRsgHQ1ZjCk36BOSeWKkzvD37vlQgv0HJ3ZDeMg.bkwtlWig9BFBr7XgEAZMzSbCpUT7sreXnhQoapileMsg.JPEG/SE-6d2e575f-8f13-11f1-95a5-51102da0e146.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/0a/0a19fd9962bbe42e42a0c4df.webp)
+![](https://img.sanjangboarder.com/posts/5f/5fc9bb19851b5992aebfe6a5.webp)
+![](https://img.sanjangboarder.com/posts/1a/1aea71ad963f8ca3cbfd7210.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfOTkg/MDAxNzg1OTc0NjYzNDky.Ugk90MsTCDlHNjgdlEjDGRyugboebzboaFh7CziZeJwg.goheAd5Ry9BoNEHtXAy3lU_Xj741WxMtXBJZB_3ETCwg.JPEG/SE-6d329d24-8f13-11f1-95a5-557cbbe01178.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/34/34fe7f45cf8d3ad323209d60.webp)
 
 ​
 
@@ -61,11 +61,11 @@ Available in **5g, 11g, and 15g** specs, these jigheads are tailored for long-di
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTMz/MDAxNzg1OTc4Njk4Mzc5.na_9KOD29J5DMZ4Ai_PB-NaoLvZvfAvgu93Ew2TObjkg.fcMmx5ytrsS3lcS1urPaBC5OJfkGvwnPBCZo_pvWceEg.JPEG/SE-cf53fdf2-e1c8-4718-9ab9-caebf3a2a3c3.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTEx/MDAxNzg1OTc0Njk3Nzgx.oeHkh98Ccj5WfR-7IvQO9afVhCF270KgH7YwIehXjHog.XKnjzw3KhRGnAYOR-WWpHEc9i7xzUGBeGAuNAlScZM4g.JPEG/SE-6d350e27-8f13-11f1-95a5-f5fc45075b1e.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/0c/0c7bbb5c141bb051f36281b6.webp)
+![](https://img.sanjangboarder.com/posts/e1/e16f877ceaed5be9267d6eae.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfNzMg/MDAxNzg1OTc4NjQzNDM3.JsTwlphG7WyA6DfB4ouq5DkBF6Zs9AHm9DQyI2tN8ZMg.dDILWsBfAm36SxPv2lqGZJKJ_v_qAowvLRgsqK8LGSUg.JPEG/SE-6d31d9d3-8f13-11f1-95a5-e1f18d85e9e1.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjc1/MDAxNzg1OTc0NjIwNDYy.Qi-0BrBdEMXrUhvPxfLz_VG5tQcnHWonRJv48-5w78Ig.8f93Pa8bSyd7bM76cIiV7XjnE78ib1mf5G77qvAH9-Ig.JPEG/SE-6d2f1ab0-8f13-11f1-95a5-a12b60db8a32.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/91/916a93e54e7cfde4c8f2bad3.webp)
+![](https://img.sanjangboarder.com/posts/7a/7a209aa95ffbaa481662f71c.webp)
 
 ​
 
@@ -78,10 +78,10 @@ Available in **5g, 11g, and 15g** specs, these jigheads are tailored for long-di
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjA6/MDAxNzg1OTc0NzY0OTMy.T-ZNQg172WKmtCyNj-qGORGNB9lUyFOJ2P8bEPhLRsIg.BUIvGuAoag58mmRNqJhr_RhrJ5alhd-nvX3TXYsRAK4g.JPEG/SE-6d46e87f-8f13-11f1-95a5-cf5e45ee2aa1.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfNjAg/MDAxNzg1OTc4Nzg0MDIw.WJ0OidNkrN6eS9qNmBV27y3kExkMEOoVND8aRcA2JnQg.zyIcavZappzs6dSgxvUgr7nZsk9iTCOh9r-Da5Vjt_Ig.JPEG/SE-6d47abd0-8f13-11f1-95a5-ebd013e2baf5.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfNTUg/MDAxNzg1OTc4NzkxNTQ3.40uMOyB4cDQ8d8LUKMHua8j66-tFTjR2QswHadgD8Mwg.wKanDiYDnCoQdmPSh5Q_FZaDeN1mHUegYE8OlVJnHggg.JPEG/SE-6d486f21-8f13-11f1-95a5-95e1b0db6651.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjI4/MDAxNzg1OTc0Nzk4Mzc1.xe2iMqCRvLRj6ILtGoFfSrohmaf9oIy75t0feoNO0jQg.3Fh4giq6LAGb8MXZ_9NqWYRAoHwXeFL0UuNNabshxxgg.JPEG/SE-6d498092-8f13-11f1-95a5-cb3445ef6f73.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/39/398a9ac55ac13c165289d2c7.webp)
+![](https://img.sanjangboarder.com/posts/8f/8f4482dc74a0e92b48178dc5.webp)
+![](https://img.sanjangboarder.com/posts/a2/a2f0cab4d33887c2875bdb18.webp)
+![](https://img.sanjangboarder.com/posts/19/19040fc59ab5d8a6792f7700.webp)
 
 ​
 

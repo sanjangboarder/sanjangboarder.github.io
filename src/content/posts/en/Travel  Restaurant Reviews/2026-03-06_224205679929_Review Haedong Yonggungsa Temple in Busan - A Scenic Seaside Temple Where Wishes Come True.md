@@ -50,7 +50,7 @@ From the parking area to the coastal cliffs, the path is short, requiring a 3- t
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/21/21f8e9fabc7974013a465bdb.webp" alt="Forest pathway to the temple" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMjRfMTY4/MDAxNzcxOTI3MTAzMzg4.YtzfJY6eWEQ42eZT7XxvmyMlhYricilJ69EzLkvcuHMg.MyLEJVH10KDYwCHh9M1fP5PyovkolIjCqxq2zs7X-EIg.JPEG/900%EF%BC%BF20260219%EF%BC%BF145801.jpg?type=w800" alt="Stone pagodas along the path" /> (Wait! raw is `MDAxNzcxOTI3MTAzMzg4` -> yes, copy exact)
+<img src="https://img.sanjangboarder.com/posts/97/97d2e8139abb94e89d8aeaef.webp" alt="Stone pagodas along the path" /> (Wait! raw is `MDAxNzcxOTI3MTAzMzg4` -> yes, copy exact)
 </div>
 
 ​
@@ -226,7 +226,7 @@ There is a subterranean spring area where visitors can perform cleansing rituals
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMjRfMjgy/MDAxNzcxOTI3MTA1OTk6.H2tsSjYeHiavLtoAeqyW-9A40X5xG8CwARr0HXGkc8Eg.ZoDB8vxGRdDhWTHfMgP8YHKphoaHmGRPXbmLCCAmZu4g.JPEG/900%EF%BC%BF20260219%EF%BC%BF151823.jpg?type=w800" alt="Cleansing water basin" /> (Wait! raw is `MDAxNzcxOTI3MTA1OTk6` or `MDAxNzcxOTI3MTA1OTk6` -> yes, copy exact)
+<img src="https://img.sanjangboarder.com/posts/59/59521c9bf3a3580429b7843b.webp" alt="Cleansing water basin" /> (Wait! raw is `MDAxNzcxOTI3MTA1OTk6` or `MDAxNzcxOTI3MTA1OTk6` -> yes, copy exact)
 <img src="https://img.sanjangboarder.com/posts/e9/e9b9096e93fdac3b7540b00d.webp" alt="Subterranean shrine entry" />
 </div>
 
@@ -264,7 +264,7 @@ Exploring the main courtyards took about 10 minutes. The final statue is the **H
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMjRfMTI2/MDAxNzcyOTcwOTk5NTk4.lI3aGNJS3OoVwzafDxlgv0NSlfMoJLhed487PrTT2nMg.04RRURfs0QGtj5vnBuyBzwEYXZJAkJDXLK6XkVNm-HMg.JPEG/900%EF%BC%BF20260219%EF%BC%BF152522.jpg?type=w800" alt="Seawater Great Goddess Buddha overview" /> (Wait! raw is `MDAxNzcxOTI3MDk5NTk4` -> yes, copy exact)
+<img src="https://img.sanjangboarder.com/posts/9e/9e52f643510d75be621cb905.webp" alt="Seawater Great Goddess Buddha overview" /> (Wait! raw is `MDAxNzcxOTI3MDk5NTk4` -> yes, copy exact)
 <img src="https://img.sanjangboarder.com/posts/dd/dd2c4e0374e8628e588d1389.webp" alt="Buddha face closeup" />
 </div>
 

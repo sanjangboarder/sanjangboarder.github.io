@@ -73,7 +73,7 @@ Moving the accessories to the Modern Box resolved the spacing issues. I no longe
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MDZfMjg1/MDAxNzc5NDQzODg1NjY3.r9SCFvWnWg00i1II8J5MXxmhfP0N3TpoJPRSs0rX8LUg.IgceLqiPizQYbW1EdmIeB-hpv9KyJOCA3N-_XWm3A5wg.JPEG/SE-733d5d7a-2fba-11f1-b5c5-bf2f6fc44126.jpg?type=w800" alt="Organized Modern Box" />
+<img src="https://img.sanjangboarder.com/posts/b5/b5182eb8895da3400655ec60.webp" alt="Organized Modern Box" />
 </div>
 
 ​
@@ -88,7 +88,7 @@ I prefer using swivel sinkers over egg sinkers, relying on Size 1.0 and 2.0 weig
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/e0/e03b2bde3f8294e8c8285be1.webp" alt="Swivel Sinkers Section" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MDRfMjYg/MDAxNzc1MjYxMzMxNzcz.5KP0snW1BINCsx-53TyDJDu92Xpz7AF3WptQ6KDF9Hsg.qaNBobZdbgrRnQfP04TQAWGI_F268CBJwikfNRuuL1Qg.JPEG/900%EF%BC%BF20260403%EF%BC%BF205327.jpg?type=w800" alt="Master Float Inside" />
+<img src="https://img.sanjangboarder.com/posts/38/38e44c7b38c6f9837198764c.webp" alt="Master Float Inside" />
 </div>
 
 ​
@@ -115,7 +115,7 @@ My final organization layout is shown below. This layout worked well during my r
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MDZfMjUx/MDAxNzc1NDQ0MDk4MjQx.3QbqIPjOKvtfIyT-0m10EVCWW5wM3AXfjCSUjUrwplEg.1pqR3Z_AeMf7wOSMT7YRlmlNqm3TVVFNH3olVKzMrnAg.JPEG/SE-7342186e-2fba-11f1-b5c5-07ff4ccf530f.jpg?type=w800" alt="Full View Closed" />
+<img src="https://img.sanjangboarder.com/posts/1e/1e234f6f8668bff5f6166019.webp" alt="Full View Closed" />
 <img src="https://img.sanjangboarder.com/posts/dd/ddf19d359aba239243400132.webp" alt="Full View Open" />
 </div>
 

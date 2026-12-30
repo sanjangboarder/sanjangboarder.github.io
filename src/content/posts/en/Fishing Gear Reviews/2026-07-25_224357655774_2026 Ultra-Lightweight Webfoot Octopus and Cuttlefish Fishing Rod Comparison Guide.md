@@ -5,7 +5,7 @@ category: "Fishing Gear Reviews"
 categoryNo: 34
 logNo: 224357655774
 source: "https://m.blog.naver.com/sanjangboarder/224357655774"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfMjE9/MDAxNzg0OTc0NzU4OTM4.1DSggsW-CT0Dbo_Vbs1dA1vZzHk5F316l1_x_WhiByAg.GUOaMMooMwjv5WQCeXU5l3GtvqPC0o_oUiPv4V-UxRwg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/63/63c2075df6ee7e224605c738.webp"
 description: "A detailed comparison review of 2026 ultra-lightweight sub-40g webfoot octopus and cuttlefish fishing rods, featuring titanium metal tips, blank specs, and cost-efficiency rankings."
 lang: "en"
 ---
@@ -37,7 +37,7 @@ While multiple ultra-lightweight options exist in 2026, most come from specializ
 **1. OSLO 39g (~278,000 KRW)**
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfMjYg/MDAxNzg0OTM1MjQ0OTk1.nXjcv2aLVb3yDMHrMItQtty_1aF3ervcJalEGMRtKu8g.d8pYvwkIRhDb-G5MALoTLB76x4e1bLj3wTdgXS-6JtAg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/7a/7ad527629481d2bbb7a7a269.webp" />
 </div>
 
 The Oslo 39g was among the first models to break the 40g threshold. Oslo excels at weight reduction, though guide durability and cosmetic design leave room for improvement.

@@ -112,7 +112,7 @@ Tairaba setups catch both flatfish and red seabream. With bookings for red seabr
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjdfNjEg/MDAxNzc3Mjk0Nzk1MzQ3.7exyp6f7HBObWLUI3jQ_GKwIz8Y3T2evhrSM-KcVGm8g.PNG/image.png?type=w800" alt="Mixed Tairaba Catch 1" />
+<img src="https://img.sanjangboarder.com/posts/19/19631102f356a4d4d4b0a539.webp" alt="Mixed Tairaba Catch 1" />
 <img src="https://img.sanjangboarder.com/posts/f0/f0dc7a3fe97072231b6f051a.webp" alt="Mixed Tairaba Catch 2" />
 </div>
 

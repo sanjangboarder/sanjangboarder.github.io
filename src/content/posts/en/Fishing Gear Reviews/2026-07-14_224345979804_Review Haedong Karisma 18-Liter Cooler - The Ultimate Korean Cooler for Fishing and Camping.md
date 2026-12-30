@@ -36,8 +36,8 @@ The components included with the Karisma Limited 18-Liter cooler are the main ic
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTNfMTQw/MDAxNzgzOTM1NTU4OTI0.IKHn2SjXWEsnqaPdhsDzE6chlSdHp1Oan7OA8Vsh78g.WuvNHUTwKgvvUhWilq_FTqWciogciiuav3CC_SB-Ja8g.JPEG/SE-a8b2e53e-7e6c-11f1-abac-39d99d8f423b.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTNfMTYg/MDAxNzgzOTM2Layout14474.ejfIcRQVi8MlsrqPTt0GzGhFd5akQl28ema67njFlqog.QgBGpAxPIyZG-_b0JF38DylUfoc140gmFpR6ypMdd8og.JPEG/SE-a8b94de5-7e6c-11f1-abac-375903f0a62e.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/af/af053a1f82c56376bccc56e9.webp" />
+<img src="https://img.sanjangboarder.com/posts/97/977860c67b345ab2860b37b0.webp" />
 </div>
 
 Let's examine the main body in detail. Haedong Karisma coolers feature a solid and sophisticated design and are released in various colors. The version I selected is the LIMITED version, featuring a clean combination of black and gray.
@@ -74,7 +74,7 @@ You can easily open the lid without applying much force. Additionally, it suppor
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/27/27bd6b1f6a4050c26d1b0482.webp" />
 <img src="https://img.sanjangboarder.com/posts/47/4782d5febecbaeb1b42b0794.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTNfMjYz/MDAxNzgzOTE0MjkyOPH6.HzhSc5B34iI1uymisrY3Hi88NGvgA2ZLiuoPig9ktoUg.21Q9hfqAqmmFse6ZkK4EDCTT1pX1_vaweM0ZtHejKlcg.JPEG/900_20260708_194430.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/2b/2b888755a5c49284376be130.webp" />
 </div>
 
 The handle of the Haedong Karisma cooler features a unique structural design rarely seen on other ice boxes. When carrying it, you'll find it balances the center of gravity exceptionally well and minimizes strain on your hand.
@@ -101,7 +101,7 @@ On the front, it claims an "ice retention rating of 72 hours" alongside the 18L 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTNfMjI5/MDAxNzgzOTM1NTU4OTI0.IKHn2SjXWEsnqaPdhsDzE6chlSdHp1Oan7OA8Vsh78g.WuvNHUTwKgvvUhWilq_FTqWciogciiuav3CC_SB-Ja8g.JPEG/SE-a8b2e53e-7e6c-11f1-abac-39d99d8f423b.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/af/af053a1f82c56376bccc56e9.webp" />
 <img src="https://img.sanjangboarder.com/posts/c4/c4157a320bd1c814310568a6.webp" />
 </div>
 
@@ -130,7 +130,7 @@ I also took actual physical measurements. The manufacturer's external specs are 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/39/39208041253bd6d5b1eebb6c.webp" />
 <img src="https://img.sanjangboarder.com/posts/b4/b47f7c39464838b13f843c3f.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTNfMTMmd/MDAxNzgzOTM1NzYyMzg3.knX1ChgQb-rDeVhW4_2Uxhz8Uz_0_BzarEFLo2uX-1Yg.OdndxG3P8TRkSmvyKJv2-KCL-dnBktPGEjrOvchesJwg.JPEG/SE-a8bf8f7c-7e6c-11f1-abac-bfb52a04e14c.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/1e/1e8ac9c04b67f979144a1fe9.webp" />
 </div>
 
 The internal dimensions are spec'd at 35cm x 20cm x 27cm, which also matches my measurements.

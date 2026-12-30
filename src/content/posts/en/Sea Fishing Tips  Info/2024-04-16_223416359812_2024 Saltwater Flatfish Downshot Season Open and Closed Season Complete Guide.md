@@ -85,7 +85,7 @@ On April 7th and 10th, Ilryu-ho recorded over 20 flatfish per trip along with si
 ​
 
 ![](https://img.sanjangboarder.com/posts/d1/d1408a3fccfe9c76913eb004.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDA0MTVfMjQ3/MDAxNzEzMTU2Mjg8MDI1.SN4JXiYdxg-qOJaBiRAI_9joPKZS0M0glFiSRZ4Zzewg.NDKBUc798oHI98rHPs27u2EmmE8rZch22gYF5GfB6lIg.JPEG/SE-f2c82cf8-fadf-11ee-807c-0d53701b9a72.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/29/297733c42d08c6e255e16b2d.webp)
 
 ![](https://img.sanjangboarder.com/posts/38/387130e70783866ecfa71f18.webp)
 

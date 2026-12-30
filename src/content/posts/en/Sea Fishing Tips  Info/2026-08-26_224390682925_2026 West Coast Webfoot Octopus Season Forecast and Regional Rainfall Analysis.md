@@ -41,9 +41,9 @@ Cephalopods are extremely vulnerable to low salinity caused by heavy freshwater 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTZfMTk2/MDAxNzg6ODc5MjAwNTcy.JWmEXNXh6p-pgHDpbLe-Hi05sz8ZZC9robULKhMwVykg.cpRqTi2uvRSBs88Zf8X73ZrD1lWirVkuA6WU2D9m_Rsg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTZfMjIy/MDAxNzg6ODc5MjE2OTA2.IN5ikT8A0J6qrON_BqbWU_oyaPa8v4n3Clv7XoqUs6gg.a15Dg6OTxR62uAAaXaDPuBpHlmOPMzzgXcWg5Y-dwdAg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjVfMiAg/MDAxNzg3NjYzNTU1MDAx.lmNEmHVaMwxVLgwcl0gtRE54CvvhoEyfHkRCDCaLjKUg.LC6a86GvpRjudW202ApaGg_unApbva1lOQlfTV0qQE4g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/1b/1b7daf65694d167ac85c6d0d.webp" />
+<img src="https://img.sanjangboarder.com/posts/49/494c50bcb433293a90a7f393.webp" />
+<img src="https://img.sanjangboarder.com/posts/5a/5aa173c0b86627c02b6c43d0.webp" />
 </div>
 
 ​
@@ -53,9 +53,9 @@ Cephalopods are extremely vulnerable to low salinity caused by heavy freshwater 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTZfOTkg/MDAxNzg6ODc5MTU0MjE1.hlhQl-LL8EZNMeIXc5apN07AwnnGM4JQW4wz-9hgRfkg.NfJcbE-H-v8hcA_Z5TYpptQyqC8QUc771SK1YVowbk8g.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTZfMjYy/MDAxNzg6ODc5MTcxODE2.QQRqn-gAFkYVJ_wJ5Gn-Wkhr2pUxRJqzYT__p5AMEb8g.hmSufUmoL3yoy2mI4roAfJqw87E_rV_H6gPpUBbHTW8g.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjVfMTYx/MDAxNzg3NjYzNTY3NDI4.rPXtWXAg_NNIz69Wty7klo0zjMF7g6P3HsP2-XQB7DYg.OgdBQTClJK5MLv96TeLT0i3sREryjjWNhQYVvOdhiGYg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/dc/dc308d9830cc8eb862c9e344.webp" />
+<img src="https://img.sanjangboarder.com/posts/3b/3b6e647f7ad57f84a7d1850f.webp" />
+<img src="https://img.sanjangboarder.com/posts/66/66aa9dd85f489e5f097496f5.webp" />
 </div>
 
 ​
@@ -65,9 +65,9 @@ Cephalopods are extremely vulnerable to low salinity caused by heavy freshwater 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTZfMTMy/MDAxNzg6ODc5MDY3OTUz.XPSSk8HRQ70Eb7Wse1A6i90OANLagJs3uc57-VtiRV4g.hZy9EI7vNZLbtQO2ZZ0QGFEfyB5YNo9GDMSAh2SHYugg.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTZfMTgg/MDAxNzg6ODc5MDk4MTg4.QoBRc7TBXOTgocvfWMAaN1mI5k2kAGAL7CvcjVGNQ0Eg.-HCCrwW4N4gvxznt30-IFNIuk_ZgkUfYSy885dt6Nu0g.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjVfMTUy/MDAxNzg3NjYzNTgwMDM5.wsNAQuZlJO5SMGvdyCJ2TxF0HfuKIkn-70ggiaBgRkUg.BKUQNfv_Hfppt56H9SNk0U6eHNpB4F6uN0fox3AKAEog.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/92/924d41afae91491be05b10a7.webp" />
+<img src="https://img.sanjangboarder.com/posts/ad/adfd10415770936c14bb77b4.webp" />
+<img src="https://img.sanjangboarder.com/posts/9d/9dd1eaa61cf36143530daa53.webp" />
 </div>
 
 ​
@@ -85,7 +85,7 @@ One variable to monitor is sea water temperature. Due to minimal monsoon rains a
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjVfMTkg/MDAxNzg3NjYzNjA0NDIy.b_46yySeqpnY-no1LQBu5p09s3g3dWJLLbYB_Snz1PAg.eNCFJ2riAI8HzHI0mNP2AA101a1AXkZ460NEkqgjFT4g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/51/51de24e8f64bffcae75bc69e.webp" />
 </div>
 
 ​
@@ -97,7 +97,7 @@ One variable to monitor is sea water temperature. Due to minimal monsoon rains a
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjVfMjMz/MDAxNzg3NjYzNjI4MDQ1.eIx2Y_JijDu3oXByEmAgSDqr6yzafQLTUUeljJCbtlgg.hC0stl094jPlSN9WjDE5_JIJn_ZIeiJEw6GkQLh1AL4g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ba/ba74037508c7532738792e4a.webp" />
 </div>
 
 ​
@@ -107,7 +107,7 @@ Unless heavy autumn typhoons dump massive freshwater into sea bays in September,
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjVfOTgg/MDAxNzg3NjYzNjQzODc1.wjwq2UbrpMKWAAx1y6agacShyHm-UdyMmBojOvmFfDYg.b2v4Vay91dTBMvJYR9fpZ4NKpZQPhCkVliIUdJzmAf0g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/2c/2c23374a043fc2fdee0067d5.webp" />
 </div>
 
 ---
@@ -121,7 +121,7 @@ For anglers aiming for record numbers, target major Chungnam ports like **Ocheon
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjVfMzAg/MDAxNzg3NjYzMTUwMDI0.NNzSIWoqyt-xlsMK2gYIwkbTJGo0RZgqx43k-SV0OPUg.HIB-4h10RDTy1Nd2_hcZH19Ro-ZgIY0jyhncvFokRRsg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/1c/1c885875bf0cc61fef455299.webp" />
 </div>
 
 ​

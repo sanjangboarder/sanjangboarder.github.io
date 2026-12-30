@@ -62,8 +62,8 @@ The package includes a sturdy hard case, neoprene rod wrapper, and a 1-year warr
 
 ![](https://img.sanjangboarder.com/posts/3d/3d26c1e9b47fd697c6abe4a9.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMDlfMTg9/MDAxNzA5OTgyNjM0OTk3.JUUuR1wAj47g4x7GeWYc17MbUKXlJtQy7UH7jJsJaiAg.2ef-6ul_Wte4eNx5TaRuwR3UWfuDxrXMLEExLYM8do8g.JPEG/SE-2863cb37-dde2-11ee-9d6e-db6f7556f384.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMDlfMTkg/MDAxNzA5OTgyNjQ6NTc0.wfnN_QOHq7ViPCgsjBcNeboqou9z6-i57S4_KCMh1S0g.Kxz-wZd-ph1MLrUQ9bCJWiaNCNlBqh3P81BiZxg24JMg.JPEG/SE-2864b598-dde2-11ee-9d6e-9f077948a8dc.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/9e/9e333daa44d5731f659ea9f1.webp)
+![](https://img.sanjangboarder.com/posts/57/57a26bedb9ff0eb6a5dff39d.webp)
 
 ​
 

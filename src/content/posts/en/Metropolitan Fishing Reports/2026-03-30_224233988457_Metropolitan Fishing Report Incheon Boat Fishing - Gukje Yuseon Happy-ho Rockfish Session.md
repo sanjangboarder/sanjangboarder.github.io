@@ -5,7 +5,7 @@ category: "Metropolitan Fishing Reports"
 categoryNo: 3
 logNo: 224233988457
 source: "https://m.blog.naver.com/sanjangboarder/224233988457"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjlfMTE3/MDAxNzc0NzU3ODkzODU2.545ma9XI6UxqBj61bTF6BSjOFkljFP4spCtTWKBzkoAg.QgmbD15sJ5ss820GtXUzqUJFBsQx695viMA0JtuMa68g.JPEG/900%A3%DF1774757847596.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/ed/ed635cac7909445737216c40.webp"
 description: "Hello, this is SanjangBorder. With water temperatures rising to 8.5°C in Incheon, target species like rockfish, greenling, and yellowbelly rockfish are beginning to feed. Today, I review my morning half-day session aboard Gukje Yuseon's Happy-ho out of Namhang Pier, testing HDF's Cha-Pro rig and enjoying onboard refreshments."
 lang: "en"
 ---
@@ -31,7 +31,7 @@ At Namhang, boats are divided into full-day and half-day (morning/afternoon) ses
 ​
 
 ![](https://img.sanjangboarder.com/posts/95/95809cced57b4e155982bffc.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfNDgg/MDAxNzc0NzU3OCkxMTAw.tw-ROKKvnbj3K-s4wd6-bN6PFKpnWanSovxd7cZ_mZwg.KlVWF88SgkN6Kk0bVs-jCjlIjTKwgDaZmpNX4JPM6swg.JPEG/900%EF%BC%BF20260329%EF%BC%BF060426.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/dc/dcd8bd0e36f491ea1a1a9529.webp)
 
 ​
 
@@ -74,7 +74,7 @@ The Happy-ho features wide walkways and bench seating, providing a comfortable f
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjlfMTIx/MDAxNzc0NzU3ODIyOTc3.A4fkAKFCtr6Ts1m681ljfOQrENFV1WeQAT1ZeckmGGkg.vQsnFEM9FjeyH6Et2ZWr74avwSs-VaHSF1_lXiYHlg0g.JPEG/900%EF%BC%BF20260329%EF%BC%BF060904.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/ea/ead20b5dc7932a3ef3db1801.webp)
 
 ​
 
@@ -92,7 +92,7 @@ A stairway leads to the second deck, which features outdoor seating and an indoo
 ​
 
 ![](https://img.sanjangboarder.com/posts/b3/b36acdb0812e57857fefef6b.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjlfMTMw/MDAxNzc0NzU3ODgzMDYy.ivbt5D0M9EvVDyEeURSPU0Hi1-vBfh7aBT5ep0H2B4Ig.tDDOxGh0rnw0FndzCl4nDgBEAP-6d6DPzwGGQbUKkdsg.JPEG/900%EF%BC%BF20260329%EF%BC%BF063613.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/bf/bfdcc71e15974c5a179129e2.webp)
 
 ​
 
@@ -188,7 +188,7 @@ With the water temperature remaining low, large rockfish and greenling were scar
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjlfMTE3/MDAxNzc0NzU3ODkzODU6.545ma9XI6UxqBj61bTF6BSjOFkljFP4spCtTWKBzkoAg.QgmbD15sJ5ss820GtXUzqUJFBsQx695viMA0JtuMa68g.JPEG/900%EF%BC%BF1774757847596.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/72/726450fca246df5ecea19f55.webp)
 
 ​
 
@@ -197,7 +197,7 @@ The greenling and rockfish bit steadily enough to keep the session engaging.
 ​
 
 ![](https://img.sanjangboarder.com/posts/0c/0c8e0318e150ee2ade7cde3d.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjlfMjUy/MDAxNzc0NzU3ODkzMTI0.eh43Yw-37pEPP8It6p7iWa2NbeyXFoScgew7qvrwjAIg.L-795ileK-Wv3UgT3hKD-twDme-auasaPcc037Z5P7Yg.JPEG/900%EF%BC%BF1774757847683.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/85/853cd619975a2e537003694b.webp)
 
 ​
 

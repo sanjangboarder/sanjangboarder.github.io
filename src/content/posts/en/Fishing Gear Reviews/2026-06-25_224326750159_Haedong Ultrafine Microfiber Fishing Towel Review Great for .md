@@ -20,26 +20,26 @@ Here's a look at the product packaging. It's designed as a dedicated fishing tow
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/93/933de290bfeb3375ddfdc3bc.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTdfMjg1/MDAxNzgxNjc0NDczODQ3.6ndhQZy1Ga7caH62ApEBbwCv3fau_FJmIT4dLeedbYg.Bz7pXDom14ar5XhbMi1cciw3DmXfi1QZY99xB1sA5E0g.JPEG/SE-a1aaa180-6881-11f1-9143-97b2f0057ca3.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/6d/6d24c69281643ab330b4bf17.webp" />
 </div>
 
 You can see that the product is quite small in size. A carabiner is also included as standard, making it easy to hang anywhere. It comes in three colors, and I chose the eye-catching fluorescent orange.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTdfMTg3/MDAxNzgxNjc0NDc1MDkx.MkkSNdnnAtIfvrSHWTL5NaoCMZ7vAc7nvJz_pcTJzpcg.iCCkqQrWbJED72gsNoxVdwYFkSRBWW9iFNLj-LWglcg.JPEG/SE-a1ab64d1-6881-11f1-9143-e1180e71f087.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c7/c72c45dd3f6e5899b4edc595.webp" />
 </div>
 
 The front of the pouch features the HDF Haedong logo, and the back is made of mesh.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTdfMjU5/MDAxNzgxNjc0NTEwOTE3.Uc8ziQDEpuendTDBZrjbssPAuAekAVvzLRQ7KaQ6lFUg.tb0s0DkNI2w-RVuztm_6xndo-eqm256mY4n8lhEbno8g.JPEG/SE-a1ae7214-6881-11f1-9143-47fd7ea208fd.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTdfMTMx/MDAxNzgxNjc0NTA5OTkx.V6F7bEU1TLJGt9QUJvm8hW4cbzPezZjXkVPoo9JRu3Mg.oaVWbBCkUkvTC08aoOxOyEYj1PJJwk5aOBo2xgcuJEg.JPEG/SE-a1ad1283-6881-11f1-9143-5d35a4579381.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/2e/2e97dcb42976b9a801a5096f.webp" />
+<img src="https://img.sanjangboarder.com/posts/2e/2eb0269062d89294e392ea7a.webp" />
 </div>
 
 The bottom of the pouch has a Velcro closure, allowing it to be opened and closed for easy storage through this opening.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTdfMjMw/MDAxNzgxNjc0NTM0NTk5.er2GrwFySHT_UYlrgYUpEvO-TPbdnOWQZBsluh_x9Q8g.gXp7WCdTN41lGBb-qJ_RaF5oWWNQF-Qiouiu4Ss3IQg.JPEG/SE-a1af5c75-6881-11f1-9143-0d8be1f86c36.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/1a/1a4c3792caba44c22b5f40da.webp" />
 <img src="https://img.sanjangboarder.com/posts/05/0512794ce1d0f327ca800e87.webp" />
 </div>
 
@@ -47,7 +47,7 @@ The microfiber fishing towel inside is attached with a clip, making it easy to d
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/22/22640d482cf5ec3289dd4e75.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTdfODQ/MDAxNzgxNjc0NTc1OTQ0.bRFSdTkoF7ivkMO22DB9C1xHml3cQC34AO99GxpE2Vwg.oqh5TO1GNTZyYpuQ0ZsDzgTwAw1ak66BAbobsgtxg3Ug.JPEG/SE-a1ba58fc-6881-11f1-9143-393f961d4098.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f6/f69fccb98237f1f7b29cfb26.webp" />
 </div>
 
 Often, inflatable life vests come with a carabiner, but many also only have a D-ring. So, the included carabiner makes it easy to attach and use directly on a D-ring.

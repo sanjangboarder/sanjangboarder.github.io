@@ -129,7 +129,7 @@ The size of the webfoot octopus near Mageompo was smaller than expected. During 
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/d0/d0b4b0c16cba32cb1dacd8a4.webp" alt="First webfoot octopus catch" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjNfMTc2/MDAxNzYzODcwMDA2Nzk0.7Ibr4sqW0J_NF70C8T_3_T2_3_liyJMNu7NAYE7_8kEg.h3o8GiXBcK2pigI2U-H5PBHcE_01cNQ7Ssa0mE5eLDog.JPEG/900%EF%BC%BF20251122%EF%BC%BF132058.jpg?type=w800" alt="Octopus caught on laser egi" /> (Wait! raw is `MDAxNzYzODcwMDA2NDk0` -> yes, check stdout)
+<img src="https://img.sanjangboarder.com/posts/cb/cb0d2223d4092d9970d96587.webp" alt="Octopus caught on laser egi" /> (Wait! raw is `MDAxNzYzODcwMDA2NDk0` -> yes, check stdout)
 </div>
 
 ​

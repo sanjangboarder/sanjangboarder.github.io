@@ -68,7 +68,7 @@ The bag displays a "300" indicator representing its 3m length. The stitching is 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMzBfMTQ8/MDAxNzc0ODMzMjQ2MjUw.w9Z5L6wEg0irldkMWk1c66Y95k_dW9aEH5elH632Ifwg.J1RtEtclF4rW3Dt0oz1Trjc1MuIEG74bgE6Po7VbLmgg.JPEG/SE-d47b647a-29bd-11f1-87ec-4f0e71e11f98.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/c4/c43948efdc8cf526c29b0bf8.webp)
 ![](https://img.sanjangboarder.com/posts/7d/7d5da7ddce5d321ca8204fc6.webp)
 
 ​
@@ -139,8 +139,8 @@ Rather than a plate reel seat commonly used to minimize weight, it features a sc
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjdfMjg5/MDAxNzc0NjAzMDA5MDIx.qGpImqCqRrBeBd0zjYSlYaTQLdth-PPCL0CZl4cIcRcg.nblJdaAk05yxP5qYcBeDgI2KirNc5GfT_1eQWSn0a2og.JPEG/900%EF%BC%BF20260327%EF%BC%BF144323.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjdfMTI5/MDAxNzc0NjAzMDg5NzY0.mCm9h3yUCcCUfSLsfPTCODjo7Pb8nYbVJGt2GPIVIQcg.pIakMiRI7Mto9Xz02JuLQGHiIR554KBKsxKYXQnUFssg.JPEG/900%EF%BC%BF20260327%EF%BC%BF144325.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/2c/2ce0ad86f07e7560a8262609.webp)
+![](https://img.sanjangboarder.com/posts/b1/b1f958ed67d00a755e677498.webp)
 
 ​
 
@@ -192,7 +192,7 @@ For float rods, balance is critical. The 43cm measurement represents the distanc
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA0MDVfMTA4/MDAxNzc1ODMzNDIxMzYx.mwE-53hz0BywIWKlVCIYwIhzFnPf38iuz7o2XjoMfDMg.gUojx-g1zWEW4pev_lvNfkRuPUwpvFPEJrA27HHFdQMg.JPEG/SE-d4894739-29bd-11f1-87ec-47ccc7c52a60.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/02/0247f6ae6bef998d37a75702.webp)
 
 ​
 

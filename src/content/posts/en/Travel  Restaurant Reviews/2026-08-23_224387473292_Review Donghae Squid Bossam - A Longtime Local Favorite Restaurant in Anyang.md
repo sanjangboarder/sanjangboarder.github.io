@@ -23,8 +23,8 @@ Today, I am sharing a review of a restaurant in Anyang Ilbeonga that I have been
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjNfMTMx/MDAxNzg3NDY1NDY2MTYy.EzNisLIxFn-pA--CetQbMz5dsJ-Ohzu8g_SGK6RWbPYg.LStPpp6KxcFwFDxxuJr05qJbo20tL8CTMmZHMjixJmYg.JPEG/SE-f411f249-9892-11f1-8178-678ea3f6542a.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfMTMx/MDAxNzg6Nzg5MjM2NjMw.6SY3ADnTfJulGhBeDlttHY5494WAevfMSZNy7u4Axlkg.cL7aTlsrd6zibY4nIx2Qx3Q1CvM5lByM8sFTm2HDTT4g.JPEG/900_20260815_163233.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/7d/7da10fc56e4039311bc3a3c4.webp" />
+<img src="https://img.sanjangboarder.com/posts/5d/5dfdc36db5108e1e33ca4924.webp" />
 </div>
 
 ​
@@ -38,7 +38,7 @@ Please note that menu items require a minimum order of 2 servings. Even if you v
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MTVfMjI1/MDAxNzg6Nzg5MjM3NDg8.CSVYyCUdayhh7U0qrkmn7PmJj72OL4d7E6mkc0WOwYMg.cwbGPYI4jkfVAJEzfLzCam7YKtEbQu42bw6-5m-7SzIg.JPEG/900_20260815_163308.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/01/01cb76fe34b71d76e56ce051.webp" />
 </div>
 
 ​
@@ -48,7 +48,7 @@ A portable gas burner is placed on every table by default. Almost 90% of custome
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTVfMjg2/MDAxNzg6Nzg5MjM1OTI4.vVd5nEaLPhUcptnpj1R5KN9Z216nCaCXhD3MLuAXeTAg.8Cvhd-7r4_wVJ1FBEO8EENC8EXs8vAzR2boetOi7XZ4g.JPEG/900_20260815_163644.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/eb/ebcb9cb76c832940122eccdc.webp" />
 </div>
 
 ​
@@ -58,7 +58,7 @@ Here is the Squid Bossam table spread. This setup includes the base order plus t
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTVfMTg1/MDAxNzg6Nzg5MjM3NDU3.jyTogcTGrgbjjuoR2Sus_6q84QBWldT0q-tmIieTYbEg.7-_QfOIA6savwckNL6kKpNDpNTBJABr9jzvMgvlHflQg.JPEG/900_20260815_163633.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ef/ef693ed8b5167dbaf84741a4.webp" />
 </div>
 
 ​
@@ -68,7 +68,7 @@ You can order bowls of steamed rice, but on this day, I skipped rice because I w
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTVfNjUg/MDAxNzg6Nzg5MjM1OTA1.Ik43q7292RMwpuckbLtUuzd19hRqc6uigOzowy1mBXMg.tsfTr2W8x9tavH2YLlpjuc0Lx3zBMk_I3OooIAmy3Msg.JPEG/900_20260815_163640.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/85/85e5fbc7c64fe6b007ecdb35.webp" />
 </div>
 
 ​
@@ -82,7 +82,7 @@ The main Squid Bossam dish at Donghae is genuinely spicy. Because it is deliciou
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTVfMTIx/MDAxNzg6Nzg5MjM5NTAz.BamqDQzQZFew9kXubAjp-yvwIL_zAeyxjtYFfJU5IYIg.qtQb41aOyzHK0jFrjzQg2W5sxz3E_9FqK9AGUbBaOGAg.JPEG/900_20260815_163632.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/4a/4ad36fa0fdd6ec4d178a3e39.webp" />
 </div>
 
 ​
@@ -92,8 +92,8 @@ Here is the main dish of Donghae Squid Bossam. At first glance, it looks as thou
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTVfMjE0/MDAxNzg6Nzg5MjM1OTQw.lmOqJ9BP00VW1lmQdl1s6IcijWFlpgpaebJGeMD1ScMg.VefG5-bGHOJIPzoCbjDMIckJNXiPn9iR-4VXgT0y-hAg.JPEG/900_20260815_164043.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTVfMjUw/MDAxNzg6Nzg5MjM4NzMz.9wrhXr0zUegA7Kq986APk88cEs2wl_6MXZiVcRsJVvEg.V6t_6jBpXB3bKJcTVPoXhgHvRvxirmjHRBRk43OkIrIg.JPEG/900_20260815_164044.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/bc/bcc7fd306ce628bdc76d0339.webp" />
+<img src="https://img.sanjangboarder.com/posts/d6/d665277b738b4938d07b23db.webp" />
 </div>
 
 ​
@@ -105,9 +105,9 @@ While it resembles cold radish kimchi salad (Musaengchae), it isn't served cold�
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTVfNzIg/MDAxNzg6Nzg5MjM3MjQ3.n2-6FG45p8xAxO4jw19xuw_aGJQZeCznyPFK0Y9jsi8g.tnaL0oUHOSmF8eafK_HxEn0LZC84MFElLW-DnHNSrpEg.JPEG/900_20260815_163736.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTVfMjk5/MDAxNzg6Nzg5MjM4MjUw.FHoum9bqvlauyTKy_lpsxR24_kqQcyNRvHJO-vjk0mIg.L1WvT60c0rFiibXjsf4CLJl0eaQUQ7GOJ94a_6vxF8Ug.JPEG/900_20260815_163831.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTVfMTYz/MDAxNzg6Nzg5MjM4ODcy.ihInHU150XGfGubRZvzitiWA9TeXxDfZFRjYYgRn3dIg.gtTdO_3NmbysNcHC9acf4HOFSSuhW187GXKPJ-TlDZAg.JPEG/900_20260815_164020.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/20/20ba530ecb47937cb0db15ba.webp" />
+<img src="https://img.sanjangboarder.com/posts/94/94f8b43ccf9043b2b2756259.webp" />
+<img src="https://img.sanjangboarder.com/posts/11/11838b8c631761db3382c02f.webp" />
 </div>
 
 ​
@@ -121,7 +121,7 @@ If you plan to eat the original spice level, ordering rice will be absolutely es
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTVfMjg4/MDAxNzg6Nzg5MjM3NjY2.RouTGjOFfSh5lpoBfFHblOvWR2_XMAvETKgti1-5QMog.8Mkf4lvWv-exvLvVZj9lbb86jt_hEEC3eEkjZK9Ekkog.JPEG/900_20260815_163635.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d6/d637bb916716021b9fee60b9.webp" />
 </div>
 
 ​
@@ -131,8 +131,8 @@ Seokkeo-jjigae is essentially a type of squid soup. In fact, this dish also serv
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTVfMjI1/MDAxNzg6Nzg5MjM1OTA0.JgAPXDFid1kjIOWwzP3dS5TQLVykwtq7JREZ5AgZJyog.wIwrWOWtvfR2LSUVZL0rwITT7xJE4kOl1f3KyOKAHgsg.JPEG/900_20260815_164223.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTlfMTY5/MDAxNzg3MTA3MjQ1NTA1.yu6r_jvSr1nz8fgz1xIHX9iMY5BV6AqUP3sj44kRJjMg.Bfqf5Bzd76Qo70zyjmJsn1zRly8e25MDLmUq4fX00oMg.JPEG/SE-f422bb39-9892-11f1-8178-7d7fca7ced77.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b0/b0c2dda03380cc905f074a62.webp" />
+<img src="https://img.sanjangboarder.com/posts/a1/a135ec0f5b6d14354ce75f24.webp" />
 </div>
 
 ​
@@ -142,8 +142,8 @@ What makes it unique is that ham and tiny dried shrimp are included in large amo
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTlfMTkx/MDAxNzg3MTA3Mjc3Njg5.epeN_p-Ikbc2a0IAzDWyL8dsANUQCPNv2kmECKnSmxYg.Z_VpJEKkLvHc4KveWoobnWCdhzwn_vZtiVt1NzZTqRsg.JPEG/SE-f4237e8a-9892-11f1-8178-8938d5ca3c7a.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MTlfMjMw/MDAxNzg7MTA3Mjc2NzYy.3azCZwvsBwQ2THFp_uvUPV6w1YJQRLA4KJJe9E5boiwg.p29mVBc4kTFisz8pX4uSu6hZ2Yt9G435WlpzvaNBFVUg.JPEG/SE-f42441db-9892-11f1-8178-81b1026eccec.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ae/ae4b637bede5f43299bbab62.webp" />
+<img src="https://img.sanjangboarder.com/posts/16/1614985c57e96d7512b50633.webp" />
 </div>
 
 ​

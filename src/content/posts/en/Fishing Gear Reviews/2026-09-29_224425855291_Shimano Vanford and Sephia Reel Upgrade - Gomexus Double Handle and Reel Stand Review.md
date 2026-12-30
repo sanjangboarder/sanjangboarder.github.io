@@ -120,7 +120,7 @@ On a stock Shimano Vanford 4000, the factory body cap opposite the handle weighs
 Installation is extremely simple. Turning the side cap opposite the handle counterclockwise detaches it easily, as shown in the picture below. From there, screwing the reel stand clockwise into the threads completes the installation effortlessly.
 
 ![](https://img.sanjangboarder.com/posts/ac/ac29ecb0a96de89687ac8a93.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjhfMjk7/MDAxNzg3ODg2Njg0MDc3.9AgMvTaSJwL6qomvw2FFk_nLNOjhTu8th1occQL1LWog.kEbZ5a27HZVSuvrWvMPZ5inyIH2KWd9jhyR-WbhS4bUg.JPEG/900_20260825_210907.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/8c/8c0225cc757a76230ef39142.webp)
 
 Here is the completed look combining both the Gomexus Air-Sense double handle and the reel stand. It imparts a polished, pro-grade aesthetic upgrade while correcting reel balance, delivering noticeable comfort during long fishing sessions.
 

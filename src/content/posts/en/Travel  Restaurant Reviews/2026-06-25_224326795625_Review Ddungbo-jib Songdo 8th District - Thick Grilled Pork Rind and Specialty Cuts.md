@@ -22,7 +22,7 @@ Today I am sharing a personal dining review of **Ddungbo-jib (뚱보집)** locat
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTVfMjQ0/MDAxNzgxNTA0MTk3Nzgw.5QM65qMqlX8gnEreCNGAq_CvDm1LzCE8vr5cmtRzqD4g.v_O2cPze738eV_PLSriCTwrveUUmiwuvMF00UB_WUvMg.JPEG/900_20260613_202030.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/37/3750fc0b0d230f9a8d9b0b42.webp)
 
 ​
 
@@ -40,11 +40,11 @@ The banchan (side dish) lineup keeps things straightforward so the pork takes ce
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTVfMjEw/MDAxNzgxNTA0MTk2MDA4.8OHpS4MMmRATwLwV4hmpmre1_IYUyfffe4UiNMYmzp0g.OXQdM05kYF_4TrQbmMEwcuP-ZhstCAoPQ0mXyVOoAr4g.JPEG/900_20260613_202025.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTVfMTQ3/MDAxNzgxNTA0MTk2Mzk3.T98hSfsMWy2LPlAnpOEGrxQgoU2JV8bYbfDJ5YSappgg.XB_--CFFwEgIrSWhWW2ft7_ks1HvA3sUM0grUHQHRf0g.JPEG/900_20260613_202027.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTVfMTM4/MDAxNzgxNTA0MTkzNzc1.Il9ZwaEXQIZclj0-L8F2r_HeIsOtCcEoYl2Q2KMXzrog.xyYXwZvWTecmTdVvY4QU55vJuuPXhdN8bl-GZcGcQrMg.JPEG/900_20260613_202032.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/3f/3f99a0aca5295e48456a56a8.webp)
+![](https://img.sanjangboarder.com/posts/ee/eea620f93ed89d88e92e7220.webp)
+![](https://img.sanjangboarder.com/posts/68/6832cbcf121ef76efc5191d2.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTZfMTAg/MDAxNzgxNTg4Njg4MTY1.Hqqdx1N-EzVWuBNKG0wY_AfJ9jee0iXvrhOmjoxp89Ig.-36ONSqxK2vUYBtlwfRhuskHqdxIE00jtWzP6NhrXxkg.JPEG/SE-c08fb7b2-6881-11f1-9143-77d3d8447a09.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/91/918d1555d584474544d02c34.webp)
 
 ​
 
@@ -61,16 +61,16 @@ I ordered the Large Pork Platter, featuring pork belly (삼겹살), five-layer p
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTVfNjkg/MDAxNzgxNTA0MTkzNzcy.M3c5c77wzep3B5tEvqJRujFiVKgfcaEmE60xk-byAtUg.EB4xyed3vvKZ6J2VYdi5CW3q1afmrwmEezHsTprRgDQg.JPEG/900_20260613_202246.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/29/2937c75ad41e4ab68aa263b7.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTVfMjU3/MDAxNzgxNTA0MTk2OTky.NNWkNa5yiG0le6uQ7rAkTFFc9yYjHmOefBqytiMgJdgg._VdiPzhzBLv4m7F52zRxWHIugy82Sae7Rp42hoeipfMg.JPEG/900_20260613_202340.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTVfMTkg/MDAxNzgxNTA0MTk4MjQz.HWcCDEhS66ElPQ0_R0fwjvh-PpYYPHL7qZBL7xzgvaIg.w-dPUX-SStO90lAygdqBVgjaB1oIxcu7Skv0aijf2T8g.JPEG/900_20260613_203030.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTVfMjY0/MDAxNzgxNTA0MTk0Njc2.D2oiqaOsDBu3s8wR3_wRr_fQi1vXN9OuHFlNMcFbIzYg.iqfILlMrHDsJmB_a7BHwfxmAFMVOK2HIW5u8ArWB2Log.JPEG/900_20260613_203042.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/45/456a41baa7acc77f4a51b7e5.webp)
+![](https://img.sanjangboarder.com/posts/ed/edb30d7ca9dd4dcf56df66ad.webp)
+![](https://img.sanjangboarder.com/posts/11/1125ef6d69034f0d776b349f.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTVfMjQg/MDAxNzgxNTA0MTk1MDcy.1VuwXGlonn-yLmFjJ5smeDwp8JzsLkjhkS-MmUIThCQg.c23TknAXkdkeIgZ8TqFTjNi12UfKA3_zM_6xQK0S0Cwg.JPEG/900_20260613_203822.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTVfMTgx/MDAxNzgxNTA0MTk3MDE3.UJQEzf7nEUO2keJENabmzUlx8FFv3Os2ppsGXK7WMJgg.HPpQoUapuwr2PhnNHrgdcdhIfNBKBT4XZLFJ6lb0AH4g.JPEG/900_20260613_204136.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTVfMjYz/MDAxNzgxNTA0MTk2MDEx.C6KRKuWhRNyU84DCRVeUmfEfj9VTh7ssPtwEK5prpMIg.XrEqKZG7jQCmmBW8bX2NEfarhoMs2m9Ze-hkZU345tMg.JPEG/900_20260613_204141.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTVfMjM0/MDAxNzgxNTA0MTkzODcx.MONJ3Bafr7O0ENkj9gd5A-jkIzQCSWrAIdTlfXx_6OEg.RkhIIG3ZZ4CHoa1F0ya91w8G2TFGBRe7-qaZ-uB38jEg.JPEG/900_20260613_204526.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/32/32102c6b2ae3c811ca38fcbb.webp)
+![](https://img.sanjangboarder.com/posts/8e/8ee5305db1775bbbb9cc8985.webp)
+![](https://img.sanjangboarder.com/posts/b5/b59589fe8e56a59ab67b07d8.webp)
+![](https://img.sanjangboarder.com/posts/7b/7b59290c7dcce2dd8d0854f0.webp)
 
 ​
 
@@ -87,12 +87,12 @@ The real star of Ddungbo-jib is their signature **Grilled Pork Rind**:
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTZfMjkg/MDAxNzgxNTg4NzE2NDM1.aC-7tytMi57Ita5zCBCgtKgv_Pqk5U8F28wvsnq37Wgg.H1OgYexgKm9ri0JkGnufaDe4JzBHFI9DdYF0Xb3LJ8gg.JPEG/SE-c09758db-6881-11f1-9143-45099dd06f98.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTZfMTE0/MDAxNzgxNTg4NzMyNTA1.XN56pOmo4U7QcpG0rnYAGfhd6GlbmAa_awDd40oKG9Mg.B4XFM1uZEhDyd_KbryCd8mjvE7fS9l8dKsucUvrlLskg.JPEG/SE-c0981c2c-6881-11f1-9143-01925c297e3d.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/de/de4416ca2bdc5d98d026add6.webp)
+![](https://img.sanjangboarder.com/posts/7c/7c014eed9f8e26abb28d5b58.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTVfMjg6/MDAxNzgxNTA0MTk1NDMx.HETMm-eJFqeWgBjoPXnFMuQBfW-ibriZL01zp5y992cg.dtV0aTWd72-2XikKinNnYRDFKwWt8c_NWRuyeyyOkxkg.JPEG/900_20260613_204909.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTVfNjIg/MDAxNzgxNTA0MTk3MDk0.4I-bAsIK9voQEZ4zBY7kthxxBFZmPmrjibMFmAJ08V0g.bD_d1A5NUIAKUDfKpr9hX2PAHbma3PjX3iFIEeUlDKsg.JPEG/900_20260613_204913.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTVfMTgy/MDAxNzgxNTA0MTk2MTQw.s7J2hlbxdxzTa7nS-8oTBux9dEsCT4UoI9eeQj_fmIgg.jumB6_VdpIk8xuz-gP91fr0HFCx_CPDV_Wycgpgkee0g.JPEG/900_20260613_205301.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/42/42724c4ccf3dc77ae71a18ad.webp)
+![](https://img.sanjangboarder.com/posts/9a/9a55d5fa0546930aaf4693bc.webp)
+![](https://img.sanjangboarder.com/posts/f3/f36f88eb6257e7e78b04ddca.webp)
 
 ​
 

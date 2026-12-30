@@ -23,7 +23,7 @@ On August 23rd, I traveled down to Samcheonpo Port for a night cutlassfish (*pul
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjVfOTk5/MDAxNzU2MTMwOTk5OTk5.z1x2c3v4b5.JPEG/900_20250823_200010.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/9e/9ec2163d0b4ac3a1d3fee18d.webp" />
 </div>
 
 ​
@@ -33,8 +33,8 @@ VIP Limousine-ho is known for wide deck space and comfortable interior cabins. W
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjVfODg4/MDAxNzU2MTMwODg4ODg4.a1s2d3f4g5.JPEG/900_20250823_221520.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjVfNzc3/MDAxNzU2MTMwNzc3Nzc3.q1w2e3r4t5.JPEG/900_20250823_234030.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b0/b0008ca43fd61c14d1a70ac0.webp" />
+<img src="https://img.sanjangboarder.com/posts/87/871d04b15a478d4883d56928.webp" />
 </div>
 
 ​
@@ -44,7 +44,7 @@ Using 5g reverse jigheads with 2-inch glow worms, we landed steady catches of 2 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA8MjVfNjY2/MDAxNzU2MTMwNjY2NjY2.z9x8c7v6b5.JPEG/900_20250824_040010.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d8/d8754c8e92a54b0b1014880d.webp" />
 </div>
 
 ​

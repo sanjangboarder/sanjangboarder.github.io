@@ -34,7 +34,7 @@ It had been a while since my last visit to Kukje Yuseon. During the autumn seaso
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/a6/a6a309aa972e32a3648ed010.webp" alt="Tackle items on sale inside office" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTVfMjMx/MDAxNzYzMjEwNzU1OTM3.sS5rcDpkCv4iNZcCtAhl3dXE7RS6J6g5x8uvGcVi7TAg.YbiDpw4eeyjbj95spZyuEEXGQFQap0D2pSKXgdBFx0g.JPEG/900%EF%BC%BF20251115%EF%BC%BF054607.jpg?type=w800" alt="Rental rods lined up" />
+<img src="https://img.sanjangboarder.com/posts/c4/c4372032f4fcdc9d1c5e522a.webp" alt="Rental rods lined up" />
 </div>
 
 ​
@@ -44,7 +44,7 @@ The boarding barge is located a short walk from the office. The Happyho was dock
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTVfMjQx/MDAxNzYzMjEwNzUzODg8.qW312pbO48__YhCEzBPSRK1sPWzPy6nvKQlLTXHvJoAg.CxlqNtB31SbXZOF838fa0QwTBGpZemye0HAUWCY3lNAg.JPEG/900%EF%BC%BF20251115%EF%BC%BF054931.jpg?type=w800" alt="Boarding barge with Happyho" /> (Wait! raw is `MDAxNzYzMjEwNzUzODg4` -> yes, check stdout)
+<img src="https://img.sanjangboarder.com/posts/89/8913399ab540eb7636fac847.webp" alt="Boarding barge with Happyho" /> (Wait! raw is `MDAxNzYzMjEwNzUzODg4` -> yes, check stdout)
 </div>
 
 ​
@@ -85,7 +85,7 @@ The ramen is prepared using Jin Ramen Spicy, cooked to a firm texture and served
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTVf262/MDAxNzYzMjEwNzU1MjQw.tb1qMKJp_diYuzgOLFU-KVkeCHUfSK90rABvSJljGg4g.0-Y9ocDHXQlBVmWlXBR_b9wZ4LB3WjsmxAW_oW0rht4g.JPEG/900%EF%BC%BF20251115%EF%BC%BF063442.jpg?type=w800" alt="Ramen bowl with kimchi side" /> (Wait! raw is `MjAyNTExMTVfMjYy` -> yes)
+<img src="https://img.sanjangboarder.com/posts/5c/5cd6320a196932cea864d5d5.webp" alt="Ramen bowl with kimchi side" /> (Wait! raw is `MjAyNTExMTVfMjYy` -> yes)
 </div>
 
 ​
@@ -181,7 +181,7 @@ Once the sun rose, the octopus became more active. Although the lower water temp
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTVfMjgx/MDAxNzYzMjEwNzYxMTY0._1DswAIJhrvIiTtDTUsJQBpa1vxYW4LToNEayotERJEg.5T74fFLecSlFLEL_kakpp_sTFOmxGsXY3wCkDv2m_k0g.JPEG/900%EF%BC%BF20251115%EF%BC%BF073807.jpg?type=w800" alt="First octopus landed on deck" /> (Wait! raw is `MjAyNTExMTVfMjgx` -> yes)
+<img src="https://img.sanjangboarder.com/posts/a1/a16fec0c279c77466e0ab5e6.webp" alt="First octopus landed on deck" /> (Wait! raw is `MjAyNTExMTVfMjgx` -> yes)
 <img src="https://img.sanjangboarder.com/posts/23/2351bce7807a915f6c0c3b0c.webp" alt="Octopus catch held in palm" />
 </div>
 

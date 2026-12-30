@@ -66,7 +66,7 @@ Saltwater fishing parks enforce specific rod length limits to ensure safety and 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNDAzMjZfMTM9/MDAxNzExNDEyNTg0MjAz.qCoJrpnvKHjlDLO4tudercZ4BeEtzTCbfImvDxu7j4sg.e4bzjYRVIrn-IRcg5e7ljwClyiaP0fPLj-KiEXqT6WIg.JPEG/SE-bb64728b-eb05-11ee-b6c5-0bc176623650.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/03/03198450d7076900cb98a1e8.webp)
 ![](https://img.sanjangboarder.com/posts/f0/f08f07798264423d545c7902.webp)
 
 ![](https://img.sanjangboarder.com/posts/17/175dc688bce44b4267b13345.webp)

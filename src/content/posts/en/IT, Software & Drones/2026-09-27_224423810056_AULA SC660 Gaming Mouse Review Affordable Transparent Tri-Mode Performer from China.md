@@ -95,7 +95,7 @@ One hallmark of AULA products is their dazzling LED lighting support... This mou
 The mouse I used previously was a Glorious model, which is also a high-end gaming mouse... Comparing the two side by side, the AULA doesn't fall behind in design, and in terms of actual performance, I honestly couldn't feel any significant difference.
 
 ![](https://img.sanjangboarder.com/posts/a1/a1eec934605a5e77a1ae3a1a.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTNfMTcz/MDAxNzY1NjMzMTk4NjY1.AKGFJMtICdl6fBKX11L_E4rWSEzzOLYkHD-oGDFYElkg.WfsXyuvZa6HVHLP_uDo-dRJv3tVEcU6c2M3Da1xNKKIg.JPEG/900%EF%BC%BF20251213%EF%BC%BF221243.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/19/1903977c4ae199737a28d633.webp)
 
 Users accustomed only to 10,000–20,000 KRW entry-level mice may be genuinely surprised by how high the quality is, despite being a direct import from China. Compared to major brand offerings from Logitech or Microsoft in the 40,000–50,000 KRW range, one could argue this provides vastly superior value. At an equivalent price point, it is lighter, boasts excellent sensor responsiveness, and features a far more eye-catching design.
 

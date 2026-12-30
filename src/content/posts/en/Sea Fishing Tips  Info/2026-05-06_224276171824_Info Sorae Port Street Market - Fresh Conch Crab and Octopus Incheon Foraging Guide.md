@@ -93,7 +93,7 @@ The edge of the open-air market displays a wide variety of fresh seafood. They a
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTgw/MDAxNzc7ODc4MTkyNDI.XPGEL0nSbzEjBp7vDcv05io_mQeBrAR4HGcUs35tp1Ug.laiSYz1eBJBwZ736w9UNjESmT_mjg_d19w-L6kskMkAg.JPEG/900_20260501_092757.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/e3/e308f7f624922c9189a7e48b.webp)
 ![](https://img.sanjangboarder.com/posts/7f/7fefb160c01b336160bbd17f.webp)
 
 ​
@@ -122,7 +122,7 @@ They also sell fresh-chilled monkfish, flatfish, and butterfish at exceptionally
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfNDMg/MDAxNzc7ODc4NDI0OTEx.utRSgwYiGShu214NgH-IgQNNnkZWebf_kxrmPXx2oxcg.EYB9En8iUk2omejDGXlXWnSfkfpt2JQwbync7gjDd2og.JPEG/900_20260501_092902.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/d5/d59f241c091e5f09d989a7cf.webp)
 ![](https://img.sanjangboarder.com/posts/83/83e8604380f28dbd3cba7001.webp)
 
 ​
@@ -131,7 +131,7 @@ Shrimp are also plentiful. Buying shrimp now makes May salted shrimp (o-jeot), w
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTU3/MDAxNzc7ODc4MTUxOTM.DouNa8Z26Lse3uiHF9LjUWIuQHdCpOQMj8QSZi6TMXQg.WTaz8KzUNStxzJZ0WwweEF2f4z9Xh-TCScp8cdC5KAEg.JPEG/900_20260501_093950.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/3c/3cbdd7e75a490d31ea8ce6fc.webp)
 ![](https://img.sanjangboarder.com/posts/44/449211702b4b8165d9335dd0.webp)
 
 ​
@@ -144,7 +144,7 @@ They are exceptionally fresh. Catching a full kilogram of these when foraging re
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfNDUg/MDAxNzc7ODc4NDEyMjM5.7BJVF9E6zc32XMdx8vPpJNOfGPf120QPwejyWlmcHzEg.eoDy1RqVZIVywj51a3TQWbJWmAgxqgAlNoX3CLxC_3Qg.JPEG/900_20260501_093559.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/ff/ffe600b9f417b774bc0a532f.webp)
 
 ​
 
@@ -199,7 +199,7 @@ Finding conch this size when foraging is rare, but here, 10,000 KRW buys a full 
 ​
 
 ![](https://img.sanjangboarder.com/posts/2e/2eb97a1bff2880913510d429.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTQ3/MDAxNzc7ODc4MTM3OTQ.8SneQOn0GQPc4h8mNIdBnOkG2_apJLMmxzNb53libYwg.4AHxzRYDWFt8LAzWRf25EyzU4zWC6GGq7-h0JzLCJgEg.JPEG/900_20260501_120451.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/b6/b6c352778968e0c27f2511ca.webp)
 
 ​
 
@@ -211,8 +211,8 @@ Cooking conch is simple: place them in a pot with a splash of soju and boil for 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjUz/MDAxNzc3ODc4NDI0MDQ5.9XZEOrleq9ZjeRwoivg8mBFee-3hSsNgg-cWCEfOTXgg.Tgy_OhvvyPqPS8LP6_G5PSiMxMzFkPWBTwwVZbHHooQg.JPEG/900_20260501_121204.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjI5/MDAxNzc7ODc4MTIyMDY.InT2N4Wukui1XWtEZuz2ZFUwaeUYF-qf5ty27LKk85Ig.ZnRC6xCiDTkYojEcLmJe3kDsJIQ1NUoJxExXReu3iTEg.JPEG/900_20260501_121145.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/98/982047aed6f6a053f7635dd5.webp)
+![](https://img.sanjangboarder.com/posts/cb/cba4e58a5f6024eb969ef104.webp)
 
 ​
 
@@ -229,7 +229,7 @@ While whelks are best steamed in a pressure cooker to prevent toughness, simply 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjMg/MDAxNzc7ODc4NDIzODQz.gINQa3L_ATcdBC4aagBcDu509oTrvptQ73WlmekC8R0g.QsD3ruJcwXVUfTy6pFc1ELWl9jwTvJ8-vLg2r3fb4FMg.JPEG/900_20260501_131817.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/d4/d457758cf1c7865e8f162a31.webp)
 ![](https://img.sanjangboarder.com/posts/0c/0cf8b2a368cf43afada339e7.webp)
 
 ​
@@ -243,7 +243,7 @@ For the octopus, I prepared vegetables like water dropwort (minari) to cook Yeon
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTM3/MDAxNzc7ODc4NDIzOTg5.MuHe3qQcd5PjtuWN70iWA9CDEtTmYvHRNfz451YtzDcg.0Pgvvgxaa33EQtcPduHwkykyWk4xOMgIUHSSG3O6LLcg.JPEG/900_20260501_120938.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/d2/d206117fa9bb051d6f93505c.webp)
 
 ​
 
@@ -261,8 +261,8 @@ The broth was exceptionally flavorful, and the tender octopus legs tasted outsta
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMTgy/MDAxNzc5NTY3NjA0MzM4.wehrg58DaBk-C6TpkhS20JqjImkQavB0uQx2lvQqauwg.J-f6KcBoplzDQO5Q7yLNkmTBQeSxUemLePY6KjF9H8wg.JPEG/SE-9dba9ac8-f9fe-4f24-9410-d08e97855d86.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMjk1/MDAxNzc3OTY3NTk0MDQx.9nd5bsbJkYap90vd2PUP5Vo1a8pQqKZztORMzRHFxNYg.NYhKSQTseHq9SePPd3HtDpWzEEJ7gwYcL2u1pDkXsswg.JPEG/SE-d33fd9f6-4787-11f1-9824-4b3b9bf448e4.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/33/3316926862b8e2707e4a43da.webp)
+![](https://img.sanjangboarder.com/posts/ac/acb61ed6603cec0ba5e390da.webp)
 
 ​
 

@@ -95,7 +95,7 @@ After rinsing the garments in clean water, I ran them through a standard washing
 ![](https://img.sanjangboarder.com/posts/17/1762f5f0f95abb9c01a1e6fe.webp)
 
 ![](https://img.sanjangboarder.com/posts/7c/7cb52e121e3ee101744550f2.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMjMw/MDAxNzgzMzkzNDQzMP80.unx-KTXZrf2vqtVlAxLGF0XnIWAcqSK3ebWyGTYu2Acg.1FZP6VoXpGNSAZX1lP6jPHBFegK7_RXXHMM7UIHr24Ig.JPEG/900_20260705_213350.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/80/80df623d10efdc397061efde.webp)
 ![](https://img.sanjangboarder.com/posts/06/06c5a7b2e975ca9fcd69decb.webp)
 
 ​

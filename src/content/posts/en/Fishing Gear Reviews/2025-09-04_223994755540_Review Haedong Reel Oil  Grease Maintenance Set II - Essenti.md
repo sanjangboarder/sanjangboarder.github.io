@@ -23,8 +23,8 @@ Reel maintenance is crucial for extending the lifespan and performance of your f
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDRfMTEx/MDAxNzU2OTc3MTIzNDU2.a1b2c3d4e5.JPEG/900_20250903_101520.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDRfMjIy/MDAxNzU6OTc3MTI0NTY3.f6g7h8i9j0.JPEG/900_20250903_101830.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/62/6220af978493c2cffca9fea9.webp" />
+<img src="https://img.sanjangboarder.com/posts/57/57b0daf0aca69540254b719b.webp" />
 </div>
 
 ​
@@ -34,7 +34,7 @@ This kit comes with low-viscosity synthetic reel oil for bearings and high-tack 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDRfMzMz/MDAxNzU2OTc3MTI1Njc4.k1l2m3n4o5.JPEG/900_20250903_102210.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/de/de250f8b6fdb0ae0614bdd4c.webp" />
 </div>
 
 ​

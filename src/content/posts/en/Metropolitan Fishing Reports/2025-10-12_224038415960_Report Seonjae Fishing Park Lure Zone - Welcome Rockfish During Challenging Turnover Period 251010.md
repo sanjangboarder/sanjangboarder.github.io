@@ -56,7 +56,7 @@ Rockfish stocking began approximately two weeks prior. Since red seabream and ro
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMjA2/MDAxNzYwMTg2OTE0NzU4.OyU8DkKRjqMi-Z78CVmjXXk4mc7jUagMkJRJYgH4nosg.NLHY761DLnCXFfEUE48Zgkzi-ysCNExMKAzi--CxWvgg.JPEG/900%EF%BC%BF20251010%EF%BC%BF081719.jpg?type=w800" alt="Light game rod and reel setup" />
+<img src="https://img.sanjangboarder.com/posts/34/34188a4cf5653ec45dd3af81.webp" alt="Light game rod and reel setup" />
 </div>
 
 ​
@@ -77,7 +77,7 @@ Intermittent rain fell throughout the session. Because bites were scarce, I relo
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/8e/8e507c9d9976468ea5ef0036.webp" alt="Casting area along bank" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTFfMjgx/MDAxNzYwMTg2OTE0ODI3.O3WB7ddbBxe7A_BrUwmI9-3VR53cnQqChZymff3yXpEg.fxEW6IcfroPx27JKRWyRJGtO83sEUrJqZF0nBgdlc64g.JPEG/900%EF%BC%BF20251010%EF%BC%BF075728.jpg?type=w800" alt="Lure box detailing worms" />
+<img src="https://img.sanjangboarder.com/posts/b0/b05845aa6e6c630685ed685a.webp" alt="Lure box detailing worms" />
 </div>
 
 ​

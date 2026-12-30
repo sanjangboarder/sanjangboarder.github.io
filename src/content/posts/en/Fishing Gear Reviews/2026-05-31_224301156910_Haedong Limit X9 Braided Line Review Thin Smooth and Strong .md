@@ -38,32 +38,32 @@ Inside, it's spooled on a cylindrical core designed with X9 Limit PE line, and a
 It consists of 5 colors, and the color changes every 10m, alternating between pink, yellow, green, orange, and blue.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTNfMTgw/MDAxNzc2MDY2NzMxMDk2.QcPaiORPtjvXkjXOyU64G8qLir7izKMgIqNugxmAuNQg.jGlBXc-DmmkjKvcFWxTkyS2WQuxzGTP3dKypxZlG6Hsg.JPEG/SE-b7ee8bf6-36cf-11f1-8665-21d990561ede.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTNfMzgg/MDAxNzc2MDY2NzMwMDIw.yumWJyKJMSMXT-7zVm1BQqwnflx3Fxbr3oOFdy4z8g.uBt-_XzLj0vEtE7DczAhu8ZaPpt1BQXKJSWmggxAstgcg.JPEG/SE-b7ef9d67-36cf-11f1-8665-6732df29b049.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/56/569b0731d10d3a0058839eed.webp" />
+<img src="https://img.sanjangboarder.com/posts/f1/f13bb01bad1ea07ca814c5f2.webp" />
 </div>
 
 I directly measured the thickness of the #1.2 9-strand braided line. The specification states 0.185mm, but my digital caliper measures it at 0.162mm. When measuring low-cost braided lines, the results are similar to the specifications, but Haedong Limit X9 braided line can definitely be considered thinner.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTNfMjU4/MDAxNzc2MDQwMTIzOTg4.LnjkBJEnJVgsQnj84qSGHymmnWsHOVeydbjWDJn8QAg.c23o-mEXySllA-pkAD1sqjEPkLFeB0k2uxU5CoMaVAUg.JPEG/900_20260410_183950.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/21/213aadcc4c0d3b785d5d3946.webp" />
 </div>
 
 I've set up the #1.2 braided line to use a stronger rig when operating a #40 sinker for inshore fishing targeting wrasse, rockfish, and croaker. During the webfoot octopus and cuttlefish season, I plan to carry this with me and use it when snagging is severe, especially with expensive jigs.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTNfMjk4/MDAxNzc2MDY2NzQ1NTc2.VWT5JMf-0USb669l2UPVMH7sqCzleAkvp19POya1bEg.KUhCkUMnp6OxyNbLYvU1RThe_WKH_1cuz5N-c0RglR4g.JPEG/SE-b7f14b18-36cf-11f1-8665-996dd2f17855.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f6/f68d4708e88a6fee52f95c47.webp" />
 </div>
 
 Spooning braided line is surprisingly easy. I have a dedicated line winder installed on my desk at home, as shown in the picture below. Haha.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTNfMzM/MDAxNzc2MDQwMTIzMDYx.hatGSTT7iCvxYKyycwAsS6FNoXZhTuzsxCKoSX3cv_kg.QXTe4vY9g1QvfpYXrq6HGhaQJc-DysmB03HcSEvwIEwg.JPEG/900_20260410_184918.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/00/00f64c3d9bdc63e4d7eb978a.webp" />
 </div>
 
 You just need to thread the braided line through the level winder hole in the baitcasting reel, separate the spool, wind the line, and then tie a knot.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTNfNjE/MDAxNzc2MDQwMTIzODQ4.mBpsdI89KKlmqLigyXeGMPuqcXQGmYavFXdd9-G4hEog.fuiQOSYh2vHwOKZq-IaPlzrecurlVEwRHAWg9129_q0g.JPEG/900_20260410_184935.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c5/c504a30632b3dc7aecccbea8.webp" />
 <img src="https://img.sanjangboarder.com/posts/6c/6cd965524cbc9ba742b0a4ee.webp" />
 </div>
 
@@ -87,13 +87,13 @@ I bought another new reel this year: Cremain's Little Giant. This reel has a hig
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/f9/f9d26b475910febdff3b79e5.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MzBfMjgz/MDAxNzgwMTQxNjgyNDY5.PORYMS2MZQiw9fdibVZiw_9SulXlOaZIG_wxjIJhv7Eg.D1FAyHZZMgmp6Ysm8Rj-ogtDW0Ud2zw5ybVOKFCP9Yg.JPEG/SE-a82791a7-5c15-11f1-9d28-3f6417ced19a.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/e3/e3826075e4294a95b9a493ac.webp" />
 </div>
 
 The packaging is completely identical to the #1.2 braided line. Haha. Only the specifications are different: it has a strength of 28lb and is stated to withstand 12.46kg.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MzBfMjAz/MDAxNzgwMTQxNjk5NTc2.k4V4nmSA4kzxz4PXnLUyR-h6P5271xjCy-lKTGsEseMg.bmvldjIJZenlDMI_WXzK5xY7N7lBODcTk2Pm1JmHFMog.JPEG/SE-a8291849-5c15-11f1-9d28-0fb917c711fd.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/e6/e61aa097d424cfcf6c41f932.webp" />
 <img src="https://img.sanjangboarder.com/posts/51/51de4f1672ca7fe9a29be40e.webp" />
 </div>
 
@@ -107,7 +107,7 @@ This is also a 5-color braided line. Even in the pictures, it feels slightly thi
 The important thing is the thickness, so I measured it directly. The specification states 0.205mm, but my measurement showed 0.175mm, so like the #1.2 braided line, it was measured thinner than the specification. Having confirmed the appropriate strength for #0.8 and #1 lines previously, I expect this one, despite being thin, to deliver #1.5 strength.
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MzBfNjU/MDAxNzgwMTQxNzgwMjQ3.LSVOyR2VBiYoJDUdW8uEgUfoSMSM_jkmgaElle45Zgsg._3ag9I6KA43MBNj0KDlw9f3aH7dtChwZdS-Jq5LNsqwg.JPEG/SE-92d6b489-5c1c-11f1-a0ca-cd5e7dd880b2.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d7/d7f9f14a75f54963baed2b55.webp" />
 </div>
 
 I spooled it onto the Cremain Little Giant using the same method. This reel also has a gold color. For 5-color braided lines, to spool exactly 100m, you remember the first color and stop when that same color appears for the second time. This way, you can use the 200m line in two separate portions.

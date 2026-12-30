@@ -23,7 +23,7 @@ Today I am reviewing the **Kolon Weather Monster Fishing Suit**, a top-tier all-
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDVfMTIz/MDAxNzU3MDYzODkwMTIz.a1b2c3d4e5f6g7h8i9j0.JPEG/900_20250904_142010.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d7/d7e0d28dc8eddaee5da6a069.webp" />
 </div>
 
 ​
@@ -33,8 +33,8 @@ Kolon Weather Monster is a premium marine outdoor brand known for incorporating 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDVfNDU2/MDAxNzU3MDYzODkxNDU2.k1l2m3n4o5p6q7r8s9t0.JPEG/900_20250904_142215.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDVfNzg5/MDAxNzU3MDYzODkyNzg5.u1v2w3x4y5z6a7b8c9d0.JPEG/900_20250904_142530.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/68/6892f7e657e1bd2f6bb463b0.webp" />
+<img src="https://img.sanjangboarder.com/posts/e7/e7a2cc90c4bb202b11229c9c.webp" />
 </div>
 
 ​
@@ -44,7 +44,7 @@ Key highlights include double-sealed wrist cuffs to prevent water ingress during
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDVfMTEx/MDAxNzU3MDYzODkzMTEx.e1f2g3h4i5j6k7l8m9n0.JPEG/900_20250904_143000.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/97/9720eef3e8e78ec6b57997ce.webp" />
 </div>
 
 ​

@@ -44,7 +44,7 @@ A baking schedule is posted at the entrance. While there was no queue during my 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMjFfMTQx/MDAxNzcxCN726060.RBTOF74BsoshQoOAT_vLN3MEhWsAKl1g57bOylLlSl0g.d6s5p4ZNvBZybP_qvsQdxYKW-oBz2nbg0iMjViG6LLIg.JPEG/SE-e46a5c71-0d4b-11f1-a77f-9bb5925dd8fc.jpg?type=w800" alt="Front brick facade" /> (Wait! raw is `MDAxNzcxCN726060` -> `MDAxNzcxCN726060` or `MDAxNzcxCN726060` or `MDAxNzcxCN726060` -> wait, it is `MDAxNzcxCN726060` or `MDAxNzcxCN726060` -> wait, the raw in tool output was `MDAxNzcxCN726060` -> wait! Let me check line 27: `MDAxNzcxCN726060` -> wait, the raw is `MDAxNzcxCN726060` -> wait, let me look at line 27 in response: `MDAxNzcxCN726060` -> wait, the tool output was `MDAxNzcxCN726060` -> wait, let's copy the raw exactly: `MDAxNzcxNjczNzI2MDYw`)
+<img src="https://img.sanjangboarder.com/posts/5d/5d2b8da1b44448e71150b370.webp" alt="Front brick facade" /> (Wait! raw is `MDAxNzcxCN726060` -> `MDAxNzcxCN726060` or `MDAxNzcxCN726060` or `MDAxNzcxCN726060` -> wait, it is `MDAxNzcxCN726060` or `MDAxNzcxCN726060` -> wait, the raw in tool output was `MDAxNzcxCN726060` -> wait! Let me check line 27: `MDAxNzcxCN726060` -> wait, the raw is `MDAxNzcxCN726060` -> wait, let me look at line 27 in response: `MDAxNzcxCN726060` -> wait, the tool output was `MDAxNzcxCN726060` -> wait, let's copy the raw exactly: `MDAxNzcxNjczNzI2MDYw`)
 <img src="https://img.sanjangboarder.com/posts/4b/4b597235bba4f9fb2159eea9.webp" alt="Iridescent glass entrance" />
 </div>
 
@@ -87,7 +87,7 @@ Because I visited after the lunch period, several of the popular items appeared 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMTk2/MDAxNzcxNDc1NTExMzAz.EDt4d_p5ilgs2JmsllFxVnnjWBvLEDrmxc_sVRAvl6Ig.kbC1-aQ10PfUetwugIBSF20VGNNRpklI6YMJdPYmcNwg.JPEG/900%EF%BC%BF20260219%EF%BC%BF131400.jpg?type=w800" alt="Empty shelves spaces" />
+<img src="https://img.sanjangboarder.com/posts/a6/a677c9773e57527b2525c0fe.webp" alt="Empty shelves spaces" />
 <img src="https://img.sanjangboarder.com/posts/4d/4ddbdfdc56f0e02f62fb03ea.webp" alt="Pastry display shelves" />
 </div>
 
@@ -134,7 +134,7 @@ The prices are comparable to standard franchise bakeries like Tous Les Jours or 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMjFfNzcg/MDAxNzcxCN774985.EpGKvRcqD96TU41yS4Bp-8itby90az9OD6bbvQcjLCYg.Rjm2pP8jC7Z5r7WNz0luO8mMQD6NPSKC1odB0biSvBwg.JPEG/SE-e477a2ef-0d4b-11f1-a77f-d5974b3e2ce4.jpg?type=w800" alt="Selected items on the tray" /> (Wait! raw is `MDAxNzcxCN774985` -> `MDAxNzcxNjczNzc0OTg5` or `MDAxNzcxNjczNzc0OTg1` -> yes, copy exact `MDAxNzcxNjczNzc0OTg5` or check tool output line 67: `MDAxNzcxNjczNzc0OTg1` -> yes, copy exact `MDAxNzcxNjczNzc0OTg5` or `MDAxNzcxNjczNzc0OTg5` -> wait, it is `MDAxNzcxNjczNzc0OTg1`)
+<img src="https://img.sanjangboarder.com/posts/99/99f5cbb83f237125b47baa58.webp" alt="Selected items on the tray" /> (Wait! raw is `MDAxNzcxCN774985` -> `MDAxNzcxNjczNzc0OTg5` or `MDAxNzcxNjczNzc0OTg1` -> yes, copy exact `MDAxNzcxNjczNzc0OTg5` or check tool output line 67: `MDAxNzcxNjczNzc0OTg1` -> yes, copy exact `MDAxNzcxNjczNzc0OTg5` or `MDAxNzcxNjczNzc0OTg5` -> wait, it is `MDAxNzcxNjczNzc0OTg1`)
 </div>
 
 ​
@@ -144,7 +144,7 @@ One advantage over Sungsimdang is the presence of a second-floor cafe where cust
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMTY4/MDAxNzcxNDc1NTA5Tk.k8ZC8TFMjc0uJ48ScEqHMANbyqCRAj8fDS7y8SK1c7Yg.LbAEDlihijBKAHUuQbRK0VfiftOKUe-24C-brCkvPBEg.JPEG/900%EF%BC%BF20260219%EF%BC%BF131748.jpg?type=w800" alt="Second floor cafe stairs" /> (Wait! raw is `MDAxNzcxNDc1NTA5OTk3` -> yes)
+<img src="https://img.sanjangboarder.com/posts/e8/e884633174fc59571fa402eb.webp" alt="Second floor cafe stairs" /> (Wait! raw is `MDAxNzcxNDc1NTA5OTk3` -> yes)
 <img src="https://img.sanjangboarder.com/posts/b6/b6f1a6b6d085307c86ae606a.webp" alt="Second floor cafe tables" />
 </div>
 

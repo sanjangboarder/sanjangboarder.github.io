@@ -22,7 +22,7 @@ Today I am sharing an honest personal dining review of **Majikado (마찌카도)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDNfMjQ6/MDAxNzg1NzQ3NjcxODk4.WLM8sXQeWkrKMUXGQG4S73NhTqZP-0zmYol45Xly9aYg.sA2Wumb8PoTluTGkjhcED2v7hhGsf7cKg6SEewrDO1Mg.JPEG/900_20260803_170709.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/63/63569acf2ba0b6d861506582.webp)
 
 ​
 
@@ -40,11 +40,11 @@ The restaurant is operated as a solo chef kitchen using a self-service kiosk ord
 ​
 
 ![](https://img.sanjangboarder.com/posts/5a/5ac18d35773a8c9f59bb2313.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMTE4/MDAxNzg1NzQ3Njc2NzQ4.yFGEjEmsF8qAmxdr8iQhr76jpoY4gaZ80chHJa4J_8Qg.2bPErRPecZKgrmqyRoU0sfEhOtkFuw-Wwop-Es6kYO8g.JPEG/900_20260803_172131.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/fc/fc683032edc9fc1ed10aa391.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMjk2/MDAxNzg1NzQ3Njc1MDM1.fRj0Mntuo2WWd3yRwO2VFqukS7j7C7c7vEASrKoruhEg.TWmuoFVx8xW5Q0GBY6oMVviDuDPIz0YIRIWwc3Uzn2Ig.JPEG/900_20260803_170711.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMTQy/MDAxNzg1NzQ3NjcxNzA4.083593l37No7llhtp4MWGc99QDfntfBZ3KRuvxsma94g.O1Pu4b_Vba2YK3lO5eZWiPsbxi4-3DoWKrfbrAxDAucg.JPEG/900_20260803_170839.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMjM3/MDAxNzg1NzQ3NjY3MzM2.-S5dukHW2YF89ZPKo54o8AfSlxNXz4-izrnHe1n7_qMg.w6kby7X1qgAwcoi0-FyGUF9k7zSeVyYD_rZtZLLFmlIg.JPEG/900_20260803_170854.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/76/7679a9dacb65b5132d059bca.webp)
+![](https://img.sanjangboarder.com/posts/88/88e8af14ea0ac2c372349c5b.webp)
+![](https://img.sanjangboarder.com/posts/6e/6e8db323306f2cec19788a17.webp)
 
 ​
 
@@ -61,12 +61,12 @@ I ordered the Tonkotsu Ramen Set with an extra Chashu pork topping (2,000 KRW fo
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMzQg/MDAxNzg1NzQ3Njc0NDkx.HbhecWXRsNIQiRkDH0cDutCaDSLwS8A7-yq-8GhA5pYg.Fr-9Pg2YQmcXBar-yL4EgXLyiZsQxKoGveeh4Y3K6zsg.JPEG/900_20260803_171213.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMjgy/MDAxNzg1NzU5NTkzNTI1.2UDcRJgCY5VbJ8RXyYqgK1oZaLe6Uvh3GdupUrXp3M0g.5peh039ml3MeDvTWGBAg7UE3mpAJC4uG_au4QC--7ywg.JPEG/SE-8b75e6af-8f19-11f1-95a5-31cf29e77b9d.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/c8/c8956233c2d5c675b8ec4bb6.webp)
+![](https://img.sanjangboarder.com/posts/3b/3b285a854cb783abffbe2a53.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMjYx/MDAxNzg1NzQ3NjY2OTc2.7hv7Dp5McrvOVYvyxh-u23YDlmcAH9X5RVzwscu6yM8g.jVKx3E1S45MHfTQEBEYc_HOJgcLM8zU7Xnc1g6oCxPcg.JPEG/900_20260803_172232.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMjY2/MDAxNzg1NzQ3NjcyMTMx.3ksiz9UlN25D9dbBQJIFX1FMNH3TSEU0btsibqYL5-Qg.va45AGHlO25e0alPIo3GKL2MRR6rDhiZvng7zu4O0Fcg.JPEG/900_20260803_172236.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMTQ5/MDAxNzg1NzQ3Njc6NDUx.mHEEYKyoyXT5-PQhxzOBnbexE2nAIPd7EbmQsHFwkp8g.mw-PQheNJIK1fRlV-PPreeXxvi2BLsXIpC9ziRq9ztYg.JPEG/900_20260803_172238.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/35/353b5362bb97efefa8f1b989.webp)
+![](https://img.sanjangboarder.com/posts/f7/f796020b9be66c006d2025df.webp)
+![](https://img.sanjangboarder.com/posts/d9/d912d3bcbf2384a2923018b4.webp)
 
 ​
 
@@ -83,13 +83,13 @@ The mini **Butadon (부타동)** served in the set turned out to be the true hig
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMTc4/MDAxNzg1NzQ3Njc3MjUx.UP1kkHZJIUf1rYht5kyK3uw4TCFkRGsgor93WBujVEYg.TVDUimVO7WNWieNIYWniSLtETugqKTOgX8QnZ8mzs8Mg.JPEG/900_20260803_172353.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMTUy/MDAxNzg1NzQ3NjcxMzgy.e1VvrxZaw-MoHnP8dlM2FpjL-pVCeNylv-jp1UNMro0g.PC36MOjTxcC9Pz16aV31pY-_jGeSRaZX1oPKQ6ZurnAg.JPEG/900_20260803_172447.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMjYg/MDAxNzg1NzQ3Njc6MDY3.18iYJj6jZCSSzUFQbMz69Bpi8apWtVqhWLLzAR2fwY8g.NIcvBGy7jsXJB-c4NSgTKnSAeWYjvwrbrVCPrSONVUEg.JPEG/900_20260803_172530.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/ff/ff633daf43a60db850ef9792.webp)
+![](https://img.sanjangboarder.com/posts/e0/e0a843bbd9a67a8a7b5428fe.webp)
+![](https://img.sanjangboarder.com/posts/29/29b4a96753fab92feb171dc7.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMjEg/MDAxNzg1NzQ3NjcwMzM2.QS_DCQbwjbPSdlI2PJspH2iklBGmYry24NF-8GWooP8g.f_k-j8riStTPwFANN8CfDTG3GNi-l4yGhjWiXb6iVeMg.JPEG/900_20260803_172243.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMjk5/MDAxNzg1NzQ3Njc0ODM3.w0s-tSw2E0KC3BM-XGoGlXqtLwEB0ZdFjOfVvVerxh8g.Vdo19I6f9TIh0rc0I63ZHYC3MreiobL9_fmblTiYTLAg.JPEG/900_20260803_172304.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfNiAg/MDAxNzg1NzQ3NjcwMDU1.JhBD1H-7BHH3wFhzXaxejokGhHO5cIWhZTP9fhb2hR0g.oqOhdfgqRakDNnbSo6nwMxBaAElczdrwJTfxHF96hsUg.JPEG/900_20260803_172913.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/14/14646813f136810aac412800.webp)
+![](https://img.sanjangboarder.com/posts/45/45f854a709b27f5039d3101f.webp)
+![](https://img.sanjangboarder.com/posts/d5/d52874d6414746b9502a1e90.webp)
 
 ​
 

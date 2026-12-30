@@ -22,7 +22,7 @@ Located in Incheon, **Muui-do Island** is one of the most accessible and popular
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MDdfMjEz/MDAxNzgwODMxNzYzMTM2.YzQM226eR4lpGhw8qsKLI1omdlM_LG9XnpigoJV9qAog.Z4hysXDe-pTJfjAyMfc2U4tB-i3t-FBXL2Oqx-5jNj4g.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/c2/c2aa10b3ea0dc1bbc07ef2ee.webp)
 
 ​
 
@@ -76,7 +76,7 @@ Access to the rocky shore is strictly tide-dependent. You can walk around the ro
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDRfMTc1/MDAxNzgzMTIyMDY6MzMy.8f_gt8hUK38ydqJIL9nIJepCx23B6RWLWMaTRUIYjhgg.4H1Cty932Fa_mFVfO4yVkwjw7juMjeYT0Ufs9v7zgZEg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/38/38a258da7135b1f9d54afad4.webp)
 ![](https://img.sanjangboarder.com/posts/15/159cb5ceceba3668e24a47e1.webp)
 
 ​

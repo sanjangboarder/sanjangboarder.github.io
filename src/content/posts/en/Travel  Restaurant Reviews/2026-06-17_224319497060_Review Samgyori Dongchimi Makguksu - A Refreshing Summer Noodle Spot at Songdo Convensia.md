@@ -41,7 +41,7 @@ The interior is clean. It has been about two or three years since I first notice
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2RVfMjA5/MDAxNzgxNTA0MjY2NzIw.lx0StNoYOH2I9RlEVuPte79iISd4BFzBYUnmPXqPy1og.rJb0Zt94dTpLw_VPA9zE3Bs-dXD8SwmhL8O7VUy4poog.JPEG/900_20260613_133943.jpg?type=w800" alt="Restaurant Interior 1" />
+<img src="https://img.sanjangboarder.com/posts/9a/9a2d64b3276b3d2a1ea17ac8.webp" alt="Restaurant Interior 1" />
 <img src="https://img.sanjangboarder.com/posts/da/da414a0b89d47a99c5d2802a.webp" alt="Restaurant Interior 2" />
 </div>
 
@@ -78,7 +78,7 @@ The guidelines explain how to prepare and eat the makguksu in three different st
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTZfMTEg/MDAxNzgxNTg3MDAzMTE5.BEv6CbxyUm0rocXOjWBkTzBuAV-GL7_D-6qG2F8_BJwg.L4bIA0pV_FKGbPhkf2cXJZuATyw1PkmDA47D09--2F4g.JPEG/SE-e573b095-6881-11f1-9143-61b10de45812.jpg?type=w800" alt="How to Eat Guide" />
+<img src="https://img.sanjangboarder.com/posts/6e/6e9dbac2b1515ed4d068dbcd.webp" alt="How to Eat Guide" />
 </div>
 
 ​
@@ -89,7 +89,7 @@ Instead of serving three pre-made noodle varieties, they serve a standard plate 
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/51/51f1901f1f63b65b6a75151f.webp" alt="Condiments 1" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTZfNDYg/MDAxNzgxNTg2OTc5Mjgz.952QpV1YmV9K9SGQYqIBpXolyaOsQHO5tcWPYk7zcJUg.i5k0UdgHprjnsN-zMWnjIA2HUf3mnBKMfcqxRgBPkZ0g.JPEG/SE-e5727814-6881-11f1-9143-8912aa798aff.jpg?type=w800" alt="Condiments 2" />
+<img src="https://img.sanjangboarder.com/posts/06/0648ab09903b15afd616937f.webp" alt="Condiments 2" />
 </div>
 
 ​
@@ -113,7 +113,7 @@ Given the restaurant's name, the dongchimi broth is its core strength. Tasting i
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTVfMTg0/MDAxNzgxNTA0MjExMjkx.kBHygxxvw2qT1U1h2A6X94XW608AR-nL0ncu0_2OOQMg.EueveRc4dwv2-7VSxnCGCkSfAqPV3nX79NnEaUdSqTYg.JPEG/900_20260613_134258.jpg?type=w800" alt="Yeolmu Kimchi" />
+<img src="https://img.sanjangboarder.com/posts/b2/b257bd954d0a5cd714662c78.webp" alt="Yeolmu Kimchi" />
 <img src="https://img.sanjangboarder.com/posts/8a/8aa43c94c571ccad77cc908e.webp" alt="Pickled Radish" />
 </div>
 
@@ -172,7 +172,7 @@ My Hoe Makguksu was identical to the standard bowl, but topped with seasoned raw
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTZfMTcx/MDAxNzgxNTg3MDY2ODgz.Sjq1aFRHmM0ulVhFnhvQHXbZTqQf3D-sEgszwwQ98sAg.VFGUyg_SYDq8Y3sO-vmkcC9Z53Jz2Q-9Y3IQYIrUp30g.JPEG/SE-e57b78cc-6881-11f1-9143-4b349edde2d2.jpg?type=w800" alt="Mixing Hoe Makguksu" />
+<img src="https://img.sanjangboarder.com/posts/16/165f4fcc3eefd629b5fcf28a.webp" alt="Mixing Hoe Makguksu" />
 </div>
 
 ​
@@ -186,7 +186,7 @@ As a fan of spicy mixed noodles (bibim-style), I found the Hoe Makguksu more sat
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA6MTZfMTEw/MDAxNzgxNTg3MTA1ODgz.SB08FmL2VRNzYqohXpKs8EIwdWfIij2WeR0o3w29d_og.2mva17wRyG2v6pIyyKZCp6dBCfjsNoOjFlyfE5iRZB0g.JPEG/SE-e5aac633-6881-11f1-9143-c7434d21055f.jpg?type=w800" alt="Buckwheat Pancake" />
+<img src="https://img.sanjangboarder.com/posts/f6/f6de297599b3ea6c8e972dd5.webp" alt="Buckwheat Pancake" />
 <img src="https://img.sanjangboarder.com/posts/e5/e5001d15a8116281cfe9f238.webp" alt="Pancake Detail" />
 </div>
 
@@ -209,7 +209,7 @@ It retains the mild, earthy flavor of buckwheat, and the soft texture paired wel
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/f6/f6fd258838b41a501faa70b8.webp" alt="Pancake Eating 1" />
 <img src="https://img.sanjangboarder.com/posts/52/52afc7b88221313dd4a8bbff.webp" alt="Pancake Eating 2" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MTVfNTIg/MDAxNzc0NzM0NjQ1NzIx.YlXe1bn7VJeuEs_pVWmZVsEGN1jn7IxL4J_XOVgThsog.Mpa7TGEtZNk10kXXvPGSta3QNsJ7ziOX7jCsu47INgQg.JPEG/900_20260613_135052.jpg?type=w800" alt="Pancake Finished" />
+<img src="https://img.sanjangboarder.com/posts/7e/7e60e1d5e89e30c1db29539e.webp" alt="Pancake Finished" />
 </div>
 
 ​

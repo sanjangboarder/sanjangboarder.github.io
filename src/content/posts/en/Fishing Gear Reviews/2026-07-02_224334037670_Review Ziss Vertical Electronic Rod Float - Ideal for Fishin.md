@@ -32,7 +32,7 @@ The reason I chose size 2 will become clear when you look at the product descrip
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/ab/ab4dfa43665634ad2c8e08bd.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDJfODgg/MDAxNzgyOTYwOTY2OTc0.QKnDpeX9Alynp1pFLZZ6yUGQEJXyWi1Z7yYItSkAaHAg.4tSPFlZexWdegd7CjayywNH1Gf4aKXmRrC0q5H1OB_sg.JPEG/SE-94d39dc4-29bd-11f1-87ec-0f4ccd4d0a65.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b9/b9dc44e2059cf07fc279fbf4.webp" />
 </div>
 
 You can immediately tell that the ZISS VERTICAL Electronic Stick Float has a low-center-of-gravity design. Self-standing floats usually have a low-center-of-gravity design, so the float stands upright when it enters the seawater. That's why it seems that sizes up to No. 1, with lighter buoyancy, are self-standing, and they could make them non-self-standing from No. 2 onwards.
@@ -70,7 +70,7 @@ The ZISS VERTICAL Electronic Stick Float is about 18cm long and weighs 18.4g. Th
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/96/9680dd912837451e22a5fb40.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDJfMjE2/MDAxNzgyOTYwOTI0OTU5.dkHMmlYTnARwFliv_qJDuBUdjKPTsi0hdA3mZSvHh5og.bPpIKhSj3ukfmDcuNSDuBaQTj_mUHca1kJkbIImg-KIg.JPEG/SE-94d87fc9-29bd-11f1-87ec-b3c9c1b40eb9.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f3/f359c9a8d38912c5d8d8d181.webp" />
 </div>
 
 One reason I chose size 2 is because it's non-self-standing, but also to help the hook sink a little faster from the fishing platform. And as shown in the image below, even when the rig is aligned, not only the orange part of the float tip is visible, but also the yellow fluorescent part, which gives it excellent visibility. The exposure of the yellow part is due to a slight excess buoyancy. If you attach a slightly heavier bait, this excess buoyancy will be accounted for. If you want a sensitive setup, it's good to eliminate the excess buoyancy, but using it as is won't make a big difference in fishing platforms or mini float spots.

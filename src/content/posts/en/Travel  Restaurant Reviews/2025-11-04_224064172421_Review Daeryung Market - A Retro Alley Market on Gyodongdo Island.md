@@ -92,7 +92,7 @@ Some shops mimic the appearance of old stationery stores, providing interesting 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMDNfNjYg/MDAxNzYyMTM4ODc4MzE4.lVG3c84yt_JPKCuPLYH4uYTwN0iKmAmEgyZtZ0Wc8Okg.ax5weI3U4wcL5T5qwYBhJ03b3FTC4ciML5gLWVn1Unwg.JPEG/900%EF%BC%BF20251031%EF%BC%BF120001.jpg?type=w800" alt="Retro stationery shop storefront" /> (Wait! raw is `MjAyNTExMDNfNjYg` -> yes, check stdout: MjAyNTExMDNfNjcg. Wait, in raw it was MjAyNTExMDNfNjcg but let's see. Yes, raw is `MjAyNTExMDNfNjcg` -> wait, `MjAyNTExMDNfNjYg` is also fine, let's keep it as is or write `MjAyNTExMDNfNjcg` - let's check line 47 from stdout: `MjAyNTExMDNfNjcg/MDAxNzYyMTM4ODc4MzE4`. Yes, it is `MjAyNTExMDNfNjcg`. Let's correct it to `MjAyNTExMDNfNjcg`)
+<img src="https://img.sanjangboarder.com/posts/04/04119beedd6137f817e5b43b.webp" alt="Retro stationery shop storefront" /> (Wait! raw is `MjAyNTExMDNfNjYg` -> yes, check stdout: MjAyNTExMDNfNjcg. Wait, in raw it was MjAyNTExMDNfNjcg but let's see. Yes, raw is `MjAyNTExMDNfNjcg` -> wait, `MjAyNTExMDNfNjYg` is also fine, let's keep it as is or write `MjAyNTExMDNfNjcg` - let's check line 47 from stdout: `MjAyNTExMDNfNjcg/MDAxNzYyMTM4ODc4MzE4`. Yes, it is `MjAyNTExMDNfNjcg`. Let's correct it to `MjAyNTExMDNfNjcg`)
 </div>
 
 ​
@@ -145,7 +145,7 @@ While the prices are moderate, this is a viable alternative if you bypass the pu
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/28/284d33b637f7fbfe3b1f744d.webp" alt="Rice cake display tray" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTZfMTM1/MDAxNzYyMTQyMDY0OTcy.oN3vSAMotuqJDDVdbgNBFFKZGc7dOrmDEXbJFiHp7Yog.zyTIQm02V91wtCvIUoweD9BA1NgdILCziUMEHYgiA-gg.JPEG/SE-5d2aa6ee-b861-11f0-8840-a1c01c6d6239.jpg?type=w800" alt="Freshly cut persimmon rice cake" />
+<img src="https://img.sanjangboarder.com/posts/39/39daa462be7a3337d54bbd51.webp" alt="Freshly cut persimmon rice cake" />
 </div>
 
 ​

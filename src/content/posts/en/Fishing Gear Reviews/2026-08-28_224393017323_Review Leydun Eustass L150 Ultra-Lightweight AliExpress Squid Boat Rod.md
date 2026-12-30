@@ -31,8 +31,8 @@ Weighing it on a digital scale, Section 1 (Tip) came out to **7.3g**, Section 2 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMTYx/MDAxNzg3ODg1OTU0NzAz.P68WAVCSgCA35TdEhxp1OUZx6RL92K7feEt3N4M78Pog.5jmkHqA5tYDNWgEU8oSuYmg6i_t4vtb8kSVwO6KGECQg.JPEG/900_20260826_210527.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMTEg/MDAxNzg3ODgzNjc5ODgy.n2hAfau_9zKjk4-CWzp3zcjYMcK526ZqVPJ61mQAQncg.hNu-UbfngaXZWJuVN24B6L28sOeE_6ml3MrcVXcggJYg.JPEG/SE-b24bde8d-a286-11f1-861f-55aaab56a8bf.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/71/716e4b1ca9fee99d262be58f.webp" />
+<img src="https://img.sanjangboarder.com/posts/a6/a6dbecf903c63ba395a0a92a.webp" />
 </div>
 
 ​
@@ -42,13 +42,13 @@ Ultra-light rods often suffer from poor center of gravity balance, but the Eusta
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMjM4/MDAxNzg7ODgzNzA3NTM5.VLwS4o8O9TtNu0wzLZg64TBfWRG2IusHsH_ZxINjqnog.OPMsWQinq3tQJLVGUCuQvOCOrHPwzmIc1t_bZM-njKEg.JPEG/SE-b24db34f-a286-11f1-861f-d7e41b138d59.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/eb/ebb9dbb7b3549d6aaf5394c4.webp" />
 </div>
 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMjEz/MDAxNzg7ODgzNzI2NDU2.YfNQVXhYFmEiEC0P8mFiIT1GAV66b7aRNGaphASP8z4g.b3Pv3IuP8ZWTPnPJo5pWTHlrrnd-sBLyvgSum_DvFSsg.JPEG/SE-b24ca1de-a286-11f1-861f-d1fa54db806b.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/bf/bffaaebb1c61f309ec5e53f7.webp" />
 </div>
 
 ​
@@ -58,8 +58,8 @@ Once a baitcasting reel is mounted, the balance point pulls back directly beneat
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMzAw/MDAxNzg7ODgzNDkzMTg4.sI4vuCmU8Eprkoq-v6XNLMmZNDxmvciccY4Rez5yE80g.7w1jf7etpuJLwnmZY-hbC4aq1VQ94HqRdOG_DUejbXUg.JPEG/900_20260826_210403.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMjY1/MDAxNzg7ODgzNDkxNTk1.tnNV0fc2_SSCXvJf4yL-uq_jcfzGaJllDQh5M5le5tMg.2PkM9PxqpXsauNMWU7gsO-i3GVlovn79-zj5dqKqOUMg.JPEG/900_20260826_210405.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/21/210dae370f474e9189b5e8c2.webp" />
+<img src="https://img.sanjangboarder.com/posts/31/3193d80b12a9b961b80d6d8f.webp" />
 </div>
 
 ​
@@ -69,8 +69,8 @@ Here is how it looks paired with the gray-toned NH Korea Corespeed baitcasting r
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMTgg/MDAxNzg7ODgzNDkxODI5.kIgpj8DmkstlLfsoE01EBcxzCHxAhUoAC5_Tpam1_IMg.wUal8cXHGV0yxFTLAcTLC3g-m62QNVxISicAWn2j2Dsg.JPEG/900_20260826_210413.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMjcx/MDAxNzg7ODgzNDkxMzYw.2wMNz8Ws9r5XEEKhm4wY1EXM6q-gwCyWWkDajRrGG0Ug.5h4_5wX9oU3lLwmBpKrY6fqwQsK7cFpmZT_LlUiFgzcg.JPEG/900_20260826_210409.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/1a/1a57d9068bf28e592bab3ce4.webp" />
+<img src="https://img.sanjangboarder.com/posts/ee/ee6738d84bdd3f28eed58c98.webp" />
 </div>
 
 ​
@@ -80,9 +80,9 @@ As for action taper, the seller describes it as 8:2, but in my hands, it feels c
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfODAg/MDAxNzg7ODgzODU1MDAx.5Opd-ytDIcEkV2wGdI8He3j9_e0zuKpbzmXOprLcLuYg.XMP704KMUui9_yurGdx2KVf2i9wheI8h4pIVf9mdOwAg.JPEG/SE-b25af9d3-a286-11f1-861f-7bafc726513b.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfNDAg/MDAxNzg7ODgzODQ1MTY1.UiUhZgBw43JC4MXNJTJBC-yMnStJqYmZfQDgQDFrl5Mg.U2uNMRWJCpSnwVuIpeMN77_1UFFD9u05lHBCUtM_qNcg.JPEG/SE-b25b9614-a286-11f1-861f-a7be32c437fe.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfNDcg/MDAxNzg7ODgzODM2MjY5.z2kUOb_lqacp8j7zr5C53MIlch23kX_X12tsuGXCSg0g.8_sWcJQF3kRou_tCLNndWmuc0CuKdS4CWKxOINjvtw8g.JPEG/SE-b25c3255-a286-11f1-861f-65c5ab148830.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/bf/bf57cdb2345025921496bd40.webp" />
+<img src="https://img.sanjangboarder.com/posts/c2/c2f03e9293b6851480a8a90b.webp" />
+<img src="https://img.sanjangboarder.com/posts/83/83b0d0d8d4001921ffc80f71.webp" />
 </div>
 
 ---
@@ -96,9 +96,9 @@ I felt the reel seat looked familiar... comparing it with my **OSLO 39g premium 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMzEg/MDAxNzg7ODgzNDkzNTA4.0m8EcTANe8DuvusJqF5vWXquQwNzIFUpdQsMEagWYEog.S6y7RMjus-X2-vF1RCN1CDy2wEl8ZR87BEcy0RFtxhgg.JPEG/900_20260826_211313.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMjAy/MDAxNzg7ODgzOTM0NzY4.p80NiBU8fncS4CcfrpZxo_OT-v6oAhgwhtd9euewvosg.ab-4EJf3Re1CVTv7EdVQWMsmlVifBbYgKYlaxL6lC7Yg.JPEG/SE-b260ed4b-a286-11f1-861f-ff5d1ad10d32.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfNTkg/MDAxNzg7ODg1MTUzODEx.H2cDXVcfdMEWDyv54AieI6Ws2V-BpvEaLtjXXyBQjsEg.irZ4f0qFL0Arwt0xJR5CA4_PLSBDc1TPlmE-LYVhmOgg.JPEG/SE-b25d6ad7-a286-11f1-861f-afe80e1c86f5.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/cd/cdc87d19a6cf3be440cf0a91.webp" />
+<img src="https://img.sanjangboarder.com/posts/ee/ee54679a32769b57623fcd2f.webp" />
+<img src="https://img.sanjangboarder.com/posts/a4/a4fc74d6c69fd5d519f8ee42.webp" />
 </div>
 
 ​
@@ -110,8 +110,8 @@ Furthermore, while the OSLO 39g uses 11 spiral guides, the **AliExpress Eustass 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfNDcg/MDAxNzg7ODgzODg0Nzk1.NWcFqvcWDnFiF9bw6pd2eEViUSa_zgqZRq9Kq-j2Dm4g.yJvTp2voa06Xp1v5I0I8b7775bT9xar52JD4pQBSrLgg.JPEG/SE-b26002ea-a286-11f1-861f-4179b8ba4068.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMTUg/MDAxNzg7ODgzOTAzMTY0.6U_Kj5sWd1WW2hFc2_sIdSSxrN5P_8f3EIIC26Bup5Mg.t9wU9RCNOVxPOco98TM4DbF_012P-LKCNq8_kyMzwtEg.JPEG/SE-b25f66a9-a286-11f1-861f-015bc43ad4e1.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/92/927570df08b4929ff91c0147.webp" />
+<img src="https://img.sanjangboarder.com/posts/cb/cba195bf2c2dd946a171d9a8.webp" />
 </div>
 
 *(Left: OSLO 39g / Right: AliExpress Eustass L150)*

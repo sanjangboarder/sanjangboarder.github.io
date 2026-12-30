@@ -19,7 +19,7 @@ Looking at the recent sea surface temperatures in the West Sea, they have begun 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMTIx/MDAxNzc0MDY5MjQ3NDM5.xqEt0Ml84MNbI_Xuen-Ds9AI1LxtJSjl_BUtNmk9NBYg.adCWxNHRlhG3tFPqx5XoJdDWs3PnVXtLj1OOP8YQRZMg.PNG/image.png?type=w800" alt="2026 Water Temp chart" />
+<img src="https://img.sanjangboarder.com/posts/b9/b9a1cd3b335f86e010c0bfbc.webp" alt="2026 Water Temp chart" />
 </div>
 
 ​

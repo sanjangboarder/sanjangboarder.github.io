@@ -5,7 +5,7 @@ category: "Metropolitan Fishing Reports"
 categoryNo: 3
 logNo: 224359061137
 source: "https://m.blog.naver.com/sanjangboarder/224359061137"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjdfMzAw/MDAxNzg5MTE0MjYwMTQ0.GbqGiN1mgRYHZMUYPMB_5ra_3b_8-UZX1-99bexQaBgg.UbPcUGe8tWSy7WJWB-mGDkRGAeYOJ7GCozjSAPrQeNog.JPEG/900_20260726_113240.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/c3/c3803848a2a363fc3c76be57.webp"
 description: "A summer boat fishing outing report targeting sea bass with live shrimp Oesujil rigs aboard Yeongjin-ho at Sammok Port, Yeongjongdo, featuring a 75cm+ trophy catch."
 lang: "en"
 ---
@@ -71,7 +71,7 @@ We departed around 5:30 AM on a 4-tide day. Moving at high speed aboard Yeongjin
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/47/479e137e03f14fc9c69ef24f.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjdfMjk4/MDAxNzg1MTExODA5NzE2.V7c93vR5ogDviOqpOpCIMmMOyAP2LzEkVQp3yJzOnu4g.fkI7BjToFpoUhWxDn1EzkZJxLXJkA2q7D7yEuonCCn4g.JPEG/900_20260726_114648.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/01/01bd4b6a24ffce605d397fa3.webp" />
 </div>
 
 ​

@@ -23,7 +23,7 @@ On August 16th, I joined TEAM MJT for our official group outing aboard **Cheonde
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MThfMTEx/MDAxNzU1NTExMTIzNDU2.m1n2b3v4c5.JPEG/900_20250816_190010.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/fe/fe704a5e621e5c25acce8503.webp" />
 </div>
 
 ​
@@ -33,8 +33,8 @@ We reached deep-water spots 2 hours off Gunsan. The sea state was calm, and squi
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MThfMjIy/MDAxNzU1NTExMTI0NTY3.x1z2a3s4d5.JPEG/900_20250816_211520.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MThfMzMz/MDAxNzU1NTExMTI1Njc4.q1w2e3r4t5.JPEG/900_20250816_233040.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f5/f5212fe2532d09a27eb4fd97.webp" />
+<img src="https://img.sanjangboarder.com/posts/c8/c8612eb7f71d7da2424e8247.webp" />
 </div>
 
 ​

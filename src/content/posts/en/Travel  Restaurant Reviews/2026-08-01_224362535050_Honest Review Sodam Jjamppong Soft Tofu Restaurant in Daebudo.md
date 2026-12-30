@@ -40,7 +40,7 @@ Visiting around 11:30 AM on a Saturday, the dining hall is spacious with plenty 
 ​
 
 ![](https://img.sanjangboarder.com/posts/92/920bac1d98f08f75f82f0e28.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjdfMjU5/MDAxNzg1MTMwMzI5OTM8.vAJaed8VYVUkfVnzZ7lgduLwpLFSe69UIlgJqWeUk0Ug.x-PHo7FHSZLtLvJfezqYyzSRvL6Sb4nvxuySY4ikegEg.JPEG/900_20260725_113740.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/32/32ac83866f331fb0ca1ffd95.webp)
 
 ![](https://img.sanjangboarder.com/posts/6c/6c31a07429cb38b2c34c07a4.webp)
 ![](https://img.sanjangboarder.com/posts/fc/fce03dce12718a215db865aa.webp)

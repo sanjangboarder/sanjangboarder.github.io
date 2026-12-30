@@ -23,7 +23,7 @@ Today I am sharing a food review of **Ojangdong Heungnambjib**, a legendary Seou
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDFfOTk5/MDAxNzU2NzE4OTk5OTk5.z1x2c3v4b5.JPEG/900_20250830_123010.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/18/185e294269e82759c71930aa.webp" />
 </div>
 
 ​
@@ -33,8 +33,8 @@ Operating since 1953, Heungnambjib is renowned for its chewy sweet potato starch
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDFfODg4/MDAxNzU2NzE4ODg4ODg4.a1s2d3f4g5.JPEG/900_20250830_123520.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDFfNzc3/MDAxNzU6NzE4Nzc3Nzc3.q1w2e3r4t5.JPEG/900_20250830_124030.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/12/12bdc1c38f0288360dd3b517.webp" />
+<img src="https://img.sanjangboarder.com/posts/79/797c565e75195077b63f5424.webp" />
 </div>
 
 ​
@@ -44,7 +44,7 @@ The warm beef broth (*Yuksu*) served before the meal is rich and savory. Mixing 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDFfNjY2/MDAxNzU6NzE4NjY2NjY2.z9x8c7v6b5.JPEG/900_20250830_125000.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/33/331a3feb8316031720d490da.webp" />
 </div>
 
 ​

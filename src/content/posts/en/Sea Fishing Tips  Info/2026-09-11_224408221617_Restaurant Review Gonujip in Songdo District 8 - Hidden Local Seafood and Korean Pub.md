@@ -52,7 +52,7 @@ Between the savory sea snails and fresh cucumber salad, you could easily empty a
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/59/59dd14e9f063886ee8a6168f.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfMTM0/MDAxNzg7NDg3NzkyODMw.wOqAWX-dk6x8w3kzUPfohxovaIpdprdrNeR-ixVILHog.Bvr3DqQmk7rTAjNYebPdeBV95vnEmLwNy75t7lccFYQg.JPEG/900_20260821_183904.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/3b/3bfd3f3749b356ed2926964b.webp" />
 </div>
 
 ---
@@ -66,7 +66,7 @@ Our first main dish was the **Assorted Seafood Platter**, perfectly sized for tw
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjRfMTY1/MDAxNzg7NTQyNDQ0MjU1.SgMluLeRnRMqkQd8piFAsQlB7yoEhAyLHpUEpg30ZbQg.1SasgmvLmYkzoiMBlIfWgBuOmrJrR2X2GQt9_LPfApEg.JPEG/SE-67a76f88-9eed-11f1-a595-ab9df0df122d.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/8f/8fc476a22f84d1b18eae29d6.webp" />
 </div>
 
 ​
@@ -76,7 +76,7 @@ Our first main dish was the **Assorted Seafood Platter**, perfectly sized for tw
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjRfOCAg/MDAxNzg7NTQyODk4MTA4.SJZm2g1jjQZKYGY8xRqDmVIaI9CgTwrxtqwkhcsW16gg.cedtM6QWj2oymua4ozceltYQYu24i6SHBa5Q0kcuCNEg.JPEG/SE-67a80bc9-9eed-11f1-a595-bd44713129c5.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c3/c36cb318d6d4a1f022401793.webp" />
 </div>
 
 ​
@@ -86,7 +86,7 @@ Our first main dish was the **Assorted Seafood Platter**, perfectly sized for tw
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjRfMTE0/MDAxNzg7NTQyOTQ0MzA2.UoBpBQ-6T4yqvoXXRWwBfly4ulYNYJdQDTyD50YAdBgg.S6uNiN_aVTANkew7HUhIJhnX8jW2TjQTvHV0OH2Nz9Ug.JPEG/SE-67a8cf1a-9eed-11f1-a595-ddf11f32842b.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/98/98296d894be7becdea58fd7e.webp" />
 </div>
 
 ​
@@ -96,8 +96,8 @@ Our first main dish was the **Assorted Seafood Platter**, perfectly sized for tw
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjRfMTkx/MDAxNzg7NTQyOTk2NDgw.duH5bBIXB-UxSljDp4UhPN92uKxIWECavzTTXlAFwzEg.0FU4TEVzVhH1QbyGNmFt50KXJAU4wlK8fLqe_vTt888g.JPEG/SE-67a9926b-9eed-11f1-a595-85bb1d5d49ff.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfMjYy/MDAxNzg7NDg3NzkzMjA3.W0Pt1xp4HprZUxQvtDwz0_Yy0ULlxHrkXtSxyhPyI-4g.2aKx3o149ZuLE0dsBzJ-Bni5QLbb5CBdH-PQVdfoDIsg.JPEG/900_20260821_185240.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/93/93b2d3f2b142ffcf29cdfa61.webp" />
+<img src="https://img.sanjangboarder.com/posts/02/02a79f3116b126241d68fbb9.webp" />
 </div>
 
 ---
@@ -111,7 +111,7 @@ Next was the regular menu **Pork Bossam**:
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjRfMjEz/MDAxNzg7NTQzMTAxOTI0.px9FMXjmsONO287GnnyWQ97t_bMpp3kSWOFIx17RPfog.UVDG7xdW7oKZm0Bntf5Qr8ZSXUc-4ij6nzPfvQzKNJMg.JPEG/SE-67ac2a7e-9eed-11f1-a595-0507bf9b1215.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/3a/3a22138dec6aac37dfdc1dda.webp" />
 </div>
 
 ​
@@ -121,7 +121,7 @@ Served with tender napa cabbage hearts, seasoned radish, mustard leaf kimchi (Ga
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjRfMTU4/MDAxNzg7NTQzMTY4MjQw.9Qqprie6qcOVhnWyzwdZ4sh9skwYEmzILFJtmHBfIugg.0_RPMqndAENcuM4jMDWz_-jHrSyK7gop-sKtJozvHPog.JPEG/SE-67acedcf-9eed-11f1-a595-e72c8508a3ea.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f0/f09ed0615aa9af113036e685.webp" />
 </div>
 
 ​
@@ -131,7 +131,7 @@ A unique touch was salted baby shrimp mixed with chili powder, which paired surp
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfMjI0/MDAxNzg7NDg3NzkzNTY0.8n1CMlFcVygxKS9t7yiirAc5N1Qf07E_93Yuj__xTlYg._HFiZILFepR9c1P1FTNodxeVrkKZegqouWNCyLi_Gqcg.JPEG/900_20260821_185938.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/56/56a2f5528b8403a87b2c0ab9.webp" />
 </div>
 
 ​
@@ -141,13 +141,13 @@ Lastly, for family members preferring non-seafood options, we ordered the **Pota
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfMTkx/MDAxNzg7NDg3NzkxNDYy.TLmhAD30_VfduSxZW53BVc92cyaf8OY6llaPh96jBIMg.nXXXmb4SYlBxqTeRkP_iC1pxYWnuKMxO4XOvpuPJoNUg.JPEG/900_20260821_194205.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/91/913b6644177380b227935a9e.webp" />
 </div>
 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfNzMg/MDAxNzg7NDg3Nzk0NTkz.qv5HTvS9cSLIxuABBZapZT_v2dftdpEUwlJ8nCYMozkg.-FAo6Wb1wx3AoKTjO_SH-JmnCqrqfrqxAkj4huesGYgg.JPEG/900_20260821_194207.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/cb/cb19eb13192e5dc4f9b0dfdf.webp" />
 </div>
 
 ---

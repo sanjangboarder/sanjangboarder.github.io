@@ -117,7 +117,7 @@ Targeting jumbo "rugby-ball" cuttlefish from May to July, with an average catch 
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/35/35f3909cafb6a8e6da9b1935.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA7MzFfMjE3/MDAxNzg1NDg5MjY1ODk5.RdgXMi5m1hL_HS0AwNTnsWMVTEkmYhcq_d6wcmYN7xYg.uiRoq5O9rGoeg2nmyOVHmr53XDNdAaDqPwpE10uG1zMg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/8c/8ce80018454356257d307321.webp" />
 <img src="https://img.sanjangboarder.com/posts/c0/c04710841b9935ffcdb69835.webp" />
 </div>
 

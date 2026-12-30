@@ -38,7 +38,7 @@ This is the scene at the Namhang Port floating pontoon barge around 5:00 AM. Kuk
 
 Once you step aboard Happy-ho, you will notice that the walkways are well organized, making movement around the deck completely hassle-free. Each spot is also fully equipped with an octopus slide and a live tank.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMDVfNzEg/MDAxNzkxMTgwMTUzNjY5.Lj4fyTWo6Yz35MiQs4GM4pR4qXWNL0Ts4ifwIRchoJYg.67f_XYY124CG4S_4oR49h45ldmoZ0NwYk7hBfIbG8Ysg.JPEG/900_20261005_050744.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/61/615727a670f91ac469e956e0.webp)
 ![](https://img.sanjangboarder.com/posts/4e/4eb60b08389f8baa0417dd03.webp)
 
 There is also a second floor featuring outdoor tables and an indoor cabin lounge area to rest. Fishing continuously is great, but having a designated area to take a break is wonderful. For reference, smoking is only permitted on the second floor, so it was very pleasant not having to deal with cigarette smoke while fishing on the main deck.

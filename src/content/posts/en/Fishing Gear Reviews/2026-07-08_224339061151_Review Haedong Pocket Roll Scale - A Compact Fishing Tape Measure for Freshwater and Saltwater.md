@@ -95,7 +95,7 @@ Since I write many tackle reviews, it has also become a highly useful tool at ho
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/99/9907955da0df71ded197e0b0.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDZfNjIy/MDAxNzgzMzMxMjEzODM5.J_YrCm1TYTPZRhegZXUwZk433EtOyhy__gfKbFes3fwg._ngEtbrda-Sg0YtIXC8hjwmu20vOaQGtP30DhbAyeW4g.JPEG/SE-efa3dfba-7835-11f1-928d-ddb7989b9e4f.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/87/87ce4d30819b984215127d6d.webp" />
 <img src="https://img.sanjangboarder.com/posts/5c/5c7ebd64ebf599181cae2158.webp" />
 </div>
 

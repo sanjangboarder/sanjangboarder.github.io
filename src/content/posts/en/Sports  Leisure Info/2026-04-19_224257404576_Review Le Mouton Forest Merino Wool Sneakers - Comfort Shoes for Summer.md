@@ -118,7 +118,7 @@ The outsole layout is shown below. It lacks the specialized cushioning patterns 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MTNfMjE4/MDAxNzc2MDQwMTY0Njg0.Xu0naughbqXaazijdCwbVnx9KhAw8xpEyBd5a7vblDIg.NxjfW5YlFZXVLUXDhmfK7U8cykEgqW_2bfOYmlahWbYg.JPEG/900_20260410_194313.jpg?type=w800" alt="Outsole Pattern" />
+<img src="https://img.sanjangboarder.com/posts/a2/a2d300340aa41e584baacb73.webp" alt="Outsole Pattern" />
 </div>
 
 ​

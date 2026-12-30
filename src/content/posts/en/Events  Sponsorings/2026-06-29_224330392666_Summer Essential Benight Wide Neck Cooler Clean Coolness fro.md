@@ -89,7 +89,7 @@ To get an idea of the product's size, I measured it myself. When fully extended,
 The neck cooler body weighs approximately 208g, similar to a typical smartphone, and the plastic structure is about 40g. Combined, they weigh just under 250g. You can consider this a very manageable weight for wearing around your neck.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MjlfODYg/MDAxNzgyNjk0OTE2ODQ3.h3mRwZ9HhR7VqIcOzb1fgxfpkoKN-TqVH_2UTFnE66og.o2vIptxuDOsT18Mz0xxb_EC5YetB5LuPA5D4UJMUucg.JPEG/SE-ffa6dedb-71c8-11f1-9404-0d94c50023df.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/bc/bc952c1acb826f19c6256f98.webp" />
 <img src="https://img.sanjangboarder.com/posts/9d/9db813d7a4cd5ed78c2d1e4e.webp" />
 </div>
 
@@ -98,14 +98,14 @@ Cooling the Benight Neck Cooler is incredibly simple. It has the characteristic 
 The easiest way to freeze it solid is by placing it in a freezer, as shown in the picture below. I checked, and it was perfectly frozen in just 15 minutes.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MjdfNzQg/MDAxNzgyNTI0MzU1MjA0.oGDMIYKQZwdZ-qedQo814Yp75akENYVwP9IZq40ncnkg.kX0ozL7E6FiHX1yOkIlkih2KYZJr_K8gwiPeeLlxPYAg.JPEG/900_20260623_135116.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/54/54842a9cb0e4a4c2c21ca2ee.webp" />
 <img src="https://img.sanjangboarder.com/posts/37/37e589a7614a7d21453328ab.webp" />
 </div>
 
 Even when completely frozen, the partitioned design allows it to conform smoothly to the neck, making it comfortable to use.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MjdfMzcg/MDAxNzgyNTI0MzU3NDA3.eT57B0wf6NKxwn3znDBCJWv0jdK0WWf_Nttt4RJQlIEg.eyQ-rEjh1G6vIjzvTStRRxFUVftWYVqp27VrsEdQCLsg.JPEG/900_20260623_143415.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ab/ab41a8af4152cb92fb3f64b1.webp" />
 <img src="https://img.sanjangboarder.com/posts/5e/5e1031169883abd80a100cf0.webp" />
 </div>
 
@@ -129,9 +129,9 @@ I easily reassembled it on site and used it. After using it this time, I feel li
 Notably, the Benight Neck Cooler is said to minimize condensation that occurs as it melts, thanks to its special exterior material. I checked this claim: even when the frozen product slowly melts at room temperature, no moisture appears on the surface, and water droplet formation is minimized. While wearing it, my buff didn't get wet at all, so the cool sensation remained dry and pleasant, which greatly helped me endure the scorching heat.
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MjlfMyAg/MDAxNzgyNjk2ODU5NTQ1.M3aZokYB4GWF5C5K7mCVpEK-O4CxWKbwfsLWLnfjlIYg.xiFY6ol66ZgEq2ohLdEDB59yMX9CyavWC1AtYD5bkQg.JPEG/SE-ffadbcb5-71c8-11f1-9404-cb4d67334282.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/9c/9c250798689862cf4a468c19.webp" />
 <img src="https://img.sanjangboarder.com/posts/48/482e423b2baf78cbc7b4ea62.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA2MjdfMjM3/MDAxNzgyNTI0MzU1MTA2.1GOfjWsE1b2EG6cZQZkN2wbK0lEfi6sePr1vfbI5CEg.bW1sb-VVnNhi8aiSvwRWhQgJY96DahP1BC7RThbXQNcg.JPEG/900_20260626_135720.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/6f/6f1524cb84a4782cf2ebb590.webp" />
 </div>
 
 I'll definitely be taking this with me on future summer fishing trips. Please keep in mind that you can experience the same cooling effect during other outdoor activities like golfing, running, or hiking, especially during heatwaves.

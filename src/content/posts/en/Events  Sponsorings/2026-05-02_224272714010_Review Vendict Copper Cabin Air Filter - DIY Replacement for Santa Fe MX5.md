@@ -77,7 +77,7 @@ Additionally, the four-sided frame is rigid, supporting the edges unlike budget 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDJfMTYg/MDAxNzc3NzIxMjkzMTE5.goijD6m9-aUzTaBOOsP1U6uBmcmkOMHlD_YowOXTdD0g.3mkh20cDYayZKu5K8GZC_OqTmqF3q2D1e6iFTMCfVcgg.JPEG/SE-229634e4-4616-11f1-aadb-ebe247af4450.jpg?type=w800" alt="Rigid Frame Detail 1" />
+<img src="https://img.sanjangboarder.com/posts/b7/b7aa47c1548267442f92b1bc.webp" alt="Rigid Frame Detail 1" />
 <img src="https://img.sanjangboarder.com/posts/f7/f7d98e683b2890a0b024149c.webp" alt="Rigid Frame Detail 2" />
 </div>
 
@@ -174,8 +174,8 @@ Next, locate the damper arm on the outer right side of the glove box and unclip 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDJfNDcg/MDAxNzc3NzE5NjA3Calculated.K4v3XN7g6VFgaqfgt1ooc9B6SgLESxoo64-vRQcRNGwg.MEhAi4cwvLpE7JVmCSJZ9kqrfqQfNN537R0ZLFZFi_cg.JPEG/900_20260502_134933.jpg?type=w800" alt="Damper Arm location" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDJfMTgx/MDAxNzc3NzE5NjA2NUp5.3yFktpo1ZjhsJl4YwfxLwqU7rRqb8Zx_qBRz12FoWNkg.80O0T1nn-iNACOGG87LX8LQpCE5oSKhWS3fWNMtuYfgg.JPEG/900_20260502_134950.jpg?type=w800" alt="Unclipping damper arm" />
+<img src="https://img.sanjangboarder.com/posts/ad/ad3d22dc8b8b25f4f164857f.webp" alt="Damper Arm location" />
+<img src="https://img.sanjangboarder.com/posts/1f/1f0e98fd6b5daca6f2f89d95.webp" alt="Unclipping damper arm" />
 </div>
 
 ​
@@ -196,7 +196,7 @@ Pull out the old filter. This was the filter installed by the Hyundai service ce
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDJfMTM1/MDAxNzc3NzE5NjAyNzUz.ZzZbJ5tDe7Hcn6dR2mHyrh9qEtMeG44oh4YOmCYddOcg.CGaboOIx_0SOlUfR19vHdZpC_haS44ZRzb-402rt1Lgg.JPEG/900_20260502_135003.jpg?type=w800" alt="Extracting old filter" />
+<img src="https://img.sanjangboarder.com/posts/2c/2c0c41c5e7278f05d1d7dd94.webp" alt="Extracting old filter" />
 <img src="https://img.sanjangboarder.com/posts/af/af25ae2995827c4dd4cca93c.webp" alt="Old filter slot" />
 </div>
 

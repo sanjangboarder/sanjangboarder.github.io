@@ -189,7 +189,7 @@ Casting close to the net cage and using lift-and-drop actions produced a rockfis
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfMzMg/MDAxNzc2QzQzNjQ3OTUw.QhiaX5IwEDfMYH6c-_qnKWXpLRt9PLgpz32DR6EWvRAg.iEKv1ypX8eyUg8LERPNeaVBU4jikwxgA43BBaxBReqMg.JPEG/SE-31e70a1b-3c49-11f1-8486-fdf91b244556.jpg?type=w800" alt="Rockfish Catch" />
+<img src="https://img.sanjangboarder.com/posts/03/0341153e416023b995b51b2c.webp" alt="Rockfish Catch" />
 </div>
 
 ​
@@ -213,7 +213,7 @@ The fish bit at depths between 1.0m and 2.0m. While local reports indicated a st
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjBfNjUg/MDAxNzc2NjQyMDYy│ODM2.d1YArLtTimv4-n1mhgqm-xpp9Mgis_IKhkfHV9Xm5RYg.O0mZ--ueentBVEyAqi7kMzBoBrT1C1BtWBHqudfL2usg.JPEG/900_20260419_214150.jpg?type=w800" alt="Landed Seabream" />
+<img src="https://img.sanjangboarder.com/posts/1b/1b8148308a2ca4bd0f985bfe.webp" alt="Landed Seabream" />
 <img src="https://img.sanjangboarder.com/posts/29/29fdb655a0fa462f75698c0b.webp" alt="Landed Rockfish" />
 </div>
 

@@ -114,7 +114,7 @@ The noodle texture is distinct. It resembles the thickness of Jjolmyeon (chewy w
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMTY0/MDAxNzcxNDc1NDkzNDU.x0YDJFxgrYvCLo12_iuNkZuZn0NtufsJrhPU43hTFWsg.jG4O-fI6KxSp2zCEJHh0_Z3aQDtOzuaP2slF_d1yUwgg.JPEG/900%EF%BC%BF20260219%EF%BC%BF123443.jpg?type=w800" alt="Cutting noodles with scissors" />
+<img src="https://img.sanjangboarder.com/posts/d4/d41bd823004c1d4819b8a82f.webp" alt="Cutting noodles with scissors" />
 <img src="https://img.sanjangboarder.com/posts/c8/c8a0314b82349336ca2d842e.webp" alt="Mixing cold wheat noodles" />
 </div>
 

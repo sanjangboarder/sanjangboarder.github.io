@@ -22,7 +22,7 @@ On June 26, 2026, I boarded the *Wangmandoo-ho* operated by Khan Fishing out of 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MjdfMjQ2/MDAxNzgyNTI2MzY5ODQ2.uaFQ3u28Ef8h1BQJ_ZIfHhn_Or4nIZsvvCf-BwQMTlQg.Z3I3BS65osulclWu2PmuVDfaqJ9oUjUyB_XVrx1r9zUg.JPEG/SE-741f72fe-71c5-11f1-9404-693784a45548.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/a7/a72b9d358f583ce962ba0a9d.webp)
 
 ​
 
@@ -39,10 +39,10 @@ During a slow 15-turn retrieve off the seabed, a aggressive bite struck mid-wate
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MjdfMzIg/MDAxNzgyNTI2NDYwNDY0.GIgH1qGHK8YzfGtrb2tdXZN5aJXDyWrZ-3nZuZ_r1aQg.X1bKAIaKk5r0J_hU8_tx5C1h6wtqMKW-905kWNABZ5Yg.JPEG/SE-7420ab7f-71c5-11f1-9404-99a6c4eee008.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/83/839cdce0af38b346223cbaee.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MjdfMTY4/MDAxNzgyNTIyODM0MjUy.hbhBWaIkr2tSkX8Eingqo8sUpLZKhjEH7u8sQAJ5dm0g.2EnJ4RTRfr4tAdBLC7C6gWVomV1QCUO_vhUOiEHiMx4g.JPEG/900_20260626_102815.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MjdfMjA3/MDAxNzgyNTIyODM3MjAw.mICjvVCpjTYG8mCnn8hVee3fVnoeuMB2bcT0eSbn9-4g._wiphYVevz6fN5QxrcwYS9Ru3LoqnfKJ1R4q3Y0BBjYg.JPEG/900_20260626_103003.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/1c/1c8d56ea5df8020f5171d0c5.webp)
+![](https://img.sanjangboarder.com/posts/05/054a5bb10c976b50cd7b8180.webp)
 
 ​
 
@@ -58,12 +58,12 @@ Around 1:30 PM, I picked up a second monster rockfish, followed by flathead and 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MjdfOTUg/MDAxNzgyNTIyODMxOTIy.SGNRxSbBy9N3zOrKixJ-9e6FuyRl3-nO8IWXJtapJWsg.Cy_DUjdluqApNAQVK1Bo2r0zibY516c2hyWVPORAukkg.JPEG/900_20260626_112655.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/98/981402e55cf4c5046677f225.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MjdfNzYg/MDAxNzgyNTI2NDcyODM2.hDBKLI04jKJOgT_52KvA3hMV7eZAsL8iFFOUxfwESJIg.wJS9yrBKU33PfIX2P-nmP7e6IxGV0P1hCmGJm8WkI18g.JPEG/SE-74216ed0-71c5-11f1-9404-b198f359ee4c.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/40/40a652426ad342774866007a.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MjdfMjEx/MDAxNzgyNTI2ODQ3MDE1.tRotZMAgFrmaCIjKwf0of1iahH4m_MMFUm1dYxkKPP0g.zc0wtlgAJv2UjMG5w3hCws7fF2xlxA7wPlK7LafhTygg.JPEG/SE-74245504-71c5-11f1-9404-a9170b68e756.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MjdfMjIz/MDAxNzgyNTIyODMxNzAw.C0Dci8xt20wyGh72F5vCFnL8XKngPUqnUstHT44RgPMg.o2UrFu7APJ2HVkqbOMbnK0BrWnU5ACgN1QMCek_wqsog.JPEG/900_20260626_120637.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/b4/b4b40cebeaa7b52038bf424a.webp)
+![](https://img.sanjangboarder.com/posts/c7/c761656acc70c311e76ab8bc.webp)
 
 ​
 
@@ -80,8 +80,8 @@ This session marked the inaugural test of the **AOMEX Navigator Taibarareel Rod*
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MjdfMTI5/MDAxNzgyNTI3MTM4NTY4.rBp0tYj-5Rkgtf7ijcQID9xMDhC6MRgE9e3qURvWCQcg._JxLcwFTomcJzJeJXeqJCEiULaD26oTYPXHTQAFZAaYg.JPEG/SE-742a216b-71c5-11f1-9404-09cc49bb5bb9.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MjdfMjcg/MDAxNzgyNTI3MTYzMDUx.A5k417CmmuL3vBlFbAqbt2OLnIw6bYI9kyGl7W0z4VYg.p8mYFUIcU6PgIoqpVX_QgX_Muc5wdXgyEYIOyFidUd0g.JPEG/SE-742ae4bc-71c5-11f1-9404-7be8749b3bab.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/46/46581b3460a20e47a25a7275.webp)
+![](https://img.sanjangboarder.com/posts/54/54a9387b56b87d9e6ee67041.webp)
 
 ​
 

@@ -73,7 +73,7 @@ The owner remodeled a traditional Hanok house, preserving the exposed roof beams
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjdfNTQg/MDAxNzc0NTg1MDk5_MTkZ.fQk-qiob1iuHIXyPddscXd863nFqntgRzTfWlLZsO7og.ZfgUBL3JTj8I4baT9owyi0wbk0s1FYkeq6O3_C1Xawcg.JPEG/900%EF%BC%BF20260327%EF%BC%BF122622.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/bc/bcb158573ab39fab31145e56.webp)
 ![](https://img.sanjangboarder.com/posts/d0/d0756eae6f03b9f5d823b8dc.webp)
 
 ​
@@ -117,7 +117,7 @@ We were seated in a clean room, and served pickles and lemon water.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjdfMTEx/MDAxNzc0NTg3OTc2IBk5.jX9zMFNDbdlH-O3Deu1DiZIgnrU0Sb84p3TXcaQS1REg.kFiRQHfnXIep3VZm0PcderoTpNCEGZnYW5EXlpLKGV0g.JPEG/900%EF%BC%BF20260327%EF%BC%BF122650.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/d3/d3d30889bb0e405712ecb236.webp)
 ![](https://img.sanjangboarder.com/posts/41/4160af3a8e26c3d99a6af392.webp)
 
 ​
@@ -143,7 +143,7 @@ The bread appeared to be warmed before serving, and was pleasantly warm.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjAzMjdfNjEg/MDAxNzc0NTg3OTc1NTAw.jO9F8I5aHVPKB2vx1OyGsv9qlBq1RTGorDHjqrGt-Xgg.qFPcWikIXTCGWgQHagZ6VVc-pFWgtrpcf_21P4r2fNIg.JPEG/900%EF%BC%BF20260327%EF%BC%BF123233.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/de/de64f119ce826f6a539d265f.webp)
 ![](https://img.sanjangboarder.com/posts/23/23d3e9e2897f3089d135aa34.webp)
 
 ​

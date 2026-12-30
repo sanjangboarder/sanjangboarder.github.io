@@ -29,7 +29,7 @@ Adapted from traditional commercial handline fishing, *Oesujil* involves driftin
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfODUg/MDAxNzg0Mzc2MDk2OTM6.zr_SaQd_Cn75E4pJ2_R7U4mQLdCKpRxcu6M6acJqC5Yg.CMnf0q5XQ0TNPT-w0pAAqiMS1V8gwF8yFVTWrNlZd68g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/2c/2c854565f0cc723dbfc30399.webp" />
 </div>
 
 ---
@@ -40,7 +40,7 @@ Adapted from traditional commercial handline fishing, *Oesujil* involves driftin
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMTMw/MDAxNzg0MzczMTEwMTk4.z8h8I6qrKMC9sbGDuvzMI-35uuPRwNOM15foTU9OHkgg.yt0jV3U6_Jr3ct8dGGghN_0uEZAkipcNawQdt-Xqypog.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/51/51adb8e0318650dad6527f26.webp" />
 </div>
 
 **Baitcasting Reel:** Sea bass make explosive, powerful runs. Use a baitcasting reel with strong drag capability. Reels with drag ratings from 4-5kg (octopus reels) up to 8-9kg+ are usable, but higher drag capacity provides better control when hooking meter-class "trophy" sea bass. Lower gear ratios (around 5:1) offer smoother cranking power during heavy fights.
@@ -51,7 +51,7 @@ Adapted from traditional commercial handline fishing, *Oesujil* involves driftin
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMjE0/MDAxNzg0MzczMTIxNzI5.DpQJvAQYIljlUuy1OMpOf4uHdOz6yFZs7Ly6M6tAd0sg.3woZm6KRVBlXrro_AhfiXQcfKOK6jpv0r6L1Lp_u1MYg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/57/57e72b1b15bd597659736370.webp" />
 </div>
 
 **Main Line:** Braided PE lines between Size 1.2 and 3.0 are commonly used. While experienced anglers use PE 1.0 for better sensitivity, beginners should opt for PE 2.0 to 3.0 to prevent line breakage during snags or fights with large fish.
@@ -64,7 +64,7 @@ Using pre-made commercial single-dropper rigs is far more convenient than tying 
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMjQg/MDAxNzg0MzczMTMyNDM4.6gSQTtUDj-czWl9k1B6L-iv3iS2SVREDbNsBE6WuSNAg.5vJ4TaLXwFjD1V7AM7EWHCUKz_5Klmu-wj9I7fZsbHkg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/14/14c3732b7d1dad2fc840c368.webp" />
 </div>
 
 **Hooks:** Use sea bass / live-bait hooks ranging from size #18 to #24. Hook size #18 works well early in the season, while #20 to #24 is recommended during peak season for larger fish.
@@ -75,7 +75,7 @@ Using pre-made commercial single-dropper rigs is far more convenient than tying 
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfNDUg/MDAxNzg0MzczMTQ0Nzgw.UjAWK63NDNSw31NI7WJrnyMZYUYhDr-Bdwg2kQh54d4g._Ba-vU9Yrg6GTu-OJ9KvVbnurV_96GuFDutTb7-3xKkg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/97/97a8c7f0f5137c79e5be1a82.webp" />
 </div>
 
 ---
@@ -95,35 +95,35 @@ Keeping live shrimp lively and fresh is the key factor in live-bait sea bass fis
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMjI5/MDAxNzg0MzczMTczOTI4.8Cb9-Z8bhuIQIwGe2mmmVmMg5DjtN_uYtlMRkkuslb8g.kMbz2BZhSYVjdBvcsELpoJU_EXAFJadoDjIX9rbKCrsg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/6b/6bf5777476d2ffb64c5a13fb.webp" />
 </div>
 
 2. **Correct Shrimp Rigging:** Insert the hook point just below the horn on the head, avoiding the dark brain spot, and push it up centered through the top. Proper centering prevents the shrimp from spinning unnaturally in the current.
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMjcw/MDAxNzg0MzczMTU2MTg4.dSutQXJ4eSIYBj2E8NdPrZ7a1vK3d1pFU5yxYifpcjEg.9L85IYgahyC6pL8y7YZ5BuHlegSz0v4uM83svxgu2U4g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/02/020425c1c22695a307baed0f.webp" />
 </div>
 
 3. **No Violent Hooksets:** When you feel initial taps, **do not set the hook forcefully**. Wait patiently until the rod loads down as the fish swallows the bait, then smoothly lift the rod tip while maintaining steady reeling.
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMTcg/MDAxNzg0MzczMTkzNzI2.T5EtfSsvcBqaLgz9IsdEl84xDJkCQ8UpOixbBdsqOLcg.jTjyPee3lSfBHLCt_dKvp5DqjAAiwoo7vO5qajdu39Mg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/7d/7de254e64c4cc6b502ca0cdd.webp" />
 </div>
 
 4. **Landing Etiquette:** Keep the sea bass's head underwater until a net is ready. Lifting the head above the surface triggers head-shaking behavior that often throws the hook.
 
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMjk3/MDAxNzg0MzczMjEyMzkx.ixerpzGK4mzDoYwk0wtxFas8o5Kgr9JtBqGeqwzpzEMg.lh_9Igd-AlgwWGxeyZz4XUsX1yajgZlHhiKMr0jxpcog.PNG/image.png?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMzMg/MDAxNzg0MzczMjI3ODI3.Ug1EffB2JtRgx9qKanW4fF0BYRaafq5bQEKOTmMQBCAg.Kd-xmSPiXrvJYxKjbNkeghBwhhlQ6G7GVI-NaII_fOog.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/66/665a2604b8f45638f790e2b4.webp" />
+<img src="https://img.sanjangboarder.com/posts/3a/3ae78d6a3cb18fe1e77bd90c.webp" />
 </div>
 
 ---
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MThfMTAy/MDAxNzg0MzczMDQzMjc2.xQE433CDNATTMh-WCoAjckDQpx5C_9-cni0lwA1xYoQg.28IZwgNp53YzfFXkn1RGGu8wl_xmOmQCZy3YLYUg2Zkg.PNG/image.png" />
+<img src="https://img.sanjangboarder.com/posts/34/34221ccf3700fafe0f7b1260.webp" />
 </div>
 
 Review this infographic summary as you prepare for your next trip. Always wear a life jacket and handle fish with grippers to avoid injuries from sharp gills and teeth.

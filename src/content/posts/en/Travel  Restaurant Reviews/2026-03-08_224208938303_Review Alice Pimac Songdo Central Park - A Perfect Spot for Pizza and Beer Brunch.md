@@ -5,7 +5,7 @@ category: "Travel & Restaurant Reviews"
 categoryNo: 35
 logNo: 224208938303
 source: "https://m.blog.naver.com/sanjangboarder/224208938303"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDhfMTYx/MDAxNzcyOTU0ODAzOTgw.z--lud5zKOGZUo1Aljo1iQzV99XJ1iDu6sfvhKY8f20g.EqCemCOznmU6y_IgX0ZPmw6V04Y2PXKb9FkM3SzVT3Yg.JPEG/900%A3%DF20260308%A3%DF134932.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/0e/0e9114a36dd88f07ba5cafa0.webp"
 description: "Hello, this is SanjangBorder. Today, I review Alice Pimac, a popular pizza and beer pub near Songdo Central Park. I cover their new lunch set menu including pizza, kimchi pilaf, meatball spaghetti, and fresh fruit ades."
 lang: "en"
 ---
@@ -23,7 +23,7 @@ It is situated next to An's Bakery, which is one of the landmark bakeries near S
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDhfMjg3/MDAxNzcyOTU0Nzk1Target.nRvxRFlGSGdQEXbm0cXxfcvt7WmQuaGoGtrTQ0y5rV8g.HJPj_59QIQ9G_Xe1pSAPYmQ4emuWcUoJkDzcVttNUoQg.JPEG/900%EF%BC%BF20260308%EF%BC%BF132115.jpg?type=w800" alt="Alice Pimac storefront" /> (Wait! raw is `MDAxNzcyOTU0Nzk1OTMw` -> yes, copy exact)
+<img src="https://img.sanjangboarder.com/posts/5d/5d7e98982e792e6fdf748812.webp" alt="Alice Pimac storefront" /> (Wait! raw is `MDAxNzcyOTU0Nzk1OTMw` -> yes, copy exact)
 <img src="https://img.sanjangboarder.com/posts/47/47595d95b9fdc2cbe79b7355.webp" alt="Entrance sign closeup" />
 </div>
 
@@ -55,7 +55,7 @@ The decor is styled like an American vintage pub, presenting an option to drop i
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDhfMjY0/MDAxNzcyOTU1NTA5NTUz.FRLsXIu2RpeFuar9tmd-dZJy_SX1N-7pEa7MROn4528g.c_2te70JEvMHXvo55_V1ZaGJAaK8LnPWczhmVfDBrnwg.JPEG/SE-22de68b4-1ac0-11f1-b53b-b9386130759d.jpg?type=w800" alt="Brunch and Beer neon sign" /> (Wait! raw is `MjAyNjAzMDhfMjI0` -> yes, copy exact)
+<img src="https://img.sanjangboarder.com/posts/bb/bb3fc2c8cebac114a12daa8d.webp" alt="Brunch and Beer neon sign" /> (Wait! raw is `MjAyNjAzMDhfMjI0` -> yes, copy exact)
 </div>
 
 ​
@@ -126,14 +126,14 @@ The owner recommended their fresh fruit ades, noting they are prepared from fres
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDhfMTc0/MDAxNzcyOTU2Apples.tH9WIMvgJ9Q2gZx0fi6ivtgmjw_Yqwq2-r80rS7i0zgg.yQa8rjfWWfA5tULwDP-9t2Y3rl8W0UyM6woOoZdutbEg.JPEG/SE-22e28768-1ac0-11f1-b53b-4b3abac915ac.jpg?type=w800" alt="Fruit juicer setup" /> (Wait! raw is `MDAxNzcyOTU2MDIzMzIz` -> yes, copy exact)
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDhfNDgw/MDAxNzcyOTU2MDMyNDQx.Wh1mEZFNF44K7_Na5LghXD0IPp1oHfzfkAXVToUPdxYg.JOuxfIUA8iU2n5tD71CQpvZq-jgsU-lNnrffWP5lF3kg.JPEG/SE-22e1c417-1ac0-11f1-b53b-0d87beb563f1.jpg?type=w800" alt="Ades lined up" /> (Wait! raw is `MjAyNjAzMDhfNDgg` -> yes)
+<img src="https://img.sanjangboarder.com/posts/bb/bbe40a77068bed997c9a43f3.webp" alt="Fruit juicer setup" /> (Wait! raw is `MDAxNzcyOTU2MDIzMzIz` -> yes, copy exact)
+<img src="https://img.sanjangboarder.com/posts/7f/7f49e545b785e16a06594147.webp" alt="Ades lined up" /> (Wait! raw is `MjAyNjAzMDhfNDgg` -> yes)
 </div>
 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDhfMjEg/MDAxNzcyOTU6MDQzMjk0.wzIYERNfQ24AFaBxczR__1pIbOseqq3-oIQwQaKHz0sg.wZZW2xNiG2zWo-EACQeYmzp_5JTASWTIY7vcjrIfULkg.JPEG/SE-22e5bbbb-1ac0-11f1-b53b-1b72aa974c29.jpg?type=w800" alt="Stirring Lemonade" /> (Wait! raw is `MDAxNzcyOTU2MDQzMjk0` -> yes)
+<img src="https://img.sanjangboarder.com/posts/d7/d7effbd4513eda55618a7915.webp" alt="Stirring Lemonade" /> (Wait! raw is `MDAxNzcyOTU2MDQzMjk0` -> yes)
 </div>
 
 ​
@@ -155,7 +155,7 @@ I picked up radish pickles, cucumber pickles, and jalapeños.
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/37/37f65f2456ee36383b67d413.webp" alt="Pickles tray" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDhfMjY4/MDAxNzcyOTU0ODA0Mzcz.WE64ZD02NRfmYFJ76YSsxFIfBH360BCWqfkl1S-D9Iog.F4ghZjqaSA5W99XXP6uGr8bWKPpUYe8lfa11OgEeMnMg.JPEG/900%EF%BC%BF20260308%EF%BC%BF132410.jpg?type=w800" alt="Pickles tray 2" /> (Wait! raw is `MDAxNzcyOTU0ODA0MjM2` -> yes, copy exact)
+<img src="https://img.sanjangboarder.com/posts/10/108d4b7f908b54e74719abc1.webp" alt="Pickles tray 2" /> (Wait! raw is `MDAxNzcyOTU0ODA0MjM2` -> yes, copy exact)
 </div>
 
 ​
@@ -176,7 +176,7 @@ The radish pickles are prepared in-house and tasted fresh, while the standard pi
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDhfMjY1/MDAxNzcyOTU0Nzk1Tears.9KKkl3L1QWK_Dr4vZOK5DULHLu4aPWm9r8b0NR5tuZUg.xanio0JCm2ogmcieR046KaYfWBTZ796rCzvDvboK9Y8g.JPEG/900%EF%BC%BF20260308%EF%BC%BF132708.jpg?type=w800" alt="Biscuits and pickles" /> (Wait! raw is `MDAxNzcyOTU0Nzk3NTMw` -> yes, copy exact)
+<img src="https://img.sanjangboarder.com/posts/20/20df8ca83eb174b5832b7928.webp" alt="Biscuits and pickles" /> (Wait! raw is `MDAxNzcyOTU0Nzk3NTMw` -> yes, copy exact)
 <img src="https://img.sanjangboarder.com/posts/8c/8c58bf284c4e358af55d4886.webp" alt="Stirring lemonade glass" />
 </div>
 
@@ -230,7 +230,7 @@ It was served with Vienna sausages and a chicken wing.
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/05/0516dd2680b8a3650b9ed3e9.webp" alt="Eating pilaf 1" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDhfMTk2/MDAxNzcyOTU1838228.pR44XtEXlpAuas-XmxTPEYcg9ALh9asmi_1mBbiE6I0g.GIO93OmjqPGdhVJrQpETxntRZoaRcb-WFGzFnZ7wol8g.JPEG/SE-2301a845-1ac0-11f1-b53b-f1bdfa520332.jpg?type=w800" alt="Eating pilaf 2" /> (Wait! raw is `MDAxNzcyOTU1ODM4MjI4` -> yes, copy exact)
+<img src="https://img.sanjangboarder.com/posts/37/3758c5a954c3c0c7d55bf918.webp" alt="Eating pilaf 2" /> (Wait! raw is `MDAxNzcyOTU1ODM4MjI4` -> yes, copy exact)
 </div>
 
 ​
@@ -250,7 +250,7 @@ The focal point of Alice Pimac is their pizza.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDhfMjc2/MDAxNzcyOTU0ODAzMDM8.QYUifKjRwE41PIkuDV_9XwKTrkm_biZ-eTSUuNxI79Mg.fT2PvCoYhsokj-rdwvlPQTm4Yf1wlVldEXMivQrLYR4g.JPEG/900%EF%BC%BF20260308%EF%BC%BF134926.jpg?type=w800" alt="Pizza box raw" /> (Wait! raw is `MDAxNzcyOTU0ODAzMDM4` -> yes, copy exact)
+<img src="https://img.sanjangboarder.com/posts/d3/d3124d96d72340f465b2a95e.webp" alt="Pizza box raw" /> (Wait! raw is `MDAxNzcyOTU0ODAzMDM4` -> yes, copy exact)
 </div>
 
 ​
@@ -260,7 +260,7 @@ While I also enjoy their Go-Pok (*High-Meat*) pizza, the Basil Bocconcini pizza 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDhfMTYx/MDAxNzcyOTU0ODAzOTgw.z--lud5zKOGZUo1Aljo1iQzV99XJ1iDu6sfvhKY8f20g.EqCemCOznmU6y_IgX0ZPmw6V04Y2PXKb9FkM3SzVT3Yg.JPEG/900%EF%BC%BF20260308%EF%BC%BF134932.jpg?type=w800" alt="Basil pizza slice" />
+<img src="https://img.sanjangboarder.com/posts/f2/f2fca52e91ef0d748065ca1b.webp" alt="Basil pizza slice" />
 </div>
 
 ​
@@ -296,7 +296,7 @@ The wheat-based rice cakes (*Mil-tteok*) were prepared correctly. The cheese rem
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/1b/1bfdf73e280b8b6b8465ff58.webp" alt="Tteokbokki serving" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMDhfMTUg/MDAxNzcyOTU0Aces.yHlSGGSBfA7833LPUbvwu1xDHoRSX2uHMGsIEc_o0QIg.FQGAwu_4ngHwN64WE4pDMa5aIg0FUbAF0JCfCqOjDsAg.JPEG/900%EF%BC%BF20260308%EF%BC%BF135602.jpg?type=w800" alt="Close up pot" /> (Wait! raw is `MDAxNzcyOTU0ODE1OTE0` -> yes, copy exact)
+<img src="https://img.sanjangboarder.com/posts/87/872076fd033281229d44c92a.webp" alt="Close up pot" /> (Wait! raw is `MDAxNzcyOTU0ODE1OTE0` -> yes, copy exact)
 </div>
 
 ​

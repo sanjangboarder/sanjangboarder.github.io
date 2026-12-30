@@ -31,7 +31,7 @@ When the main dish arrived, my initial skepticism completely evaporated.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjNfMTA6/MDAxNzg3NDY3NzgzNzUy.E25mZUzNAuzrfCZhFsApJcohX7RrFU0SEL3IZIuXWbwg.mzYaiCNxNHtntf5NYTXCyyWolIi__L6h_fFE9lP8cVwg.JPEG/SE-e0a3fd61-92dc-11f1-bb73-7973aca929ca.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/bc/bc2059dda58366b11dca2757.webp" />
 </div>
 
 ​
@@ -51,8 +51,8 @@ Instead of buying pre-packaged frozen clam meat, Haechon boils fresh whole clams
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjNfMjI3/MDAxNzg3NDY3ODA1ODk4.ndhCvt31mTfzAhSk4wE_T1LP5olyXG8NEFPgtIdc2nsg.eEIXHtXmOsDyqhgRUzCmizkoW7GlrGKjM8H3MnZ9lxkg.JPEG/SE-e0a58403-92dc-11f1-bb73-1f7103731591.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjNfMTYz/MDAxNzg7NDY3Nzk3NjQy.DlbljooT2jL2EzLwM6MRuKZ_mcJbU5XjWQJvIKNsik8g.hoPxNYOjMDfvEMCKB_l25_IukV8ld7tuzKPj_tiQrZAg.JPEG/SE-e0a64754-92dc-11f1-bb73-f712029dbe2e.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/33/3321a9f27f4820f95bc0edd4.webp" />
+<img src="https://img.sanjangboarder.com/posts/73/7398ca5e1f5f6503a4e2bf39.webp" />
 </div>
 
 ​
@@ -63,7 +63,7 @@ The broth was deeply satisfying. Most impressively, **there was ZERO mud or sand
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/05/053965080794f489a2a3bde5.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDhfNyAg/MDAxNzg2MTYxMzA3ODk0.k15ItDtjQi1jx-YcfTEa_K_caN9ht6IPDKK6JMzuqwog.KPpUo34prdeIZ5oJ29aIOUJHibf6hoW1u2Qf4BbEkg0g.JPEG/900_20260808_105349.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/11/1188641f18f1bc97bd901d04.webp" />
 </div>
 
 ​
@@ -73,7 +73,7 @@ Ordering a small portion yields enough broth and clam meat for one person to enj
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjNfMjY1/MDAxNzg7NDY3ODU0MDkz.4EASGu1F7Fez9p30yujOjdidMwaOfa0Jamf8ZLr0xj8g.ecvAwGFgoax3dsTvvEpfSg3_gzf7TL_JqsyU7cfG5Ggg.JPEG/SE-e0bd78dd-92dc-11f1-bb73-d7eaf1292b43.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b7/b7af86cbaabcc1e0174b4b07.webp" />
 <img src="https://img.sanjangboarder.com/posts/ef/ef120970dd7485f65043807b.webp" />
 </div>
 
@@ -94,7 +94,7 @@ Next was the **Manila Clam Bibimbap (바지락 비빔밥)**.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjNfMjI0/MDAxNzg7NDY3ODIzMTEx.MyXdzd5StppWMEJDnpabC8OmW23_J81L_vK_v4VdESwg.x2R8yzehgnBzfxFxmIbEuf7h24Yw2ouMa_JtbQKpVHMg.JPEG/SE-e0aab428-92dc-11f1-bb73-879fd94e4924.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/cc/cc0f0a43ca95ba4997c3940a.webp" />
 </div>
 
 ​
@@ -104,15 +104,15 @@ Unlike the clear savory stock of the hot pot, this dish features sweet and spicy
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDhfMTYx/MDAxNzg6MTYxMjk2NzI4.s6NjdVJKRMFz3D7fKidXCrxOl91rkgIvd4hKEX-_8_Ag.0PAR6Fudsxi0oX8aKPusH3Iy1zm6BviQFQK1Bi4-IlAg.JPEG/900_20260808_105457.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDhfMjI0/MDAxNzg6MTYxMjkzNzE2.KGpadTLmzK2xA2C0Ud4RNKEBYTLNo5l6qzQawgVEsRsg.JWZPUsZO2kOxFAL13NohF-WVnEh0JJjQOaYDAObTvyUg.JPEG/900_20260808_105538.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/08/08aa3a867910cf7dc7848146.webp" />
+<img src="https://img.sanjangboarder.com/posts/da/da1362c09251f18b5204d75e.webp" />
 </div>
 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDhfNCAg/MDAxNzg6MTYxMzA4MDI2.QUUeXciWMj-U0QAZdQazxunKfJVpHmfp3r_36V5PPxAg.3hMXl5SwJYyN_8MCUel-93GjJCyn5liPJP4w-ESO8KEg.JPEG/900_20260808_105717.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDhfMTQ5/MDAxNzg6MTYxMzA1OTk4.zlMpRztyqpapZx5PHWt-tfeimJl9N91g52mREbIr1X0g.L90CDaPAFZBHb7WUG31ac7sdoytli8PgwQQslSvt_MYg.JPEG/900_20260808_105727.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/68/68b963ccfc8625e6f8273ae9.webp" />
+<img src="https://img.sanjangboarder.com/posts/92/92556e3f4fb32400976a08eb.webp" />
 </div>
 
 ​
@@ -122,14 +122,14 @@ We were also served complimentary **Clam & Mung Bean Porridge (바지락 녹두�
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDhfMTkz/MDAxNzg6MTYxMzEwMjgw.fkAryhxZ9zQj9-11zB08CGLjg_IHVG8eR_7TcKHkZMAg.6s2lMrsVlvg3syCdx2inWc74Y0gxkx_rjTmma4Ptgz8g.JPEG/900_20260808_110344.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDhfMjA5/MDAxNzg6MTYxMzAzMjU2.4o_d_DFC55eG3fyHXb30kZESItavc9Kt2RyAQ1I3C8kg.WZzI0aPo997Fo-De-5176xDJx-3KVboaybr-E7IZUV0g.JPEG/900_20260808_110346.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/e3/e3bc29dd9a64acf9353dcdcf.webp" />
+<img src="https://img.sanjangboarder.com/posts/df/df1d1e65c1fd7aa0a0c27596.webp" />
 </div>
 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDhfMjU4/MDAxNzg6MTYxMzEwODkx.XpOgzOXzyLbVkxOJ-2rp7ZISib0qsj3r5GCTt2pqdpYg.Si7TeTojTkYFwoJF4rS5q0DgI0B7tsxYfDsQ7zTsmYAg.JPEG/900_20260808_110421.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/85/854c478453542e26482abb2d.webp" />
 </div>
 
 ---

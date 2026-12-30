@@ -40,7 +40,7 @@ Heading into the final group match, South Korea faced strict criteria to advance
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTNfMjY2/MDAxNzczNDczMjk3MDYx.uc0dZBxPen-MNDx-PeQOEeLImOKCEQsOw_0hHZKKN4sg.Ta1ScYu1g2inU86ja3jN6kUC6tTyzDbKFs5shYL8RbAg.PNG/image.png?type=w800" alt="Team celebrating win 1" /> (Wait! raw is `MDAxNzczNDAzMjk3MDYx` -> yes, copy exact: `MDAxNzczNDAzMjk3MDYx`)
+<img src="https://img.sanjangboarder.com/posts/80/804a258da6e2b4c243ebfd93.webp" alt="Team celebrating win 1" /> (Wait! raw is `MDAxNzczNDAzMjk3MDYx` -> yes, copy exact: `MDAxNzczNDAzMjk3MDYx`)
 <img src="https://img.sanjangboarder.com/posts/c2/c2ef3bccd35034ee8998194c.webp" alt="Team celebrating win 2" />
 </div>
 

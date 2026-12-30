@@ -37,7 +37,7 @@ On a sunny weekend lunch hour around 12:00 PM, I visited this iconic bakery cafe
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjdfMTYw/MDAxNzg1MTMwMTc6MTg2.pYckr3lSAw2CSOgtt4SbU-MEQJj863sabvajMCoSNeMg.19hNcDgqBa2dr3ANbfkHAsN-OTTReBHNVbSuqvISoysg.JPEG/900_20260725_123327.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/10/109504c2b24c540bcb96685d.webp" />
 <img src="https://img.sanjangboarder.com/posts/79/79feb312ce0eadc1005c23ec.webp" />
 </div>
 

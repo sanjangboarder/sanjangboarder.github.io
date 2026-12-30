@@ -23,7 +23,7 @@ As the 2025 cutlassfish season gains momentum, many anglers wonder whether to bu
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MTZfMTEx/MDAxNzU1MzM4MTIzNDU2.a1b2c3d4e5.JPEG/900_20250815_140010.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/12/12add4e64b1623ec00c7692b.webp" />
 </div>
 
 ​
@@ -36,8 +36,8 @@ As the 2025 cutlassfish season gains momentum, many anglers wonder whether to bu
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MTZfMjIy/MDAxNzU1MzM4MTI0NTY3.f6g7h8i9j0.JPEG/900_20250815_141520.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MTZfMzMz/MDAxNzU1MzM4MTI1Njc4.k1l2m3n4o5.JPEG/900_20250815_143040.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/a8/a832347a352bca0feb4d0bbd.webp" />
+<img src="https://img.sanjangboarder.com/posts/a2/a247273575bb8b490e20fc02.webp" />
 </div>
 
 ​

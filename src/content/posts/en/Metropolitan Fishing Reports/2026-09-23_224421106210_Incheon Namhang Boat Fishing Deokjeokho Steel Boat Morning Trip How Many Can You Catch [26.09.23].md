@@ -46,7 +46,7 @@ There is an indoor cabin and a galley managed by the cook. Freshly boiled ramyeo
 On the upper second deck, there is a smoking area. Looking down from above, the walkway is impressively wide. It is structured so that moving around during fishing causes zero inconvenience.
 
 ![](https://img.sanjangboarder.com/posts/72/72f3dbe4d9728a8ca8530e31.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA5MjNfMjUg/MDAxNzkwMTQ5Njg7MDMw.0g4CejJ0Ke_U6LevNipxi50flxqWzAwGiAaGJcUXR8Qg.aoeLEv8xDUl8AN6KI76wsleAyua4LpPPpQ44Zkm0j0og.JPEG/900_20260923_053801.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/a8/a8cb019e452630a83551478f.webp)
 
 Departure took place around 6:20 AM; it seemed some anglers arrived a bit late, making our boat the last one to leave the pier. One major hallmark of Incheon boat fishing this year has been solid catches of webfoot octopus and cuttlefish near Incheon Bridge. As expected, the fishing grounds spanned from the front of Incheon International New Port to Incheon Bridge, located only 10 to 20 minutes away.
 

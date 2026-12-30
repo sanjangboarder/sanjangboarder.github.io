@@ -5,7 +5,7 @@ category: "Sea Fishing Tips & Info"
 categoryNo: 26
 logNo: 224342699079
 source: "https://m.blog.naver.com/sanjangboarder/224342699079"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTBfMTc8/MDAxNzgzNjcxMDIyMzc5.XK6kDLjDQxreyuIjklKMtuPbQy_F0PMnO2wGh9tM1E0g.7QBpXjU6MmhI-jSyaDXGVrdfrGt-EoFZmmIPGCBGPesg.JPEG/900_Screenshot_20260710_162657_Naver_Cafe.jpg"
+thumbnail: "https://img.sanjangboarder.com/posts/29/296773411189d1c50c3f605f.webp"
 description: "Hello, this is SanjangBorder. July 9th marked the opening day of the South Sea stone octopus (Dolmuneo) fishing season, drawing thousands of eager anglers to major ports. In this post, I summarize the opening day results across Goheung, Yeosu, Tongyeong, and Samcheonpo. Yeosu experienced a massive jackpot, while other areas recorded average or above-average results."
 lang: "en"
 ---
@@ -75,7 +75,7 @@ Many anglers filled their 24L coolers early and had to buy additional boxes to h
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/ea/eaab712fe2750babb3c11315.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTBfMjE0/MDAxNzgzNjg0MDcxTZ16.kja3iu_0YFOpQl_zHDcVWdtW4GykRZYaXArfarbzCLIg.KeKSdMZM8GbAcrudWUotrst4w5t_shf8Mdwc8CTbHAQg.JPEG/900_1783684070673.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/1c/1c3fc26ff60498f51b2055e2.webp" />
 </div>
 
 *(Source: BDJ Cafe)*

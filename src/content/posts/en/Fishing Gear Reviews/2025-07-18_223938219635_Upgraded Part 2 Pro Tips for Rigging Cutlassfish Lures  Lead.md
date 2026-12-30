@@ -23,8 +23,8 @@ Following up on Part 1, today I share **Upgraded Part 2: Pro Tips for Cutlassfis
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA3MThfMTEx/MDAxNzUyODMxMTIzNDU6.a1b2c3d4e5.JPEG/900_20250717_150010.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA3MThfMjIy/MDAxNzUyODMxMTI0NTY3.f6g7h8i9j0.JPEG/900_20250717_151520.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/84/844bc32a6b780b7e7ee5504a.webp" />
+<img src="https://img.sanjangboarder.com/posts/74/748035960fdce3e76df41a48.webp" />
 </div>
 
 ​
@@ -37,7 +37,7 @@ Following up on Part 1, today I share **Upgraded Part 2: Pro Tips for Cutlassfis
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA3MThfMzMz/MDAxNzUyODMxMTI1Njc4.k1l2m3n4o5.JPEG/900_20250717_153000.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/a9/a9cbf1f59b6aa4411edfc449.webp" />
 </div>
 
 ​

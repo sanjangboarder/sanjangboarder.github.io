@@ -105,7 +105,7 @@ The bossam is prepared using pork belly and was boiled until exceptionally tende
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfOTgg/MDAxNzc7OTU5MTEwMTg2.3gXIV2OHoFc17V3VOXk11N-E1nBSIt_8QtoSIt7dtcQg.HZA37oa3CJhPFIqvN0sRMGTAv3eVUuj7wFYLTnJ4lv8g.JPEG/900_20260505_134431.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/98/981251daaea1319d618cc50d.webp)
 
 ​
 
@@ -138,7 +138,7 @@ Next is the Ban Naengmyeon. It is served with a generous dollop of bibim sauce s
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDVfMjk4/MDAxNzc7OTU5MTA2OTI3.zmz7PGHSK3J-Dn4e-i3xEG9DBEE9EV6n8mPHNk6rusEg.dp6V0hrKGLp-NSITo-AhmgGP9_hJ-mb_8vwNoIVePjYg.JPEG/900_20260505_134732.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/05/05207d0468d8ae88648f51e9.webp)
 
 ​
 

@@ -73,7 +73,7 @@ Given their focus on black bean noodles, we ordered one Gan-jjajangmyeon (freshl
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMDlfMjE1/MDAxNzcwNjA2NTk4MDM0.GmmcAExjXEH5020iFiTBdg0upmxtfMuAn9DGdrYXO7gg.5WEvANqdJBVIKhzr7INsQlPOHLe5FmJOHhMRgSNqnF8g.JPEG/900%EF%BC%BF20260206%EF%BC%BF113112.jpg?type=w800" alt="Ordering via tablet menu screen" />
+<img src="https://img.sanjangboarder.com/posts/00/007596e1cc46f7716c8f299a.webp" alt="Ordering via tablet menu screen" />
 </div>
 
 ​

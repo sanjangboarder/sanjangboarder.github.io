@@ -51,7 +51,7 @@ Yeosu is producing impressive size profile for early August, with solid 2.5-fing
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA4MDJfOTQg/MDAxNzg1NjYxODI0MjMx.noRzKqk4en3j30cj7cMq7BMuCAc6wtK3fKbFHlxqoO4g.tZqWuWiyCHrrH6Bczr5lx8rPHe4jIsSdSr3S9KPAldEg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/a1/a1e7104196d15a1452c8a176.webp)
 ![](https://img.sanjangboarder.com/posts/a0/a0ea6fc37bea5939498084ba.webp)
 
 ![](https://img.sanjangboarder.com/posts/0d/0db483474f300fc176d2d6ce.webp)

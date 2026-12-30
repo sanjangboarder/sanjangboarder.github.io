@@ -23,8 +23,8 @@ Today I am reviewing the **EGI-TEC Season 2 Horizontal Egi**, widely regarded as
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjlfMTEx/MDAxNzU2NDU4MTIzNDU2.a1b2c3d4e5.JPEG/900_20250828_150010.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjlfMjIy/MDAxNzU2NDU4MTI0NTY3.f6g7h8i9j0.JPEG/900_20250828_151520.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/9c/9c2320ec500e41e8cd2c138c.webp" />
+<img src="https://img.sanjangboarder.com/posts/2b/2b5a4f2023c507a14d4f237a.webp" />
 </div>
 
 ​
@@ -34,7 +34,7 @@ The hallmark of the EGI-TEC Season 2 is its neutral buoyancy internal air chambe
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjlfMzMz/MDAxNzU6NDU4MTI1Njc4.k1l2m3n4o5.JPEG/900_20250828_153000.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/04/04b16476082722459b86a2ae.webp" />
 </div>
 
 ​

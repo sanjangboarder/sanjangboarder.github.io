@@ -48,8 +48,8 @@ Below is a breakdown of top lightweight reels suited for squid boat fishing:
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMjE2/MDAxNzg1NzQyOTYxNzYw.LSlbIKSJ4bS0xtnz6Cx7NU4g1Tp0TdEvsPHPXgsy1S8g.6JwH1TdHD_HOU2Fmz32biTxZVRebek4dSU8UxJL7S7wg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDVfNDMg/MDAxNzg1ODgxMDY5ODc5.ioHzHqG8j5vov3zg8-Qyg8ubcUummMX2pK_lqlHqMQQg.cn0fH2xYQuYje1fa9-e98S_rlJ7egvIpzHHA1TX1dQ8g.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/dd/dd140b295a006861dc487a41.webp)
+![](https://img.sanjangboarder.com/posts/33/3314a13ada59e51e9be7010e.webp)
 
 ​
 
@@ -75,7 +75,7 @@ Below is a breakdown of top lightweight reels suited for squid boat fishing:
 ![](https://img.sanjangboarder.com/posts/59/59602b64cf495700cd06c296.webp)
 ![](https://img.sanjangboarder.com/posts/b5/b5c1d660def9fa4400a07dc7.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjVfMTM5/MDAxNzg0OTc8MDQzNDc0.CmHldWXVXAUz41rXZsYovb6VI6lSfvncSXUcnK40gJYg.8AhKOEf7CqJNpLKoi32kJt12sJeMDAAKgaUR-wMSFpYg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/9e/9e97b0054f84c02d3bea7edd.webp)
 ![](https://img.sanjangboarder.com/posts/93/931c829536cdeaaac019bad8.webp)
 ![](https://img.sanjangboarder.com/posts/3d/3d8d373f7f6e9d0dfb779822.webp)
 

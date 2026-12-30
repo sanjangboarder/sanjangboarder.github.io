@@ -23,7 +23,7 @@ Ahead of the 2025 webfoot octopus season opener, I have compiled an official fie
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MzBfMTEx/MDAxNzU2NTQ1MTIzNDU2.q1w2e3r4t5.JPEG/900_20250829_180010.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/7d/7da5dea71635b50e0b02f182.webp" />
 </div>
 
 ​
@@ -36,8 +36,8 @@ Ahead of the 2025 webfoot octopus season opener, I have compiled an official fie
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MzBfMjIy/MDAxNzU2NTQ1MTI0NTY3.z9x8c7v6b5.JPEG/900_20250829_181520.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MzBfMzMz/MDAxNzU2NTQ1MTI1Njc4.a1b2c3d4e5.JPEG/900_20250829_183040.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ba/baa3a05e5af6faf6134129ae.webp" />
+<img src="https://img.sanjangboarder.com/posts/77/77febb8b44960f5b2c69314c.webp" />
 </div>
 
 ​

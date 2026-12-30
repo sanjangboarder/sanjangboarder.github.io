@@ -32,8 +32,8 @@ Around lunchtime, our captain moved the vessel toward deeper spots near the Bory
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/72/72bda937c785835267d7b5a7.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDZfMjQy/MDAxNzg8NjU4MTc5NzIz.BsFO9sjlLwjEwF3UNyMAI9csIPmr530zKTRuK0leP-Ug.vFQdCXjFGBP88p1P-QnG11rJi0k2CV5GHcuH4xsRvb4g.JPEG/900_20260905_121106.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDZfMjQz/MDAxNzg8NjU4MTc5MTk1.pHAcoBB_7B5OKQh4OrUm-neD6feNJlSK3FpOUfo37hMg.G6s1PI72ixe3MZE7JIkaVA3bzFD21uSn-7pgKxZHNZsg.JPEG/900_20260905_095445.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/56/56c741031d419c304019e5a8.webp" />
+<img src="https://img.sanjangboarder.com/posts/c6/c65a5cdf7dee9bcfc92db606.webp" />
 </div>
 
 ​
@@ -45,8 +45,8 @@ Perhaps because strong winds blew all day, water temperature dropped slightly, k
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDZfMzkg/MDAxNzg8NjYwMTc0ODI5.Bs7ZY1lFG5uVAHn5ryB-lq02cYc9yIlew88NAaNYRTIg.ysdK6Q7_M24fonxELgd_pdrQ-tMD_yU69FeIX194lPwg.JPEG/SE-648abffc-a992-11f1-bb77-f746de341718.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDZfODYg/MDAxNzg8NjYwMjQ4NTMy.mdVCu5_Hb_dBqP46nFjX_9gG_gzNdd72t4LggGcpLLcg.3_WhbXZ3DeA8KfHWj3LpjnJenanI3R67Tvh4x8DKG8cg.JPEG/SE-648b352d-a992-11f1-bb77-454a10e5818a.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ee/ee2bcdfc83508d9139a3795d.webp" />
+<img src="https://img.sanjangboarder.com/posts/43/43a55b159eab43a6f7304660.webp" />
 </div>
 
 ​
@@ -56,7 +56,7 @@ Lunch was identical to opening day... On opening day, struggling through rain an
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDZfMTMw/MDAxNzg8NjU4MTc5NTY3.vskWvPLdUSbCpItIJjcZ5xv00MvR42evccwLUwGG9Lsg.pReQS4QbifYWCmjvVgb_Br3tGe4y0aDlLZmetbdrvB0g.JPEG/900_20260905_130214.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/1d/1d1de5af628bff951201e440.webp" />
 </div>
 
 ---
@@ -70,7 +70,7 @@ By 2:00 PM, checking my tally counter showed **163 Webfoot Squid and 6 Cuttlefis
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDZfODAg/MDAxNzg8NjYwMTY0MDU3.LVJPYNSce1iWPMkA9f7kld1lRhJlAdC_dRVCHvSWYGYg.tm0AyoDBaqkS0aw-juZ0mH7EL5EAFDUzatSD7aY-vZUg.JPEG/SE-648bd16e-a992-11f1-bb77-3bfc1c9d9748.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/0b/0b495b09464279ee39357f67.webp" />
 </div>
 
 ​
@@ -80,8 +80,8 @@ During the afternoon session, **Watermelon and Green color egi lures** triggered
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDZfNTIg/MDAxNzg8NjU4MTgxNzIx.c51W3HXGulL_7uOvQ2s35n-uMH7n8MgdapW1ITkunOsg.CS9ZpdvT8raSoWZ-jVVedKfr9n7aHXzh9nt36daKlTEg.JPEG/900_20260905_141028.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDZfNTEg/MDAxNzg8NjU4MTgwNzM5.xiWyzNkKXgC-9fSwySV0PqNTZmo5mJ9WqsufSMD08KAg.mGRFcMeh_JqKObj1_RJNGTKB9b7Bu3pInjH-mfqdnu0g.JPEG/900_20260905_164611.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/14/143e73bbcac60b9be697da09.webp" />
+<img src="https://img.sanjangboarder.com/posts/1e/1e64f31e1f540e3f4f70a0d4.webp" />
 </div>
 
 ​
@@ -91,8 +91,8 @@ My final tally landed at **227 Webfoot Squid + 12 Cuttlefish = 239 Total Cephalo
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDZfNTIg/MDAxNzg8NjYwNjM3MjIx._tTP_goSHNmZHqKIm3npTYYTULmr639nl0s4nXclorog.h7fc0pKF61ZKz4JfYwlhTGXtOSpjHV_E_hFyfYBq-4Qg.JPEG/SE-648e1b63-a992-11f1-bb77-41074c1ef615.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDZfMTg1/MDAxNzg8NjYwNzMwOTc3.mf-D6GCeeDpGPTvfRL2Ptu1Awx1uVKtseLco2GoRn-Eg.tN4bQk72hGcYk_jvQAVjVxWcJhJomQQl4C_Ee5MHP-sg.JPEG/SE-648e9094-a992-11f1-bb77-09995c287c48.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/88/888ae7afb188189ff1ef57f2.webp" />
+<img src="https://img.sanjangboarder.com/posts/f8/f873d3a970273cf10c49d121.webp" />
 </div>
 
 ​
@@ -104,7 +104,7 @@ Multiple TEAM MJT members passed the 200 mark, with top anglers hitting upper-20
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDZfMTQ4/MDAxNzg8NjU4MTc4MTc4.-g8W8DQvP_7aJF9Wl7S8L0gTEDEeFIPmC12i1S-EqXcg.j7E8_0cjQdk2hVUrwkQ2Pt5DuuL12GOHZED_yaQfNhUg.JPEG/900_20260905_175729.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f1/f1a57b2f1a164544f9990201.webp" />
 </div>
 
 ​
@@ -114,8 +114,8 @@ TEAM MJT staff hosted a fun giveaway event, handing out prizes to members.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDZfNzQg/MDAxNzg8NjYwODYyNTA1.VZjsWDOd37ErrW9NiMxl9hfNFRsWwTI0yCf2Rk5WczYg.jLe8w9XLbeM7M0P8Kj5HhzZP6s9WO7HbUH_wvvlgPLAg.JPEG/SE-64901736-a992-11f1-bb77-d56748fb65b4.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDZfOTEg/MDAxNzg8NjU4MTgwMDAz.tvIK3gVwqrGSI6FEbOiQNKavP8Bqank4Cqp8Oe9hUZQg.rPK9QN85CS5RIdEeziBserQYmjAwYsqPNvfHwuoKZ6og.JPEG/900_20260905_175624.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/df/dfc8fe572f4d45df02ec19d8.webp" />
+<img src="https://img.sanjangboarder.com/posts/48/4887e21da67d6f8d83c1f123.webp" />
 </div>
 
 ​
@@ -125,7 +125,7 @@ We wrapped up the day with a group commemorative photo. Despite tough wind condi
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDZfMjc3/MDAxNzg8NjU4MzExMjY4.Z3lrZrKR2_-fh7TWRNM7gMVcDUN1ruDY8lSys6x3LAkg.PVhsObIxi0UrLixN4L0ShsWN91e05N428zjVGm_eZoYg.JPEG/900_1788658300380.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/50/506e9e0cc3abe068d85925bc.webp" />
 </div>
 
 ​

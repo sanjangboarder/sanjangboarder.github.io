@@ -98,7 +98,7 @@ It occupies the third spot in my standard rotation.
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/88/88101ba0da359381b285e29c.webp" alt="Yo-Zuri Ultra Laser HRM package" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDZfMTgw/MDAxNzU5MDYxMjY3Njc4.ACOHxpYkRR1ur-185hj_BVnMHDl4YHLtMvo9dXKerdog.imMVekL7d4BNUC_ZxFHreFIi6eV9T4YjU_XckB_cWcQg.PNG/image.png?type=w800" alt="HRM green laser jig detail" /> (Wait! raw is `MjAyNTA5MjhfMTgw` -> yes, check line 57. Let's write `MjAyNTA5MjhfMTgw`)
+<img src="https://img.sanjangboarder.com/posts/ae/aece2337e360f80fe36c4ec6.webp" alt="HRM green laser jig detail" /> (Wait! raw is `MjAyNTA5MjhfMTgw` -> yes, check line 57. Let's write `MjAyNTA5MjhfMTgw`)
 </div>
 
 ​
@@ -230,7 +230,7 @@ These jigs have gained popularity over the last two seasons. The original Toyopu
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/b5/b5a612e0f77b20be2ccf9a14.webp" alt="Real shrimp pattern purple jig" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjhfNDZg/MDAxNzU5MDYwOTE0Njk0.QutrkwMrewcEdeeiKx4gSBy9orGw2c3XzZFNxRQb1Pwg.p7ViRWjFFPbL1L8FeEGoULByajAuERhX2tiKkBNM49og.PNG/image.png?type=w800" alt="Real shrimp pattern watermelon jig" /> (Wait! raw is `MjAyNTA5MjhfNDZg` -> yes)
+<img src="https://img.sanjangboarder.com/posts/76/766ed4f0a88cf6cdb67d79bd.webp" alt="Real shrimp pattern watermelon jig" /> (Wait! raw is `MjAyNTA5MjhfNDZg` -> yes)
 </div>
 
 ​

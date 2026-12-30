@@ -73,7 +73,7 @@ Analyzing my 48 charter trips using Google Gemini Notebook AI models revealed th
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjNfMTkx/MDAxNzg3NDYwNjEyNDI1._S8nqEmF5a9C2uoZHNufxIhiD6fFM9rXxi8I1Sm5poIg.wKlOOiXcJ4BUmfyXOHoWunB9eV9Qll5H_ghEb9wQ9VMg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/de/def4c25d49f3bfd9ad614a72.webp" />
 </div>
 
 ​
@@ -83,7 +83,7 @@ Analyzing my 48 charter trips using Google Gemini Notebook AI models revealed th
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjNfNTUg/MDAxNzg3NDYwNjIzMDkx.eXIfx8QD6QhAwN6fWENRAdPK3krAZ2uWOnIMq8zXgYQg.h-zR_3cF2Re0VlXD17uENL3zQJY8_R7HJkB59ouxEfkg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/1d/1de4680a1aeed6f8e6096414.webp" />
 </div>
 
 ---
@@ -97,7 +97,7 @@ Based on my data, AI generated an optimized charter planning checklist that serv
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjNfMzEg/MDAxNzg7NDYwMzg5NTI4.IT_bRQTVMSgJWGlybKJhZ536DqJ59keqLVc8NlP9m-Ag.9T7G37zdwePLZo3BhTPnuFZGyCcIbYxDRxetXkpezgcg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/71/714bf85cad2febc04f892be8.webp" />
 </div>
 
 ---

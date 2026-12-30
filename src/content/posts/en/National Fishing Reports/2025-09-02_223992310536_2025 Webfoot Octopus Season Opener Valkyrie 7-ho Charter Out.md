@@ -23,7 +23,7 @@ September 1st marks the long-awaited opening of the webfoot octopus season in Ko
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDJfMTEx/MDAxNzU2ODA1MTIzNDU2.b1n2m3k4j5.JPEG/900_20250901_053010.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/1b/1ba27774597c125fa040c958.webp" />
 </div>
 
 ​
@@ -33,8 +33,8 @@ Ocheon Port is legendary for octopus boat fishing. Captain Valkyrie's hard-worki
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDJfMjIy/MDAxNzU6ODA1MTI0NTY3.c1v2b3n4m5.JPEG/900_20250901_074520.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDJfMzMz/MDAxNzU6ODA1MTI1Njc4.x1z2a3s4d5.JPEG/900_20250901_101530.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/1a/1aaca8ed1c8eb6e92404fd82.webp" />
+<img src="https://img.sanjangboarder.com/posts/ff/ff44e94030f00aa1bfc77223.webp" />
 </div>
 
 ​
@@ -44,7 +44,7 @@ From early morning, bites were non-stop. Compact egi lures in watermelon and las
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDJfNDQ0/MDAxNzU6ODA1MTI2Nzg5.q1w2e3r4t5.JPEG/900_20250901_150040.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/6f/6ff83976b761dd757d2242ec.webp" />
 </div>
 
 ​

@@ -56,7 +56,7 @@ In addition to the first-floor dining room, stairs lead to a second-floor loft a
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMThfMTkz/MDAxNzY4NzAzOTA10DM5.kpbiLgmuS28JzLRsT1nYxxU5Hb3anvb-JcAjWXl7LO4g.He_Fm47aBIVeafdYFcPzrpuXqLM4qjw2in6SmIUi7bgg.JPEG/900%EF%BC%BF20260108%EF%BC%BF192912.jpg?type=w800" alt="Stairs leading to second floor" />
+<img src="https://img.sanjangboarder.com/posts/f3/f3cd59e71796dffcd8f33b8c.webp" alt="Stairs leading to second floor" />
 <img src="https://img.sanjangboarder.com/posts/fe/fe47a9dffb73d451f3b0979f.webp" alt="Loft level dining room tables" />
 </div>
 
@@ -119,7 +119,7 @@ The Margarita Salad was served next. My sons did not care for it, preferring mea
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMThfMjc8/MDAxNzY4NzAzOTA2MDAz.d8ORwOI2IXQfxLqYb4tX4P0EcGmRibEFahkYdxjk8PAg.Rw8ltNHT8vuuZTFd0OPiT92xHzfdVv0a1uS6uNrMDoYg.JPEG/900%EF%BC%BF20260108%EF%BC%BF193956.jpg?type=w800" alt="Margarita salad top view" /> (Wait! raw is `MjAyNjAxMThfMjc4` -> yes)
+<img src="https://img.sanjangboarder.com/posts/a7/a719fc8dae21d1363222b5de.webp" alt="Margarita salad top view" /> (Wait! raw is `MjAyNjAxMThfMjc4` -> yes)
 <img src="https://img.sanjangboarder.com/posts/c7/c7d00050b35358c5f7f31013.webp" alt="Margarita salad side view" />
 </div>
 
@@ -166,8 +166,8 @@ Approximately eight warm tortillas were provided, which worked well for wrapping
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMThfMTcv/MDAxNzY4NzAzOTAxMTI5.9MaadcSoXqQg4PVj3-3y9oYTPk-yCBlS2Ji8eDcxeQ8g.hxrUPFQSBFm8rkkyHsXJ5P8TMUA8WpzNuDKajnY_Rjsg.JPEG/900%EF%BC%BF20260108%EF%BC%BF194438.jpg?type=w800" alt="Tortillas basket" /> (Wait! raw is `MjAyNjAxMThfMTcv` -> yes)
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMThfMjAo/MDAxNzY4NzAzOTA0MDY5.mY-bphiGLNRs-MGc8HoYGsxNVGo5iAqUlzSqvWXpRPwg.1t1OXZOUUBZD_4lxTzBhnLJ4ruwY5g1-s-5EA-nr3Ugg.JPEG/900%EF%BC%BF20260108%EF%BC%BF194440.jpg?type=w800" alt="Assembling fajita wrap" />
+<img src="https://img.sanjangboarder.com/posts/8e/8ec047e6136ce75013fd39a0.webp" alt="Tortillas basket" /> (Wait! raw is `MjAyNjAxMThfMTcv` -> yes)
+<img src="https://img.sanjangboarder.com/posts/a0/a044f631cf2aa9028f3d2438.webp" alt="Assembling fajita wrap" />
 </div>
 
 ​

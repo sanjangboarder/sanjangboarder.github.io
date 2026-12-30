@@ -22,7 +22,7 @@ On June 28, 2026, I participated in the **2nd Annual AOMEX Fishing Festa Flatfis
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MzBfMTAz/MDAxNzgyNzg2ODMzMzk2.V8N7-dixP9p8qbVJuHZyfgEz4Hrd4sBpNnnEriI4SPUg.ClXvJzCs8NvAau8-ZZORT8_uaQBsfZjyBLESBFK_5Tgg.JPEG/900_20260628_124346.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/b9/b9a811a3f4902d5e1f6309bf.webp)
 
 ​
 
@@ -40,9 +40,9 @@ AOMEX and Team Luffy Fleet went above and beyond to ensure anglers were well tak
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MzBfNzUg/MDAxNzgyNzg2ODQzNjYz.EV215W1WQv1RRxihwt-AH3DjkjDNPlTvyDhtdWbWN3wg.n8_x-1aVZOkRyNK8IAvbboSFRpxE3dFhJpw5KRf2T_8g.JPEG/900_20260628_104221.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MzBfMTY2/MDAxNzgyNzg2ODM4MjQy.iFU27xnliP9lJBZoQNjl3UNMpK9ISJhASFDOiac3CL4g.e5COowtmnkodpQVU9sWhR5BA3fRYURKb4jh9KZt7BrAg.JPEG/900_20260628_101533.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MzBfOTgg/MDAxNzgyNzg2ODM4OTM0.lKroWUbqjmq_aQzXoDpIMyShuSKFHF_XMbZslqcFqFwg.fTLKiowTjlKLhVykqXFEwx0Tylakx3vWF819WmKvKQAg.JPEG/900_20260628_130054.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/1d/1d0d9bafc0a88b88c9347006.webp)
+![](https://img.sanjangboarder.com/posts/44/44352438e12371f9c487ef3e.webp)
+![](https://img.sanjangboarder.com/posts/a8/a819a02f6863c5fe991f64de.webp)
 
 ​
 
@@ -59,10 +59,10 @@ While target flatfish were somewhat finicky, I managed to land a chunky Greenlin
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MzBfODEg/MDAxNzgyNzkwOTQ6MjY2.oaejXxaw9YdUqRlt6ekJnaFvVhQ-Um7OA953Vl47ttkg.lhu-YDMA-r9q6ljiEo_yIXpTh0P670qYm0xbl8V_M5Ug.JPEG/SE-0cb298f3-742c-11f1-bb00-0f9d77df9d6d.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/ad/adf777811117ef0139900fff.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MzBfMjQ3/MDAxNzgyNzg2ODMxNDEz.edM8B684YB67SFjx6wOnoo5KtO6uv_Q1-CHKw-AZrv8g.BJMmXn4l4a_3w2SlNcs1ZKI1heDDu0cACVnIoDifUFMg.JPEG/900_20260628_130725.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MzBfMjY0/MDAxNzgyNzg2ODM1MTky.HSSgscF0QIE95sDcBBoOE-m2a824ZlgnZqB6Tjs7hbEg.F51yNlfMBuwWlssYa1fv3FxqOMXxOWLaB7luV9m7wqgg.JPEG/900_20260628_154314.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/00/00ab37457e4961e9e4fd0487.webp)
+![](https://img.sanjangboarder.com/posts/8f/8f439e56a5f6d580269fcd9a.webp)
 
 ​
 
@@ -79,15 +79,15 @@ After returning to Daecheonhang Port, all participants gathered for the awards c
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MzBfMjgg/MDAxNzgyNzg2ODQwMjg5.LgJ8mSKcOlpm5kaxzLLNiY5rq7ge6a0k8vKrHolJVzkg.-JnKOC7Xk4NPae4XQPTa6tgqJ6mWchDQRENc8O1VhuAg.JPEG/900_20260628_155719.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/f8/f8a7c8d2c295857eb1c3c8cd.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MzBfNjYg/MDAxNzgyNzg2ODQyMjY5.2m_5fs4VqAAG4OHru8BePVI0biSbTwGvnp05kAMLgMsg.m6irxmIkxWxcjpWSRjSbusATgGlwtKwUIrd6fiXSVMYg.JPEG/900_20260628_155248.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MzBfODcg/MDAxNzgyNzg2ODMxNjM1.9vvW_HlDCu-7fi8SZsThPryCNijyct9rRovdrbjQ_o4g.k-Pf5h1BYl92oGnyxmijpeS6QL_pF1QDSNz2ZEluUrog.JPEG/900_20260628_155356.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MzBfMjQ4/MDAxNzgyNzg2ODM3Mjgy.-QbRATD5fvecRPBWgyg1wBVtgNgxz0U2bR1Zux6_P7wg.bVe2KmkOa1uhA4zbiM-RpVC6911Hz4GfT2IDIT71WYIg.JPEG/900_20260628_155706.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/af/af1e5533323375d327e0bc17.webp)
+![](https://img.sanjangboarder.com/posts/2f/2f4dca39e6c16bac8a7130a9.webp)
+![](https://img.sanjangboarder.com/posts/00/0037ff39f1da7a02817d93bc.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MzBfNzYg/MDAxNzgyNzkxMDc4MTI4.NB8YXMDoL4SfZckcBGGXh4Xo2TS_HmErDAChYzBYG_kg.9Num1UENJZPweQdyshYFEXmkxOjGJ0CfI9mtNhW9pUYg.JPEG/SE-0cc2506f-742c-11f1-bb00-258bf87289f9.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/15/15fc0c5343f2e3b8af8410ad.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA6MzBfNTIg/MDAxNzgyNzg2ODMxNDcw.yzTVw5qGnLfuKXPfMvYJ5NWeMXzx3LmItj01hGJETYAg.5glaQMvA02SNvtiOLFrf-CcKQtVADTP6SjL4_08NPn8g.JPEG/900_20260628_172515.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/0c/0c965cb3b5953b3d9a4ea24e.webp)
 
 ​
 

@@ -51,7 +51,7 @@ Between the control buildings of the main and auxiliary tracks sits the manageme
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/5a/5ae85093d8c9a274ff2a8510.webp" />
 <img src="https://img.sanjangboarder.com/posts/27/2778048469fd31875de556f3.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjky/MDAxNzg1OTk0MTE1MTQy.G5KSxmvTGqzqjFegzlxQ4idYMtzUbcX0AvE06nwC9kUg.upxwIMHQqDf5OXj-EBOWrDuZsHwCyVgBT2VkIXFQDi0g.JPEG/900_20260805_124841.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/74/74535c780b9b2d5e4477120f.webp" />
 </div>
 
 ​
@@ -61,7 +61,7 @@ The restroom located across from the management office is brand new, so its cond
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfNDAg/MDAxNzg1OTk0MTIwMjY1.2y9iE8SYLMXzReERK7X4AG8EbC1DcaVtRsDlJ7cHTucg.u5G1gi9WX3ZcOhX3yFVUglHw78QpXI1G6St8ukJ3RTUg.JPEG/900_20260805_124645.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/6b/6b27e44a6e7a8ab008a33f02.webp" />
 </div>
 
 ​
@@ -71,8 +71,8 @@ Next to the restroom is an **air compressor system** for dusting off gear. It lo
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTM1/MDAxNzg1OTk0MTIxODUy.xT_0vBFRtddF0xiZr-Rvcg88vSPr-OB_Q0Dz4lFr2HIg._1vX9_8SJK8NZRcenpgpVlgR2UpufJZ5hP5-ddZyZNUg.JPEG/900_20260805_124826.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfOSAg/MDAxNzg1OTk0MTE4Nzk4.oGy7D5MUaYXVu1zPUlPfjQOqhKhKTMWgsJgqWs7skvQg.CGSya7BeONneKdy9-3hA9rDVW4drcKQkR1nK_shYwLwg.JPEG/900_20260805_124829.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/0c/0cf41ad0b35463bd6df7ccf4.webp" />
+<img src="https://img.sanjangboarder.com/posts/fd/fda10cc503928e1e0ee3301b.webp" />
 </div>
 
 ​
@@ -84,7 +84,7 @@ Next is the auxiliary track circuit... It features fewer long straightaways comp
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfNzkg/MDAxNzg1OTkzOTQ3MzAz.Tjs4JJBm3NZNE-h64HEHl-VBSHRxkCSkHDUVao9iEB4g.CjCxGf5dCzDpvXC-4UbC2NAtwahVPbVgZukKG1kbaN8g.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/4c/4c6dec87987e6cd71fdf8bf7.webp" />
 </div>
 
 ​
@@ -94,9 +94,9 @@ The auxiliary track control booth is virtually identical to the main track build
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjkg/MDAxNzg1OTk0MTEyODYz.2NFM1niWVfZK722SpSrLGRq_wYf_8aMicwep3Nfas4Qg.1XFua-HCiQK_0gVDBkbFdjyDCPqsdM0Ti6yEATLe5Ksg.JPEG/900_20260805_124906.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTU5/MDAxNzg1OTk0MTE1MzQ3.HLkFBgf3irR5baLNU787p2-TemrR925qZ8HsghEtMGkg.B_9jBfhr-pkdvIvMsnfBkCxmAd2w3PbVWgp8HFMjJvcg.JPEG/900_20260805_124920.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjI3/MDAxNzg1OTk0MTE4OTY1.5oB74AZGftsrN8TV1TqDY_KSW9UxeIyoxr9zKS4-yJsg.Z-nlLdIsJwwj4-NJ6SkafM9GGcU5aSw2pmDdiEYsTZUg.JPEG/900_20260805_124923.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ac/acf55ed29aef53285d0a3d7e.webp" />
+<img src="https://img.sanjangboarder.com/posts/da/dac539748642fcde3c022775.webp" />
+<img src="https://img.sanjangboarder.com/posts/40/405329e9e2431148eee22478.webp" />
 </div>
 
 ​
@@ -106,7 +106,7 @@ Here is the top view looking down at the auxiliary track. Safety fences surround
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjY4/MDAxNzg1OTk0MTE5NTk0.aa31vOHEMASmNHMdAt0-OeRTZGkFoRNpBCXgzqX1q0og.oZDM2QZ-wWkvAyS6fNaedcKc0iM4temXCv-e7pNVkOAg.JPEG/900_20260805_124849.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/18/186d5440709825d8903a5907.webp" />
 </div>
 
 ​
@@ -116,9 +116,9 @@ Here is the view looking up from below...
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTc4/MDAxNzg1OTk0MTE5Mzgx.bqkofG-0HOPdBVodJ2F6kmXwAx9SRGixxWgfNY7ARsQg.2fl99_aiA7JCNO1qtIzM4PWuRnfadzDvYg-iK7cJ_mcg.JPEG/900_20260805_124522.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfODMg/MDAxNzg1OTk0MTE3ODU3.p77dhnGvEnOKzYMFQb0j5E6zPskgCeo7QapJRWZU140g.D03VtbA9fHk9kAQWOhX7ruLhB0lq44ludvwhR4ke7-og.JPEG/900_20260805_124524.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTAw/MDAxNzg1OTk0MTE2Mjgw._5ZTQAFzkQcDBn7rd1CECMlhGUtT7FRxe198mp-Rf_Yg.B1VYtyXzjbje0RG-g9BZX3CbIwOJwxB3sP70UqcPdZkg.JPEG/900_20260805_125015.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/eb/ebf2a450db21eb93043aa477.webp" />
+<img src="https://img.sanjangboarder.com/posts/1a/1afe2df88756ef980f08f2a3.webp" />
+<img src="https://img.sanjangboarder.com/posts/e0/e0f2935e545814a2815c89b2.webp" />
 </div>
 
 ​
@@ -128,7 +128,7 @@ There is also a mini track section dedicated for kids.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfNTQg/MDAxNzg1OTk0MTE0NTcy.F6A14mRYpzDKXTmMJT3ZnJtJWI7CqSbFXCm9LFf3vQkg.-nFDcc3G1nsaaNm5AXV39qxSVg9sBvkdjvTdCRIK1xog.JPEG/900_20260805_125212.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/0d/0d2c02c824fdb7f4b0083926.webp" />
 </div>
 
 ​
@@ -138,9 +138,9 @@ The parking lot is spaciousness itself. While visitor count is low right now due
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfOTcg/MDAxNzg1OTk0MTIxMTcw.LV4jrfN_eBRdM_OJ8LOQ0hM4emxZH9sLVMJOngtMrI4g.8nNWEyRNZnqEk87ANROmj9YifZl7bll0IDk6duLdQrcg.JPEG/900_20260805_125059.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTkg/MDAxNzg1OTk0MTIxMTM3.rS2IlF8y_lgC718uwzVTbJPdVlL6AG_P3sMF1gxq2BAg.0ArnNJzOZzACswSPJ7boaMUgCfdrJIuPy5COQyZlJkUg.JPEG/900_20260805_125108.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjM4/MDAxNzg2MDEzNjQxMTM1.RV5neNB7TXgicqNhFky0AH262ujWVFjrxFW3nhnRxmAg.YIyr2knsBdzwdQ1GT2zWJ8ytNd-ka61ZZijsBWjgPn8g.JPEG/SE-a5735fde-9157-11f1-8161-15fa0182bca1.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/93/937ea611a8b595f49750ddd9.webp" />
+<img src="https://img.sanjangboarder.com/posts/3b/3bb644bf379b6072b12d6fd1.webp" />
+<img src="https://img.sanjangboarder.com/posts/62/6225378795a15eaf17d40671.webp" />
 </div>
 
 ​

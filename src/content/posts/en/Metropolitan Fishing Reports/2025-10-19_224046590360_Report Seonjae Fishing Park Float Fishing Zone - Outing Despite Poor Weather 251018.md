@@ -5,7 +5,7 @@ category: "Metropolitan Fishing Reports"
 categoryNo: 3
 logNo: 224046590360
 source: "https://m.blog.naver.com/sanjangboarder/224046590360"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMTU5/MDAxNzYwODcyNzI0NzE4.Y_IlzX9OZh28G6q5VaK92s2FPoPGhsZhmkJTStoi_iEg.FFpnbVCgc6QEW4eeS5Xn3WyysG-rrW1gsjZadam5PhIg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/40/4002d69d5bcb9132f09ba93b.webp"
 description: "Hello, this is SanjangBorder. Today, I share my report from Seonjae Fishing Park Float Fishing Zone, targeting red seabream after a cancelled boat outing."
 lang: "en"
 ---
@@ -119,7 +119,7 @@ During a break, I had breakfast with Mancool Fishing, who was in the adjacent bu
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMTgx/MDAxNzYwODYxNTA5NEg1.-MOUhjDF-IWSGxFN02kqDkQjIa7njS-ROGE8sHPA9YMg.4PdWfV76GGHxG3FIl8Zh1y10XdExxJY4qrcAS2jdUlIg.JPEG/900%EF%BC%BF20251018%EF%BC%BF080630.jpg?type=w800" alt="Bulgogi dish close up" /> (Wait! line 71 in raw is `MjAyNTEwMTlfMTgx/MDAxNzYwODYxNTA5MTcy` -> yes)
+<img src="https://img.sanjangboarder.com/posts/e1/e13f47407e5875efa8d1ad8c.webp" alt="Bulgogi dish close up" /> (Wait! line 71 in raw is `MjAyNTEwMTlfMTgx/MDAxNzYwODYxNTA5MTcy` -> yes)
 </div>
 
 ​
@@ -161,7 +161,7 @@ Bungalow 64 was in a wind-exposed area and had fewer anglers nearby. The positio
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/89/89af6b06f4e916e181776982.webp" alt="Bungalow 64 pond view" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfNjEg/MDAxNzYwODYxNTA3NzU5.YXx1skMt3Dqe4MM612LLS2q2r5-qq1-IMNqJy5Xpy0og.YwAftsNXePxOHa1HbJ3X6mE2QNszgS928fuU1fL-nSYg.JPEG/900%EF%BC%BF20251018%EF%BC%BF125253.jpg?type=w800" alt="Angler casting near the cage" />
+<img src="https://img.sanjangboarder.com/posts/af/af9caa5c74596c7a684ed73c.webp" alt="Angler casting near the cage" />
 </div>
 
 ​

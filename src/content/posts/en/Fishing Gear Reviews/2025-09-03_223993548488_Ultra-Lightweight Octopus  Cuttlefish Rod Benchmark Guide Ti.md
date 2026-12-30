@@ -23,7 +23,7 @@ Following up on my Tier 1 ultra-lightweight rod review, today I present the **20
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDNfMTIz/MDAxNzU2ODkxMjM0NTY3.z1x2c3v4b5.JPEG/900_20250902_160010.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/e8/e83a412ce10f9e682e4a690c.webp" />
 </div>
 
 ​
@@ -41,8 +41,8 @@ Tier 2 rods range between 50g and 65g in weight. While slightly heavier than ult
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDNfNDU2/MDAxNzU2ODkxMjU2Nzg5.a1s2d3f4g5.JPEG/900_20250902_161530.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDNfNzg5/MDAxNzU2ODkxMjc4OTAx.q1w2e3r4t5.JPEG/900_20250902_162540.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b1/b1f5fc0ee8ef69d380164dac.webp" />
+<img src="https://img.sanjangboarder.com/posts/ca/ca8778f7d47a659bdd799fe5.webp" />
 </div>
 
 ​

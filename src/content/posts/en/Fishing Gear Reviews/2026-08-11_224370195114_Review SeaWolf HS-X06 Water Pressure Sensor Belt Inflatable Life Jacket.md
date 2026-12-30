@@ -22,7 +22,7 @@ Safety is the absolute priority when embarking on saltwater charter fishing trip
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMTQ5/MDAxNzg1NjU3NzMzMTA5._s59WePYnAqxLcDh7ZoEHEV5nBe-iPlLcNoQ-QfXB3Eg.sOU4hpyLruiq4E00Kt6UxIVx5dIbz5TTcKxsWn8CPL4g.JPEG/SE-9f933358-8e09-11f1-98a8-e9275508f35e.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/20/206df801949d0d73a12fd0d9.webp)
 
 ​
 
@@ -40,19 +40,19 @@ Unlike standard automatic inflators that trigger upon contact with rain or sea s
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMTYz/MDAxNzg1NjMwNzQ0MDcz.tvObbwS5Tdn2KIkGBXSeO3bBOYD1uVqTdOZyHp6vxycg.YbYqY5x4DXaQGf5TcHtZbrfi6-M-ibr4boYMgr7Lktgg.JPEG/900_20260731_135203.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMjky/MDAxNzg1NjMwNzQ4MzYz.-mf0_GUdjG1p-ru8NxpAZl5mNB-FuVFGIQsL9F38mcEg.Lpi_sp88ciJP24yUSMiZEDVYs2t3G03148MAgVLEoPEg.JPEG/900_20260731_135035.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMTc0/MDAxNzg1NjMwNzQ4ODg2.33ifcy4bk0nwooMPIgkNU0StioHyT-KJEMbXsWXndJsg.CJ9ltMgH7VEdMtRy4BZFfWlaV1qMmYW-SG7c0kk12UIg.JPEG/900_20260731_135043.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/ad/ad4de15b48e5ba125ca4af9b.webp)
+![](https://img.sanjangboarder.com/posts/93/93bdcdb37cac59ab2c665991.webp)
+![](https://img.sanjangboarder.com/posts/91/9163f95ddfbf1d5bf7a85587.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMjA2/MDAxNzg1NjU3NzY3ODg5.6JBsRQpI4N3FhY62wq9sGAIRix4vWhS8ePHW1soTmV8g.Zn16L2F-U3XhLBYffnRroMcxJdshGilptjmnGUMd_zYg.JPEG/SE-9f968ebc-8e09-11f1-98a8-c3d56b0d55ff.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/3b/3bf2d3e1646738c049c2bf0c.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfNTMg/MDAxNzg2MDAyODI1MTg4.oppuyn2l_Vn9hsBOMxf_LGbHz9b6oDHvfQSO-HA_9WMg.Y8uuw8QlkgVwcCpeLhlyaTqYUpMlEcUv6cyoobPj09wg.JPEG/SE-9f97a02d-8e09-11f1-98a8-59866c31e77d.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjgw/MDAxNzg2MDAyODE4MzU0.OvVjajM1a-OpMNmVAr1tvwJ-phmZUX4h9HZ9DjHm_5Mg.ZFrDxWti9YPJkbUirot-5tceoytBTDaDqvmrP_UbjcYg.JPEG/SE-9f994ddf-8e09-11f1-98a8-a96b75b00476.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjU3/MDAxNzg2MDAyODMyNjMx.ezG1pfyyFQlDP81qZe2fvbn52lUNkVAfAKO09rXPRD4g.egL55a3jftPXOm_ZGbSf5uDmoeGM_YN3SA26G4Vbg08g.JPEG/SE-9f99ea20-8e09-11f1-98a8-6f9257aa3b33.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/7e/7e4c4469f6c935fa2ccdc8b8.webp)
+![](https://img.sanjangboarder.com/posts/49/49f8ad8486874192ef033a69.webp)
+![](https://img.sanjangboarder.com/posts/db/dba3694e5eb707f303dafb45.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTEw/MDAxNzg6MDAxOTc0ODg4.MoJU9svfeje2CMLfpGtWrYSb-TRFxWq5IQY_N8351WQg.svo6tzvYGwmccLelv_qGXYGF4CNfcXMosn0sW8boQI8g.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTUz/MDAxNzg6MDAxOTg3NTU1.AslU33umr7c7QJlxr7H0wPQJKuhl34bLtl4YuIsRadkg.aW5cbl-dJ59ZHOX5oyPMWfwYXOEeqes45gL_pkRsnx0g.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTk3/MDAxNzg6MDAxOTU2MjIz.tL7u21rgHS5KDt7VVNieFu7XArtalueBKQA3sIvrIawg.B71dYh8Qu7y7Mrxrz3_nWBju7BSptoddacSY9vTWdRsg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/85/85b1be3151e687517d52c56a.webp)
+![](https://img.sanjangboarder.com/posts/3c/3c8c0eeb949b3dd9cc384f2d.webp)
+![](https://img.sanjangboarder.com/posts/f9/f9926210859798240124c49a.webp)
 
 ​
 
@@ -66,15 +66,15 @@ Unlike standard automatic inflators that trigger upon contact with rain or sea s
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMjcw/MDAxNzg1NjU3ODE3NDc3.wyHTsiBnSwIaxnT7Y0w96tah2_bRSzD58s4FwrwOxrMg.fvuawkEJJfOM5sjy5G_408cB3FkELysC3Pp15NQqJIQg.JPEG/SE-9f9c3413-8e09-11f1-98a8-d7cae5516b30.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMTgz/MDAxNzg1NjU3ODUxOTM1.NDviamtSPXQ5nNvdG67uW-jRoVi10zagkjCwktHhyXIg.NXOx9W7okff0zGCP6JiAXfPoYerz18eB8lWBjks4PyIg.JPEG/SE-9f9d6c95-8e09-11f1-98a8-cf9d5e229887.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/4c/4c52ba501b18270ac5552269.webp)
+![](https://img.sanjangboarder.com/posts/38/382353be9a772b517b69f615.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMTgz/MDAxNzg1NjMwNzQ4MTA0.FiPGhV_20a2ZI63AamDoGGZQPrYOfyzHSS1OO43y_64g.oOEI-9Dpj2ZB_uMs1JXkiYQzvmy37ByIH-VcuzfDn6cg.JPEG/900_20260801_132446.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfNzQg/MDAxNzg1NjMwNzQ1Njcy.s0CZOC8fhDWxul3kYEIGoc1XZboX7wFF5wwpvE2IVcwg.0oLl8i-4cpyO912e5DKogLeWUe_nGu91bi7ONlvy8dEg.JPEG/900_20260801_132455%280%29.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/37/37f894a829e9364b9cf6537c.webp)
+![](https://img.sanjangboarder.com/posts/5b/5bd0044dbc59b444becaaefa.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfODIg/MDAxNzg1NjU3OTY2NTA2.qfxc-wg-3aFxfJ226JEMyXAS2yTYD2mkDan4VGX8zBog.c6ba2q9nFdDKKTWmQ4Wa-CDZ2pdL5YXqkg5-2j_dr0Ag.JPEG/SE-b6f90981-8e09-11f1-98a8-bb6882a43b0e.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMjQx/MDAxNzg1NjU3OTU5MDM5.fWdRBeHA5s17HNPz0n2BatV_9YGm6EKIRJFPCJ9jHlsg.f9HQHnhBW-47iP8qiI8PdbWVhfvaETEzjYyk-vbtMkYg.JPEG/SE-b7279398-8e09-11f1-98a8-8f45aa3120b9.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfNiAg/MDAxNzg1NjU3OTc1ODQy.16WkeMNWWkCLdO9rjieHGSWItX-3v_h4uvmWZWFgwusg.LUlbHHHxXUYTsopU8awZ375hWUsaXM_au8rq6kC4E6gg.JPEG/SE-b6f9f3e2-8e09-11f1-98a8-1781f8be9d87.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/2a/2af7de89f9c7d6581fee0a91.webp)
+![](https://img.sanjangboarder.com/posts/1e/1ebfaaed41733cb3d1029a26.webp)
+![](https://img.sanjangboarder.com/posts/c5/c5c45feff5b1538ebecfcd5b.webp)
 
 ​
 

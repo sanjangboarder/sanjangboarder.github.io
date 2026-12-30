@@ -113,7 +113,7 @@ During my one-week test drive in the Santa Fe MX5, two features stood out:
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/66/665d2fab22900f95b009cb7e.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MTNfNzIg/MDAxNzg5Mjc4NDMzNTMy.gBx8W7sLBq13ou3_rjwXVU0DaQv5gueoCqgyo28rpzgg.mq7EoqFbCevKSwVinucZ0xFxAe28KofKj_nAmRA51U4g.JPEG/900_20260913_141053.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/3e/3e14df75f6e4f43e1be66137.webp" />
 </div>
 
 ---

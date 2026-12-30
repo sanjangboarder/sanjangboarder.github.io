@@ -44,7 +44,7 @@ The first step upon arrival is filling out the boarding manifest. Stop by the Ku
 ​
 
 ![](https://img.sanjangboarder.com/posts/45/4513dcc458ebe5e244cd36c5.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTIg/MDAxNzc8MzcwMDgzODI1.dFaQmH1p0XilBMIrvvsKTkLYt4tj4F-UMqblRCX2U4cg.OaRQP5MiFsH5N4w4Smzx_sQJKPhqDNGjPp72fJ-kQRog.JPEG/900_20260509_051428.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/ec/ecf1bab6046ff07e2b2b70ae.webp)
 
 ​
 
@@ -53,7 +53,7 @@ For beginners or first-time anglers, Kukje Yuseon's experience courses are well-
 ​
 
 ![](https://img.sanjangboarder.com/posts/87/8769f4f7dae7d2af355b1f21.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTgg/MDAxNzc8MzcwMDgwMjA2.RwPk_F82auyLCcxUg7znsuOMKKUsgkMX2C2A_VSXCwAg.uU8LpRAHHEP2SzMeQ0oASaPZIZqC6BYe2rbYmsVopXsg.JPEG/900_20260509_051435.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/f3/f35b4b593ee9b3ad43b17980.webp)
 
 ​
 
@@ -61,7 +61,7 @@ After registering, walk down to the boarding pontoon where the boat is moored.
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTYg/MDAxNzc8MzcwMDgx   NTQ.-6tjMaJXBjnzHvqc0wT2v25w0xn_OUA0itIuNt0lsO4g.8rDV8F4zyX2Mjo6pNf9AKLnyPgTJfcXbdcaUsIBE8NEg.JPEG/900_20260509_051701.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/86/86a9c38c25529f995374ac0a.webp   NTQ.-6tjMaJXBjnzHvqc0wT2v25w0xn_OUA0itIuNt0lsO4g.8rDV8F4zyX2Mjo6pNf9AKLnyPgTJfcXbdcaUsIBE8NEg.JPEG/900_20260509_051701.jpg?type=w800)
 
 ​
 
@@ -93,11 +93,11 @@ The gangways are wide, and the cabins are kept clean and well-ventilated. Since 
 ​
 
 ![](https://img.sanjangboarder.com/posts/69/694184347aaa6d9fe9aa6e8a.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMjE1/MDAxNzc8MzcwMDgyODk3.0XW_KiZmFsy7p5umxKhOlKYHFUqbiQSKyR2NAWZbVTkg.LHCcW1GuUD1GF8oF0xPWJMFl967wg2N4zFBZMCvZnf8g.JPEG/900_20260509_052142.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/42/4281614002d3aa37511d62b7.webp)
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTE0/MDAxNzc8MzcwMDgxNjM0.KEM62On3Z4W60IkpPsTwQYF7XPgU8buBPd080O-cOKMg.XbbTr3jrWP_0C8F2fSEYS8jHefmIpU9D8L-eeI0CHKIg.JPEG/900_20260509_052203.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/44/44e5ab2b9f39d61b85d72d23.webp)
 
 ​
 
@@ -114,7 +114,7 @@ The starboard side has stairs leading to the upper deck. The second floor featur
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTA0/MDAxNzc8MzcwMDc4Mjk2.s2uYN5055ll4vXTD6xM89pq6JQrBtI8fmYTyhyoZ5DQg.K5Ga95bLme7pqEmXK9WF6f0hc41EBqDx3fRZE6Kzcfog.JPEG/900_20260509_054517.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/8c/8c5ee6a8df04d8c9035a010f.webp)
 ![](https://img.sanjangboarder.com/posts/53/53fa55c0a53b26921999dcc3.webp)
 
 ​
@@ -147,8 +147,8 @@ For my rig, I used Delion's Deli Rig Lux, a sliding downshot rig. It allows easy
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfNTIg/MDAxNzc8MzcwMDc2NTg0.62ftDsOnrnyFMV6eHqEx1XDFnjXCJzGfyN2dtftN4lEg.6uXxEr4h2ywDqq1rclmFJMNy-Pipi22XjOzt81OIAeAg.JPEG/900_20260509_055135.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMjg1/MDAxNzc0MzczMjgwNTkw.8ci_mYOrdXjBqrGjuHuScZxov1KtHFQlK7MTXRgCZUMg.8Zo47GABUmA7wsY-X2SM9_driWktuAAk1cjlo3MDabUg.JPEG/SE-91bba272-4c00-11f1-921c-81cd29aad36a.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/10/10861849cf5d42a72845d9e6.webp)
+![](https://img.sanjangboarder.com/posts/b7/b732cc7a7e4571b81ded6814.webp)
 
 ​
 
@@ -156,7 +156,7 @@ After setting up, I enjoyed a hot bowl of ramen prepared by the galley chef. It 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTM4/MDAxNzc8MzcwMDc2NTI0.ALGJgGrw8grk7-IqU8rS9UaxZfS9YIe5pZuGnQ730c0g.3a4a5CJnNcJYP_UUXWjSzLz37ZZHdUWoIHbQDcAeHf0g.JPEG/900_20260509_053336.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/d8/d81f40b15a3e38bb38dc38c4.webp)
 ![](https://img.sanjangboarder.com/posts/ab/aba6a20f55f274ca51f5af42.webp)
 
 ​
@@ -165,7 +165,7 @@ I finished my ramen, enjoyed a cup of coffee, and the captain announced our depa
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfOSAg/MDAxNzc0MzczODI1MjUx.-IwuuKpmNMX2BZyc6DMClMNMJ4AOv7ZEnxPQrEAEmjYg.kdae2gx481Uc1_AhSaQnzkoZ8jcwJ72DxUhG1kLX6vgg.JPEG/SE-91c00f47-4c00-11f1-921c-d96380cbf0d6.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/78/78448849fbf6cf0e79aa13c7.webp)
 
 ​
 
@@ -173,7 +173,7 @@ A short run brought us to our first spot. Palmido Island was visible nearby, alo
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMjc4/MDAxNzc8MzcwMDc3NDM5.eWLDvqbOoZfbbnEMie0SCVE8r0eVUF2O3kffK8xENzAg.MoyK_9m1uskrXmHwQQWZtK_RID33umeRgqmVgl7zvIsg.JPEG/900_20260509_065724.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/c1/c1698388ffbb8174788be321.webp)
 
 ​
 
@@ -190,7 +190,7 @@ I went without a bite for the first hour, but saw other anglers landing large fl
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfNSAg/MDAxNzc0Mzc0MDkzMTA4.XwxhXYTDsdWjs7tW2u50GiBOIlAgVc5dbdv62GxElKkg.D8Mvio-9Os-ccplkWIRr1MxLtDiEGCDomjhijbF8qA0g.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/e5/e5f99126e33542e5461dead9.webp)
 
 ​
 
@@ -198,7 +198,7 @@ While I missed out on flatfish, I managed to land a solid rockfish:
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDlfMTIy/MDAxNzc4NTU4Mjk3MjQ3.YIEUbCLSQSULzK9-uUQifdm8KXIXPP4QWHG1_3AgqYsg.7KAbSYvawZjSp-IoyNyo0eTebO98GMZaytcO8w0oRD0g.JPEG/SE-d80ff6b0-a446-4e84-bcae-5c75ae6d8f0f.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/a4/a467e806fb20f4341e68e5ef.webp)
 
 ​
 
@@ -206,7 +206,7 @@ I also landed a large flathead:
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDlfNDQg/MDAxNzc4Mjk0OTYxNzUx.qcuOx9twdzH6evKthSOXEooVcXsWN-AAZyUbhF-py2wg.SymARXtvhzzX_100E6gABH4uPTqpTUdYRHjCnQbs_rEg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/0c/0c3fbc0956c9046a94f65d6e.webp)
 
 ​
 
@@ -214,7 +214,7 @@ The flathead I caught measured roughly 40cm, but I saw another angler land a mas
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMjgg/MDAxNzc8MzcwMDgwOTMy.Jxc5FI2f4PNJVRwFkRGvgnIE8EXsX5FE0p_rSjDwbVgg.2eBmE3RC2RhOV7lOq6M_qKf_Ri83sqFm4cMfxCgL8-kg.JPEG/900_20260509_080001.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/a2/a2f263bfbce80aec2a139d5c.webp)
 
 ​
 
@@ -222,7 +222,7 @@ Midway through the session when action slowed, the crew served hot tteokbokki (s
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMiAg/MDAxNzc0Mzc0MjAyNzI1.dP8ij7-e7awIqTvIDOlUTM-IZJOS9f7yoSUKq4gMLwIg.FOe49fAQR3qq8WhN6wZhmmbkdhV4fMC2gwL5TTzW8vcg.JPEG/SE-91cae4c0-4c00-11f1-921c-076a921f8b00.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/50/50567b1d037439a83d73ddb3.webp)
 
 ​
 
@@ -230,7 +230,7 @@ Before heading back to port, I landed two fish but did not receive further bites
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMzUg/MDAxNzc0Mzc0MjU1MzQx.lQ2EghgXlDrKVtLH8M79CDSfcpnoAGhRgMbv0QuRuIsg.lPaR_1TMsJ-4PhDjSVpRVkiWem959e5SLpdYk0FZAcIg.JPEG/SE-91cce092-4c00-11f1-921c-b37ddc45df65.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/91/91964b01a69200f76b603ff2.webp)
 
 ​
 
@@ -238,7 +238,7 @@ The captain ran the boat from Palmido towards Incheon Bridge, targeting differen
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTY5/MDAxNzc8MzcwMDc5NzAz.aeYxjPQMmrhlP0qJWRw4qrorQaDr31WHqiuEUW-ShZog.qoEVN2TOQHGhhxQuzSpdsZ1np03Mx9qfceeWnyAkYrAg.JPEG/900_20260509_090038.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/22/22447988b16effd28f310c1a.webp)
 
 ​
 
@@ -250,7 +250,7 @@ He landed a giant, near-80cm sea bass. He appeared to be a beginner, and landing
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMjMg/MDAxNzc0Mzc0MzY3NDYw.HIvtBq1dHBwzVBccPWl3xBxGxYlBhuF1nDg8cYoYMXcg.LkxRyLCjT6MKxAc6Roa411hH7svV977uOakINlUo2egg.JPEG/SE-91cdcaf3-4c00-11f1-921c-b7f7e427f61d.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/b4/b4371104b560340e707df4ba.webp)
 
 ​
 
@@ -258,8 +258,8 @@ We returned to Incheon South Port shortly after 11:00 AM. Since half-day boats r
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfMTEw/MDAxNzc8MzcwMDc2NDYy.lPEVt6T2gWAcn2j7srSsLf_LYqPUEudgKipw42fXNpgg.Fehhet8YIuzFQZ4c5AwfxEWTfUemr40OQb7SwbmONG4g.JPEG/900_20260509_105149.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA1MTBfNTkg/MDAxNzc8MzcwMDgxNzY3.4Q_HFSvo1N6QyVOQnBu9KRhDGKznFqrW9Pn9f2pAZX8g.pwSXUoG6DL5COZjuAcSltZCu-iQZEwifJhoEJROma1wg.JPEG/900_20260509_110449.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/67/671b0ebdfe41124577121be5.webp)
+![](https://img.sanjangboarder.com/posts/7a/7ad3fa3d18b0432da84ffbd1.webp)
 
 ​
 

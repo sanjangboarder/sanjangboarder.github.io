@@ -31,7 +31,7 @@ The interior has a simple, clean layout with high ceilings that create an open a
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjRfMTI0/MDAxNzU5OTk5NTQ0OTY5.-lkmu4PVwujLNO4Eemr8ZzBaf8KaL1NrbKoocrrNBmUg.SPERINjO1zfBZ309nF_sL3mDoaWWv3Btzllw-385dmcg.JPEG/900%EF%BC%BF20250823%EF%BC%BF172430.jpg?type=w800" alt="Ihan Gimbap exterior facade" />
+<img src="https://img.sanjangboarder.com/posts/d4/d40c96dfd13f418d359b5ef1.webp" alt="Ihan Gimbap exterior facade" />
 </div>
 
 ​
@@ -76,7 +76,7 @@ The pork meat was fresh. Based on the texture, it did not appear to be frozen po
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjRfMjE0/MDAxNzU1OTk5NTY0Mzk2.GBRMCjwmkjwxWbpyOlskt0ubHhiDam_AbJgSL60ezvIg.MXHJlpZaG6YdrH-cWyufYs5SMmccHFPAEwmEjzwm_9og.JPEG/900%EF%BC%BF20250823%EF%BC%BF170921.jpg?type=w800" alt="Pork meat detail view" /> (Wait! raw is `MjAyNTA4MjRfMjE0` -> yes, check line 37)
+<img src="https://img.sanjangboarder.com/posts/5b/5b5f56bfcba17c432429eb02.webp" alt="Pork meat detail view" /> (Wait! raw is `MjAyNTA4MjRfMjE0` -> yes, check line 37)
 </div>
 
 ​
@@ -110,7 +110,7 @@ This is one of the more satisfying spicy pork bulgogi preparations I have evalua
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MjFfMTIz/MDAxNzU1OTk5NTQ1MjAw`... Wait, line 51 in raw has `MjAyNTA4MjRfMTIz/MDAxNzU1OTk5NTQ1MjAw` -> yes)
+<img src="https://img.sanjangboarder.com/posts/7a/7ab74419e729ed954a250eb4.webp Wait, line 51 in raw has `MjAyNTA4MjRfMTIz/MDAxNzU1OTk5NTQ1MjAw` -> yes)
 <img src="https://img.sanjangboarder.com/posts/90/902c3215594630a42931af8c.webp" alt="Bean sprouts side dish" />
 </div>
 

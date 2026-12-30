@@ -62,7 +62,7 @@ Later in the afternoon, the captain moved the boat closer inshore to the Mageomp
 ![](https://img.sanjangboarder.com/posts/34/342a53327eabefcb3f999b95.webp)
 ![](https://img.sanjangboarder.com/posts/e8/e8b78ecfa57c8cef275fc450.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTg5/MDAxNzgzODI1MjI0MjM4.Q9pb14NO6llg0S9nstwhHcbPAun3Ro3abmZPe5lLVgQg.XtYgEa4jJ2A7gHlmn8MyLQHLccgEYwZS5xndSDX6KHwg.JPEG/900_20260711_120257.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/77/77a17b1ad239a0934c9553a0.webp)
 ![](https://img.sanjangboarder.com/posts/df/dff43ffa505737adcf4db765.webp)
 
 ​
@@ -75,7 +75,7 @@ By the end of the session, my total haul reached approximately **5kg (around 30 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTJfMTE3/MDAxNzgzODI1MjIwODg8.QRk_wQnRMND3r9XovOYSeI3qQXI5zCGSMAN36GUx1MMg.3IHajmaCo8FDl-RAroqYNYtCIA6ICgenSegL69rtPyQg.JPEG/900_20260711_162647.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/a2/a25588b1b034793013a6a409.webp)
 ![](https://img.sanjangboarder.com/posts/ce/ce05b2bceb084d36c996d262.webp)
 
 ​

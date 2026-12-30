@@ -57,7 +57,7 @@ While double-hook rigs allow catching two fish at once during active feeding fre
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MjlfMTUx/MDAxNzg1MzEwNzE4ODc.AGLVOKxNMdlbw5k8uLnlsGhG2z9s01rMhzf1URZsHvMg.nhSHpQIYZtvAQ1Vfw-Cb4Dg9zvz7YfpayM1x4G5L6DMg.JPEG/SE-8e874b59-897b-11f1-bc75-f9032b75e71a.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/69/6900f5f797e84d845af283ed.webp)
 ![](https://img.sanjangboarder.com/posts/b0/b0ff560982b36d1fd0f10d21.webp)
 ![](https://img.sanjangboarder.com/posts/4c/4c524c971d7f0c49febfde31.webp)
 

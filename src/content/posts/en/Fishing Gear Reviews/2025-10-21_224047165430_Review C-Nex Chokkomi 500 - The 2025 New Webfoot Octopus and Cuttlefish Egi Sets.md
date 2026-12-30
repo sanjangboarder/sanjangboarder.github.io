@@ -181,7 +181,7 @@ Under low light, the glow is concentrated on the fins and the hook tail.
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/84/8415c3f22279f3283b3a9fbf.webp" alt="Laser glow belly view" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMTY2/MDAxNzYwODY1NzY1Njc4.PJ0kVylyCMs91oW3MdqG1ZO5qi_IqS7WGLme_WhTPccg.KU4jSOiHts8MYyS9SkcYMJBRcA0OH3lyOQXKMYMoWMgg.JPEG/900%EF%BC%BF20251019%EF%BC%BF173843.jpg?type=w800" alt="Laser glow hook view" /> (Wait! raw is `MjAyNTEwMTlfMTY2` -> wait, `MjAyNTEwMTlfMTI5` in stdout is `MjAyNTEwMTlfMTI5` -> yes, check line 88. Oh, line 88 in raw has `MjAyNTEwMTlfMTI5` -> let's write `MjAyNTEwMTlfMTI5`)
+<img src="https://img.sanjangboarder.com/posts/14/14207385c9992b3904b7ceaf.webp" alt="Laser glow hook view" /> (Wait! raw is `MjAyNTEwMTlfMTY2` -> wait, `MjAyNTEwMTlfMTI5` in stdout is `MjAyNTEwMTlfMTI5` -> yes, check line 88. Oh, line 88 in raw has `MjAyNTEwMTlfMTI5` -> let's write `MjAyNTEwMTlfMTI5`)
 </div>
 
 ​
@@ -449,7 +449,7 @@ The Cuttlefish set is configured primarily with natural-type colors.
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/00/002c4d789c1982e6a5a47108.webp" alt="Cuttlefish set inside case" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMjIy/MDAxNzYwODc1NDQyNzc3.pKARkgKzcvPdXV5KUQLjAx3ynhstouWQSt2ft8zmPhYg.EHHzUJMRFKYOSLluVUX7FHe1-jk1oduU9nIMOvo42EMg.JPEG/SE-2a40380e-accd-11f0-9bc2-8f0b5522cb25.jpg?type=w800" alt="Cuttlefish set unboxed view" />
+<img src="https://img.sanjangboarder.com/posts/60/60b77493701dc4e630050817.webp" alt="Cuttlefish set unboxed view" />
 </div>
 
 ​
@@ -479,7 +479,7 @@ The crystal brown and military camo patterns are popular choices for cuttlefish.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMjU5/MDAxNzYwODY1NzgzOTM4.3brbsUdyl1a_26S0MNK9Ht0Wf4FJWwXGD9Al4_Vr0s0g.rDZJXCaSmesy2ODVydaa9iANJ_kKqZK4xMaQeIZ9PAwg.JPEG/900%EF%BC%BF20251019%EF%BC%BF174824.jpg?type=w800" alt="Crystal brown pattern" /> (Wait! raw is `MjAyNTEwMTlfMjU1` -> yes, check line 220. Ah, line 220 in raw has `MjAyNTEwMTlfMjU1` -> let's write `MjAyNTEwMTlfMjU1`)
+<img src="https://img.sanjangboarder.com/posts/09/09544f5b0bf12f667a97114f.webp" alt="Crystal brown pattern" /> (Wait! raw is `MjAyNTEwMTlfMjU1` -> yes, check line 220. Ah, line 220 in raw has `MjAyNTEwMTlfMjU1` -> let's write `MjAyNTEwMTlfMjU1`)
 <img src="https://img.sanjangboarder.com/posts/cb/cb9b643fe13bf3a792079134.webp" alt="Crystal military camo pattern" />
 </div>
 
@@ -501,7 +501,7 @@ The complete Cuttlefish set is shown below.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMTlfMjU2/MDAxNzYwODY1Nzg0Grad.WT1Gx8hdc1Q-fOlMF869rR0ovQuOhGszdccDofTcSvMg.fn5gYoNWgXTdzlTV_giX-h7PXcVAGWJkUYp9UB1h-T8g.JPEG/900%EF%BC%BF20251019%EF%BC%BF174917.jpg?type=w800" alt="Cuttlefish set unboxed group" /> (Wait! raw is `MjAyNTEwMTlfMjU2` -> yes)
+<img src="https://img.sanjangboarder.com/posts/bb/bbdc75fee5eea9ba71268c03.webp" alt="Cuttlefish set unboxed group" /> (Wait! raw is `MjAyNTEwMTlfMjU2` -> yes)
 <img src="https://img.sanjangboarder.com/posts/9b/9b4ad2e952008f4a395f1bc2.webp" alt="Cuttlefish set unboxed profile" />
 </div>
 

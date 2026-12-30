@@ -32,14 +32,14 @@ Measuring each section on a digital scale: Section 1 (Glass Tip) came out to **9
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/31/312a07da06e2a774ff7ffba5.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfNzUg/MDAxNzg8MDA2NzgyODQx.jzs3t2qYPBEsOff7ZkP1kcKSDmOL8nggmvNiCwrIBTcg.cx_GlxdpVWUM9MP61KxWSvpw0b5MCkz7lPL-5vNZyy0g.JPEG/SE-75d6056f-a374-11f1-ba69-e72541cb0dda.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/53/53558e2036d686a2a715d6ac.webp" />
 </div>
 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfMjEw/MDAxNzg8MDA2NjE1NjM5.YbM5M8fu7naOPYz6Zp3PUr0Is3puoKUI5LotRQuPT-Ag.9zpf_y8C421FHywWVsp5wnrZ71VqoxyFUYWoFUi2uY8g.JPEG/SE-75c98241-a374-11f1-ba69-f3b7be9ebbb9.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfMTEg/MDAxNzg8MDA2NjI3MTEw.S6XnSczvF1jGUBh6jGQU2ofbdV204VCJQXUuTabkHOYg.X-f-Gcqqt7ZPo6EO7xC_afxiQAbscF3_ykEUQs90l6Mg.JPEG/SE-75ca93b2-a374-11f1-ba69-67b44571f5c8.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/23/23541164874c315d206b2772.webp" />
+<img src="https://img.sanjangboarder.com/posts/23/23fc584b8d49126f7931ccdc.webp" />
 </div>
 
 ​
@@ -51,14 +51,14 @@ More important than pure weight is rod balance. Without a reel attached, the unm
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfMSAg/MDAxNzg8MDA2NjQ5ODM3.lvlBvqh-R_kMOEbw6IckPgRjJKDkI632BCjmWfJpA2Qg.X35YvLOz0g8g0LqKXncKsjkySuyEI_DvgR3azmtxWhMg.JPEG/SE-75cb08e3-a374-11f1-ba69-2d106c047b30.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfMTY5/MDAxNzg8MDA2NjQ5MTcw.NjyOc7XybMRK6eSXvzA8fzckzX8h9z5knW5RDJNh84Qg.QfqP0qtyhZeEqGUVXV8sRWYYcjAiad26Jb0MDiHhsdIg.JPEG/SE-75cc6874-a374-11f1-ba69-6fa1c7fb8d84.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/aa/aa21fc172af7f4bc7554c4ec.webp" />
+<img src="https://img.sanjangboarder.com/posts/f0/f0b8a09bfb1617ea9db0dd31.webp" />
 </div>
 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfOTcg/MDAxNzg8MDA2NjcyOTcz.1DZV0Sb6LmK4miy0f2thwMX9t9eHQKkJvo4HbzVWqoUg.F6NC5ABRvUb6PmPcWHttzXGGqhCThJ8QOsD9KkOfrV0g.JPEG/SE-75ced975-a374-11f1-ba69-0f40c8dd753d.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/68/6814480fcec85309c26c4eff.webp" />
 </div>
 
 ​
@@ -68,7 +68,7 @@ If you attach the rod saver cap, the center of gravity aligns precisely over the
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfMjky/MDAxNzg8MDA2NjkzMDQz.WqRv59bmzYsmzh3CZi7nvf1i9RiGxDfE53j8TA5IZakg.I6NTgGlY-6qIMVAMkHjZ14KmLQy9uAbyHnseAqx1KXkg.JPEG/SE-75cfc3d6-a374-11f1-ba69-bbf66da43408.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f1/f15d36ed8a99cb1ccb379094.webp" />
 </div>
 
 ---
@@ -82,7 +82,7 @@ The manufacturer lists the optimal sinker rating as #15 to #20.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfMTY1/MDAxNzg8MDA1Mjk5Njcw.5WB6Dpe5zZpsDjD7BXREm5qjMbVdCfs2NJTkJ6ZFpxsg.88X4Gq4d7VNafEpZIQ1XWsKmoO1n2bn3lhtdYWXtmIIg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d5/d5551c5366edcf45243cf8ff.webp" />
 </div>
 
 ​
@@ -94,17 +94,17 @@ Here is the rod paired with a Daiwa Rise baitcasting reel... The sleek black sty
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfMTQy/MDAxNzg3OTg1NjA0NDMx.fk7I1QIpt3HP0tbIGQdwvdUFhHu3haYr_DeR_fYhSnIg.FGyaKagHAKnnUlAGiC2wDrJD937R5p1L457C5fELjbEg.JPEG/900_20260829_141734.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfMjgz/MDAxNzg7OTg1NjA0MjM4.ehIJuzhexGIiQyUWNOY7YmKQqmY1kpzkgxm1nRTnw9Eg.JoKemVeMaAF6glK2SK0w1YVSK53HQgpItYMm-9c4OQEg.JPEG/900_20260829_141739.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfMTY2/MDAxNzg7OTg1NjA1NDU5.bkLQFX7Usl4wgPYHBZN0G8CWD1-jyAr0QOxJBHwnVTMg.MrzeJb1u99MD83ThvcuWCYWFphhIK5rDdgzYnOyoOdUg.JPEG/900_20260829_141741.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/07/07b0193a21e8b542f8cfc9fe.webp" />
+<img src="https://img.sanjangboarder.com/posts/6c/6c24b056067dcdcccbc8b104.webp" />
+<img src="https://img.sanjangboarder.com/posts/a1/a1c244f550ad23e4d6531363.webp" />
 </div>
 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfMjE4/MDAxNzg8MDA2NzM3MDEy.Z3q7VOFuU_S9WsaypxFklnCjhpwoJgklA5FKdDMRqgog.mGAeoVp2IheCjRj3XvLO_V-XYFewjsgbK0WB40o_mhog.JPEG/SE-75d2f82a-a374-11f1-ba69-df4e6bc0fb6b.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfMzAw/MDAxNzg8MDA6NzM3NjY1.94eUyiuc1lG9yDFNlWC4VaUzD9d8xac4SfumO_AZ3C4g.M4zid6dXA9iZTmRNT4NVwlbWyhGjitFIfPu346FaTvIg.JPEG/SE-75d3946b-a374-11f1-ba69-71d3f8786d28.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfMTM4/MDAxNzg8MDA6NzM2NDgw.Qij6FISV4JA9D2nKnvs6P6oqn9uIevUd3XhNiGM0R08g.o21UiT2qFoCUodYtQ7RNvqoFXRO9V00Aqe9l4AxHx-Ig.JPEG/SE-75d430ac-a374-11f1-ba69-197467a2e5d6.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ff/ff260fd2dc0b26fb11a88816.webp" />
+<img src="https://img.sanjangboarder.com/posts/ba/ba906afff68e7bec4ce16884.webp" />
+<img src="https://img.sanjangboarder.com/posts/b9/b93f38b21c39869dc00a6075.webp" />
 </div>
 
 ---
@@ -121,8 +121,8 @@ During the entire morning session, the glass solid tip's high sensitivity shone 
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/12/12bec9c410c98ae19bc42387.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDRfMTgw/MDAxNzg8NDgyMDU2ODQ4.OFfhT9fNHooVXZJhbslusvAhcjhzI9RESp6EzhmCPeUg.l6ofhH744x1Ywm0rF6H9tKblkeRTnpDmMoP223Qn0pAg.JPEG/900_20260901_160445.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDRfMTgw/MDAxNzg8NDgyMDk3MDc0.9S3Yuo2wsgYzMexIRM4LsFcTZD-CUA5EAe1Xa-t24R0g.PrBKLx5FzuFqZac_8YoHRYDjb0jNVUPSAKUauQisk8og.JPEG/SE-5a804650-a7f8-11f1-8e1c-b74a00081d02.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/bc/bc9f52b0dcac4f8e197473da.webp" />
+<img src="https://img.sanjangboarder.com/posts/8c/8c2ffe770871c92ce94aa509.webp" />
 </div>
 
 ---

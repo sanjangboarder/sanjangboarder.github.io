@@ -115,7 +115,7 @@ They cover most saltwater disciplines available in Korea, maintaining a diverse 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTVfMjk4/MDAxNzczNTc1OTkyNjEw.fh6BTgYwul-pSIr2KgDFfTZte_I6UXbLF0VY88ldlTAg.qFr5KE99st6DMc0nySLPh4pW-wSP3bxljOLKHfo-PBMg.PNG/image.png?type=w800" alt="N.S rod proportions" />
+<img src="https://img.sanjangboarder.com/posts/3f/3f97a4fc1fe3c503a8c8103a.webp" alt="N.S rod proportions" />
 </div>
 
 ​

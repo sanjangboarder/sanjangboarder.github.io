@@ -37,7 +37,7 @@ It has been a long time since my last visit to Gukje Market, but the atmosphere 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMjE0/MDAxNzcxNDYwNzA4MzU3.KtwiY649lwTgTKRB32j6rmOaxSv9fB1cr_H7Knm559kg.S55e7YxbkmAGFIvx1_yZVLxNQ7QXawfBxpe7h17Mnbcg.JPEG/900%EF%BC%BF20260218%EF%BC%BF140200.jpg?type=w800" alt="Market alley clothing stores" />
+<img src="https://img.sanjangboarder.com/posts/74/74ad576a6770843a14a02c9d.webp" alt="Market alley clothing stores" />
 <img src="https://img.sanjangboarder.com/posts/94/944aa53bafdbd4fe9bcc06e7.webp" alt="Traditional shopfronts" />
 </div>
 
@@ -81,7 +81,7 @@ The operation is divided: the owner's wife rolls the Gimbap while the husband gr
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/06/06cc0c21afb41e4e49e04b07.webp" alt="Grilling pork belly strip" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMjAg/MDAxNzcxNDYwNzI5NjEx.0ARfpIOhMjXJYv2jSG0Tt_Zax2O1nS3Ofznei23r1nAg.1CmpJ_ybAn3nP3k9OzRXTowIlwrS5exQe6llhzvihpcg.JPEG/900%EF%BC%BF20260218%EF%BC%BF144712.jpg?type=w800" alt="Gimbap ingredients array" />
+<img src="https://img.sanjangboarder.com/posts/64/640fc03b03ecc6d62b90aa26.webp" alt="Gimbap ingredients array" />
 </div>
 
 ​
@@ -119,7 +119,7 @@ The next stop is located adjacent to the Gimbap shop. This alley represents the 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfOTZg/MDAxNzcxNDYwNzQ4Mjg5.6qKCB-MYhl-BDhiIK5ACpY7drIttni4bdO9nbGkSxxIg.YN6htF-ejsqyK1nkd4gfaRHjwKW2aQF772yjvahmksEg.JPEG/900%EF%BC%BF20260218%EF%BC%BF132709.jpg?type=w800" alt="Busy market food alley view" />
+<img src="https://img.sanjangboarder.com/posts/e3/e3418c57c599f7c602f4d63c.webp" alt="Busy market food alley view" />
 </div>
 
 ​
@@ -195,8 +195,8 @@ Personally, the original fried version was more successful. The sweet seasoning 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMjM3/MDAxNzcxNDYwNzM1MzI8.kcJHpxjxX7ogdbdFKs2-LyJ4fmi54mFqbuj3XQkT_h4g.e8K_IZ9gLeFcS_pK4QhFbY9XpQgT4ISFIUQZZnZ69lAg.JPEG/900%EF%BC%BF20260218%EF%BC%BF134122.jpg?type=w800" alt="Original fried pork rib close up" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfNzZg/MDAxNzcxNDYwNzI1ODY1.ZK16hkeKxRrtzM58e5g335Zdi4c4XN6iCX9LzAHD8Jkg.mR1buBZVh0BhLHCfLsoaKFhbUJakHcRECyuziYeq8dIg.JPEG/900%EF%BC%BF20260218%EF%BC%BF134125.jpg?type=w800" alt="Glazed seasoned pork rib close up" />
+<img src="https://img.sanjangboarder.com/posts/a7/a72d9541d7eaa24df485d5ee.webp" alt="Original fried pork rib close up" />
+<img src="https://img.sanjangboarder.com/posts/e9/e9867eb323fa67ec8db62e29.webp" alt="Glazed seasoned pork rib close up" />
 </div>
 
 ​
@@ -222,7 +222,7 @@ The seasoned version was also correct, though preference will vary. Ordering the
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/17/1779ae6c6e32079ad120a3e2.webp" alt="Dipping seasoned piece in red sauce" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMTU5/MDAxNzcxNDYwNzE5NzI4.rGLgj7Wv-DXPs2WfnBpmMMzP1YW7ISncGX1-edJvPAYg.PorScKz7VZCnoI29NVNJxcPliI1lDNhaTaEiD3xqhGwg.JPEG/900%EF%BC%BF20260218%EF%BC%BF134508.jpg?type=w800" alt="Biting glazed pork piece" /> (Wait! raw is `MDAxNzcxNDYwNzE1NzI4` -> yes)
+<img src="https://img.sanjangboarder.com/posts/2a/2a3a2015a4e81cdbc0b0962f.webp" alt="Biting glazed pork piece" /> (Wait! raw is `MDAxNzcxNDYwNzE1NzI4` -> yes)
 </div>
 
 ​
@@ -244,7 +244,7 @@ A sign notes that Samsung Electronics Chairman Jay Y. Lee visited this location.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAyMTlfMTYx/MDAxNzcxNDYwNzMxCN6y.dN3oTG7P7IFh-8Numa3In03xmovBjjcedWT0vYYJS78g.9iCIvjQU-XNmS4CYL1iXw1rovO51ooVcLACLIeCGWQIg.JPEG/900%EF%BC%BF20260218%EF%BC%BF132729.jpg?type=w800" alt="Milgot bakery facade sign" /> (Wait! raw is `MDAxNzcxNDYwNzMxNjYy` -> yes)
+<img src="https://img.sanjangboarder.com/posts/2f/2f6b832b862b1ae2b8f81fed.webp" alt="Milgot bakery facade sign" /> (Wait! raw is `MDAxNzcxNDYwNzMxNjYy` -> yes)
 <img src="https://img.sanjangboarder.com/posts/0f/0fe7629ef97a1a64b7defe8c.webp" alt="Milgot bread shelves" />
 </div>
 

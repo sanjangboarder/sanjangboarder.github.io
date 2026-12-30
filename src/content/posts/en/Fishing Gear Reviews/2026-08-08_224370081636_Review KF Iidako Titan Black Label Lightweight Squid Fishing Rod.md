@@ -22,7 +22,7 @@ Today I am reviewing a newly released entry-to-mid-tier boat rod designed for We
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjEw/MDAxNzg1OTk2NDczODc2.PbwLd_X60C9vcK-Saq2BvtMR4_G4IuNsj7Wx09r8PXgg.PHKsLS8yTkltnfJ0Y_Yn3_FbPkTC0KUw6ilAOOLUGBwg.JPEG/SE-95af9bf7-9149-11f1-b77b-1d5f1a6853fb.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/57/578904a9b0264b9f2f896b5d.webp)
 
 ​
 
@@ -36,11 +36,11 @@ Today I am reviewing a newly released entry-to-mid-tier boat rod designed for We
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTM0/MDAxNzg1OTk2NDIzMTY2.xZgE0IYtg6jETAUxvut5fY9oRTiwo1Xx_wYH6zVBu78g.tyaG2SDSoGU-HvtSVqpw1L-xOw4Jhei6Lg85X0mLkzcg.JPEG/SE-95abf272-9149-11f1-b77b-e7ed4882cde0.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTA2/MDAxNzg1OTk2NDI0MDk4.UUKARjU_hkpPEx9y6_dh25a7JJwbHWuqFsoYkggdi5og.vyRyGTxSv5w9GEDYkxw3yh7X7EHvH9FQU2AYJ6MfW1Mg.JPEG/SE-95acb5c3-9149-11f1-b77b-f311f28641f6.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjg1/MDAxNzg1OTk2NDIyMjEy.zyXK4ZpnE5kXjHMfApet_9VhJkFXCYzHOGts-OGvmY8g.shEaN1BJcUsR5JPQHbIX4sX5CgPYw_Y2GXEqCjgul0sg.JPEG/SE-95ad7914-9149-11f1-b77b-0b07b0a74676.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/49/49b8f7f423900eba3828c06c.webp)
+![](https://img.sanjangboarder.com/posts/23/232ad8178c6b28607c770422.webp)
+![](https://img.sanjangboarder.com/posts/82/82c6d9103bdeef488ef7404a.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTIg/MDAxNzg1OTk2NjY3NTM4.jF5TaZ_ifDz9FH23yrA-68jDNcQ9J2Ry_EOBHSkemjkg.1K9IhD11EwCodbzMspd_Es15jDDWavvH6azc_6Iin_kg.JPEG/SE-95b2f75c-9149-11f1-b77b-357809f68bbd.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/df/dfd465457f15167529346495.webp)
 
 ​
 
@@ -53,12 +53,12 @@ Today I am reviewing a newly released entry-to-mid-tier boat rod designed for We
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjk0/MDAxNzg1OTg4MDc1MDIy.02c33L84vcfu728LJSjiyIS-s_iF5OT9YIzEx6sXR-Yg.WSLTjPvxRu7JEXigvsjOoL2U6ou1n7ssXE25gVUvXWQg.JPEG/900_20260804_151429.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfOTEg/MDAxNzg1OTg4MDc0MDA1.EG2FegOAYaJ9LKr5mmkowhdtLlMwvi4H9p9x72bQ17og.T0-NM0fJeRRQa6pqCEA_In36-4BWRpU92IObAjbFXWgg.JPEG/900_20260804_151430.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMiAg/MDAxNzg1OTg4MDcyNjMw.khnazPZ4U0bebHv8KZBczBL48QjqJ-DbqtjOGXEPH3kg.s-hsmrqg8ahgI7sFvGfEXGmEYklfUrMs7mxciCZ5Hfgg.JPEG/900_20260804_151433.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/a2/a20ec87a680574bebbcc5833.webp)
+![](https://img.sanjangboarder.com/posts/90/90f4a2e9c07c958aade821e1.webp)
+![](https://img.sanjangboarder.com/posts/5a/5af947834ff9f39f993163d9.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMjQ4/MDAxNzg1NzQyNjYyMzY1.9a7N5xYO7f9VgtOkWeVv6Opi0GgSSOHSpLzx46jqCeYg.7M0RKR1xM8M_k6rgpOCjepspb5pauJnLN-Poy8ntLqMg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDNfMjQ1/MDAxNzg1NzQyNjcwODc2.oT_HM9aUnhHGQloelOMhVRiFlAyFwD3PzQhJHJQXWRsg.9ZpD5jsYK4jjBAqZx0CS4CWIo3O4izeUwj4tj10z1k4g.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/b1/b1bd0168277462779a121728.webp)
+![](https://img.sanjangboarder.com/posts/77/77042ecab6a8a658f0a6787f.webp)
 
 ​
 
@@ -70,15 +70,15 @@ The stealth matte black finish pairs seamlessly with virtually any baitcasting r
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTgz/MDAxNzg1OTg4MDcxOTA5.T2cRocbTsl86Uv14_tjhmRU03U9lZrg3S9FplcbcmF0g.T40FcLuG58WMJ-KAozGqfIfH6mZZrHL8SIsNC2yMSzog.JPEG/900_20260804_151501.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjM6/MDAxNzg1OTg4MDc2NjUz.3Xi2hE7T3l1npPkHKmZHLt4bZix9iLzEHRx5LA41mhwg.wb9T-SfS9_AvJMPXiI6pT4E_XHdqcPRjJu7jOM8GKCgg.JPEG/900_20260804_151509.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTg5/MDAxNzg1OTg4MDczNDQy.ObDhluCVDEwrbhGR-dZamAdNwREGDFzwOGTKHAWdoW0g.Hdt5dwW_g7DHn-eLvhvTixRBlARepMBSaEzw5KQwuf8g.JPEG/900_20260804_151510.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/89/8926fae769c234f6059e879a.webp)
+![](https://img.sanjangboarder.com/posts/52/52009fa97cb02c155dbd27c3.webp)
+![](https://img.sanjangboarder.com/posts/11/1171f71faa6a11d515b6246b.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTc0/MDAxNzg1OTg4MDcwOTI1.QsjZNpVk9045z-uBIyD5P8z8t9yi7Jknxb4M84XCdkQg.JDRVcLMmytLZkibCGNgnhB95TdzfTztMIyZ7pV6YNk0g.JPEG/900_20260804_162913.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMTUw/MDAxNzg1OTg4MDY2MjU6.11fzOl9tG5LgYOnDLW9wDhZKGQXw2jlri9Fcz9Kgshog.zHdUJjEXtYI2B26B7pldd51nJfeZ0EBuX9xMYDPTmWQg.JPEG/900_20260804_162915.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfOTQg/MDAxNzg1OTg4MDczNDY4.QZ72eOakX2pOm-eQpa4HBWXNo3UVsV3rGvp9SPjawqQg.fQUDgVrotweZ6RrcdkpXSwiY5aHDJdOmCcJ93hTIhOQg.JPEG/900_20260804_162925.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/e3/e3ead1ec685dbd72dc2efd34.webp)
+![](https://img.sanjangboarder.com/posts/3c/3c0c21659faa0e817845371b.webp)
+![](https://img.sanjangboarder.com/posts/d3/d3872d553e2eef849e91fd8f.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjY4/MDAxNzg1OTk3MTk1MDA4.a22Ml1YLGBkrvh9deRt9JMt_IZRsC8knlIM32WchCCIg.o0lAt1xJvlG4No5M9KXU6H1yCTRWce81EFGbAKSa_Tsg.JPEG/SE-95ba2355-9149-11f1-b77b-05ce16a9d710.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/ea/eabb441d314b168821046492.webp)
 
 ​
 

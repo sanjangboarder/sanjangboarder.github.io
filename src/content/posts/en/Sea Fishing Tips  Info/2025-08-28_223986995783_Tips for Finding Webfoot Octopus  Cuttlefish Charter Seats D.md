@@ -23,7 +23,7 @@ Securing prime seats on popular octopus charter boats is one of the biggest chal
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjhfMTEx/MDAxNzU2Mzg5MTIzNDU6.a1b2c3d4e5.JPEG/900_20250827_100010.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c8/c8a86aa5fafea802d64df777.webp" />
 </div>
 
 ​
@@ -33,8 +33,8 @@ The Aing plugin integrates with popular Korean boat booking platforms, providing
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjhfMjIy/MDAxNzU2Mzg5MTI0NTY3.f6g7h8i9j0.JPEG/900_20250827_101520.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjhfMzMz/MDAxNzU6Mzg5MTI1Njc4.k1l2m3n4o5.JPEG/900_20250827_103040.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/69/691326d3348457b58b634631.webp" />
+<img src="https://img.sanjangboarder.com/posts/20/207cbed7a7616b06bf0d341f.webp" />
 </div>
 
 ​

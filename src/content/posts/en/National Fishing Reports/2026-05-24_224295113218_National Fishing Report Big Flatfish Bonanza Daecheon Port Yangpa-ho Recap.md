@@ -24,7 +24,7 @@ We stopped by Daecheon Port's Hi Fishing shop to fill out the Yangpa-ho boarding
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/6b/6bfaf47da4172b177c4116eb.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfMjEy/MDAxNzc5NTk4OTIwODk6.vmRuJoJ9Z9nUZCYAAjkfL6pbkRhyLceZ5bQ8uzMiogwg.rw3CI-CJKIt8Q_JLwfvuOjzWeRERlFGdU_9OUmfJVbgg.JPEG/SE-567e49b0-5716-11f1-b0e7-efb39a00d744.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/9d/9d3bb8ada81ecf458e8745c6.webp" />
 <img src="https://img.sanjangboarder.com/posts/28/282bd23033e61dbcfc96b69f.webp" />
 </div>
 
@@ -254,7 +254,7 @@ Everyone enjoyed the raffle, and their efforts paid off.
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/58/58a858093aeb695804753461.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjRfNiAg/MDAxNzc5NTg4OTAwMain.9IlO-niCZgFCqXb5_m0H5ouP_E6HP-c04DoWK0EJWNsg.mdEYo1JI1nW3uNTU3sxUaIZZCBQY6VUHdESn4IU2hDcg.JPEG/900_1779583421647.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/03/03ee51836f470fa6cb0f930f.webp" />
 <img src="https://img.sanjangboarder.com/posts/4c/4c73550e6c05627091a0597f.webp" />
 </div>
 

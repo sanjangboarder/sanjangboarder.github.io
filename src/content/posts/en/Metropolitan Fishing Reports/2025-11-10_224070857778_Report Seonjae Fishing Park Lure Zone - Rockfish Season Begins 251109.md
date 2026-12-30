@@ -86,7 +86,7 @@ I fished from Line A to Line C but did not receive any bites early on. I focused
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfNzln/MDAxNzYyNzM5NTc3MTA2.gsr8c-fCq7fY134-pmhknbjGbMUUYk_l0_olVY6DaYIg.sGx_8rgDrmW8WgWw-4KeaGcQiO4Fc1wbdIBTUKyVCDsg.JPEG/900%EF%BC%BF20251108%EF%BC%BF234853.jpg?type=w800" alt="Casting toward Line C structures" /> (Wait! raw is `MjAyNTExMTBfNzkg` -> yes)
+<img src="https://img.sanjangboarder.com/posts/b0/b0be23ba3d2fb69d30b590ca.webp" alt="Casting toward Line C structures" /> (Wait! raw is `MjAyNTExMTBfNzkg` -> yes)
 <img src="https://img.sanjangboarder.com/posts/18/18bc71e54d4045a2aff5c80c.webp" alt="Line C corner pocket view" />
 </div>
 
@@ -150,7 +150,7 @@ During the 7:00 AM stocking session, there were fewer than ten anglers present, 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMTBfMjI5/MDAxNzYyNzM5NTc05Mx.tO_d80l8Kc2Q8Ki3NlVgf0mmWP2Op0hMzjKyd1aJeU4g.PW_BFW-RUjB-HjoY7Vl9y-MBw30_B3y4y5BD5tgSErcg.JPEG/900%EF%BC%BF20251109%EF%BC%BF070006.jpg?type=w800" alt="Stocking boat deploying rockfish" /> (Wait! raw is `MDAxNzYyNzM5NTc0NTMx` -> yes)
+<img src="https://img.sanjangboarder.com/posts/8f/8fa3096deb4f6db1491c9993.webp" alt="Stocking boat deploying rockfish" /> (Wait! raw is `MDAxNzYyNzM5NTc0NTMx` -> yes)
 <img src="https://img.sanjangboarder.com/posts/7c/7c24bf02229985ff80b3136e.webp" alt="Water splash from stocking boat" />
 </div>
 

@@ -23,8 +23,8 @@ Customizing your baitcasting reel with a lightweight handle reduces total tackle
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDFfMTEx/MDAxNzU2NzE4MTIzNDU2.a1b2c3d4e5.JPEG/900_20250831_141010.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDFfMjIy/MDAxNzU2NzE4MTI0NTY3.f6g7h8i9j0.JPEG/900_20250831_141520.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/8b/8b03bc97e1892fa069168fa8.webp" />
+<img src="https://img.sanjangboarder.com/posts/dd/dd748231f822a6fddde53aad.webp" />
 </div>
 
 ​
@@ -34,7 +34,7 @@ Weighing under 35g, this handle features lightweight EVA knobs, aircraft-grade a
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA5MDFfMzMz/MDAxNzU2NzE4MTI1Njc4.k1l2m3n4o5.JPEG/900_20250831_143000.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/90/90a9129e8aed56760a1fe8d0.webp" />
 </div>
 
 ​

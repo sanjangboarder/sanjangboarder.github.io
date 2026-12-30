@@ -73,7 +73,7 @@ Some domestic sellers add return springs or heat-shrink tubing and resell these 
 ​
 
 <div class="single-image">
-<img src="https://blogfiles.pstatic.net/MjAyNjA4MjNfMjQ1/MDAxNzg3NDY0ODk0NTIx.H3zk5YRDU4zuJSk37tgIcQUnXaLn3WkWcpnDSJaOYyUg.ScTlh6YOgfHJReSLiptQlD53EIaq-Wzukq48RzxVQCQg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b9/b91bbb546e4b437369155e4b.webp" />
 </div>
 
 ---

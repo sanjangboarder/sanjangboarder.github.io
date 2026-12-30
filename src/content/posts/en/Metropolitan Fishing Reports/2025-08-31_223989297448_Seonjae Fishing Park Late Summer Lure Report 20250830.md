@@ -23,7 +23,7 @@ On August 30th, I visited **Seonjae Fishing Park**, a managed saltwater fishing 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MzFfMTEx/MDAxNzU2NjMxMTIzNDU2.m1n2b3v4c5.JPEG/900_20250830_070010.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ea/ea6fc0d3a30667a71265fe40.webp" />
 </div>
 
 ​
@@ -33,8 +33,8 @@ Late summer water temperatures bring high fish activity. Using 1/4oz metal jigs 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA8MzFfMjIy/MDAxNzU2NjMxMTI0NTY3.x1z2a3s4d5.JPEG/900_20250830_091520.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MzFfMzMz/MDAxNzU6NjMxMTI1Njc4.q1w2e3r4t5.JPEG/900_20250830_113040.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/04/04c2f1b6b546289d2bd7145b.webp" />
+<img src="https://img.sanjangboarder.com/posts/2c/2c287aa3aa7f56ba64734974.webp" />
 </div>
 
 ​
@@ -44,7 +44,7 @@ I landed several strong Red Sea Breams and Japanese Sea Bass. The water quality 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MzFfNDDQ/MDAxNzU2NjMxMTI2Nzg5.a1b2c3d4e5.JPEG/900_20250830_140010.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f4/f411a6f15da8edfa4fc7e767.webp" />
 </div>
 
 ​

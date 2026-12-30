@@ -113,7 +113,7 @@ The mid-range and entry-level tiers utilize HAGANE bodies and Ci4+ carbon compos
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA0MDVfMTY2/MDAxNzc1MzgxNjM3MjU3.hdKW-QZSQSC6zsM8BW_c_6dvDFQSkHpSZ9Pt5pBXcNEg.-Gwp53bMDu20iDu-mRNYozFZcHUSTp3opc9gcuxy66gg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/80/8077872d9a67cc85a8badab0.webp)
 
 ​
 

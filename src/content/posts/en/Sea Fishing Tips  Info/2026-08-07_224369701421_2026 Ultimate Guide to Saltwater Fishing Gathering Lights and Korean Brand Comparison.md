@@ -22,7 +22,7 @@ Night fishing for Cutlassfish (갈치/풀치), Rockfish (우럭/볼락), and Cep
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDVfNDUg/MDAxNzg1ODg0NDE0MTE0.C6ffdKyNTnPXKNOXTB9SGZW5J55wsUMozh_Zlj2lqnQg.TMi2-t6Iap8fxkrhFioym2mFCegcYozapAMgZ_q0zewg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/fb/fb5abb2e678d29dafc88e88d.webp)
 
 ​
 
@@ -36,19 +36,19 @@ Night fishing for Cutlassfish (갈치/풀치), Rockfish (우럭/볼락), and Cep
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDVfMTg4/MDAxNzg1OTE0NTc3MDE5.1N2bHSfOOdXubokkudbKbXgIAW9eAweSv-52gfbcBgwg.8CgF-1zQwsQtcYDwAy8Zihs1NwBVR_r6Ou7U2duEOTkg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/49/4929767ffa56206167522950.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDVfMjc2/MDAxNzg1ODg0MTk1MTUx.LPa6XHIRH0qVXa3daDRnW759uFIYoaIKNSQpiasMOEQg.uVV5T09i9bB1zArcCwTHpU6DN6Jibfrrf02EbunOxG4g.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDVfMTYy/MDAxNzg1ODg0MTUwNDE1.vf5W1_ShiStA7iPYqftWTyfyj_YwJhuLZlgxhovlHRMg.9e4H1YiJEQDxUjk3AVUs9Bg0tgalonNnJA3oQpL1lckg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/ac/ac13ed476b474abaf583e1fd.webp)
+![](https://img.sanjangboarder.com/posts/22/22886689f6a378c52e846bc6.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDVfNiAg/MDAxNzg1OTE0NzY2MTY0.MmvGw0xcwcp94jv1fditugm1hvhw5Uq4cpDQDPoCtqkg.gWinbd2AbgR8PrABaX9Cose3PwB-78nNbYnFm3nXJKkg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/5e/5ee6ac533b933c467dc23e12.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDVfMjM5/MDAxNzg1ODgzNzM0ODc5.A-Yi60t9RxE4xO7fVZBAGgJ8hokV_GadzhZx2XaA3UEg.e_7E0ZHZDepeQIdFdH3Iz1rZQBDw1WLbsv7B8NsENgcg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDVfMTI1/MDAxNzg1ODgzNzAwNDM0.4LcCnmgPxTMyhbHHfLQu5UOTV1k_YnxcQAVhBMz2IrUg.BReNXiGhgBxNTx6vnswbzID2dN0_wC5mWl9QcGj0Pl4g.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/66/66cef0f51a5b8a2174aa3e71.webp)
+![](https://img.sanjangboarder.com/posts/5a/5adb92b50a33be309d862b61.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDVfMjA0/MDAxNzg1OTE1MjA4MDk6.CB6zCs8pl32vbjHrxrHDvyhuin17rjrA0nXc7wJvepog.Eiy4YF2SZAY3IwRyUwerhATQ5cvXFmDUvT1fcnquU9Qg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/da/da8e88cc80dce40e26ccf012.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDVfNjQg/MDAxNzg1OTE2MDQyMzEx.N-g6hZWWwzhoOJ7GEfImAfNRCP8rpmLSsg0SyuNMxAgg.gzPBtDayKi6szQQjH5N2hec8Ijf_cedfEeqRKEQeXpAg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/6b/6b063799902abf85165a202e.webp)
 
 ​
 
@@ -72,7 +72,7 @@ Below is a summary table comparing top Korean specialty gathering light makers:
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDZfMjIg/MDAxNzg1OTcyNzE4MjIy.bP-rQoUxTsB-6QH3DZly_5ySs21l7J750DbnVNYwuJ8g.b4wKKgCAXhU8i4bZSeaaX0NWOqVWsNqpVdebxBeFglIg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/3a/3a788a081c76506b40742bc9.webp)
 
 ​
 

@@ -23,7 +23,7 @@ Today I present the **2025 Tier 1 Ultra-Lightweight Webfoot Octopus & Cuttlefish
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA3MTlfOTk5/MDAxNzUyOTE4OTk5OTk5.a1b2c3d4e5.JPEG/900_20250718_110010.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/b5/b59fb9911bb8a0273d779916.webp" />
 </div>
 
 ​
@@ -41,8 +41,8 @@ Sub-50g rods represent the pinnacle of rod engineering, pairing high-modulus Tor
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA3MTlfODg4/MDAxNzUyOTE4ODg4ODg4.f6g7h8i9j0.JPEG/900_20250718_111520.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA3MTlfNzc3/MDAxNzUyOTE4Nzc3Nzc3.k1l2m3n4o5.JPEG/900_20250718_113040.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/7a/7a95c9ebb4cc32a0c15ba180.webp" />
+<img src="https://img.sanjangboarder.com/posts/91/91574d28791d1ab0a47fdd5d.webp" />
 </div>
 
 ​

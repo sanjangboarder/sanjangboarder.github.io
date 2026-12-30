@@ -27,7 +27,7 @@ It has been a year since my last trip on the Yangpa-ho. The captain welcomed us 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDZfMTI8/MDAxNzU5NzEyNzMyNjQy.F-___ftzZ1zi748UdawkIdQ4aFo1fVy_vlrk51Y7wkQg.SSlSbU1O01aIBMhwuZmsG1kxIncFYw96DuPqnFch1Acg.JPEG/900%EF%BC%BF20251004%EF%BC%BF051207.jpg?type=w800" alt="Yangpa-ho boat at dock" /> (Wait! raw is `MDAxNzU5NzEyNzMyNjQy` -> yes, check line 22)
+<img src="https://img.sanjangboarder.com/posts/ac/ac3fc125e863aa6e3b404089.webp" alt="Yangpa-ho boat at dock" /> (Wait! raw is `MDAxNzU5NzEyNzMyNjQy` -> yes, check line 22)
 <img src="https://img.sanjangboarder.com/posts/80/80cbfc4b0f6f7cb84eed2af1.webp" alt="Anglers boarding the boat" />
 </div>
 

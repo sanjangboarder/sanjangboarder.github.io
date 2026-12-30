@@ -105,9 +105,9 @@ I wrapped the line around the spool 3–4 times and secured it with a small piec
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMjAx/MDAxNzgzMzk0NjQxMDI5.vI_KBi_QUOJRWZH8SrmJxVWvegY0XkadX2JQDUHaICgg.xaum8_Z4jxPlApz0_Df_XrAS-PjwKePjEE0cmyw5yBUg.JPEG/SE-41ebd4cb-79b2-11f1-9a0a-099e948e1b89.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f0/f0415eca5796ba42ac59a6a9.webp" />
 <img src="https://img.sanjangboarder.com/posts/97/972a770797496c8a9fbfa29d.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDdfMjcv/MDAxNzgzMzk0NjQwMjQ2.1-DI24o-0B_fiHSaLUJb1awEy0yxyfrriDaJIwO-7c4g.nHRydPTE4OJAJG0TuTNPW7YzUG982ZGXgMPmFpD_m9og.JPEG/SE-41ed0d4d-79b2-11f1-9a0a-55855444d9a3.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ad/ada2c151d958b7ee245efa55.webp" />
 </div>
 
 Using a line winder with consistent tension, I wound the 150m length onto the spool.

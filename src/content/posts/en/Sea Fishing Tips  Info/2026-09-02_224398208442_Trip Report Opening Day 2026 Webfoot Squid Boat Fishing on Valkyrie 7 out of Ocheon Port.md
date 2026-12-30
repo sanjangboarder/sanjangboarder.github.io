@@ -31,15 +31,15 @@ Moving past Won-san Bridge, we began picking up webfoot squid.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDJfMjA6/MDAxNzg4MzA4NjU5MDk4.h-ZnBR3HU6NRZrUlESUBptgm6cgiZaZcg22NBJ5AmSwg.-wKd1RWyfpP79dO-K3LKo4zX__qDHB4cW4uulpThgk4g.JPEG/900_20260901_094612.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDJfNTAg/MDAxNzg8MzA4NjU3Mjg5.PdaxpckxoaHMaedSnzxEc-qwiFC5viJlgEeRZgq-Msgg.jaIApR5K1nEUJQ9T_wl6jsW-Eb4isJp_TAf3WlmDmkgg.JPEG/900_20260901_090853.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/87/875866285e10b0c845a28d51.webp" />
+<img src="https://img.sanjangboarder.com/posts/29/29ae4fbc0dc757a0f7482840.webp" />
 </div>
 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA5MDJfMTg5/MDAxNzg8MzA4NjYzOTEy.8K64j09wVN4nBJIhK2aAAhbCA5k2L4Fxyw2IS3-RSt8g.X3-bYbMUNKpslDJle8NppTtLhOrpdtJuFoTuE3iYHQkg.JPEG/900_20260901_095130.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDJfMTIy/MDAxNzg8MzA4NjY0NDkx.NWk4ByCgVkUIyIDawPit_e7Lg6oogUFI6lVdveGpWVMg.5EOmyYMJSmgoUNG8eoZosfKQzGpZMSYUu7LEKtgcTtQg.JPEG/900_20260901_123005.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/e4/e4b8949ce55db820523d169e.webp" />
+<img src="https://img.sanjangboarder.com/posts/02/02075fcad65ac67d121e40fb.webp" />
 </div>
 
 ​
@@ -49,9 +49,9 @@ However, many were tiny "spider-sized" micro squid! It felt astonishing how one 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDJfMTIz/MDAxNzg8MzA4NjYyNjkw.GkCZaLDDtFoV4IHB5Qth31di5S6K8jsIjORkGIJywqsg.DOcJgcHyhX3xihm-mTxBdSPhzj5Aua8IIswwVzpgftAg.JPEG/900_20260901_105650.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDJfMTc1/MDAxNzg8MzA4NjY0NDE0.pvxCf0bpxlFjA6UyeoPakHxjSXFz11755kH7jwo56I4g.SoQEPNNFIwVF1yOsTmGl2INSzrUU_Hjoc4-p16m3-1Ag.JPEG/900_20260901_125200.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDJfNzAg/MDAxNzg8MzA4NjYxMDY1.kh06-McjhGsP1mjZuJC5pXfELdsUmcwLBdAn505jRowg.KkqLDEuwkK4Gv2onlZal429lg1Xxd8xnUJpRp_0bE-og.JPEG/900_20260901_110429.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/33/3316d7e50b974c50872fc2ee.webp" />
+<img src="https://img.sanjangboarder.com/posts/73/7394e2bed8e2bd9d84d2dac8.webp" />
+<img src="https://img.sanjangboarder.com/posts/60/60f35726aa961cf78392f135.webp" />
 </div>
 
 ​
@@ -61,7 +61,7 @@ As action slowed, our captain shifted toward small island spots past Yeongmok Po
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDJfMzkg/MDAxNzg4MzEwNTY5OTU0.8acTaJiDEd3wITzc3fCNFKVFfw0AHlXkkV-RKwRzZyUg.MLPhkGvLgUBdqgWfzDL5iwJPRKkZlzk74-oJQldJBMYg.JPEG/SE-9a391a9e-a664-11f1-a1d8-9d7bb1d0af6c.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ad/ad9e1feb0257c3fc1821c41a.webp" />
 </div>
 
 ​
@@ -71,7 +71,7 @@ Here is lunch on Valkyrie 7. Because of late lunch timing, it tasted incredible!
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDJfMzQg/MDAxNzg8MzEwNzI0NDE2.HO7cs-Qwq24WMqcVt3MAtLnVn7uDGugubeZZbvYqKmMg.NNQijpuqWfjwplLbOOcnCJfuDU25hn9c1A_nEyvPdsIg.JPEG/SE-9a39b6df-a664-11f1-a1d8-71a4d99aab66.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ce/ced79e64ba6c16a0b8e1ca38.webp" />
 </div>
 
 ---
@@ -85,8 +85,8 @@ Post-lunch, we worked spots outside Won-san Bridge and between Yeongmok and Bory
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDJfNzYg/MDAxNzg8MzA4NjY1Nzg3.eo4UqhuWGFocflbu84k2eo0Dr9ro8CLP7Lr2-Y-7ARMg.EtEL1O2ouRjhaSHIYPXjUJ99iHnee9jer5iZC9RkLWMg.JPEG/900_20260901_145746.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDJfMjUx/MDAxNzg8MzA4NjY2NDYy.A8ukxUPuHnZTBwDOjQE8ea9QsxOKwsKiBf8w9nnqSacg.tw1_P3rZyyIT5Rws9fgoeY0ZGN61iB0Lf0eZhJk_yCQg.JPEG/900_20260901_145750.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/9d/9d001be930cd6a4fef55bc85.webp" />
+<img src="https://img.sanjangboarder.com/posts/bc/bc40e808ec7ce384d3ee9a23.webp" />
 </div>
 
 ​
@@ -98,8 +98,8 @@ Comparing against previous years, catches were reasonable given tide and freshwa
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDJfMTIz/MDAxNzg8MzA4NjYzNzY4.aN7yWd4olH5olr7i0ak7gP_Y-wBKBYNFo763GOjLFRkg.CT2o6mbPBNLYPq8I9WKRjsH9PJuQjnK7xY3UIkt4etog.JPEG/900_20260901_172857.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDJfMTQg/MDAxNzg8MzA4NjU1ODI4.svkRt44FxR5qV3-ThDFvm8juciYYnlEc02xlltjtIekg.9p2QsZ23ftQUg2JUUveRzwqhSHG4k3354YaCmxkkZIog.JPEG/900_20260901_172235.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/a5/a504efe07cb7999d0d3b9534.webp" />
+<img src="https://img.sanjangboarder.com/posts/f6/f6831f87bfdd52051b303ead.webp" />
 </div>
 
 ​
@@ -111,7 +111,7 @@ Valkyrie 7 is known as a hardcore "battle charter", fishing right up to 6:00 PM.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDJfMTkx/MDAxNzg8MzA4NjY2Mzc0._uuhLgVh74Or0D4IV1BiD4TKcWQ9d4DOmDvB-0cQCYwg.iBHhVkgY7I9J2MfTFj1Ka7p76jM86YDYz9IhvOnrBbMg.JPEG/900_20260901_174231.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f0/f075a5d42348ffe3000b3693.webp" />
 </div>
 
 ​
@@ -121,8 +121,8 @@ Top angler on deck landed over 200 fish, with most averaging around 150. My fina
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDJfMjU1/MDAxNzg8MzA4NjY0MDE2.is8nieS_gZ5Dpx6qaC327j17g6Qxs7HO5tCdmyv0z54g.LPHIg3WLai-muBLnEJX8WWCL2-b-M6AKg4WzxSlIi0Ag.JPEG/900_20260901_181501.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA9MDJfMTI3/MDAxNzg4MzExMTc3Mzgx.HVNXCD9-aN89HChzYzDdeeftOcg-6b72pAqgUTOfCVcg.KJmcndXPFB75MtgZ8rzCyFpkqZ9NaCmmHvFMCWwn3w4g.JPEG/SE-9a4c7b98-a664-11f1-a1d8-9f590a7a7dc5.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/5c/5c130a232b7a90295328421f.webp" />
+<img src="https://img.sanjangboarder.com/posts/51/5163f80e196a4cf68fb7012b.webp" />
 </div>
 
 ​

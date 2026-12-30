@@ -72,7 +72,7 @@ These basic items are eligible for refills. However, after finishing the initial
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMTYw/MDAxNzYzOTUxNDYzYjg2.ymwSEaWheTMEhv67t4c_3thg9GZNEJPzYK37mh1Y1Psg.3EsbOGsStj3OH-JS2a590WJHkI3MpAEJ115xHMj5TPAg.JPEG/900%EF%BC%BF20251121%EF%BC%BF190158.jpg?type=w800" alt="Sliced peppers and makjang sauce" />
+<img src="https://img.sanjangboarder.com/posts/9c/9cb2cfbfbe7f5e4b47e2811c.webp" alt="Sliced peppers and makjang sauce" />
 <img src="https://img.sanjangboarder.com/posts/1c/1cd85fffa162262e52e22199.webp" alt="Sipping sauces close up" />
 </div>
 
@@ -93,7 +93,7 @@ The first hot course was mussel soup (honghap-tang). Fresh mussels boiled in a c
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfNTkg/MDAxNzYzOTUxNDY2MDg3.xgpkPILF57xyRkZRW08talB_lLYL-aXEEHRKYsiOsQ4g.9h8htye6g5sb76aqR4s15mLZ7e6XxupGPZLR2qGjJmsg.JPEG/900%EF%BC%BF20251121%EF%BC%BF190449.jpg?type=w800" alt="Mussel soup bowl" /> (Wait! raw is `MjAyNTExMjRfNTYg` -> yes)
+<img src="https://img.sanjangboarder.com/posts/67/67f0238fa2a36d5d83e1fd65.webp" alt="Mussel soup bowl" /> (Wait! raw is `MjAyNTExMjRfNTYg` -> yes)
 <img src="https://img.sanjangboarder.com/posts/4d/4dcae626f2a792a1634e3a63.webp" alt="Mussels detailed close up" />
 </div>
 
@@ -134,7 +134,7 @@ Steamed scallops were served next, featuring large, sweet meats.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMzUw/MDAxNzYzOTUxNDY2NTMx.mt30Tk_boyPqI95jqctIRmJ2ww_W3AhKnvGyP7pFLuog.I8D4KxpaSHUBTs9YBxICzAkd0NxK5j41a8_FCoTxf-4g.JPEG/900%EF%BC%BF20251121%EF%BC%BF191311.jpg?type=w800" alt="Steamed scallops closeup" />
+<img src="https://img.sanjangboarder.com/posts/a6/a67127ceb6f5400e1403fbc8.webp" alt="Steamed scallops closeup" />
 </div>
 
 ​
@@ -144,7 +144,7 @@ Steamed surf clams were included, offering a sweet flavor profiles.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMTcg/MDAxNzYzOTUxNDU5Njk4.E0rRV4lyJnm3ZlehblGNI1qkpYtTRG6VB_WrlEsjTMMg.ZBjZVh6yobTpd-A6vO3hKCqJmX0gBU_JBSXrxU8zxYgg.JPEG/900%EF%BC%BF20251121%EF%BC%BF191320.jpg?type=w800" alt="Steamed surf clams" />
+<img src="https://img.sanjangboarder.com/posts/dc/dc10def92f0fa564debc2c8e.webp" alt="Steamed surf clams" />
 </div>
 
 ​
@@ -194,7 +194,7 @@ Next was raw live prawns, which were sweet and fresh.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfOTcw/MDAxNzYzOTUxNDYzMzA1.bAtnR2k-_PCCtGdSKYqKvOqSyZ-E_tCGMs9Taettszsg.F8PJ7JgzbeSJAMkkPdwCGIiKNPZsO0xwFUf-Ozr1lgog.JPEG/900%EF%BC%BF20251121%EF%BC%BF191359.jpg?type=w800" alt="Raw live prawn detail" />
+<img src="https://img.sanjangboarder.com/posts/f3/f3cca26ac4d814dc8d999adf.webp" alt="Raw live prawn detail" />
 </div>
 
 ​
@@ -238,7 +238,7 @@ Seasoned sushi rice was provided, allowing us to construct custom flatfish and r
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMTQx/MDAxNzYzOTUxNDU5Njk4.4JOKQTT6w2G899ATV11xuD_1De8TZ866cnZghiFVhpMg.TVxZlcLxpA9ZBtCu5hKXZSGKS9vTlPJ3lePMrHZOI8cg.JPEG/900%EF%BC%BF20251121%EF%BC%BF201522.jpg?type=w800" alt="Seasoned sushi rice bowl" />
+<img src="https://img.sanjangboarder.com/posts/3b/3b92356c37b9d62e1f7bc135.webp" alt="Seasoned sushi rice bowl" />
 <img src="https://img.sanjangboarder.com/posts/6a/6a52e0dd477112ae75eab51f.webp" alt="Lettuce wraps and dips" />
 </div>
 
@@ -288,7 +288,7 @@ The maeuntang stew contained substantial fish head and bone portions with plenty
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTExMjRfMjIw/MDAxNzYzOTUxNDY1Mjk5.lKSBTIqzznxkCW_w39I3QLE9rNutS6I0YG0BW8d4-Wcg.CDQZYx7-_eGP8BdxotZN5Wj8YF2N9n4zDX1TWbP7Zwgg.JPEG/900%EF%BC%BF20251121%EF%BC%BF202029.jpg?type=w800" alt="Spoon of boiling fish stew" />
+<img src="https://img.sanjangboarder.com/posts/40/408bb10c82a3f17ee4a4cd20.webp" alt="Spoon of boiling fish stew" />
 </div>
 
 ​

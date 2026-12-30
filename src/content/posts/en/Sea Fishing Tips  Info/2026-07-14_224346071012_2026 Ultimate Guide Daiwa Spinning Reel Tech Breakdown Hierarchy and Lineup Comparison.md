@@ -47,7 +47,7 @@ Before looking at model tiers, understanding Daiwa’s core engineering terminol
 ​
 
 ![](https://img.sanjangboarder.com/posts/2b/2be3f9a813a612164f59c8ce.webp)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDRfMjAg/MDAxNzgzMTM1ODkxNjk0.rR3KS1K1tAq7VBv2JEJD8BhUBZmnTAbP_ningof6--Mg.PCBOADUdntEOpeCOIpTGV-AzMTGEFP3rOij5_RrN1mIg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/00/002bdad1d75b48fa6fafcfe5.webp)
 
 ​
 

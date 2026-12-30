@@ -142,7 +142,7 @@ Rather than aggressive, distinct thump strikes, more than half of the takes occu
 
 Because of the two-hour lull in the early afternoon, my count didn't grow as quickly as in the morning. My final tally was 1 giant webfoot octopus and 66 cuttlefish.
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjEwMTBfMTE2/MDAxNzkxNTk2NDYwNjI4.UFwFfAE93YD2nYyFqfEz5s9fAiiCUSF_jIx2pU1Pflcg.aJs-Av-EYuD5FqhtJPQl-kaGEyjmQ8gT4jH_SW9DQmAg.JPEG/900_20261009_165608.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/2d/2d7267848433abc6df370d89.webp)
 ![](https://img.sanjangboarder.com/posts/b4/b4242155c7df9b16790489cc.webp)
 
 While the raw head count was slightly below what I hoped for, the overall volume was substantial. As we reach mid-October, cuttlefish have grown significantly larger, so even with a modest count, it easily yielded more than enough volume for several satisfying meals.

@@ -32,7 +32,7 @@ We paid our admission fees at the office and headed to the pond.
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/69/6956b3f813be58bdb7431064.webp" alt="Ticket office front" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTRfMTkw/MDAxNzczNDc2ODY1NExx.jAckLAP4OIvu0vfXBv2ZIchehLhKZGsSA7rhbp08a4wg.nGCnkk5UuKpYWQ6pzK0r_XERyVU3lTLiiDtWoRezfX8g.JPEG/900%EF%BC%BF20260314%EF%BC%BF062235.jpg?type=w800" alt="Entering the walkway" />
+<img src="https://img.sanjangboarder.com/posts/1a/1ade2671d92b4f7ec8fa3b99.webp" alt="Entering the walkway" />
 </div>
 
 ​
@@ -43,7 +43,7 @@ We started around 7:00 AM. I arrived early to run test casts to check activity l
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/1c/1c53d36ac2928ded6b667a84.webp" alt="Bridge cove view 1" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAcMTRfMjgx/MDAxNzczNDc2ODY0NjU1.dYdfHVtgUeeedrwrM9lEMLQGtvp0MQRfgmXFN0TM6lQg.NpnF29tBwsmfOyTDamYBJHfuWcnxKPKB-pP-uHK5dAMg.JPEG/900%EF%BC%BF20260314%EF%BC%BF063518.jpg?type=w800" alt="Bridge cove view 2" />
+<img src="https://img.sanjangboarder.com/posts/89/89b601c13ef15bf7daea6ad9.webp" alt="Bridge cove view 2" />
 </div>
 
 ​
@@ -177,7 +177,7 @@ The sashimi platter from 4 large fish was substantial. Although it was early spr
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAzMTRfMTY2/MDAxNzczNDc2ODY25Yx.eS9mAdwPJ6ukgrwfDiB4ENvp7Z6S-L6B38OTSZPDPCUg.RBaWLvGJNyhoX3SU77tP1w5tsfYe_zOWQ3luESIWwP0g.JPEG/900%EF%BC%BF20260314%EF%BC%BF131025.jpg?type=w800" alt="Rockfish Sashimi plate" /> (Wait! raw is `MDAxNzczNDc2ODY2NTYx` -> yes, copy exact)
+<img src="https://img.sanjangboarder.com/posts/06/06e60a862b7686f510936436.webp" alt="Rockfish Sashimi plate" /> (Wait! raw is `MDAxNzczNDc2ODY2NTYx` -> yes, copy exact)
 </div>
 
 ​

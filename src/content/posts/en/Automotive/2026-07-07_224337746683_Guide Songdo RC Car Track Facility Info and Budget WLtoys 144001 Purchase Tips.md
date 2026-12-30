@@ -48,7 +48,7 @@ A dedicated, state-of-the-art **RC Car Racing Facility** has officially opened n
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDVfMjYg/MDAxNzg0MjM3NjUzOTU5.ceOHN3oxyurNrpoo2fPO-eGJhrRCGnnjXRzsW3KP_-kg.FkFX4R4ordeciOBnUSDBNC_zFDDA6OTM1WE3ADxVxLgg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/db/dbea1c88c0cea3a82f563683.webp)
 
 ​
 
@@ -57,7 +57,7 @@ A dedicated, state-of-the-art **RC Car Racing Facility** has officially opened n
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDVfMjU0/MDAxNzg0MjM3NjY3NzUw.OCjuQWE5_CwYWkSHU2Muv8RLgrlmNxG4gvavZeSKC_Ag.RmEo0p3tnwtML5ENBw99ie2Fb1pHAGNT9pF2ULo6UWcg.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/c3/c3f48b1c7756b366229ae696.webp)
 
 ​
 
@@ -66,7 +66,7 @@ A dedicated, state-of-the-art **RC Car Racing Facility** has officially opened n
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA3MDVfMTcw/MDAxNzg0MjM3NzkyODAy.1iJxR8HgypRCSx5q0ynJTyno9dKI_CGA2oitG2eAasgg.NNnBq-qXR1HL02DsePg7OpqQKfEWvhzSjUVQKiD1WmIg.PNG/SE-9fffb531-9fa0-457a-bf29-5aba2ab1fb60.png?type=w800)
+![](https://img.sanjangboarder.com/posts/b0/b0908ff09617cd015877266e.webp)
 
 ​
 

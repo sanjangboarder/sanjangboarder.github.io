@@ -94,7 +94,7 @@ Regardless of your drone's weight, **where** you fly is the most critical factor
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMDJfMTY3/MDAxNzY3MzU5MTk8NDg2.J23uSACLn7_0vdmebJPQPPKyhcJHi0GKJGdm5tqeflEg.Hf26CdtxrHKmvt6tx5U2M06hWrT_lYbQ6vMF9UURsKkg.PNG/image.png?type=w800" alt="Ready to Fly app map display" /> (Wait! raw is `MDAxNzY3MzU5MTk4NDg2` -> yes)
+<img src="https://img.sanjangboarder.com/posts/7c/7c0de8c833762e18d25bdb37.webp" alt="Ready to Fly app map display" /> (Wait! raw is `MDAxNzY3MzU5MTk4NDg2` -> yes)
 </div>
 
 ​

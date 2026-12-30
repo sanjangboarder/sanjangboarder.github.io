@@ -71,7 +71,7 @@ In these crowded conditions, the GOSEA Fish Finder proves its utility. Operation
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/c3/c3b5356d1cb76bc4221d484d.webp" alt="Sonar transducer unit close up" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjAxMTNfMTA3/MDAxNzY4Mjk4BzgxNjQ.V-YdVgRzIuiIlM-8nFMaLKYRqEu2jW6q6l3EwBDEx4gg.GJ7jU-SOSwZnyskjzClYAr20yvegUYXGy1GiokGoYKMg.JPEG/900%EF%BC%BF1768298233223.jpg?type=w800" alt="Transducer floating in ice hole" /> (Wait! raw is `MDAxNzY4Mjk4MjgwMTY4` -> yes)
+<img src="https://img.sanjangboarder.com/posts/e7/e72da81f5bfaf5d5ab772d37.webp" alt="Transducer floating in ice hole" /> (Wait! raw is `MDAxNzY4Mjk4MjgwMTY4` -> yes)
 </div>
 
 ​

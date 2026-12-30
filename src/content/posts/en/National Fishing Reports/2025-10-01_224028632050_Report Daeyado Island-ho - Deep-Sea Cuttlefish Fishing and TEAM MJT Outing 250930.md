@@ -28,7 +28,7 @@ The Island-ho office operates a diner serving breakfast. The house-style set mea
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/08/086c0f485f9253e7eaca02b8.webp" alt="Office building exterior" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfMjk0/MDAxNzU5MzAyMDk4MDgz.IWRPVh83tm2YsFcF9SLwy6ZIFctpnYTkgJ1nc7D080g.JCb07RnNfA_ueuZi5Nfh0z8kZZNBney2KOCFRKeAixgg.JPEG/900%EF%BC%BF20250930%EF%BC%BF033134.jpg?type=w800" alt="Set meal side dishes" />
+<img src="https://img.sanjangboarder.com/posts/dc/dc9057f986b3a756d78d32ef.webp" alt="Set meal side dishes" />
 </div>
 
 ​
@@ -225,7 +225,7 @@ After docking, we held our club event, "Beat SanjangBorder", distributing prizes
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDFfODAg/MDAxNzU5MzAyMDk5MDkz.wDjpwc-h_ff6o1dOWqz83vkfb-hBJDumyxFnBoFQpH4g.-RN5shfZMd3oM1YuIvnaHXjH952idiT_4jkD-T842fAg.JPEG/900%EF%BC%BF1759290603000.jpg?type=w800" alt="Members posing with prizes" />
+<img src="https://img.sanjangboarder.com/posts/65/65d9c9c6b9a87f295235713d.webp" alt="Members posing with prizes" />
 <img src="https://img.sanjangboarder.com/posts/36/369989955dfecab176f3aa96.webp" alt="Angler holding prize rod" />
 </div>
 
@@ -240,7 +240,7 @@ After docking, we held our club event, "Beat SanjangBorder", distributing prizes
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/47/47ba9f3504e5dedfeb7723f9.webp" alt="Angler holding cooler box" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDZfNiAg/MDAxNzU5MzAyMDk5OTc6.OC9a_yTLzgqGLpjU8NVqOHg_jiIbkXqrJp_9DdtodNkg.oV5UHTr2fJVF_-9GS93--0ZO4-19FCH5DmA23a3mXTsg.JPEG/900%EF%BC%BF1759290691367.jpg?type=w800" alt="Angler holding accessories box" /> (Wait! raw is `MjAyNTEwMDFfNiAg` -> yes)
+<img src="https://img.sanjangboarder.com/posts/d3/d37f1ee1f96fe5df2104c619.webp" alt="Angler holding accessories box" /> (Wait! raw is `MjAyNTEwMDFfNiAg` -> yes)
 </div>
 
 ​

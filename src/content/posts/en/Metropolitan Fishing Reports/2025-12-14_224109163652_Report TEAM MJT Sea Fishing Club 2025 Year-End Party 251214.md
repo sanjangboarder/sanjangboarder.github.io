@@ -123,7 +123,7 @@ Congratulations to Hun-i and Free-i!
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/9f/9f4c441806dd10673dbb1710.webp" alt="Hun-i receiving prize" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfODkg/MDAxNzY1Njc5MDgyMTI5.kuRpQ81Wr6kQmwo6V3f7UM8amx7qFel77WgTBH2ja1Yg._tOD47YS4YAUNUSBYT2HLYvkYXoKD1GroKZnq-BXuAIg.JPEG/900%EF%BC%BF20251213%EF%BC%BF182641.jpg?type=w800" alt="Free-i receiving prize" /> (Wait! raw is `MDAxNzY1Njc5MDgyMTI1` -> yes, check stdout)
+<img src="https://img.sanjangboarder.com/posts/ec/ecc335885f67a123fb56eaaf.webp" alt="Free-i receiving prize" /> (Wait! raw is `MDAxNzY1Njc5MDgyMTI1` -> yes, check stdout)
 </div>
 
 ​
@@ -156,7 +156,7 @@ Congratulations to Guk-il and Handsome Potato!
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/74/74da7e05b50f8f5019893f41.webp" alt="Guk-il receiving prize" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMTRfNTUz/MDAxNzY1Njc5MDg2MDgz.D7HYg5AH5A7P2DsCja6EHsqx5m3jcRh2Nc8iXxwfUEsg.k6uSSLjdF7pGdZA8K2C0tW3VCWQGNhTG_EYdxZ2uvaAg.JPEG/900%EF%BC%BF20251213%EF%BC%BF183709.jpg?type=w800" alt="Handsome Potato receiving prize" /> (Wait! raw is `MDAxNzY1Njc5MDg2MDgz` -> yes, check stdout)
+<img src="https://img.sanjangboarder.com/posts/f4/f4b264026b682ef325b849b1.webp" alt="Handsome Potato receiving prize" /> (Wait! raw is `MDAxNzY1Njc5MDg2MDgz` -> yes, check stdout)
 </div>
 
 ​

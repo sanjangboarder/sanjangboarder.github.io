@@ -109,7 +109,7 @@ The condiments include minced garlic, chives (*jeongguji* in Gyeongsang dialect)
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/50/50987741f36843d8c38398da.webp" alt="Kimchi Dish" />
 <img src="https://img.sanjangboarder.com/posts/e8/e851c18944f1299577af047e.webp" alt="Radish Kimchi" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMjAx/MDAxNzc3ODc4NTcwOTUx.Xyar-4nwxt0gjh_EoM8RMeXmCsLdbWdE1_jA8sP5kKAg.ubTj_xwdx4ULsvXsE86w2dwbipT7Q8My4mNstsPTE5kg.JPEG/900_20260424_105959.jpg?type=w800" alt="Chives and Garlic" />
+<img src="https://img.sanjangboarder.com/posts/57/57c289b2ff33d1598336e3a0.webp" alt="Chives and Garlic" />
 </div>
 
 ​
@@ -182,7 +182,7 @@ While I prefer clear broths with thick cuts of meat to pair with garlic and ssam
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/86/8636cb8a2739469a49a137a0.webp" alt="Empty Bowl" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MDRfMTcw/MDAxNzc3ODc4NTcxODA4.cwyXG9A8VOmgN0PpExXe7ZPSEUpuPiRxbjrkng83T6cg.7YF-UKLhGCkGDhWgkqB5hR01-ENxva5gX9_mu0hxCtkg.JPEG/900_20260424_110320.jpg?type=w800" alt="Rice Mix" />
+<img src="https://img.sanjangboarder.com/posts/7e/7e56ba9c96487e7c139a3821.webp" alt="Rice Mix" />
 </div>
 
 ​

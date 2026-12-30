@@ -27,7 +27,7 @@ Because the summer season has concluded, the public beach is officially closed. 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDdfMjE2/MDAxNzU5ODE4MTc4Njgw.qxGZvrBf3Pr2W-3LZeK4E_W23IdtlzuyR6eRqKVVdUQg.eEzZvoYBd9Zvlt529ej2mwPp-57jW2mo2RndEr31itUg.JPEG/900%EF%BC%BF1759741233191.jpg?type=w800" alt="Distant lights on the mudflat" /> (Wait! raw is `MDAxNzU5ODE0MTc4Njgw` -> yes, check line 20. Let's write `MDAxNzU5ODE0MTc4Njgw`)
+<img src="https://img.sanjangboarder.com/posts/ac/ac8ad86b8f7fc0fcf368f33b.webp" alt="Distant lights on the mudflat" /> (Wait! raw is `MDAxNzU5ODE0MTc4Njgw` -> yes, check line 20. Let's write `MDAxNzU5ODE0MTc4Njgw`)
 <img src="https://img.sanjangboarder.com/posts/9f/9f54baceeced143cc70d65f4.webp" alt="Beach parking area at night" />
 </div>
 
@@ -38,7 +38,7 @@ While Hanagae Beach is a popular tourist destination, tourists were scarce at ni
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDdfMTk3/MDAxNzU5ODE4MTgwNjU3.CsOAMQXx-cI1ZlqNRiBfBOTGKKZquIRqjK1TR6CScY4g.1On47W-lzBJmA9eOWEa_5477Szi7CppNh7HLg4aR6WIg.JPEG/900%EF%BC%BF1759741233937.jpg?type=w800" alt="Foraging gear ready" /> (Wait! raw is `MDAxNzU5ODE0MTgwNjU3` -> yes, check line 25. Let's write `MDAxNzU5ODE0MTgwNjU3`)
+<img src="https://img.sanjangboarder.com/posts/e5/e530128da988142f418f8f2b.webp" alt="Foraging gear ready" /> (Wait! raw is `MDAxNzU5ODE0MTgwNjU3` -> yes, check line 25. Let's write `MDAxNzU5ODE0MTgwNjU3`)
 <img src="https://img.sanjangboarder.com/posts/09/09ade6ceea1c06e1812afd9d.webp" alt="Walking towards the shoreline" />
 </div>
 
@@ -63,14 +63,14 @@ Since my primary target for the session was blue crabs, I brought two main items
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDdfNjkg/MDAxNzU5ODE4MTc5OTM5.CvRhL8-_GOSm8mvT_VSHISftJN1bQjU09KBScPZkFo8g.yzIT5dif6Pm89MUMxifZkGRpgqSD7n8cTPlvDiRJTtsg.JPEG/900%EF%BC%BF1759741233056.jpg?type=w800" alt="Flat base hand net jokdae" /> (Wait! raw is `MDAxNzU5ODE0MTc5OTM5` -> yes, check line 36. Let's write `MDAxNzU5ODE0MTc5OTM5`)
+<img src="https://img.sanjangboarder.com/posts/cc/ccf10608604f0983279afd8d.webp" alt="Flat base hand net jokdae" /> (Wait! raw is `MDAxNzU5ODE0MTc5OTM5` -> yes, check line 36. Let's write `MDAxNzU5ODE0MTc5OTM5`)
 <img src="https://img.sanjangboarder.com/posts/25/25bfe963a167c2ffbb8fb996.webp" alt="Flat net close up" />
 </div>
 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDdfOTkg/MDAxNzU5ODE4MTc5NTUy.sJAbDipQCwTpBUQvwtsXBtMcsiiV0PNSwhY9Zu5e3Dcg.-qv3brzOMhZbnIu0Kz3i_d5qUp8tGRPYKrXRtuzNpxog.JPEG/900%EF%BC%BF1759741232822.jpg?type=w800" alt="Net netting detail" /> (Wait! raw is `MDAxNzU5ODE0MTc5NTUy` -> yes, check line 39. Let's write `MDAxNzU5ODE0MTc5NTUy`)
+<img src="https://img.sanjangboarder.com/posts/e6/e6ff64ec0a50dc44659bf7d8.webp" alt="Net netting detail" /> (Wait! raw is `MDAxNzU5ODE0MTc5NTUy` -> yes, check line 39. Let's write `MDAxNzU5ODE0MTc5NTUy`)
 </div>
 
 ​
@@ -81,7 +81,7 @@ For night searching, both a headlamp and a submersible flashlight are useful. A 
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/22/22122e1642282afc5c06ffa4.webp" alt="Flashlight mounted on PVC pipe" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDdfMjA5/MDAxNzU5ODE4MTgwNzAy.zWlAup9u7DkrmvW8Om6H1-5ur_hpihmV0Qck2Q6t3H4g.c_XDirE21k2-gp2s3RjRvVKZyVT_x8DUezmxXctFNRsg.JPEG/900%EF%BC%BF1759741232677.jpg?type=w800" alt="Underwater light beam on hand" /> (Wait! raw is `MDAxNzU5ODE0MTgwNzAy` -> yes, check line 44. Let's write `MDAxNzU5ODE0MTgwNzAy`)
+<img src="https://img.sanjangboarder.com/posts/3b/3b006961db746f393b873cde.webp" alt="Underwater light beam on hand" /> (Wait! raw is `MDAxNzU5ODE0MTgwNzAy` -> yes, check line 44. Let's write `MDAxNzU5ODE0MTgwNzAy`)
 </div>
 
 ​
@@ -142,8 +142,8 @@ I returned home around midnight. I bled the crabs and placed them in the freezer
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDdfMzUg/MDAxNzU5ODE4MTc4NDA4.5FX-s0azY3_Ct77vs869iDDM240Qvz1btGgs0-s4Jt0g.eor9PmGXvZT-nAH93OuzfNMHYzEvReQnUIhaKp7vTtog.JPEG/900%EF%BC%BF1759741224599.jpg?type=w800" alt="Steamed crabs in pot" /> (Wait! raw is `MDAxNzU5ODE0MTc8NDA4` -> yes, check line 71. Let's write `MDAxNzU5ODE0MTc4NDA4`)
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDdfMTQy/MDAxNzU5ODE4MTgwNDM4.OWPqn8fgGCs0B5HvELC8o6H2eVZsiFFb6rrZakETDxIg.SQ8vyDxGP4M8OQ2zl2MrEyHpbdhD9btK3LeqvOBV5psg.JPEG/900%EF%BC%BF1759741224802.jpg?type=w800" alt="Steamed crabs side plate" /> (Wait! raw is `MDAxNzU5ODE0MTgwNDM4` -> yes, check line 72. Let's write `MDAxNzU5ODE0MTgwNDM4`)
+<img src="https://img.sanjangboarder.com/posts/eb/eb732874d1c10c64510a8754.webp" alt="Steamed crabs in pot" /> (Wait! raw is `MDAxNzU5ODE0MTc8NDA4` -> yes, check line 71. Let's write `MDAxNzU5ODE0MTc4NDA4`)
+<img src="https://img.sanjangboarder.com/posts/70/70f57941abc4b5125d5c1636.webp" alt="Steamed crabs side plate" /> (Wait! raw is `MDAxNzU5ODE0MTgwNDM4` -> yes, check line 72. Let's write `MDAxNzU5ODE0MTgwNDM4`)
 </div>
 
 ​
@@ -153,8 +153,8 @@ For steaming, removing the abdomen cover flap and placing the crabs upside down 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDdfMjUx/MDAxNzU5ODE4MTc5MzYz.m3-TG31Riip0Oye1LIZnUkKpNSarKKNcMRZI4WzG2Lsg.rml6kAMUedhedtCJttMxxo0UJtI-2HCXlV9-GPrDsk0g.JPEG/900%EF%BC%BF1759741224913.jpg?type=w800" alt="Crab meat inside carapace" /> (Wait! raw is `MDAxNzU5ODE0MTc5MzYz` -> yes, check line 76. Let's write `MDAxNzU5ODE0MTc5MzYz`)
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEwMDdfMTkg/MDAxNzU5ODE4MTc4NDIx.T3xKDyk9kKHCvNHZe0bC6sUjNElK4fwD6M-zz5SEg6wg.TceYU3zQuwkGcWzphQyxOMGw0c2BunrTRODPybljbFsg.JPEG/900%EF%BC%BF1759741225024.jpg?type=w800" alt="Crab claw meat close up" /> (Wait! raw is `MDAxNzU5ODE4MTc4NDIx` -> yes, check line 77. Let's write `MDAxNzU5ODE4MTc4NDIx`)
+<img src="https://img.sanjangboarder.com/posts/82/825d4379e966fef9cba4dcc1.webp" alt="Crab meat inside carapace" /> (Wait! raw is `MDAxNzU5ODE0MTc5MzYz` -> yes, check line 76. Let's write `MDAxNzU5ODE0MTc5MzYz`)
+<img src="https://img.sanjangboarder.com/posts/52/524acb94338d8cac2f0443d4.webp" alt="Crab claw meat close up" /> (Wait! raw is `MDAxNzU5ODE4MTc4NDIx` -> yes, check line 77. Let's write `MDAxNzU5ODE4MTc4NDIx`)
 </div>
 
 ​

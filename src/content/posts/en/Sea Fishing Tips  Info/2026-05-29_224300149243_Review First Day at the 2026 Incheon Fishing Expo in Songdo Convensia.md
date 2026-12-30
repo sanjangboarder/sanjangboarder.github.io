@@ -85,7 +85,7 @@ The booths below focus primarily on direct sales. You can browse through them qu
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/d5/d5d962f0cb95a7ceb7539be9.webp" />
 <img src="https://img.sanjangboarder.com/posts/3f/3ff57e492d1f94c4c1180a58.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjlfNjkg/MDAxNzgwMDMxMzA2Layout240.g3aF0XK_BqyYxWnay-hie9mQw7vu8ZCBl7CGhhiM4iIg.eNBvBm8_6Fmkzri4ArPCqWJOAQ82w0GgKKIB0oDUJY4g.JPEG/900_20260529_120616.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f5/f5cbcffa541e7cda1930455a.webp" />
 </div>
 
 Booths like *Fishing Showcase*, *With Fishing*, and *Fishing With* were similar. They featured standard products with no major new items on display.
@@ -94,7 +94,7 @@ Booths like *Fishing Showcase*, *With Fishing*, and *Fishing With* were similar.
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/2c/2c8a7a4d2c686d56ef398a0c.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjlfMTc2/MDAxNzgwMDMxMzA1DGIz.zsUVZlZx0Fldi5XtAYf29XrnohmmeAjDheddHU_bZJkg.wGOw5b6Ke9xo5WQT3U_aX47F-EVPVIHwBFvULPdYKn8g.JPEG/900_20260529_121401.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/97/97d38240e48a8448533be205.webp" />
 <img src="https://img.sanjangboarder.com/posts/ce/ce1b8d5695f328bf1d5559b2.webp" />
 </div>
 
@@ -130,7 +130,7 @@ At the far end of the hall, there were food booths and a few camping exhibitors.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjlfMTc2/MDAxNzgwMDMxMzA5MmIy.Fx2x9ALj83bGOmkPZBkC13qy6gWUNtTeh9LLwNqnN4Ig.Lk3_cEiQI3sSO0vLPfIygcG67W7mu4KQa20D1uvP3Jsg.JPEG/900_20260529_121904.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/48/48a59f888aa2f730f46728ff.webp" />
 <img src="https://img.sanjangboarder.com/posts/31/31b078918388526749e1239a.webp" />
 </div>
 
@@ -174,7 +174,7 @@ I also spotted a booth selling polarising glasses that fit over prescription spe
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjlfMjc0/MDAxNzgwMDMxMzAzNTc8.OhITW9raOKTGIVt7nAQE4FnxZtpfSw4OSFE7wdAW8dAg.Z5FDVRjiS7KhYfGEupeJbfZUZr9sySjWy1GluVXP9rsg.JPEG/900_20260529_123812.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/49/49f65bf3f6cdb69855eb688d.webp" />
 </div>
 
 Booths like *Fidia* (foraging gear), *Sonix* (scissors/forceps), and *Tok Tok Fishing* are familiar regular exhibitors selling discounted accessories.
@@ -182,8 +182,8 @@ Booths like *Fidia* (foraging gear), *Sonix* (scissors/forceps), and *Tok Tok Fi
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjlfMTg1/MDAxNzgwMDMxMzA4Mjg4.LiHcrW7kV4L28gqlUOyMZnlY_llsuKbOUcSHtkqhKEcg.yh38DAGL75XX64o1cnjmPFkACLukFxZ-acBNOls6jdMg.JPEG/900_20260529_124105.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjlfMjUg/MDAxNzgwMDMzNDM5QTY5.Ibx2t5hr-BNlBavmWD-rEUMTGhh0PYvUerwLvBXjCSkg.0knqJ41dcH9Slt-ONzSvjA1C_JuNi_EBTNtPprT_ahQg.JPEG/900_20260529_125034.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/88/88c81f6be38575910dbd5fe5.webp" />
+<img src="https://img.sanjangboarder.com/posts/56/567b9b6a8683f88db9121615.webp" />
 <img src="https://img.sanjangboarder.com/posts/81/818f8a2f8a7ad98245258f63.webp" />
 </div>
 
@@ -193,7 +193,7 @@ One product that stood out was the **Mazume Water-Cooled Ice Vest**. It utilizes
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/0e/0e8f9e8715894a645cd1bac0.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjlfMTcw/MDAxNzgwMDMzNDM4OTc8.MF6M_mgKWGtK0QhCZHsT6Ec_K-RIKomS3BHzwQAKTNQg.GROi-ERxUpAQYQswA0gcNRG4qU_zPQo3OAut8rLq5A8g.JPEG/900_20260529_124307.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c3/c3ddb394bc107ac2f7bd022c.webp" />
 </div>
 
 It features a clean design and looks highly effective for beating the summer heat. However, carrying both the battery and water tank will add notable weight, and the 157,000 KRW price tag made me hesitate. Still, checking online later showed it retails in the high 200,000 KRW range online, making this booth a great deal for interested buyers.
@@ -211,7 +211,7 @@ Next was **E-Tech**, a brand specializing in high-quality bait-wrapped egis.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjlfMTgx/MDAxNzgzMzMwOTE2ODAy.4v24CTzgI4cLfyF_rbwWo7UpNL_dOnBuUXFnfxZQ7XAg.6BXKe2ae-ww9MRANqgo34Bg-42UJuMWSm2egmh4G2iUg.JPEG/SE-efa7622e-7835-11f1-928d-4de8a42d09ec.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d8/d82f566e3234983a319816d0.webp" />
 <img src="https://img.sanjangboarder.com/posts/e7/e795a555816b10d72fe859b0.webp" />
 </div>
 
@@ -230,7 +230,7 @@ Lastly, **Big Hit Fishing** exhibited. They sold their Limited Size 2 models for
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA1MjlfMjkw/MDAxNzgwMDMxMzA2NU4.qHRHkDA6VUWOimF0854QLQhoR6LTMGZrq45y0uHf51Ag.8gD15CLzAQPnkRIcMVgb6bzFb6PL_HmaUTzsXJ-BaOQg.JPEG/900_20260529_125210.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/e5/e59181d6582a17c32b733458.webp" />
 <img src="https://img.sanjangboarder.com/posts/83/8341177a149b15642f716bdc.webp" />
 <img src="https://img.sanjangboarder.com/posts/ba/ba34551098e56cd926342f6b.webp" />
 </div>

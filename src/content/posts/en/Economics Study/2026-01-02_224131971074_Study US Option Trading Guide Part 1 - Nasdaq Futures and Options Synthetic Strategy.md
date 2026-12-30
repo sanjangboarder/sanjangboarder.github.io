@@ -5,7 +5,7 @@ category: "Economics Study"
 categoryNo: 55
 logNo: 224131971074
 source: "https://m.blog.naver.com/sanjangboarder/224131971074"
-thumbnail: "https://mblogthumb-phinf.pstatic.net/MjAyNTEyMDJfODcg/MDAxNzY3MzUwNDY1MDA0.NgYBxZSEO91bECg1-dKbb3sugXCreal13n392XvM0kog.yk6Avlzl_8SOSkxTO3gUD6_sjhOI754zwqP4Dl0SyjUg.PNG/image.png"
+thumbnail: "https://img.sanjangboarder.com/posts/29/296f1ee8198866bef2d83560.webp"
 description: "Hello, this is SanjangBorder. Today, I share the first part of our US investment study series, outlining a synthetic hedging strategy combining Nasdaq futures and options."
 lang: "en"
 ---
@@ -44,7 +44,7 @@ This initial post covers the NASDAQ futures and options markets.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMDJfMTE5/MDAxNzY3MzUwNDI4NTM4.WqlxFuBK0bE4S17C77fIoIk7_jORVcoGITzXrBaEiwAg.2xbJRfmXBNbe-3E7pclDPjuapJJHKyh3mQU3KYUrjHog.PNG/image.png?type=w800" alt="Synthetic strategy guide diagram" />
+<img src="https://img.sanjangboarder.com/posts/9a/9a02720286c63ab0b128aaa3.webp" alt="Synthetic strategy guide diagram" />
 </div>
 
 ​
@@ -66,7 +66,7 @@ Rather than simple diversification, this approach uses financial engineering con
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMDJfMzYg/MDAxNzY3MzUwNDM4NjAx.v71vLMXwFxXWWAMoTtepuxapvCE9xhWzTek0TaznvxUg.OhWQzN3zGh42Mmhi352hrFTOzrUdL9tLOeQShWFqRdwg.PNG/image.png?type=w800" alt="Market indicators analysis" />
+<img src="https://img.sanjangboarder.com/posts/2c/2cbaf49ac98a36dbbb535c8b.webp" alt="Market indicators analysis" />
 </div>
 
 ​
@@ -97,8 +97,8 @@ The foundational configuration combines a **"Long Futures"** position with a **"
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMDJfNTUg/MDAxNzY3MzUwNDU3NjQx.C4qvNIWsKROV__VymwRH1s3NPngC8cQQGAczaYvOpQog.l91ubOiWL_-ruRq_U4Lf-wev6k-oHfVRlegHVzAtEwYg.PNG/image.png?type=w800" alt="Protective put payoff curve" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMDJfODcg/MDAxNzY3MzUwNDY1MDA0.NgYBxZSEO91bECg1-dKbb3sugXCreal13n392XvM0kog.yk6Avlzl_8SOSkxTO3gUD6_sjhOI754zwqP4Dl0SyjUg.PNG/image.png?type=w800" alt="Synthetic long call comparison" />
+<img src="https://img.sanjangboarder.com/posts/83/8339848760fc7f53f4a8b339.webp" alt="Protective put payoff curve" />
+<img src="https://img.sanjangboarder.com/posts/29/296f1ee8198866bef2d83560.webp" alt="Synthetic long call comparison" />
 </div>
 
 ​
@@ -155,7 +155,7 @@ Managing a professional hedge requires tracking the Greeks derived from the Blac
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMDJfMTAy/MDAxNzY3MzUwNDc2NjA4.x8UBs4IGDmcScXaWIW5g-Htr355yRyThz_SBTXZQQkQg.ttjBXc_vBTfRS1UeEdlpB51xduVhIYRm1YH4A3U8R6Mg.PNG/image.png?type=w800" alt="Greeks acceleration diagram" />
+<img src="https://img.sanjangboarder.com/posts/af/aff7f1f7914c44fcf296c939.webp" alt="Greeks acceleration diagram" />
 </div>
 
 ​
@@ -180,7 +180,7 @@ Rather than maintaining static ratios, allocations are adjusted dynamically base
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMDJfMjIx/MDAxNzY3MzUwNDg3NzA1.x9OsZNwThn1ER1CWN89kkq5m_qhjd7bJzFsLARaWNZ0g.hrjLcGkgtkx-L63KkdxIScwfynLnGSsprXBbPaLBxPsg.PNG/image.png?type=w800" alt="Dynamic hedging wave analysis" />
+<img src="https://img.sanjangboarder.com/posts/f3/f3e764214c2f7e51056a2a6a.webp" alt="Dynamic hedging wave analysis" />
 </div>
 
 ​
@@ -199,7 +199,7 @@ Rather than maintaining static ratios, allocations are adjusted dynamically base
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTEyMDJf\u0036\u0039/MDAxNzY3MzUwNTAxODA3LjJNbTFUckxvVnRLVVVGUkdwTDh6NHNyWXJuWTFDelR3OHgtNHZuSHluMVFnLjRmMnFiaTFuMFNGYjJIMlI5SHJVdk9hVV9VbTFyczE3eVFvUzJnM0VnLlBORw==/image.png?type=w800" alt="Option time decay curve" /> (Wait! raw is `MjAyNTEyMDJfNjkg/...` -> yes)
+<img src="https://img.sanjangboarder.com/posts/8d/8da1f158b86197b8bd028c6d.webp\u0036\u0039/MDAxNzY3MzUwNTAxODA3LjJNbTFUckxvVnRLVVVGUkdwTDh6NHNyWXJuWTFDelR3OHgtNHZuSHluMVFnLjRmMnFiaTFuMFNGYjJIMlI5SHJVdk9hVV9VbTFyczE3eVFvUzJnM0VnLlBORw==/image.png?type=w800" alt="Option time decay curve" /> (Wait! raw is `MjAyNTEyMDJfNjkg/...` -> yes)
 </div>
 
 ​

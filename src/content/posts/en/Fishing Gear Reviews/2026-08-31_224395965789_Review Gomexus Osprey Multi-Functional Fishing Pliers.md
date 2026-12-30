@@ -41,10 +41,10 @@ A **one-touch lock switch** is positioned right under the thumb rest, allowing e
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MzFfMTA4/MDAxNzg8MTQ5MjkwMTM1.KY2O5oxxeE7a0UKe6JZgHnJMs17ALGysvYfUJHBDNYcg.ui-Q09X_QJ7NG8iGrh6XUitAQIIXCaLTkYM4Db1lMuEg.JPEG/SE-46424586-a28e-11f1-861f-2532db0c0b42.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MjhfODgg/MDAxNzg3ODg6NzQ0OTMw.0wWTXI4C-Ze9gKVGb6TRGVy1iSMwzjhfiF8e_POYQmgg.NnSJA2O09-CjgbHKsX_oiULRhd-uOyr8vgy2RKOyZIkg.JPEG/900_20260825_203520.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMjY4/MDAxNzg7ODg2NzQwNzQw._uDB2FKQdawUqM_I8bSWeWFvIxcvaVeYswvQW8LXrd8g.JPEG/900_20260825_203526.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA4MzBfMTg5/MDAxNzg4MDkxNTY6OTQy.z_U79sDDD9TrjAN2cgkVTgbNjguSwPI1TdNw5dtyHWQg.esR8QeyqvYuhEFJt78hXL80LpQZXMKFRxGYDtptC4hMg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/e7/e7aeb2f0655d0f32ad3c6968.webp" />
+<img src="https://img.sanjangboarder.com/posts/ea/eaf5420d5e67093b98579708.webp" />
+<img src="https://img.sanjangboarder.com/posts/76/7662d3a8f796d904b7c3a544.webp" />
+<img src="https://img.sanjangboarder.com/posts/4d/4dde6a96d4442e921944d496.webp" />
 </div>
 
 ​
@@ -54,8 +54,8 @@ The tip jaw is designed for split ring removal ranging from **#1 up to #5 split 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfNzAg/MDAxNzg7ODg2NzQyNjk3.EEuphFlUeM6LbVYJsQhh8OjrpRiTQUWhGMxOVlEOa-Ag.EoVeBEeK3YBXN55XAVKI-J5h3lRbKOCEoPzTHomDWmQg.JPEG/900_20260825_203538.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMTI2/MDAxNzg7ODg2NzQyNjk2.HgXX3ox5CXha10VFqAVYSHNaXOb8eOVgQpoBRldF-xcg.2UiNXHFguwwFX8mxMHhIkUV1LGD_kCeItybP0F91BS4g.JPEG/900_20260825_203543.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/43/4302b627e0faa2c5f0ed6fa0.webp" />
+<img src="https://img.sanjangboarder.com/posts/c9/c942c60915672037d2893d7a.webp" />
 </div>
 
 ​
@@ -65,8 +65,8 @@ Ergonomics feel smooth and natural in hand whether gripping tightly or holding l
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMjEz/MDAxNzg7ODg2NzQxNjYy.W7xWwdh3Oikg6QwStlR8z5R0zMW4aRbM3SVomBGnJBMg.XkMiPn29euffXo3-HyrLaJgWFZ7_k8OzpMtrZ8ya_Wkg.JPEG/900_20260825_203558.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMjA3/MDAxNzg7ODg2NzQyMDU3.PlQrsfjkUUapESN-z8blm15AWqKU3CHt1aRN0lO9KqAg.OX1dlSgfdbTtdlLj-UZ7QSVCf7MmIdUAPxXM9b-jsUQg.JPEG/900_20260825_203559.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/6e/6e6bca70ddda9816fd66a866.webp" />
+<img src="https://img.sanjangboarder.com/posts/23/23c6de3ef4007baed63952af.webp" />
 </div>
 
 ---
@@ -80,7 +80,7 @@ Remarkably, the package includes **replacement blade parts**. Since line cutters
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfMTY3/MDAxNzg4MDE0OTU3OTU3.EBn3PfgI-LYD4wiAdtI0pVRqP4zWpTOdjjz5lgquaHcg.ezSRKEC83LeTjyvMDG4b_qd7rZIpzIBuOcR5tYbox1cg.JPEG/SE-46494a6f-a28e-11f1-861f-0955417950da.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/22/22eee64f82c8e2677f2abba7.webp" />
 </div>
 
 ​
@@ -90,7 +90,7 @@ Swapping blades takes less than a minute using the L-wrench.
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MzFfMTIy/MDAxNzg4MTQ5OTczNjMw.YXOc2GhKSZlLgjXY0pLhdxPRI-93OaYjUWU-R4fbBTsg.gRE84bjcsJx-7piGJEtG1fSMXJV9ir192SdFKzxKHU0g.JPEG/SE-8c3f7586-716a-465c-97ca-29cc5aa9472b.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/bb/bba185a753ac8252c38e8a15.webp" />
 </div>
 
 ​
@@ -100,8 +100,8 @@ A loss-prevention coiled lanyard with a carabiner attaches via a bolted ring mou
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMTgy/MDAxNzg7ODg6NzQwNzE4.qNAsSshvRvab8oIEFvLSZ4YBwj_G3uq17SIJ0TDRlkcg.f_p0djHPW7TXb9CBfIFGW6euoMxv6P3KipubawtTQqQg.JPEG/900_20260825_204105.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfMjAw/MDAxNzg7ODg6NzQwMDA2.guQKohSmAujgP8xW-7uYgRUK9iBrCDrNCzFW_CSRvJIg.JsHYveR4_6SK6NZufM-lFdkzVZY9sku2YXDS4oUr4sEg.JPEG/900_20260825_204144.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/32/321608de8d172aa390dab633.webp" />
+<img src="https://img.sanjangboarder.com/posts/1c/1c0eb7cab2931781b6b923fb.webp" />
 </div>
 
 ​
@@ -111,15 +111,15 @@ It connects cleanly to the pliers without awkward angles.
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfOCAg/MDAxNzg7ODg6NzQ0MzUx.s_m2VbNMQOeYgbKYbGqQZHHwhpSDNRpsJx-8taD8tt4g.VfsFPWmfj2fxkoPiOT4CPTZ_Sv4nKov9Ix3cvTzE8mwg.JPEG/900_20260825_204245.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjlfNzQg/MDAxNzg8MDE1MDE0Mjc2.A68JF69-xXpkDjCGSHi-0Z_wvkeWjoMV3WwEtOML6MIg.pytnABZ97-KtitiFT42SxrFV_raUvoXzDoLd212Yrtsg.JPEG/SE-464d9035-a28e-11f1-861f-678ba18a5df3.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/50/50545cb20ab1d73c5c9b80a8.webp" />
+<img src="https://img.sanjangboarder.com/posts/56/5632600c81b7f49204733405.webp" />
 </div>
 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfODUg/MDAxNzg7ODg6NzQ0OTEz.TRDf5zQdb2KHUb8CBbyUGaJeIoPL4Cp4ArrPtdXXqmEg.juzbo0L_QHV1qX5MgTw6noUIdzlaBYnZFWmJonQ8r4wg.JPEG/900_20260825_204312.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MjhfNDAg/MDAxNzg7ODg6NzQ0MTMw.PYX3NPgFt6b2MiJtZh6jJEIhLGwW31OpClZ_UEqC3sIg.Z19_LzlUKEviHGAT9ZHbtx3MKF6DqQD4NsC2nbYi37Mg.JPEG/900_20260825_204310.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c7/c7589eb3c65a73d43bb1f228.webp" />
+<img src="https://img.sanjangboarder.com/posts/09/09cbf0a8e2e236efe9bdab74.webp" />
 </div>
 
 ---
@@ -133,8 +133,8 @@ Weighing roughly half the weight of a smartphone, it is lightweight and comforta
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MzFfMTEz/MDAxNzg4MTUwMTk0ODEy.OwIHCZ72AyPIxRDcQoxYCQcOqe9V9qv1q5apQUatVZAg.KopVUPOEC1mcYgyYo9roco2XH5FqpQ1dN23sLrZ_4BIg.JPEG/900_1788150187367.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MzFfNDIg/MDAxNzg8MTUwMTk1NjM0.aWl1Xp83bicHbfPFmdjZDbnyRSC1t80U4zLIO34mVXgg.4pzDIH3m-UJwATpVAgi64AYAAf6ym64mYH8aFzMYIdcg.JPEG/900_20260829_235151.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/0d/0d5a50768519586e276bc03c.webp" />
+<img src="https://img.sanjangboarder.com/posts/f6/f692209c6faf78ec4bef4695.webp" />
 </div>
 
 ​
@@ -144,8 +144,8 @@ Fitting it into my tackle bag holster pouch... it matches perfectly!
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MzFfMjEz/MDAxNzg8MTQ5ODY0NDY3.17IdidTjFLeN9v21-ykhuOHyZbQbRMD72qSSNBGVU1Qg.Z0xJNYDp2kzBHAUQiSs5wXaWu_UWsAQaRycZwsHr8wIg.JPEG/SE-464f16d8-a28e-11f1-861f-65328d42e387.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA8MzFfMTUx/MDAxNzg8MTQ5ODU1OTc3.fXq7IhD0VfL2ZFsYgd5GtBvkXurifMEk4I5RpyCjw6Mg.XnKpby0ejkEqtIyEPKXbSgSlOFYsM13r93fh0MFUNisg.JPEG/SE-464f8c09-a28e-11f1-861f-9de253ebef76.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/05/0523f06b114f087b860fd2a6.webp" />
+<img src="https://img.sanjangboarder.com/posts/45/45eb2baf8c4e3ccad948b5ac.webp" />
 </div>
 
 ​

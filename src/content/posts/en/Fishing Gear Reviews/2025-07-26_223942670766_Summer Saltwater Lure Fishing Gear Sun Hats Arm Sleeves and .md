@@ -23,8 +23,8 @@ Summer sea fishing under intense sunlight requires reliable UV protection gear. 
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA3MjZfMTEx/MDAxNzUzNTIzMTIzNDU6.a1b2c3d4e5.JPEG/900_20250725_140010.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA3MjZfMjIy/MDAxNzUzNTIzMTI0NTY3.f6g7h8i9j0.JPEG/900_20250725_141520.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/c0/c0361a4bfc2fb03e4fc0291a.webp" />
+<img src="https://img.sanjangboarder.com/posts/34/34ef4af435c23936a5070979.webp" />
 </div>
 
 ​
@@ -36,7 +36,7 @@ Summer sea fishing under intense sunlight requires reliable UV protection gear. 
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA3MjZfMzMz/MDAxNzUzNTIzMTI1Njc4.k1l2m3n4o5.JPEG/900_20250725_143000.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/eb/eb77fc96cdf02f0bd165b161.webp" />
 </div>
 
 ​

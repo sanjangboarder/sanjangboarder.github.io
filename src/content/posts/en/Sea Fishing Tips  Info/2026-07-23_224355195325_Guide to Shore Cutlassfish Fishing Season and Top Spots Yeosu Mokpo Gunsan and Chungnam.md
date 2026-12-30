@@ -74,7 +74,7 @@ Cutlassfish migration follows sea temperature currents, moving from the South Co
 
 <div class="image-grid">
 <img src="https://img.sanjangboarder.com/posts/86/86a101feaf1c574a2741d825.webp" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTlfMjc4/MDAxNzg0NDIwMTY4Njk1.I_i7MCWgUN7CMOCmUIEE-EQTMDxF5tlWwBB2w12MkM0g.oZVMsVEo2Njlj8Gclg_goySi8Kg23ozEWQnAR1GgdbQg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/6e/6e90ee9dbf4fc0250a479839.webp" />
 </div>
 
 ---
@@ -146,7 +146,7 @@ Cutlassfish spoil rapidly. Snip the spine behind the head with shears and pull t
 
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNjA3MTlfMTM5/MDAxNzg0MzczMjI1NjEx.JfBzMbr69VJlf5dWCcz1rhclseFZtL2jJ4g6fFWGLiIg.5zpZYIm1InOiLY5rLBdTInr0jzynZxP4Jwgj4JOHdMYg.PNG/image.png?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/d0/d0920588fcc5b4364e4371e2.webp" />
 </div>
 
 ---

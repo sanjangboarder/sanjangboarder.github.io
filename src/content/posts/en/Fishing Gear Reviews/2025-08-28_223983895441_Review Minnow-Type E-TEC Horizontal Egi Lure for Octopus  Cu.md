@@ -23,8 +23,8 @@ Today I am reviewing the **Minnow-Type E-TEC Horizontal Egi Lure**, designed for
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjhfNDQ0/MDAxNzU2Mzg5MTI2Nzg5.q1w2e3r4t5.JPEG/900_20250827_140010.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjhfNTU1/MDAxNzU6Mzg5MTI3ODkw.z9x8c7v6b5.JPEG/900_20250827_141520.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/2d/2d2942a6bdbe91377776fb02.webp" />
+<img src="https://img.sanjangboarder.com/posts/6c/6c4021dd121a7ff5b74407f4.webp" />
 </div>
 
 ​
@@ -34,7 +34,7 @@ Unlike traditional squid egi profiles, this lure features a streamlined minnow b
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA4MjhfNjY2/MDAxNzU6Mzg5MTI4OTAx.a1s2d3f4g5.JPEG/900_20250827_143000.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/f4/f4658fb372ed681f97bc2afa.webp" />
 </div>
 
 ​

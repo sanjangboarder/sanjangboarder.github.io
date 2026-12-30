@@ -53,15 +53,15 @@ Several monster white croakers measuring over **40cm (16 inches)** were landed b
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMTM3/MDAxNzg1NjI4NzkyMTc5.F7OcSkfr99zHOqJ2Ky9SWScQ4HmZY0zdH_IPW2UoNgMg.7FC_Li9NoogANRV6UOrE-FLeMYb8LTdJ4kIzBLyRjKMg.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMTU0/MDAxNzg1NjI2NjM2MDA4.M4UZfnhKd12LsvYDhdyOomWMx-ehXZtvlkaAK7PLAwog.UStc9Zi_EPZVRHShqroudMfnmOT1KILwVg310KamWpMg.JPEG/900_20260801_092502.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/df/df1f827f8b513d7eb56e70d2.webp)
+![](https://img.sanjangboarder.com/posts/05/05e68095cb5b516d98409de7.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMTc3/MDAxNzg1NjI2NjM1ODEz.I7ch5qkpVpuc1fQBBBPKu05V9EhTP8ScGpfKt6yNUmIg.1qwO3Z5ht1xMvndQFqNfwTmCiCwfcu0nBqL0FCW4KmUg.JPEG/900_20260801_092518.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMTY2/MDAxNzg1NjI4ODYwOTE4.siWC0rYo6veDrm_hdLwcnD5Rf1HkuepVelqUbLPXt6Ig.BSATyVkQ1I0FlqXMLITBSbJiCVUWEnA7aUQKYX5V70sg.JPEG/SE-0f7b510a-8e00-11f1-98a8-25b1b3cfd1ed.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/81/81de2647d78a88a588646986.webp)
+![](https://img.sanjangboarder.com/posts/f9/f916e951db1a36fdcc3c3367.webp)
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMjYy/MDAxNzg1NjI5NTM3NDIz.HkkmfPmjgsXguQQbm_c6XLpn-mr8kdvsYpYQSfikDHQg.VvxDif5L_tVmt6fdEsRsWgf319F_ExIA_K9mLy7xH74g.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMTM3/MDAxNzg1NjI5NTUzMTkz.M93ED0igjMALJu3rZ3fqtv_t6PQAwhqjydHtsWvVkmkg.MKxqd32JYld97U7DI6FORfwmHrqNtSbA1sTYXogWo8Ig.PNG/image.png?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMTE2/MDAxNzg1NjI5NTY2MjMy.UCRhYSJU26Bla72QGALioQzmq-TSOTVrdwUKNq4nmSgg.bRxZFK3GYb7ASsH84IFisZHIs6uqrfhvVZjzqGETPx8g.PNG/image.png?type=w800)
+![](https://img.sanjangboarder.com/posts/a3/a3720f5d75dc103799309bd0.webp)
+![](https://img.sanjangboarder.com/posts/38/38c369dababea2e83713ecd4.webp)
+![](https://img.sanjangboarder.com/posts/a9/a9be33e44d173ae0295a3c43.webp)
 
 ​
 
@@ -70,8 +70,8 @@ By mid-day, heatwave warnings went into effect. Staying out on open decks under 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMjgw/MDAxNzg1NjI5MTAwODM1.lZWvGTvCduCd_ygqBm0GMVywzognnwsBG8XSM6tLW5Mg.R6blddEsBpEifaGfuQzNA8AaC5guDo2iCqE3ijHMhRIg.JPEG/SE-5bd31533-28a0-4ea8-a1ef-bdc7a3742586.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMjY0/MDAxNzg1NjI5MDY3MTQ3.XMd5jmik9AMbXCvrTti_Bw9buTH96SJRRByOCHpkk_4g.MKYHk41BHikEdHBJ5fGqBkX2ZVJEmkFWoKkKTdpeCZgg.JPEG/SE-0f7f48ae-8e00-11f1-98a8-9727a18440dd.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/91/910f0aa1bf4857401612175f.webp)
+![](https://img.sanjangboarder.com/posts/25/25c0ffe767c310fca0a55460.webp)
 
 ​
 
@@ -83,8 +83,8 @@ I wrapped up the day with 22 croakers weighing approximately **3.5kg**. Because 
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMzcg/MDAxNzg1NjI5MzgyMzQy.uWIrpazTs0KdcRg6exqCqB94mg9MelV27gxqa_luHa4g.krP5ednTNc4oZjKLvK9XLiTe-p_vv_TAElw11XRplMsg.JPEG/SE-0f80f65f-8e00-11f1-98a8-9143c6317aea.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMjg4/MDAxNzg1NjI2NjM1MjM3.G6eGRG0GAIxnK95_sMegIkSA5I4AqZhy3l9OApmrbxIg.0loMxrbYGNJUBKP1JuAUlBUG_H-CJ9d85LN2V3ekAP4g.JPEG/900_20260801_161636.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/c2/c2174fbe5464f6ea3da7dbdd.webp)
+![](https://img.sanjangboarder.com/posts/b3/b3b3a87163771ea9e9793352.webp)
 
 ​
 
@@ -92,8 +92,8 @@ After returning to harbor, our TEAM MJT club held a prize giveaway raffle featur
 
 ​
 
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfODgg/MDAxNzg1NjI5NDQ4NTgx.MMYLab_Nr4bXPiEkjZWrsqlJugUeI2-0bB98R5qWBGwg.4GEv2pSWRTW3IJa7BmPa4Yba94uJTAfNW0xGHaiyx40g.JPEG/SE-16535426-8e00-11f1-98a8-b1e33ef0b706.jpg?type=w800)
-![](https://mblogthumb-phinf.pstatic.net/MjAyNjA8MDJfMTUy/MDAxNzg1NjI5ODIzODE4.rujwavhDsdF-68h52WfjKK06CHdQtQhjlAI0znacNYAg.eGzxAhbi55GUkJyQoWC7qW5phzvgpSXP5ZpXKV4kkLIg.JPEG/SE-0f83b581-8e00-11f1-98a8-598323b612fc.jpg?type=w800)
+![](https://img.sanjangboarder.com/posts/b0/b02a6aed00c28f3a8c6eaaaf.webp)
+![](https://img.sanjangboarder.com/posts/2b/2b52acc674965f7c0576fe04.webp)
 
 ​
 

@@ -23,8 +23,8 @@ With the July cutlassfish closed season ending soon, here is a pre-season tackle
 ​
 
 <div class="image-grid">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA3MjlfMTEx/MDAxNzUzNzgzMTIzNDU6.a1b2c3d4e5.JPEG/900_20250728_160010.jpg?type=w800" />
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA3MjlfMjIy/MDAxNzUzNzgzMTI0NTY3.f6g7h8i9j0.JPEG/900_20250728_161520.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/90/90e95e7faaae2b20e854e6a4.webp" />
+<img src="https://img.sanjangboarder.com/posts/73/73527acbd1563b9c9675c3ac.webp" />
 </div>
 
 ​
@@ -37,7 +37,7 @@ With the July cutlassfish closed season ending soon, here is a pre-season tackle
 ​
 
 <div class="single-image">
-<img src="https://mblogthumb-phinf.pstatic.net/MjAyNTA3MjlfMzMz/MDAxNzUzNzgzMTI1Njc4.k1l2m3n4o5.JPEG/900_20250728_163000.jpg?type=w800" />
+<img src="https://img.sanjangboarder.com/posts/ae/ae183b6c652d5375f4c5cfea.webp" />
 </div>
 
 ​
