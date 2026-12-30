@@ -78,17 +78,54 @@ jobs:
             exit 1
           fi
 
+      - name: Build & upload GitHub Pages redirect stub
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        run: |
+          rm -rf gh-pages-redirect
+          mkdir -p gh-pages-redirect
+          cp public/.nojekyll gh-pages-redirect/.nojekyll
+          cp public/googled0a0b8343b58f3c6.html gh-pages-redirect/googled0a0b8343b58f3c6.html
+          cp public/BingSiteAuth.xml gh-pages-redirect/BingSiteAuth.xml
+          cat <<'EOF' > gh-pages-redirect/robots.txt
+          User-agent: *
+          Allow: /
+          EOF
+          cat <<'EOF' > gh-pages-redirect/index.html
+          <!DOCTYPE html>
+          <html lang="ko">
+          <head>
+            <meta charset="utf-8" />
+            <meta name="robots" content="noindex, nofollow" />
+            <title>Moved to sanjangboarder.com</title>
+            <link rel="canonical" href="https://sanjangboarder.com/" />
+            <script>
+              (function () {
+                var target = "https://sanjangboarder.com" + window.location.pathname + window.location.search + window.location.hash;
+                window.location.replace(target);
+              })();
+            </script>
+            <noscript>
+              <meta http-equiv="refresh" content="0; url=https://sanjangboarder.com/" />
+            </noscript>
+          </head>
+          <body>
+            <p>This site has permanently moved to <a href="https://sanjangboarder.com/">https://sanjangboarder.com/</a>.</p>
+          </body>
+          </html>
+          EOF
+          cp gh-pages-redirect/index.html gh-pages-redirect/404.html
+
       - name: Upload Pages artifact
         if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         uses: actions/upload-pages-artifact@v5
         with:
-          path: ./dist
+          path: ./gh-pages-redirect
 
   # ────────────────────────────────────────────
-  # JOB 2: GitHub Pages 배포 (main push / 수동 실행 전용)
+  # JOB 2: GitHub Pages 리다이렉트 스텁 배포 (sanjangboarder.com은 Cloudflare Pages에서 서빙)
   # ────────────────────────────────────────────
   deploy:
-    name: Deploy to GitHub Pages
+    name: Deploy Redirect Stub to GitHub Pages
     needs: build
     if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
@@ -156,7 +193,56 @@ jobs:
             done
 
             if [ "$ALL_OK" -eq 1 ]; then
-              echo "✅ All post-deploy smoke tests passed!"
+              echo "✅ All primary site smoke tests passed!"
+              break
+            fi
+
+            if [ "$attempt" -lt 8 ]; then
+              echo "Waiting 10s before retry..."
+              sleep 10
+            fi
+          done
+
+          if [ "$ALL_OK" -ne 1 ]; then
+            echo "❌ Post-deploy verification failed after 8 attempts."
+            exit 1
+          fi
+
+      - name: Smoke test - Verify legacy github.io redirect stub
+        run: |
+          LEGACY_BASE="https://sanjangboarder.github.io"
+          for attempt in $(seq 1 8); do
+            echo "=== Legacy redirect stub check attempt $attempt/8 ==="
+            OK=1
+
+            BODY=$(curl -sS --max-time 20 -H "Cache-Control: no-cache" "${LEGACY_BASE}/" || true)
+            CODE=$(curl -sS -o /dev/null -w "%{http_code}" --max-time 20 -H "Cache-Control: no-cache" "${LEGACY_BASE}/" || echo "000")
+            if [ "$CODE" != "200" ]; then
+              echo "❌ ${LEGACY_BASE}/ returned HTTP $CODE"
+              OK=0
+            elif ! echo "$BODY" | grep -q "noindex"; then
+              echo "❌ ${LEGACY_BASE}/ missing noindex meta tag"
+              OK=0
+            elif ! echo "$BODY" | grep -q "sanjangboarder.com"; then
+              echo "❌ ${LEGACY_BASE}/ missing sanjangboarder.com redirect target"
+              OK=0
+            elif echo "$BODY" | grep -q "SANJANGBOARDER"; then
+              echo "❌ ${LEGACY_BASE}/ still serving full blog markup"
+              OK=0
+            else
+              echo "✅ ${LEGACY_BASE}/ serving noindex redirect stub"
+            fi
+
+            SM_CODE=$(curl -sS -o /dev/null -w "%{http_code}" --max-time 20 -H "Cache-Control: no-cache" "${LEGACY_BASE}/sitemap.xml" || echo "000")
+            if [ "$SM_CODE" != "404" ]; then
+              echo "❌ ${LEGACY_BASE}/sitemap.xml returned HTTP $SM_CODE (expected 404)"
+              OK=0
+            else
+              echo "✅ ${LEGACY_BASE}/sitemap.xml returned HTTP 404"
+            fi
+
+            if [ "$OK" -eq 1 ]; then
+              echo "✅ Legacy redirect stub verification passed!"
               exit 0
             fi
 
@@ -166,7 +252,7 @@ jobs:
             fi
           done
 
-          echo "❌ Post-deploy verification failed after 8 attempts."
+          echo "❌ Legacy redirect stub verification failed after 8 attempts."
           exit 1
 
       - name: Deployment summary
