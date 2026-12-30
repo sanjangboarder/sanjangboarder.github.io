@@ -198,10 +198,10 @@ h1, h2, h3, h4 {
   z-index: 100;
   background: var(--p-bg);
   border-right: 1px solid var(--p-border);
-  padding: 1.35rem 1rem 1.1rem;
+  padding: 1rem 0.95rem 0.85rem;
   display: flex;
   flex-direction: column;
-  gap: 0.85rem;
+  gap: 0.55rem;
   overflow: hidden;
 }
 
@@ -209,7 +209,7 @@ h1, h2, h3, h4 {
   flex-shrink: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.5rem;
 }
 
 .brand-row {
@@ -228,19 +228,21 @@ h1, h2, h3, h4 {
   color: var(--p-text);
 }
 
-.brand-badge {
-  width: 30px;
-  height: 30px;
-  border-radius: 8px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+.brand-logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  object-fit: cover;
   flex-shrink: 0;
-  background: var(--p-accent);
-  color: var(--p-accent-ink);
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
+  border: 1px solid var(--p-border);
+  background: var(--p-surface);
+  display: block;
+}
+
+.mobile-brand .brand-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
 }
 
 .brand-meta {
@@ -282,10 +284,10 @@ h1, h2, h3, h4 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.35rem;
-  padding: 0.44rem 0.65rem;
-  border-radius: 10px;
-  font-size: 0.74rem;
+  gap: 0.32rem;
+  padding: 0.38rem 0.55rem;
+  border-radius: 9px;
+  font-size: 0.72rem;
   font-weight: 600;
   border: 1px solid var(--p-border);
   background: var(--p-surface);
@@ -325,9 +327,9 @@ h1, h2, h3, h4 {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 0.3rem 0.5rem;
+  padding: 0.24rem 0.45rem;
   border-radius: 7px;
-  font-size: 0.76rem;
+  font-size: 0.73rem;
   font-weight: 600;
   color: var(--p-muted);
   text-decoration: none;
@@ -372,18 +374,20 @@ h1, h2, h3, h4 {
 .nav-section {
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.5rem;
 }
 
-/* Sidebar Feature Card (2027 Tide Calendar) */
+/* Sidebar Feature Card (Compact 2027 Tide Calendar Bar) */
 .sidebar-feature-card {
   margin: 0;
 }
 
 .feature-card-link {
-  display: block;
-  padding: 0.78rem 0.85rem;
-  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.52rem 0.72rem;
+  border-radius: 10px;
   background: var(--p-surface);
   border: 1px solid var(--p-border);
   border-left: 3px solid var(--p-accent);
@@ -398,29 +402,24 @@ h1, h2, h3, h4 {
   box-shadow: var(--p-shadow-sm);
 }
 
-.fc-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 0.35rem;
-}
-
 .fc-badge {
   font-family: var(--mono-font);
-  font-size: 0.64rem;
+  font-size: 0.58rem;
   font-weight: 700;
   letter-spacing: 0.04em;
-  padding: 0.16rem 0.45rem;
-  border-radius: 5px;
+  padding: 0.12rem 0.36rem;
+  border-radius: 4px;
   background: var(--p-accent-soft);
   border: 1px solid var(--p-accent-border);
   color: var(--p-accent);
+  flex-shrink: 0;
 }
 
 .fc-icon {
   color: var(--p-accent);
   display: inline-flex;
   align-items: center;
+  flex-shrink: 0;
 }
 
 .fc-icon svg {
@@ -429,18 +428,27 @@ h1, h2, h3, h4 {
 }
 
 .fc-title {
-  font-size: 0.86rem;
+  font-size: 0.82rem;
   font-weight: 700;
   color: var(--p-text);
-  margin-bottom: 0.15rem;
-}
-
-.fc-sub {
-  font-size: 0.73rem;
-  color: var(--p-muted);
+  flex: 1;
+  min-width: 0;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  margin: 0;
+}
+
+.fc-arrow {
+  font-size: 0.8rem;
+  color: var(--p-muted);
+  flex-shrink: 0;
+  transition: transform 0.14s ease, color 0.14s ease;
+}
+
+.feature-card-link:hover .fc-arrow {
+  color: var(--p-accent);
+  transform: translateX(2px);
 }
 
 /* Category Navigation */
@@ -535,45 +543,45 @@ h1, h2, h3, h4 {
 }
 
 .social-icon {
-  height: 32px;
+  height: 34px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 8px;
+  border-radius: 9px;
   background: var(--p-surface);
   border: 1px solid var(--p-border);
-  color: var(--p-secondary);
   text-decoration: none;
-  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+  transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
 }
 
 .social-icon svg {
-  width: 15px;
-  height: 15px;
+  width: 19px;
+  height: 19px;
+  display: block;
 }
 
 .social-icon:hover {
-  background: var(--p-surface-2);
+  transform: translateY(-1px);
   border-color: var(--p-border-hover);
-  color: var(--p-accent);
+  box-shadow: var(--p-shadow-sm);
 }
 
 /* Sidebar Footer */
 .sidebar-footer {
   flex-shrink: 0;
-  padding-top: 0.65rem;
+  padding-top: 0.55rem;
   border-top: 1px solid var(--p-border);
   display: flex;
   flex-direction: column;
-  gap: 0.55rem;
+  gap: 0.45rem;
 }
 
 .visitor-stats {
   display: flex;
   align-items: center;
   background: var(--p-surface);
-  padding: 0.55rem 0.75rem;
-  border-radius: 10px;
+  padding: 0.42rem 0.65rem;
+  border-radius: 9px;
   border: 1px solid var(--p-border);
 }
 
@@ -581,13 +589,13 @@ h1, h2, h3, h4 {
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 0.1rem;
+  gap: 0.08rem;
   min-width: 0;
 }
 
 .stat-label {
   font-family: var(--mono-font);
-  font-size: 0.6rem;
+  font-size: 0.58rem;
   font-weight: 600;
   color: var(--p-muted);
   letter-spacing: 0.05em;
@@ -597,34 +605,32 @@ h1, h2, h3, h4 {
 .stat-value {
   font-family: var(--mono-font);
   font-variant-numeric: tabular-nums;
-  font-size: 0.88rem;
+  font-size: 0.82rem;
   font-weight: 700;
   color: var(--p-text);
 }
 
 .stat-sep {
   width: 1px;
-  height: 24px;
+  height: 20px;
   background: var(--p-border);
-  margin: 0 0.65rem;
+  margin: 0 0.6rem;
 }
 
 .footer-links {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.45rem 0.75rem;
-  padding: 0 0.25rem;
+  justify-content: center;
+  padding: 0.1rem 0.25rem 0;
 }
 
 .footer-link {
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--p-secondary);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--p-muted);
   text-decoration: none;
   transition: color 0.14s ease;
 }

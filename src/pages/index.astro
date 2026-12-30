@@ -30,32 +30,23 @@ const latestPosts = koPosts
 			</div>
 		</header>
 
-		<!-- 2027 Tide Calendar Feature Card -->
+		<!-- Compact 2027 Tide Calendar Bar -->
 		<section class="tide-feature-banner-wrap">
 			<a href="/tide-calendar/" class="tide-feature-banner">
 				<div class="tfb-left">
-					<div class="tfb-badge-row">
-						<span class="tfb-badge">2027 SERVICE</span>
-						<span class="tfb-pill mono">GOOGLE · APPLE CALENDAR SYNC</span>
+					<div class="tfb-head">
+						<svg class="tfb-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+						<span class="tfb-badge">2027</span>
+						<h2 class="tfb-title">서해 물때표 구글 캘린더</h2>
 					</div>
-					<h2 class="tfb-title">
-						<svg class="tfb-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-						<span>2027 서해 물때표 구글 캘린더</span>
-					</h2>
 					<p class="tfb-desc">
-						인천부터 목포까지 서해 9대 거점 <strong>어종 맞춤 출조 신호등</strong>과 <strong>해루질 황금 간조물때</strong>를 내 스마트폰 캘린더에 바로 구독하세요.
+						서해 9대 거점 어종별 출조 신호등 · 해루질 황금 간조물때 구글/애플 캘린더 무료 구독
 					</p>
-					<div class="tfb-tags">
-						<span class="tfb-tag"><span class="sig sig-green"></span>출조 신호등 4단계</span>
-						<span class="tfb-tag"><span class="sig sig-accent"></span>최저 간조 · 안전 퇴수</span>
-						<span class="tfb-tag">서해 9대 거점</span>
-						<span class="tfb-tag">100% 무료 구독</span>
-					</div>
 				</div>
 				<div class="tfb-right">
 					<span class="tfb-btn">
-						<span>물때 캘린더 보기</span>
-						<svg class="tfb-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+						<span>캘린더 보기</span>
+						<svg class="tfb-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
 					</span>
 				</div>
 			</a>
@@ -100,176 +91,124 @@ const latestPosts = koPosts
 </Layout>
 
 <style>
-	/* Nordic Hero Banner */
+	/* Compact Editorial Hero Banner */
 	.hero {
-		padding: 2.5rem 2.75rem;
+		padding: 1.35rem 1.8rem;
 		position: relative;
-		background: linear-gradient(105deg, rgba(19, 18, 16, 0.86) 0%, rgba(19, 18, 16, 0.56) 60%, rgba(15, 76, 92, 0.44) 100%), url('/images/hero-bg.png');
+		background: linear-gradient(95deg, rgba(16, 17, 18, 0.86) 0%, rgba(16, 17, 18, 0.58) 52%, rgba(15, 76, 92, 0.25) 100%), url('/images/hero-bg.webp');
 		background-size: cover;
 		background-position: center;
-		border-radius: 18px;
+		border-radius: 14px;
 		border: 1px solid var(--p-border);
 		overflow: hidden;
 	}
 
 	.hero-content {
-		max-width: 760px;
+		max-width: 680px;
 		text-align: left;
 	}
 
 	.hero-eyebrow {
 		display: inline-block;
-		padding: 0.28rem 0.72rem;
+		padding: 0.2rem 0.6rem;
 		background: rgba(245, 242, 235, 0.12);
-		border: 1px solid rgba(245, 242, 235, 0.24);
+		border: 1px solid rgba(245, 242, 235, 0.22);
 		border-radius: 999px;
-		font-size: 0.68rem;
+		font-size: 0.64rem;
 		font-weight: 600;
 		color: #F5F2EB;
 		letter-spacing: 0.08em;
-		margin-bottom: 0.9rem;
+		margin-bottom: 0.45rem;
 	}
 
 	.hero h1 {
-		font-size: clamp(1.65rem, 3.2vw, 2.35rem);
-		margin-bottom: 0.7rem;
-		line-height: 1.24;
+		font-size: clamp(1.3rem, 2.3vw, 1.72rem);
+		margin-bottom: 0.32rem;
+		line-height: 1.25;
 		color: #F5F2EB;
 		word-break: keep-all;
 	}
 
 	.hero-desc {
-		font-size: 1rem;
-		color: #D6D1C7;
-		line-height: 1.65;
-		max-width: 680px;
+		font-size: 0.88rem;
+		color: #DDD8CE;
+		line-height: 1.5;
+		max-width: 600px;
 		word-break: keep-all;
 	}
 
-	/* 2027 Tide Calendar Feature Card */
+	/* Compact 2027 Tide Calendar Bar */
 	.tide-feature-banner-wrap {
-		margin: 1.5rem 0 2.75rem;
+		margin: 0.85rem 0 1.65rem;
 	}
 
 	.tide-feature-banner {
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
-		gap: 2rem;
-		padding: 1.75rem 2rem;
-		border-radius: 16px;
+		gap: 1rem;
+		padding: 0.85rem 1.2rem;
+		border-radius: 12px;
 		text-decoration: none;
 		background: var(--p-surface);
 		border: 1px solid var(--p-border);
-		border-left: 4px solid var(--p-accent);
+		border-left: 3px solid var(--p-accent);
 		transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
 	}
 
 	.tide-feature-banner:hover {
-		transform: translateY(-2px);
+		transform: translateY(-1px);
 		border-color: var(--p-border-hover);
 		border-left-color: var(--p-accent);
-		box-shadow: var(--p-shadow-md);
+		box-shadow: var(--p-shadow-sm);
 	}
 
 	.tfb-left {
-		max-width: 680px;
 		min-width: 0;
+		flex: 1;
 	}
 
-	.tfb-badge-row {
+	.tfb-head {
 		display: flex;
-		gap: 0.45rem;
 		align-items: center;
-		margin-bottom: 0.75rem;
+		gap: 0.45rem;
 		flex-wrap: wrap;
 	}
 
-	.tfb-badge {
-		font-size: 0.7rem;
-		font-weight: 700;
-		padding: 0.22rem 0.62rem;
-		border-radius: 6px;
-		background: var(--p-accent-soft);
-		border: 1px solid var(--p-accent-border);
-		color: var(--p-accent);
-		letter-spacing: 0.04em;
-	}
-
-	.tfb-pill {
-		font-size: 0.68rem;
-		font-weight: 600;
-		padding: 0.22rem 0.6rem;
-		border-radius: 6px;
-		background: var(--p-surface-2);
-		border: 1px solid var(--p-border);
-		color: var(--p-secondary);
-		letter-spacing: 0.03em;
-	}
-
-	.tfb-title {
-		display: flex;
-		align-items: center;
-		gap: 0.55rem;
-		font-size: clamp(1.22rem, 2.4vw, 1.55rem);
-		font-weight: 700;
-		color: var(--p-text);
-		margin-bottom: 0.55rem;
-		line-height: 1.3;
-	}
-
 	.tfb-icon {
-		width: 22px;
-		height: 22px;
+		width: 17px;
+		height: 17px;
 		color: var(--p-accent);
 		flex-shrink: 0;
 	}
 
-	.tfb-desc {
-		font-size: 0.94rem;
-		color: var(--p-secondary);
-		line-height: 1.6;
-		margin-bottom: 1rem;
-		word-break: keep-all;
+	.tfb-badge {
+		font-family: var(--mono-font);
+		font-size: 0.64rem;
+		font-weight: 700;
+		padding: 0.14rem 0.44rem;
+		border-radius: 5px;
+		background: var(--p-accent-soft);
+		border: 1px solid var(--p-accent-border);
+		color: var(--p-accent);
+		letter-spacing: 0.04em;
+		flex-shrink: 0;
 	}
 
-	.tfb-desc strong {
+	.tfb-title {
+		font-size: clamp(0.96rem, 1.6vw, 1.08rem);
+		font-weight: 700;
 		color: var(--p-text);
-		font-weight: 600;
+		margin: 0;
+		line-height: 1.3;
 	}
 
-	.tfb-tags {
-		display: flex;
-		gap: 0.45rem;
-		flex-wrap: wrap;
-	}
-
-	.tfb-tag {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.35rem;
-		font-size: 0.75rem;
-		font-weight: 600;
-		padding: 0.24rem 0.6rem;
-		border-radius: 6px;
-		background: var(--p-surface-subtle);
-		border: 1px solid var(--p-border);
+	.tfb-desc {
+		font-size: 0.8rem;
 		color: var(--p-secondary);
-	}
-
-	.sig {
-		width: 7px;
-		height: 7px;
-		border-radius: 999px;
-		display: inline-block;
-	}
-
-	.sig-green {
-		background: #10b981;
-	}
-
-	.sig-accent {
-		background: var(--p-accent);
+		line-height: 1.45;
+		margin: 0.25rem 0 0;
+		word-break: keep-all;
 	}
 
 	.tfb-right {
@@ -279,13 +218,13 @@ const latestPosts = koPosts
 	.tfb-btn {
 		display: inline-flex;
 		align-items: center;
-		gap: 0.45rem;
-		padding: 0.8rem 1.35rem;
+		gap: 0.35rem;
+		padding: 0.52rem 0.95rem;
 		background: var(--p-accent);
 		color: var(--p-accent-ink);
-		font-size: 0.9rem;
+		font-size: 0.82rem;
 		font-weight: 600;
-		border-radius: 12px;
+		border-radius: 10px;
 		white-space: nowrap;
 		transition: opacity 0.15s ease;
 	}
@@ -295,8 +234,8 @@ const latestPosts = koPosts
 	}
 
 	.tfb-arrow {
-		width: 16px;
-		height: 16px;
+		width: 14px;
+		height: 14px;
 		transition: transform 0.15s ease;
 	}
 
@@ -409,13 +348,17 @@ const latestPosts = koPosts
 
 	@media (max-width: 768px) {
 		.hero {
-			padding: 1.75rem 1.35rem;
+			padding: 1.1rem 1.15rem;
 		}
 		.hero h1 {
-			font-size: clamp(1.35rem, 5.2vw, 1.8rem);
+			font-size: clamp(1.2rem, 4.8vw, 1.55rem);
 		}
 		.hero-desc {
-			font-size: 0.92rem;
+			font-size: 0.84rem;
+		}
+		.tide-feature-banner {
+			padding: 0.85rem 1rem;
+			gap: 0.75rem;
 		}
 	}
 

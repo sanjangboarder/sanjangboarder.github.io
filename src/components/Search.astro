@@ -63,6 +63,7 @@
 
   .search-wrapper {
     margin: 0;
+    position: relative;
   }
 
   .pagefind-ui .pagefind-ui__search-input {
@@ -70,9 +71,9 @@
     border: 1px solid var(--p-border) !important;
     color: var(--p-text) !important;
     font-weight: 500;
-    height: 38px !important;
-    font-size: 0.84rem !important;
-    border-radius: 10px !important;
+    height: 34px !important;
+    font-size: 0.8rem !important;
+    border-radius: 9px !important;
     transition: border-color 0.14s ease;
   }
 
@@ -94,13 +95,18 @@
   }
 
   .pagefind-ui .pagefind-ui__drawer {
+    position: absolute !important;
+    left: 0;
+    right: 0;
+    bottom: calc(100% + 8px);
+    z-index: 160;
     background: var(--p-surface) !important;
     border: 1px solid var(--p-border) !important;
     border-radius: 12px !important;
     box-shadow: var(--p-shadow-lg) !important;
     padding: 0.75rem !important;
-    margin-top: 0.5rem;
-    max-height: 55vh;
+    margin-top: 0 !important;
+    max-height: 52vh;
     overflow-y: auto;
     scrollbar-width: thin;
     scrollbar-color: var(--p-border-hover) transparent;
