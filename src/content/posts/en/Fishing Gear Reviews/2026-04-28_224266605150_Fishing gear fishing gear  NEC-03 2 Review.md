@@ -8,6 +8,7 @@ source: "https://m.blog.naver.com/sanjangboarder/224266605150"
 thumbnail: "https://img.sanjangboarder.com/posts/64/64db71d2ae75ccd2529d8147.webp"
 description: "Hello, this is SanjangBorder. boat fishing &#x27; &#x27; . , , . fishing gear , fishing gear . impression . fishing gear . fishing gear . fishing gear fishing g"
 lang: "en"
+noindex: true
 ---
 
 *This content is written based on product specifications and personal experience. However, a small commission may be received for sales generated through the product links.*

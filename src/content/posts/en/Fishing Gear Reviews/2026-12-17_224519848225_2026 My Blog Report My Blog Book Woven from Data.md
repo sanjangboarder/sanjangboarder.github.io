@@ -8,6 +8,7 @@ source: "https://m.blog.naver.com/sanjangboarder/224519848225"
 thumbnail: "https://img.sanjangboarder.com/posts/27/270903cefe6be2ed0ba08599.webp"
 description: "Checking out Naver's 2026 My Blog Report to wrap up the year, with plans to share more fishing stories and personal interests across new channels in 2027."
 lang: "en"
+noindex: true
 ---
 
 <div class="image-grid">

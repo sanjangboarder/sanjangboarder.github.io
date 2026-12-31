@@ -147,7 +147,7 @@ function rehypeNoReferrerImages() {
   };
 }
 
-function readHeadSnippet(filePath, maxBytes = 4096) {
+function readHeadSnippet(filePath, maxBytes = 16384) {
   const fd = fs.openSync(filePath, 'r');
   try {
     const buffer = Buffer.alloc(maxBytes);
@@ -169,12 +169,12 @@ export default defineConfig({
     sitemap({
       filter: (page) => {
         const decoded = decodeURIComponent(new URL(page).pathname);
-        if (decoded.startsWith('/posts/samples/')) {
+        if (decoded.startsWith('/posts/samples/') || decoded.toLowerCase().startsWith('/categories/sample/')) {
           return false;
         }
         const htmlPath = path.join(process.cwd(), 'dist', decoded.replace(/^\/+/, ''), 'index.html');
         if (fs.existsSync(htmlPath)) {
-          const head = readHeadSnippet(htmlPath, 4096);
+          const head = readHeadSnippet(htmlPath, 16384);
           if (/<meta\s+name=["']robots["']\s+content=["'][^"']*noindex/i.test(head)) {
             return false;
           }

@@ -11,9 +11,10 @@ interface Props {
 	image?: string;
 	type?: string;
 	noindex?: boolean;
+	pubDate?: Date;
 }
 
-const { title, description, lang = 'ko', image, type, noindex = false } = Astro.props;
+const { title, description, lang = 'ko', image, type, noindex = false, pubDate } = Astro.props;
 
 const isEn = lang === 'en';
 
@@ -143,6 +144,7 @@ const schemaJson = isArticle
       "headline": title,
       "description": finalDesc,
       "image": image ? [image] : [siteUrl + "/favicon.svg"],
+      ...(pubDate ? { datePublished: pubDate.toISOString(), dateModified: pubDate.toISOString() } : {}),
       "inLanguage": isEn ? "en-US" : "ko-KR",
       "mainEntityOfPage": {
         "@type": "WebPage",

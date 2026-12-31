@@ -3,10 +3,10 @@ import Layout from '../../layouts/Layout.astro';
 import PostCard from '../../components/PostCard.astro';
 import { getCollection } from 'astro:content';
 
-// Retrieve only English posts (latest 12, excluding Sample)
+// Retrieve only indexed English posts (latest 12, excluding Sample & noindex)
 const allPosts = await getCollection('posts');
 const enPosts = allPosts.filter(
-  post => post.data.category !== 'Sample' && post.data.lang === 'en'
+  post => post.data.category !== 'Sample' && post.data.lang === 'en' && !post.data.noindex
 );
 const enPostsCount = enPosts.length;
 const latestPosts = enPosts

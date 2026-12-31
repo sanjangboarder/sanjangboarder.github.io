@@ -42,7 +42,7 @@ if (!postDescription || postDescription.length < 30) {
 const { primary: ogImage } = resolvePostThumbnails(post.data.thumbnail, post.body);
 ---
 
-<Layout title={post.data.title} description={postDescription} image={ogImage || undefined} lang={post.data.lang || 'ko'} noindex={isNoIndex}>
+<Layout title={post.data.title} description={postDescription} image={ogImage || undefined} lang={post.data.lang || 'ko'} noindex={isNoIndex} pubDate={post.data.date}>
   <main class="post-container">
     <div class="article-topbar">
       <a href={isEn ? "/en/posts/" : "/posts/"} class="back-pill">

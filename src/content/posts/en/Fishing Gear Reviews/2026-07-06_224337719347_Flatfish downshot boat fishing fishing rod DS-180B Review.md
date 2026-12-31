@@ -8,6 +8,7 @@ source: "https://m.blog.naver.com/sanjangboarder/224337719347"
 thumbnail: "https://img.sanjangboarder.com/posts/a6/a642a9b88951ea3a16989c68.webp"
 description: "Hello, this is SanjangBorder. fishing gear 26 fishing rod ! ? red sea bream Taibarareel fishing rod Review , flatfish downshot boat fishing fishing rod . downsh"
 lang: "en"
+noindex: true
 ---
 
 *This content is written based on product specifications and personal experience. However, a small commission may be received for sales generated through the product links.*

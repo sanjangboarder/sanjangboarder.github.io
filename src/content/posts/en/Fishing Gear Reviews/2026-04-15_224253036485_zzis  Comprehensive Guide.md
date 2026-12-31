@@ -8,6 +8,7 @@ source: "https://m.blog.naver.com/sanjangboarder/224253036485"
 thumbnail: "https://img.sanjangboarder.com/posts/dc/dc6264542e53b977efcfd848.webp"
 description: "Hello, this is SanjangBorder. saltwater fishing , (zzis) Comprehensive Guide . Notebooklm . Zzis , RB Vertical . Review . . . fishing gear , ( ), ( ), ( ) . ZZI"
 lang: "en"
+noindex: true
 ---
 
 *This content is written based on product specifications and personal experience. However, a small commission may be received for sales generated through the product links.*

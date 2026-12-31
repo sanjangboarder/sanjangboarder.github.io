@@ -5,12 +5,14 @@ import PostCard from '../../components/PostCard.astro';
 
 export async function getStaticPaths() {
   const allPosts = await getCollection('posts');
+  const publicPosts = allPosts.filter((post) => post.data.category !== 'Sample');
   // 카테고리가 없는 경우 '미분류'로 처리
-  const uniqueCategories = [...new Set(allPosts.map((post) => post.data.category || '미분류'))];
+  const uniqueCategories = [...new Set(publicPosts.map((post) => post.data.category || '미분류'))];
 
   return uniqueCategories.map((category) => {
-    const filteredPosts = allPosts
+    const filteredPosts = publicPosts
       .filter((post) => (post.data.category || '미분류') === category)
+      .filter((post) => post.data.lang !== 'en' || !post.data.noindex)
       .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 
     return {
@@ -24,13 +26,14 @@ const { category } = Astro.params;
 const { posts } = Astro.props;
 const lang = posts[0]?.data.lang || 'ko';
 const isEn = lang === 'en';
+const hasIndexedPosts = posts.some((post) => !post.data.noindex);
 
 const categoryDescription = isEn
   ? `Explore all articles in ${category} on Sanjangboarder. Discover 26 years of boat fishing expertise, authentic gear reviews, field trip reports, and tech tips.`
   : `산장보더 블로그의 [${category}] 카테고리 포스트 목록입니다. 26년 선상낚시 조행기, 내돈내산 장비 솔직 리뷰, 시즌별 실전 테크닉 및 알짜 정보를 확인하시고 즐거운 낚시와 스마트 라이프를 경험해 보세요.`;
 ---
 
-<Layout title={`${category} - ${isEn ? 'Sanjangboarder' : '산장보더'}`} description={categoryDescription} lang={lang}>
+<Layout title={`${category} - ${isEn ? 'Sanjangboarder' : '산장보더'}`} description={categoryDescription} lang={lang} noindex={!hasIndexedPosts}>
   <main class="container">
     <header class="page-header">
       <div class="breadcrumb">

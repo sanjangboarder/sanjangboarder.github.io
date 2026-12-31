@@ -4,7 +4,7 @@ import Layout from '../../../layouts/Layout.astro';
 
 const allPosts = await getCollection('posts');
 const sortedPosts = allPosts
-  .filter(post => post.data.category !== 'Sample' && post.data.lang === 'en')
+  .filter(post => post.data.category !== 'Sample' && post.data.lang === 'en' && !post.data.noindex)
   .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 ---
 
