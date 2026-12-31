@@ -202,14 +202,14 @@ def main() -> int:
         Key="stats/daily_views.json",
         Body=payload_json.encode("utf-8"),
         ContentType="application/json; charset=utf-8",
-        CacheControl="public, max-age=300",
+        CacheControl="public, max-age=60, must-revalidate",
     )
     s3.put_object(
         Bucket=bucket,
         Key="stats/daily_views.js",
         Body=js_body.encode("utf-8"),
         ContentType="application/javascript; charset=utf-8",
-        CacheControl="public, max-age=300",
+        CacheControl="public, max-age=60, must-revalidate",
     )
 
     print(f"[{state['updated_at']}] Synced {DISPLAY_DAYS}-day daily views to R2: {[(x['label'], x['views']) for x in days_out]} (com_last_pv={com_last_pv})")

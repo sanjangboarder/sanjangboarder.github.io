@@ -253,9 +253,9 @@ const schemaJson = isArticle
 		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 		<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 
-		<!-- Visitor Counter Script (Vercount) & 7-Day Daily Views Feed -->
+		<!-- Visitor Counter Script (Vercount) & 14-Day Daily Views Feed -->
 		<script defer src="https://events.vercount.one/js"></script>
-		<script defer src="https://img.sanjangboarder.com/stats/daily_views.js"></script>
+		<script defer src="https://img.sanjangboarder.com/stats/daily_views.js?v=14d"></script>
 	</head>
 	<body>
 		<!-- Mobile Top Navigation Bar -->
@@ -614,6 +614,17 @@ const schemaJson = isArticle
 				grid.setAttribute('class', 'dc-gridline');
 				svg.appendChild(grid);
 
+				if (pts.length >= 10) {
+					var weekX = Number(((pts[Math.floor((pts.length - 1) / 2)].x + pts[Math.ceil((pts.length - 1) / 2)].x) / 2).toFixed(1));
+					var weekLine = document.createElementNS(ns, 'line');
+					weekLine.setAttribute('x1', String(weekX));
+					weekLine.setAttribute('x2', String(weekX));
+					weekLine.setAttribute('y1', String(TOP_Y - 2));
+					weekLine.setAttribute('y2', String(BOT_Y));
+					weekLine.setAttribute('class', 'dc-weekline');
+					svg.appendChild(weekLine);
+				}
+
 				var area = document.createElementNS(ns, 'path');
 				area.setAttribute('d', areaD);
 				area.setAttribute('class', 'dc-area');
@@ -667,8 +678,10 @@ const schemaJson = isArticle
 
 				if (axisEl && pts.length >= 2) {
 					axisEl.innerHTML = '';
-					var midIdx = Math.floor((pts.length - 1) / 2);
-					[0, midIdx, pts.length - 1].forEach(function(idx) {
+					var tickIdxs = pts.length >= 10
+						? [0, Math.round((pts.length - 1) / 3), Math.round(((pts.length - 1) * 2) / 3), pts.length - 1]
+						: [0, Math.floor((pts.length - 1) / 2), pts.length - 1];
+					tickIdxs.forEach(function(idx) {
 						var span = document.createElement('span');
 						span.textContent = pts[idx].label;
 						axisEl.appendChild(span);
