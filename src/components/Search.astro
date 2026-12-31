@@ -1,162 +1,510 @@
-<div id="search" class="search-wrapper"></div>
+---
+interface Props {
+	lang?: 'ko' | 'en';
+}
+
+const { lang = 'ko' } = Astro.props;
+const isEn = lang === 'en';
+---
+
+<form id="sj-search-form" class="sj-search-box" role="search" onsubmit="return false;">
+	<button
+		type="submit"
+		class="sj-search-icon-btn"
+		aria-label={isEn ? "Search posts" : "포스팅 검색"}
+		title={isEn ? "Search" : "검색"}
+	>
+		<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+			<circle cx="11" cy="11" r="7"></circle>
+			<path d="m20 20-3.5-3.5"></path>
+		</svg>
+	</button>
+	<input
+		type="search"
+		id="sj-search-input"
+		class="sj-search-input"
+		placeholder={isEn ? "Search posts..." : "포스팅 검색..."}
+		aria-label={isEn ? "Search posts" : "포스팅 검색"}
+		autocomplete="off"
+		spellcheck="false"
+	/>
+	<button
+		type="button"
+		id="sj-search-clear"
+		class="sj-search-clear"
+		hidden
+		aria-label={isEn ? "Clear search" : "검색어 지우기"}
+		title={isEn ? "Clear" : "지우기"}
+	>
+		<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+			<path d="M18 6 6 18"></path>
+			<path d="m6 6 12 12"></path>
+		</svg>
+	</button>
+</form>
 
 <script is:inline>
-  window.addEventListener('DOMContentLoaded', function() {
-    if (typeof PagefindUI === 'undefined') return;
-    var lang = document.documentElement.lang || 'ko';
-    var isEn = lang === 'en';
+	(function() {
+		var form = document.getElementById('sj-search-form');
+		var input = document.getElementById('sj-search-input');
+		var clearBtn = document.getElementById('sj-search-clear');
+		var pageContent = document.getElementById('sj-page-content');
+		var view = document.getElementById('sj-search-results-view');
+		var heading = document.getElementById('sj-sr-heading');
+		var meta = document.getElementById('sj-sr-meta');
+		var list = document.getElementById('sj-sr-list');
+		var moreWrap = document.getElementById('sj-sr-more-wrap');
+		var moreBtn = document.getElementById('sj-sr-more');
+		var closeBtn = document.getElementById('sj-sr-close');
 
-    new PagefindUI({
-      element: "#search",
-      showSubResults: true,
-      translations: isEn ? {
-        placeholder: "Search posts...",
-        clear_search: "Clear",
-        load_more: "Load more",
-        search_label: "Search",
-        filters_label: "Filters",
-        zero_results: "No results found.",
-        many_results: "Search results",
-        one_result: "1 result found",
-        total_zero_results: "No results",
-        total_one_result: "1 result",
-        total_many_results: "[COUNT] results",
-        alt_search: "Showing alternative results.",
-        search_suggestion: "Try a different search term.",
-        searching: "Searching..."
-      } : {
-        placeholder: "포스팅 검색...",
-        clear_search: "지우기",
-        load_more: "더보기",
-        search_label: "검색",
-        filters_label: "필터",
-        zero_results: "검색 결과가 없습니다.",
-        many_results: "검색 결과",
-        one_result: "검색 결과 1건",
-        total_zero_results: "결과 없음",
-        total_one_result: "결과 1건",
-        total_many_results: "[COUNT]건의 결과",
-        alt_search: "대체 검색어로 결과를 보여드립니다.",
-        search_suggestion: "다른 검색어를 시도해 보세요.",
-        searching: "검색 중..."
-      }
-    });
-  });
+		if (!form || !input || !clearBtn || !pageContent || !view || !heading || !meta || !list || !moreWrap || !moreBtn || !closeBtn) {
+			return;
+		}
+
+		var isEn = document.documentElement.lang === 'en';
+		var BATCH_SIZE = 15;
+		var pfInstance = null;
+		var pfPromise = null;
+		var debounceTimer = null;
+		var reqSeq = 0;
+		var currentResults = [];
+		var renderedCount = 0;
+		var lastQuery = '';
+
+		function loadPagefind() {
+			if (pfInstance) return Promise.resolve(pfInstance);
+			if (pfPromise) return pfPromise;
+			var pfPath = '/pagefind/pagefind.js';
+			pfPromise = import(pfPath).then(function(mod) {
+				pfInstance = mod;
+				if (typeof mod.init === 'function') {
+					return mod.init().then(function() { return mod; });
+				}
+				return mod;
+			}).catch(function(err) {
+				pfPromise = null;
+				throw err;
+			});
+			return pfPromise;
+		}
+
+		function normalizeThumb(raw) {
+			var u = String(raw || '').trim();
+			if (!u) return '';
+			var lower = u.toLowerCase();
+			if (lower === 'none' || lower === 'null' || lower === 'undefined') return '';
+			if (u.indexOf('blogthumb.pstatic.net') !== -1) {
+				var rep = u.replace('blogthumb.pstatic.net', 'mblogthumb-phinf.pstatic.net');
+				if (/[?&]type=[^&]*/.test(rep)) {
+					return rep.replace(/([?&])type=[^&]*/, '$1type=w800');
+				}
+				return rep + (rep.indexOf('?') !== -1 ? '&' : '?') + 'type=w800';
+			}
+			if (u.indexOf('mblogthumb-phinf.pstatic.net') !== -1 && u.indexOf('?') === -1) {
+				return u + '?type=w800';
+			}
+			return u;
+		}
+
+		function cleanTitle(raw) {
+			var t = String(raw || '').trim();
+			return t.replace(/\s*\|\s*(산장보더|Sanjangboarder)\s*$/i, '').trim() || t;
+		}
+
+		function decodePath(rawUrl) {
+			try {
+				return decodeURIComponent(String(rawUrl || ''));
+			} catch (e) {
+				return String(rawUrl || '');
+			}
+		}
+
+		function closeMobileDrawer() {
+			var sidebar = document.getElementById('sj-sidebar');
+			var backdrop = document.getElementById('sj-sidebar-backdrop');
+			var openBtn = document.getElementById('sj-mobile-menu-btn');
+			if (sidebar) sidebar.classList.remove('open');
+			if (backdrop) backdrop.classList.remove('open');
+			if (openBtn) openBtn.setAttribute('aria-expanded', 'false');
+		}
+
+		function showSearchView() {
+			if (view.hidden) {
+				pageContent.hidden = true;
+				view.hidden = false;
+				window.scrollTo({ top: 0, behavior: 'instant' });
+			}
+		}
+
+		function closeSearchView(clearInput) {
+			if (debounceTimer) {
+				clearTimeout(debounceTimer);
+				debounceTimer = null;
+			}
+			reqSeq += 1;
+			currentResults = [];
+			renderedCount = 0;
+			lastQuery = '';
+			if (clearInput) {
+				input.value = '';
+			}
+			clearBtn.hidden = !input.value.trim();
+			view.hidden = true;
+			pageContent.hidden = false;
+			moreWrap.hidden = true;
+			list.innerHTML = '';
+		}
+
+		function renderEmpty(query) {
+			list.innerHTML = '';
+			moreWrap.hidden = true;
+			meta.textContent = isEn ? '0 matching posts' : '검색 결과 0건';
+
+			var box = document.createElement('div');
+			box.className = 'sr-empty';
+
+			var iconWrap = document.createElement('div');
+			iconWrap.className = 'sr-empty-icon';
+			iconWrap.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>';
+
+			var msg = document.createElement('h2');
+			msg.className = 'sr-empty-title';
+			msg.textContent = isEn
+				? 'No posts matched \u201c' + query + '\u201d.'
+				: '\u2018' + query + '\u2019에 대한 검색 결과가 없습니다.';
+
+			var tip = document.createElement('p');
+			tip.className = 'sr-empty-desc';
+			tip.textContent = isEn
+				? 'Try a different keyword or a shorter search term.'
+				: '다른 키워드나 더 짧은 검색어로 다시 시도해 보세요.';
+
+			var back = document.createElement('button');
+			back.type = 'button';
+			back.className = 'sr-empty-btn';
+			back.textContent = isEn ? 'Return to Page' : '원래 화면으로 돌아가기';
+			back.addEventListener('click', function() {
+				closeSearchView(true);
+			});
+
+			box.appendChild(iconWrap);
+			box.appendChild(msg);
+			box.appendChild(tip);
+			box.appendChild(back);
+			list.appendChild(box);
+		}
+
+		function renderError() {
+			list.innerHTML = '';
+			moreWrap.hidden = true;
+			meta.textContent = isEn ? 'Search unavailable' : '검색 오류';
+
+			var box = document.createElement('div');
+			box.className = 'sr-empty';
+
+			var msg = document.createElement('h2');
+			msg.className = 'sr-empty-title';
+			msg.textContent = isEn
+				? 'Unable to load the search index right now.'
+				: '검색 인덱스를 불러오지 못했습니다.';
+
+			var tip = document.createElement('p');
+			tip.className = 'sr-empty-desc';
+			tip.textContent = isEn
+				? 'Please refresh the page and try again.'
+				: '잠시 후 다시 시도하거나 페이지를 새로고침해 주세요.';
+
+			box.appendChild(msg);
+			box.appendChild(tip);
+			list.appendChild(box);
+		}
+
+		function updateMoreButton() {
+			var remaining = currentResults.length - renderedCount;
+			if (remaining > 0) {
+				moreWrap.hidden = false;
+				moreBtn.disabled = false;
+				moreBtn.textContent = isEn
+					? 'Load More Results (' + remaining.toLocaleString() + ' remaining)'
+					: '검색 결과 더보기 (' + remaining.toLocaleString() + '건 남음)';
+			} else {
+				moreWrap.hidden = true;
+			}
+		}
+
+		function createResultCard(data) {
+			var card = document.createElement('a');
+			card.className = 'sr-card';
+			card.href = data.url || '#';
+
+			var thumbUrl = normalizeThumb(data.meta && data.meta.image);
+			if (thumbUrl) {
+				var thumbWrap = document.createElement('div');
+				thumbWrap.className = 'sr-thumb';
+				var img = document.createElement('img');
+				img.src = thumbUrl;
+				img.alt = cleanTitle(data.meta && data.meta.title);
+				img.loading = 'lazy';
+				img.decoding = 'async';
+				if (thumbUrl.indexOf('pstatic.net') !== -1) {
+					img.referrerPolicy = 'no-referrer';
+				}
+				img.addEventListener('error', function() {
+					thumbWrap.style.display = 'none';
+				});
+				thumbWrap.appendChild(img);
+				card.appendChild(thumbWrap);
+			}
+
+			var body = document.createElement('div');
+			body.className = 'sr-card-body';
+
+			var title = document.createElement('h3');
+			title.className = 'sr-card-title';
+			title.textContent = cleanTitle(data.meta && data.meta.title) || decodePath(data.url);
+			body.appendChild(title);
+
+			if (data.excerpt) {
+				var excerpt = document.createElement('p');
+				excerpt.className = 'sr-card-excerpt';
+				excerpt.innerHTML = data.excerpt;
+				body.appendChild(excerpt);
+			}
+
+			var pathEl = document.createElement('span');
+			pathEl.className = 'sr-card-path mono';
+			pathEl.textContent = decodePath(data.url);
+			body.appendChild(pathEl);
+
+			card.appendChild(body);
+			return card;
+		}
+
+		function renderNextBatch(seq) {
+			var slice = currentResults.slice(renderedCount, renderedCount + BATCH_SIZE);
+			if (!slice.length) {
+				updateMoreButton();
+				return;
+			}
+			moreBtn.disabled = true;
+			Promise.all(slice.map(function(item) { return item.data(); }))
+				.then(function(items) {
+					if (seq !== reqSeq) return;
+					var frag = document.createDocumentFragment();
+					for (var i = 0; i < items.length; i++) {
+						frag.appendChild(createResultCard(items[i]));
+					}
+					list.appendChild(frag);
+					renderedCount += items.length;
+					updateMoreButton();
+				})
+				.catch(function() {
+					if (seq !== reqSeq) return;
+					moreBtn.disabled = false;
+				});
+		}
+
+		function runSearch(query, fromSubmit) {
+			var q = String(query || '').trim();
+			clearBtn.hidden = !q;
+
+			if (!q) {
+				closeSearchView(false);
+				return;
+			}
+
+			if (fromSubmit) {
+				closeMobileDrawer();
+			}
+
+			showSearchView();
+			heading.textContent = isEn
+				? 'Results for \u201c' + q + '\u201d'
+				: '\u2018' + q + '\u2019 검색 결과';
+
+			if (q === lastQuery && currentResults.length >= 0 && !fromSubmit) {
+				return;
+			}
+			lastQuery = q;
+
+			var seq = ++reqSeq;
+			meta.textContent = isEn ? 'Searching...' : '검색 중...';
+			list.innerHTML = '';
+			moreWrap.hidden = true;
+			currentResults = [];
+			renderedCount = 0;
+
+			loadPagefind()
+				.then(function(pf) {
+					return pf.search(q);
+				})
+				.then(function(res) {
+					if (seq !== reqSeq) return;
+					var results = (res && Array.isArray(res.results)) ? res.results : [];
+					currentResults = results;
+					if (results.length === 0) {
+						renderEmpty(q);
+						return;
+					}
+					meta.textContent = isEn
+						? 'Found ' + results.length.toLocaleString() + ' matching post' + (results.length === 1 ? '.' : 's.')
+						: '총 ' + results.length.toLocaleString() + '건의 포스트를 찾았습니다.';
+					renderNextBatch(seq);
+				})
+				.catch(function() {
+					if (seq !== reqSeq) return;
+					renderError();
+				});
+		}
+
+		input.addEventListener('focus', function() {
+			loadPagefind().catch(function() {});
+		});
+
+		input.addEventListener('input', function() {
+			var val = input.value;
+			clearBtn.hidden = !val.trim();
+			if (debounceTimer) clearTimeout(debounceTimer);
+			if (!val.trim()) {
+				closeSearchView(false);
+				return;
+			}
+			debounceTimer = setTimeout(function() {
+				runSearch(val, false);
+			}, 220);
+		});
+
+		form.addEventListener('submit', function(e) {
+			e.preventDefault();
+			if (debounceTimer) {
+				clearTimeout(debounceTimer);
+				debounceTimer = null;
+			}
+			runSearch(input.value, true);
+		});
+
+		clearBtn.addEventListener('click', function() {
+			closeSearchView(true);
+			input.focus();
+		});
+
+		closeBtn.addEventListener('click', function() {
+			closeSearchView(true);
+		});
+
+		moreBtn.addEventListener('click', function() {
+			renderNextBatch(reqSeq);
+		});
+
+		document.addEventListener('keydown', function(e) {
+			if (e.key === 'Escape' && !view.hidden) {
+				closeSearchView(true);
+			}
+		});
+	})();
 </script>
 
-<style is:global>
-  :root,
-  html[data-sj-theme="light"],
-  html[data-sj-theme="dark"] {
-    --pagefind-ui-scale: 0.85;
-    --pagefind-ui-primary: var(--p-accent);
-    --pagefind-ui-text: var(--p-text);
-    --pagefind-ui-background: var(--p-surface);
-    --pagefind-ui-border: var(--p-border);
-    --pagefind-ui-tag: var(--p-surface-2);
-    --pagefind-ui-border-width: 1px;
-    --pagefind-ui-border-radius: 10px;
-    --pagefind-ui-image-border-radius: 8px;
-    --pagefind-ui-image-box-ratio: 3 / 2;
-    --pagefind-ui-font: var(--ui-font);
-  }
+<style>
+	.sj-search-box {
+		display: flex;
+		align-items: center;
+		gap: 0.35rem;
+		height: 34px;
+		padding: 0 0.32rem 0 0.52rem;
+		background: var(--p-surface);
+		border: 1px solid var(--p-border);
+		border-radius: 9px;
+		transition: border-color 0.14s ease, box-shadow 0.14s ease;
+	}
 
-  .search-wrapper {
-    margin: 0;
-    position: relative;
-  }
+	.sj-search-box:focus-within {
+		border-color: var(--p-accent);
+		box-shadow: 0 0 0 2px var(--p-accent-soft);
+	}
 
-  .pagefind-ui .pagefind-ui__search-input {
-    background: var(--p-surface) !important;
-    border: 1px solid var(--p-border) !important;
-    color: var(--p-text) !important;
-    font-weight: 500;
-    height: 34px !important;
-    font-size: 0.8rem !important;
-    border-radius: 9px !important;
-    transition: border-color 0.14s ease;
-  }
+	.sj-search-icon-btn {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 20px;
+		height: 20px;
+		padding: 0;
+		border: 0;
+		background: transparent;
+		color: var(--p-muted);
+		cursor: pointer;
+		flex-shrink: 0;
+		transition: color 0.14s ease;
+	}
 
-  .pagefind-ui .pagefind-ui__search-input:focus {
-    outline: none !important;
-    border-color: var(--p-accent) !important;
-  }
+	.sj-search-icon-btn:hover {
+		color: var(--p-accent);
+	}
 
-  .pagefind-ui .pagefind-ui__search-input::placeholder {
-    color: var(--p-muted) !important;
-    opacity: 1 !important;
-  }
+	.sj-search-icon-btn svg {
+		width: 14px;
+		height: 14px;
+		display: block;
+	}
 
-  .pagefind-ui .pagefind-ui__search-clear {
-    background: var(--p-surface-2) !important;
-    color: var(--p-secondary) !important;
-    border-radius: 7px !important;
-    font-size: 0.72rem !important;
-  }
+	.sj-search-input {
+		flex: 1;
+		min-width: 0;
+		height: 100%;
+		padding: 0;
+		border: 0;
+		background: transparent;
+		color: var(--p-text);
+		font-family: inherit;
+		font-size: 0.8rem;
+		font-weight: 500;
+		line-height: 1;
+		outline: none;
+		-webkit-appearance: none;
+		appearance: none;
+	}
 
-  .pagefind-ui .pagefind-ui__drawer {
-    position: absolute !important;
-    left: 0;
-    right: 0;
-    bottom: calc(100% + 8px);
-    z-index: 160;
-    background: var(--p-surface) !important;
-    border: 1px solid var(--p-border) !important;
-    border-radius: 12px !important;
-    box-shadow: var(--p-shadow-lg) !important;
-    padding: 0.75rem !important;
-    margin-top: 0 !important;
-    max-height: 52vh;
-    overflow-y: auto;
-    scrollbar-width: thin;
-    scrollbar-color: var(--p-border-hover) transparent;
-  }
+	.sj-search-input::placeholder {
+		color: var(--p-muted);
+		opacity: 1;
+	}
 
-  .pagefind-ui .pagefind-ui__status {
-    display: none !important;
-  }
+	.sj-search-input::-webkit-search-decoration,
+	.sj-search-input::-webkit-search-cancel-button,
+	.sj-search-input::-webkit-search-results-button,
+	.sj-search-input::-webkit-search-results-decoration {
+		display: none;
+		-webkit-appearance: none;
+	}
 
-  .pagefind-ui .pagefind-ui__result {
-    border-top: 1px solid var(--p-border) !important;
-    padding: 0.75rem 0 !important;
-  }
+	.sj-search-clear {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 22px;
+		height: 22px;
+		padding: 0;
+		border: 0;
+		border-radius: 6px;
+		background: var(--p-surface-2);
+		color: var(--p-secondary);
+		cursor: pointer;
+		flex-shrink: 0;
+		transition: background-color 0.14s ease, color 0.14s ease;
+	}
 
-  .pagefind-ui .pagefind-ui__result:first-child {
-    border-top: none !important;
-  }
+	.sj-search-clear[hidden] {
+		display: none !important;
+	}
 
-  .pagefind-ui .pagefind-ui__result-title,
-  .pagefind-ui .pagefind-ui__result-link {
-    color: var(--p-text) !important;
-    font-weight: 600 !important;
-    font-size: 0.86rem !important;
-  }
+	.sj-search-clear:hover {
+		background: var(--p-border);
+		color: var(--p-text);
+	}
 
-  .pagefind-ui .pagefind-ui__result-link:hover {
-    color: var(--p-accent) !important;
-  }
-
-  .pagefind-ui .pagefind-ui__result-excerpt {
-    color: var(--p-secondary) !important;
-    font-size: 0.8rem !important;
-    line-height: 1.5 !important;
-  }
-
-  .pagefind-ui mark {
-    background: var(--p-accent-soft) !important;
-    color: var(--p-accent) !important;
-    padding: 0 0.2rem;
-    border-radius: 3px;
-  }
-
-  .pagefind-ui .pagefind-ui__button {
-    background: var(--p-surface-2) !important;
-    color: var(--p-text) !important;
-    border: 1px solid var(--p-border) !important;
-    border-radius: 8px !important;
-    font-size: 0.8rem !important;
-  }
+	.sj-search-clear svg {
+		width: 12px;
+		height: 12px;
+		display: block;
+	}
 </style>
-
-<link href="/_pagefind/pagefind-ui.css" rel="stylesheet">
-<script src="/_pagefind/pagefind-ui.js" is:inline></script>

@@ -354,7 +354,7 @@ const schemaJson = isArticle
 				</nav>
 
 				<div class="sidebar-footer">
-					<Search />
+					<Search lang={lang} />
 
 					<div class="sidebar-controls-row">
 						<div class="sidebar-lang-switcher">
@@ -405,7 +405,30 @@ const schemaJson = isArticle
 
 			<!-- Main Content -->
 			<div class="main-content">
-				<slot />
+				<div id="sj-page-content">
+					<slot />
+				</div>
+				<section id="sj-search-results-view" class="sj-search-results-view" hidden aria-live="polite" data-pagefind-ignore>
+					<div class="container">
+						<header class="sr-header">
+							<div class="sr-header-text">
+								<div class="sr-eyebrow mono">{isEn ? "SEARCH RESULTS" : "포스팅 검색 결과"}</div>
+								<h1 class="sr-title" id="sj-sr-heading"></h1>
+								<p class="sr-meta" id="sj-sr-meta"></p>
+							</div>
+							<button type="button" id="sj-sr-close" class="sr-close-btn">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+								<span>{isEn ? "Back" : "원래 화면으로"}</span>
+							</button>
+						</header>
+						<div id="sj-sr-list" class="sr-results-list"></div>
+						<div id="sj-sr-more-wrap" class="sr-more-wrap" hidden>
+							<button type="button" id="sj-sr-more" class="sr-more-btn">
+								{isEn ? "Load More Results" : "검색 결과 더보기"}
+							</button>
+						</div>
+					</div>
+				</section>
 			</div>
 		</div>
 
