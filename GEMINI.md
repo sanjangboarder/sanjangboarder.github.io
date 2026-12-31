@@ -1,6 +1,6 @@
 # Antigravity Rules & Directives (github_blog)
 
-This repository contains the GitHub Pages blog (`https://sanjangboarder.github.io`).
+This repository contains the GitHub Pages blog (`https://sanjangboarder.com`, hosted via Cloudflare Pages from repository `sanjangboarder/sanjangboarder.github.io`).
 Whenever working on content updates, translations, bug fixes, or feature additions in this repository, strictly adhere to the following rules:
 
 ---

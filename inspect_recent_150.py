@@ -72,8 +72,8 @@ for item in recent_150:
     cat_slug = safe_category_slug = item['category_dir'].lower().replace(' ', '-').replace('&', '')
     cat_slug = re.sub(r'-+', '-', cat_slug)
     filename_no_ext = os.path.splitext(item['filename'])[0]
-    # URL structure: https://sanjangboarder.github.io/posts/en/{cat_slug}/{filename_slug}/
-    url = f"https://sanjangboarder.github.io/posts/en/{cat_slug}/{filename_no_ext.lower()}/"
+    # URL structure: https://sanjangboarder.com/posts/en/{cat_slug}/{filename_slug}/
+    url = f"https://sanjangboarder.com/posts/en/{cat_slug}/{filename_no_ext.lower()}/"
     
     entry = {
         'logNo': item['logNo'],

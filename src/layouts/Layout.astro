@@ -467,25 +467,21 @@ const schemaJson = isArticle
 		<!-- Visitor Counter Baseline & Formatter -->
 		<script type="text/javascript" is:inline>
 		(function() {
-			var PV_OFFSET = 4120;
-			var UV_OFFSET = 1850;
+			var PV_OFFSET = 15047; // Frozen legacy sanjangboarder.github.io Vercount site_pv
+			var UV_OFFSET = 14326; // Frozen legacy sanjangboarder.github.io Vercount site_uv
+
+			function applyOffsetTo(el, offset) {
+				if (!el || !el.textContent || el.textContent === "..." || el.dataset.offsetApplied === "1") return;
+				var raw = parseInt(el.textContent.replace(/,/g, ''), 10);
+				if (!isNaN(raw)) {
+					el.dataset.offsetApplied = "1";
+					el.textContent = (raw + offset).toLocaleString();
+				}
+			}
 
 			function applyOffset() {
-				var pvEl = document.getElementById("busuanzi_value_site_pv");
-				var uvEl = document.getElementById("busuanzi_value_site_uv");
-
-				if (pvEl && pvEl.textContent && pvEl.textContent !== "...") {
-					var raw = parseInt(pvEl.textContent.replace(/,/g, ''), 10);
-					if (!isNaN(raw) && raw < PV_OFFSET) {
-						pvEl.textContent = (raw + PV_OFFSET).toLocaleString();
-					}
-				}
-				if (uvEl && uvEl.textContent && uvEl.textContent !== "...") {
-					var raw = parseInt(uvEl.textContent.replace(/,/g, ''), 10);
-					if (!isNaN(raw) && raw < UV_OFFSET) {
-						uvEl.textContent = (raw + UV_OFFSET).toLocaleString();
-					}
-				}
+				applyOffsetTo(document.getElementById("busuanzi_value_site_pv"), PV_OFFSET);
+				applyOffsetTo(document.getElementById("busuanzi_value_site_uv"), UV_OFFSET);
 			}
 
 			if (window.MutationObserver) {
@@ -502,9 +498,11 @@ const schemaJson = isArticle
 				var p = document.getElementById("busuanzi_value_site_pv");
 				var u = document.getElementById("busuanzi_value_site_uv");
 				if (p && (p.textContent === "..." || !p.textContent)) {
+					p.dataset.offsetApplied = "1";
 					p.textContent = PV_OFFSET.toLocaleString();
 				}
 				if (u && (u.textContent === "..." || !u.textContent)) {
+					u.dataset.offsetApplied = "1";
 					u.textContent = UV_OFFSET.toLocaleString();
 				}
 			}, 2500);

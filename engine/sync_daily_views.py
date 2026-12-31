@@ -32,6 +32,7 @@ VERCOUNT_COM_URL = "https://events.vercount.one/api/v2/log?url=https://sanjangbo
 KST = timezone(timedelta(hours=9))
 KEEP_DAYS = 35
 DISPLAY_DAYS = 7
+LEGACY_OVERLAP_CUTOFF_DATE = "2026-12-31"
 
 
 def load_env(path: Path) -> None:
@@ -144,7 +145,13 @@ def main() -> int:
         portal_bucket = portal_daily.get(d) if isinstance(portal_daily.get(d), dict) else {}
         portal_val = int(portal_bucket.get("github_blog", 0) or 0)
         com_val = int(com_daily.get(d, 0) or 0)
-        merged = max(int(history.get(d, 0) or 0), portal_val + com_val)
+        # Through 2026-12-31, portal_visits tracked legacy github.io while com_daily tracked sanjangboarder.com (disjoint -> sum).
+        # From 2027-01-01 onward, both sources track sanjangboarder.com (same source -> max, avoiding double-count).
+        if d <= LEGACY_OVERLAP_CUTOFF_DATE:
+            candidate = portal_val + com_val
+        else:
+            candidate = max(portal_val, com_val)
+        merged = max(int(history.get(d, 0) or 0), candidate)
         history[d] = merged
         days_out.append({
             "date": d,

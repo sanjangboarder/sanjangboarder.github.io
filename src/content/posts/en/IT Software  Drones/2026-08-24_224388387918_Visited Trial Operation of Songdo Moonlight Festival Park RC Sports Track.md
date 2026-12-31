@@ -147,7 +147,7 @@ The parking lot is spaciousness itself. While visitor count is low right now due
 
 In a previous post, I covered drone aerial views of the track and cost-effective 1:10 scale RC cars suitable for driving at the Songdo RC Track. Check it out below for reference:
 
-🔗 [Songdo RC Track Info & WLtoys 144001 RC Car Buying Tips](https://sanjangboarder.github.io/posts/it-software--drones/2026-06-05_224337746683_info-songdo-moonlight-festival-park-rc-sports-track-unboxing-wltoys-144001/)
+🔗 [Songdo RC Track Info & WLtoys 144001 RC Car Buying Tips](https://sanjangboarder.com/posts/it-software--drones/2026-06-05_224337746683_info-songdo-moonlight-festival-park-rc-sports-track-unboxing-wltoys-144001/)
 
 ​
 

@@ -174,7 +174,7 @@ Tapping into any schedule item provides actionable tactical guidance suitable ev
 
 To make using this entire system effortless, I built a dedicated web portal on this blog. You can preview all 9 regional 2027 tide calendars and subscribe with single-click convenience alongside extended technical instructions.
 
-🔗 [2027 West Sea Tide Calendar (Fishing & Foraging) - Sanjangboarder](https://sanjangboarder.github.io/tide-calendar/)
+🔗 [2027 West Sea Tide Calendar (Fishing & Foraging) - Sanjangboarder](https://sanjangboarder.com/tide-calendar/)
 
 <div class="single-image">
 <img src="https://img.sanjangboarder.com/posts/3b/3b0e747e5558216cd65c469c.webp" />

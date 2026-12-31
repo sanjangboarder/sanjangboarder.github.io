@@ -69,7 +69,7 @@ I tested it using a cost-effective **600D Aramid Carbon Case** ordered from AliE
 
 ​
 
-🔗 [Samsung Galaxy Z Fold8 600D Real Aramid Carbon Case Review](https://sanjangboarder.github.io/posts/it-software--drones/2026-07-20_224363527534_review-samsung-galaxy-z-fold8-real-600d-aramid-carbon-case/)
+🔗 [Samsung Galaxy Z Fold8 600D Real Aramid Carbon Case Review](https://sanjangboarder.com/posts/it-software--drones/2026-07-20_224363527534_review-samsung-galaxy-z-fold8-real-600d-aramid-carbon-case/)
 
 ​
 

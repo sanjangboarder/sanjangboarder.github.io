@@ -333,7 +333,7 @@ def build_prompt(
 
     return f"""어떠한 도구(tool)도 호출하지 말고, 파일 읽기/쓰기를 하지 말고, 즉시 요청한 JSON 스키마(`description`, `body`)로만 응답하세요.
 
-당신은 전문 웹 저널 에디터입니다. 아래 네이버 블로그 국문 원고를 `sanjangboarder.github.io`에 게시할 고품질 **웹 저널 에디션(Web Journal Edition)** 국문 아티클로 리라이팅하세요.
+당신은 전문 웹 저널 에디터입니다. 아래 네이버 블로그 국문 원고를 `sanjangboarder.com`에 게시할 고품질 **웹 저널 에디션(Web Journal Edition)** 국문 아티클로 리라이팅하세요.
 
 [메타 정보]
 - 제목: {title}
