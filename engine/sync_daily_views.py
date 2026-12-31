@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import json
 import os
+import sqlite3
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -27,11 +28,12 @@ ENV_PATH = REPO_ROOT / "engine" / ".env"
 DATA_DIR = REPO_ROOT / "engine" / "data"
 STATE_PATH = DATA_DIR / "daily_views_state.json"
 PORTAL_VISITS_PATH = Path("/home/ubuntu/PlatformK/data/portal_visits.json")
+SNS_DB_PATH = Path("/home/ubuntu/sns_dashboard/data/sns_dashboard.db")
 VERCOUNT_COM_URL = "https://events.vercount.one/api/v2/log?url=https://sanjangboarder.com/"
 
 KST = timezone(timedelta(hours=9))
 KEEP_DAYS = 35
-DISPLAY_DAYS = 7
+DISPLAY_DAYS = 14
 LEGACY_OVERLAP_CUTOFF_DATE = "2026-12-31"
 
 
@@ -128,6 +130,21 @@ def main() -> int:
     portal_data = load_json(PORTAL_VISITS_PATH)
     portal_daily = portal_data.get("daily") if isinstance(portal_data.get("daily"), dict) else {}
 
+    # Fallback daily history from sns_dashboard SQLite (read-only)
+    sns_daily: dict[str, int] = {}
+    if SNS_DB_PATH.is_file():
+        try:
+            conn = sqlite3.connect(f"file:{SNS_DB_PATH}?mode=ro", uri=True)
+            rows = conn.execute(
+                "SELECT metric_date, visits_daily FROM daily_service_metrics WHERE service_id = 'github_blog'"
+            ).fetchall()
+            conn.close()
+            for m_date, v_daily in rows:
+                if isinstance(m_date, str) and len(m_date) == 10:
+                    sns_daily[m_date] = max(0, int(v_daily or 0))
+        except Exception as exc:
+            print(f"[WARN] sns_dashboard DB read failed: {exc}", file=sys.stderr)
+
     # Update live sanjangboarder.com cumulative delta (first run initializes baseline only)
     live_com_pv = fetch_vercount_com_pv()
     if live_com_pv is not None:
@@ -138,12 +155,13 @@ def main() -> int:
             com_daily[today_str] = int(com_daily.get(today_str, 0) or 0) + delta
             com_last_pv = live_com_pv
 
-    # Merge rolling 7-day series
+    # Merge rolling 14-day series
     days_out = []
     for offset in range(DISPLAY_DAYS - 1, -1, -1):
         d = (now_kst - timedelta(days=offset)).strftime("%Y-%m-%d")
         portal_bucket = portal_daily.get(d) if isinstance(portal_daily.get(d), dict) else {}
         portal_val = int(portal_bucket.get("github_blog", 0) or 0)
+        sns_val = int(sns_daily.get(d, 0) or 0)
         com_val = int(com_daily.get(d, 0) or 0)
         # Through 2026-12-31, portal_visits tracked legacy github.io while com_daily tracked sanjangboarder.com (disjoint -> sum).
         # From 2027-01-01 onward, both sources track sanjangboarder.com (same source -> max, avoiding double-count).
@@ -151,7 +169,7 @@ def main() -> int:
             candidate = portal_val + com_val
         else:
             candidate = max(portal_val, com_val)
-        merged = max(int(history.get(d, 0) or 0), candidate)
+        merged = max(int(history.get(d, 0) or 0), sns_val, candidate)
         history[d] = merged
         days_out.append({
             "date": d,
@@ -194,7 +212,7 @@ def main() -> int:
         CacheControl="public, max-age=300",
     )
 
-    print(f"[{state['updated_at']}] Synced 7-day daily views to R2: {[(x['label'], x['views']) for x in days_out]} (com_last_pv={com_last_pv})")
+    print(f"[{state['updated_at']}] Synced {DISPLAY_DAYS}-day daily views to R2: {[(x['label'], x['views']) for x in days_out]} (com_last_pv={com_last_pv})")
     return 0
 
 

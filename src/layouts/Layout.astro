@@ -22,9 +22,10 @@ const defaultDescKo = "26년 선상낚시의 정수와 스마트한 라이프스
 const defaultDescEn = "Experience 26 years of boat fishing expertise and smart lifestyle technology. Discover Sanjangboarder's authentic fishing reports, honest gear reviews, and practical tech tips.";
 const finalDesc = description && description.trim().length > 0 ? description.trim() : (isEn ? defaultDescEn : defaultDescKo);
 
-// 카테고리 동적 추출
+// 카테고리 동적 추출 + 최근 업데이트 여부 계산 (10일 이내)
 const allPosts = await getCollection('posts');
 const categoryMap = new Map();
+const categoryLatestMap = new Map<string, number>();
 allPosts.forEach(post => {
   const postLang = post.data.lang || 'ko';
   if (postLang !== lang) return;
@@ -32,12 +33,22 @@ allPosts.forEach(post => {
   // Sample 카테고리는 목록 집계에서 제외
   if (cat === 'Sample') return;
   categoryMap.set(cat, (categoryMap.get(cat) || 0) + 1);
+  const ts = post.data.date.getTime();
+  if (ts > (categoryLatestMap.get(cat) || 0)) {
+    categoryLatestMap.set(cat, ts);
+  }
 });
 
+const newCutoffMs = Date.now() - 10 * 24 * 60 * 60 * 1000;
+
 // 포스팅 개수 내림차순으로 정렬
-const categories = Array.from(categoryMap.entries()).sort((a, b) => {
-  return b[1] - a[1];
-});
+const categories = Array.from(categoryMap.entries())
+  .sort((a, b) => b[1] - a[1])
+  .map(([name, count]) => ({
+    name,
+    count,
+    isNew: (categoryLatestMap.get(name) || 0) >= newCutoffMs,
+  }));
 
 // 전체 포스트 개수에서도 Sample 제외
 const totalPosts = allPosts.filter(p => {
@@ -296,52 +307,59 @@ const schemaJson = isArticle
 
 				<nav class="sidebar-nav">
 					<div class="nav-section">
-						<div class="sidebar-feature-card">
-							<a href="/tide-calendar/" class="feature-card-link">
-								<span class="fc-icon" aria-hidden="true">
-									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
-								</span>
-								<span class="fc-title">{isEn ? "2027 Tide Calendar" : "2027 물때 캘린더"}</span>
-								<span class="fc-badge">FREE</span>
-								<span class="fc-arrow" aria-hidden="true">→</span>
-							</a>
-						</div>
-						<div class="sidebar-feature-card" style="margin-top:8px">
-							<a href="https://luremap.sanjangboarder.com/" class="feature-card-link">
-								<span class="fc-icon" aria-hidden="true">
-									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon><line x1="9" x2="9" y1="3" y2="18"></line><line x1="15" x2="15" y1="6" y2="21"></line></svg>
-								</span>
-								<span class="fc-title">{isEn ? "Seonjae 3D Reef Map" : "선재 3D 어집 지도"}</span>
-								<span class="fc-badge">3D</span>
-								<span class="fc-arrow" aria-hidden="true">→</span>
-							</a>
-						</div>
-						<div class="sidebar-feature-card" style="margin-top:8px">
-							<a href="https://rockfish.sanjangboarder.com/" class="feature-card-link">
-								<span class="fc-icon" aria-hidden="true">
-									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"></path></svg>
-								</span>
-								<span class="fc-title">{isEn ? "Winter Fishing Forecast" : "겨울 출조일 AI 추천"}</span>
-								<span class="fc-badge">AI</span>
-								<span class="fc-arrow" aria-hidden="true">→</span>
-							</a>
+						<div class="sidebar-services-group">
+							<div class="sidebar-feature-card">
+								<a href="/tide-calendar/" class="feature-card-link fc-tide">
+									<span class="fc-icon" aria-hidden="true">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+									</span>
+									<span class="fc-title">{isEn ? "2027 Tide Calendar" : "2027 물때 캘린더"}</span>
+									<span class="fc-badge fc-badge-hot">{isEn ? "HOT" : "인기!"}</span>
+									<span class="fc-arrow" aria-hidden="true">→</span>
+								</a>
+							</div>
+							<div class="sidebar-feature-card">
+								<a href="https://luremap.sanjangboarder.com/" class="feature-card-link fc-map">
+									<span class="fc-icon" aria-hidden="true">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon><line x1="9" x2="9" y1="3" y2="18"></line><line x1="15" x2="15" y1="6" y2="21"></line></svg>
+									</span>
+									<span class="fc-title">{isEn ? "Seonjae 3D Reef Map" : "선재 3D 어집 지도"}</span>
+									<span class="fc-badge fc-badge-hit">HIT!</span>
+									<span class="fc-arrow" aria-hidden="true">→</span>
+								</a>
+							</div>
+							<div class="sidebar-feature-card">
+								<a href="https://rockfish.sanjangboarder.com/" class="feature-card-link fc-ai">
+									<span class="fc-icon" aria-hidden="true">
+										<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"></path></svg>
+									</span>
+									<span class="fc-title">{isEn ? "Winter Fishing Forecast" : "겨울 출조일 AI 추천"}</span>
+									<span class="fc-badge fc-badge-ai">AI</span>
+									<span class="fc-arrow" aria-hidden="true">→</span>
+								</a>
+							</div>
 						</div>
 
 						<ul class="category-list">
 							<li>
 								<a href={isEn ? "/en/posts/" : "/posts/"} class={`category-item${isAllPostsActive ? " active" : ""}`}>
-									<span class="cat-name">{isEn ? "All Posts" : "전체보기"}</span>
+									<span class="cat-label-wrap">
+										<span class="cat-name">{isEn ? "All Posts" : "전체보기"}</span>
+									</span>
 									<span class="cat-count">{totalPosts.toLocaleString()}</span>
 								</a>
 							</li>
 							<li class="divider" role="separator"></li>
-							{categories.map(([name, count]) => {
+							{categories.map(({ name, count, isNew }) => {
 								const catPath = `/categories/${name}/`;
 								const isCatActive = decodedPath === `/categories/${name}` || decodedPath === catPath;
 								return (
 									<li>
 										<a href={catPath} class={`category-item${isCatActive ? " active" : ""}`}>
-											<span class="cat-name">{name}</span>
+											<span class="cat-label-wrap">
+												<span class="cat-name">{name}</span>
+												{isNew && <span class="cat-new-badge" aria-label="New">NEW</span>}
+											</span>
 											<span class="cat-count">{count}</span>
 										</a>
 									</li>
@@ -359,17 +377,17 @@ const schemaJson = isArticle
 								<a href="https://www.youtube.com/@sanjangboarder" target="_blank" rel="noopener noreferrer" title="YouTube" aria-label="YouTube" class="social-icon">
 									<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.8 4.7 12 4.7 12 4.7s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2C1 8.9 1 12 1 12s0 3.1.5 4.8a2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2c.5-1.7.5-4.8.5-4.8s0-3.1-.5-4.8z" fill="#FF0000"></path><path d="M9.8 15.2V8.8L15.6 12l-5.8 3.2z" fill="#FFFFFF"></path></svg>
 								</a>
-								<a href="https://in.naver.com/sanjangboarder" target="_blank" rel="noopener noreferrer" title="Naver Influencer" aria-label="Naver Influencer" class="social-icon">
-									<svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ni-grad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#03C75A"></stop><stop offset="100%" stop-color="#00C9A7"></stop></linearGradient></defs><rect width="24" height="24" rx="12" fill="url(#ni-grad)"></rect><path d="M12 4.4l2.2 5.1 5.4.5-4.1 3.6 1.2 5.4-4.7-2.9-4.7 2.9 1.2-5.4-4.1-3.6 5.4-.5L12 4.4z" fill="#FFFFFF"></path></svg>
-								</a>
 								<a href="https://www.instagram.com/sanjangboarder/" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram" class="social-icon">
 									<svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ig-grad" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FEDA75"></stop><stop offset="28%" stop-color="#FA7E1E"></stop><stop offset="56%" stop-color="#D62976"></stop><stop offset="78%" stop-color="#962FBF"></stop><stop offset="100%" stop-color="#4F5BD5"></stop></linearGradient></defs><rect width="24" height="24" rx="5.5" fill="url(#ig-grad)"></rect><rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="#FFFFFF" stroke-width="1.9"></rect><circle cx="12" cy="12" r="3.3" fill="none" stroke="#FFFFFF" stroke-width="1.9"></circle><circle cx="16.4" cy="7.6" r="1.15" fill="#FFFFFF"></circle></svg>
 								</a>
 								<a href="https://www.tiktok.com/@sanjangboarder" target="_blank" rel="noopener noreferrer" title="TikTok" aria-label="TikTok" class="social-icon">
 									<svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#111111"></rect><path d="M13.5 5.6v8.2a2.6 2.6 0 1 1-1.9-2.5V9.1a4.8 4.8 0 1 0 4.1 4.7V9.4a5.7 5.7 0 0 0 3.2 1V8.2a3.5 3.5 0 0 1-3.2-2.6h-2.2z" fill="#25F4EE" transform="translate(-0.75 -0.55)"></path><path d="M13.5 5.6v8.2a2.6 2.6 0 1 1-1.9-2.5V9.1a4.8 4.8 0 1 0 4.1 4.7V9.4a5.7 5.7 0 0 0 3.2 1V8.2a3.5 3.5 0 0 1-3.2-2.6h-2.2z" fill="#FE2C55" transform="translate(0.75 0.55)"></path><path d="M13.5 5.6v8.2a2.6 2.6 0 1 1-1.9-2.5V9.1a4.8 4.8 0 1 0 4.1 4.7V9.4a5.7 5.7 0 0 0 3.2 1V8.2a3.5 3.5 0 0 1-3.2-2.6h-2.2z" fill="#FFFFFF"></path></svg>
 								</a>
+								<a href="https://in.naver.com/sanjangboarder" target="_blank" rel="noopener noreferrer" title="Naver Influencer" aria-label="Naver Influencer" class="social-icon">
+									<img src="/images/naver-influencer.png" alt="Naver Influencer" class="social-icon-img" width="20" height="20" loading="lazy" />
+								</a>
 								<a href="https://sanjangboarder.duckdns.org" target="_blank" rel="noopener noreferrer" title="Server Portal" aria-label="Server Portal" class="social-icon">
-									<svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="sp-grad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0F4C5C"></stop><stop offset="100%" stop-color="#0EA5E9"></stop></linearGradient></defs><rect width="24" height="24" rx="5" fill="url(#sp-grad)"></rect><rect x="5" y="6" width="14" height="5" rx="1.2" fill="none" stroke="#FFFFFF" stroke-width="1.6"></rect><rect x="5" y="13" width="14" height="5" rx="1.2" fill="none" stroke="#FFFFFF" stroke-width="1.6"></rect><circle cx="8" cy="8.5" r="1" fill="#5EEAD4"></circle><circle cx="8" cy="15.5" r="1" fill="#5EEAD4"></circle><line x1="11" y1="8.5" x2="16" y2="8.5" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"></line><line x1="11" y1="15.5" x2="16" y2="15.5" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"></line></svg>
+									<svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="sp-hub-grad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0F172A"></stop><stop offset="55%" stop-color="#0F4C5C"></stop><stop offset="100%" stop-color="#0284C7"></stop></linearGradient></defs><rect width="24" height="24" rx="5.5" fill="url(#sp-hub-grad)"></rect><rect x="5" y="5" width="6.2" height="6.2" rx="1.6" fill="#FFFFFF" fill-opacity="0.95"></rect><rect x="12.8" y="5" width="6.2" height="6.2" rx="1.6" fill="#38BDF8"></rect><rect x="5" y="12.8" width="6.2" height="6.2" rx="1.6" fill="#FFFFFF" fill-opacity="0.45"></rect><rect x="12.8" y="12.8" width="6.2" height="6.2" rx="1.6" fill="#FFFFFF" fill-opacity="0.9"></rect><circle cx="15.9" cy="8.1" r="1.25" fill="#34D399"></circle></svg>
 								</a>
 							</div>
 						</div>
@@ -407,12 +425,13 @@ const schemaJson = isArticle
 								<span id="busuanzi_value_site_uv" class="stat-value">...</span>
 							</div>
 						</div>
-						<div class="daily-chart-wrap" id="sj-daily-chart-wrap" aria-label={isEn ? "7-Day Daily Views" : "최근 7일 일간 조회수"}>
+						<div class="daily-chart-wrap" id="sj-daily-chart-wrap" aria-label={isEn ? "14-Day Daily Views" : "최근 14일 일간 조회수"}>
 							<div class="daily-chart-head">
-								<span class="daily-chart-title">{isEn ? "7D DAILY" : "7일 일간 뷰"}</span>
+								<span class="daily-chart-title">{isEn ? "14D DAILY" : "14일 일간 뷰"}</span>
 								<span class="daily-chart-today mono tabular-nums" id="sj-daily-today">—</span>
 							</div>
-							<div class="daily-chart-bars" id="sj-daily-bars"></div>
+							<div class="daily-chart-svg-wrap" id="sj-daily-chart"></div>
+							<div class="daily-chart-axis mono" id="sj-daily-axis"></div>
 						</div>
 					</div>
 					<div class="footer-links">
@@ -509,55 +528,151 @@ const schemaJson = isArticle
 		})();
 		</script>
 
-		<!-- 7-Day Daily Views Mini Bar Chart Renderer -->
+		<!-- 14-Day Daily Views SVG Line Chart Renderer -->
 		<script type="text/javascript" is:inline>
 		(function() {
 			var isEnDoc = document.documentElement.lang === 'en';
 			window.__sjRenderDailyViews = function(payload) {
-				var barsEl = document.getElementById('sj-daily-bars');
+				var chartEl = document.getElementById('sj-daily-chart');
+				var axisEl = document.getElementById('sj-daily-axis');
 				var todayEl = document.getElementById('sj-daily-today');
 				var wrapEl = document.getElementById('sj-daily-chart-wrap');
-				if (!barsEl || !payload || !Array.isArray(payload.days) || payload.days.length === 0) {
+				if (!chartEl || !payload || !Array.isArray(payload.days) || payload.days.length === 0) {
 					if (wrapEl) wrapEl.style.display = 'none';
 					return;
 				}
-				var days = payload.days.slice(-7);
-				var maxVal = 1;
+				var days = payload.days.slice(-14);
+				var W = 210;
+				var H = 44;
+				var PAD_X = 6;
+				var TOP_Y = 7;
+				var BOT_Y = 39;
+				var spanX = W - PAD_X * 2;
+				var spanY = BOT_Y - TOP_Y;
+
+				var sqrtVals = [];
+				var maxSqrt = 1;
 				for (var i = 0; i < days.length; i++) {
-					var v = Number(days[i].views || 0);
-					if (v > maxVal) maxVal = v;
+					var v = Math.max(0, Number(days[i].views || 0));
+					var sv = Math.sqrt(v);
+					sqrtVals.push(sv);
+					if (sv > maxSqrt) maxSqrt = sv;
 				}
-				barsEl.innerHTML = '';
+
+				var pts = [];
 				for (var j = 0; j < days.length; j++) {
-					var item = days[j];
-					var views = Math.max(0, Number(item.views || 0));
-					var isToday = j === days.length - 1;
-					var pct = views > 0 ? Math.max(12, Math.round((views / maxVal) * 100)) : 8;
-
-					var col = document.createElement('div');
-					col.className = 'dc-col' + (isToday ? ' is-today' : '');
-					col.title = String(item.label || item.date || '') + ': ' + views.toLocaleString() + (isEnDoc ? ' views' : '회');
-
-					var track = document.createElement('div');
-					track.className = 'dc-bar-track';
-
-					var bar = document.createElement('div');
-					bar.className = 'dc-bar';
-					bar.style.height = pct + '%';
-					track.appendChild(bar);
-
-					var dayLbl = document.createElement('span');
-					dayLbl.className = 'dc-day';
-					dayLbl.textContent = String(item.day || '');
-
-					col.appendChild(track);
-					col.appendChild(dayLbl);
-					barsEl.appendChild(col);
+					var x = days.length === 1 ? W / 2 : PAD_X + (j / (days.length - 1)) * spanX;
+					var y = BOT_Y - (sqrtVals[j] / maxSqrt) * spanY;
+					pts.push({
+						x: Number(x.toFixed(1)),
+						y: Number(y.toFixed(1)),
+						views: Math.max(0, Number(days[j].views || 0)),
+						label: String(days[j].label || days[j].date || '')
+					});
 				}
-				if (todayEl) {
-					var last = days[days.length - 1];
-					var lv = Math.max(0, Number(last.views || 0));
-					todayEl.textContent = (isEnDoc ? 'Today ' : '오늘 ') + lv.toLocaleString();
+
+				var lastItem = pts[pts.length - 1];
+				var defaultTodayText = (isEnDoc ? 'Today ' : '오늘 ') + lastItem.views.toLocaleString();
+				if (todayEl) todayEl.textContent = defaultTodayText;
+
+				var lineD = pts.map(function(p, idx) { return (idx === 0 ? 'M' : 'L') + p.x + ',' + p.y; }).join(' ');
+				var areaD = lineD + ' L' + pts[pts.length - 1].x + ',' + BOT_Y + ' L' + pts[0].x + ',' + BOT_Y + ' Z';
+				var midY = Number(((TOP_Y + BOT_Y) / 2).toFixed(1));
+
+				var ns = 'http://www.w3.org/2000/svg';
+				var svg = document.createElementNS(ns, 'svg');
+				svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+				svg.setAttribute('class', 'dc-svg');
+				svg.setAttribute('role', 'img');
+				svg.setAttribute('aria-label', isEnDoc ? '14-day daily views trend' : '최근 14일 일간 조회수 추이');
+
+				var defs = document.createElementNS(ns, 'defs');
+				var grad = document.createElementNS(ns, 'linearGradient');
+				grad.setAttribute('id', 'sj-line-fill');
+				grad.setAttribute('x1', '0');
+				grad.setAttribute('y1', '0');
+				grad.setAttribute('x2', '0');
+				grad.setAttribute('y2', '1');
+				var s1 = document.createElementNS(ns, 'stop');
+				s1.setAttribute('offset', '0%');
+				s1.setAttribute('stop-color', 'currentColor');
+				s1.setAttribute('stop-opacity', '0.26');
+				var s2 = document.createElementNS(ns, 'stop');
+				s2.setAttribute('offset', '100%');
+				s2.setAttribute('stop-color', 'currentColor');
+				s2.setAttribute('stop-opacity', '0.02');
+				grad.appendChild(s1);
+				grad.appendChild(s2);
+				defs.appendChild(grad);
+				svg.appendChild(defs);
+
+				var grid = document.createElementNS(ns, 'line');
+				grid.setAttribute('x1', String(PAD_X));
+				grid.setAttribute('x2', String(W - PAD_X));
+				grid.setAttribute('y1', String(midY));
+				grid.setAttribute('y2', String(midY));
+				grid.setAttribute('class', 'dc-gridline');
+				svg.appendChild(grid);
+
+				var area = document.createElementNS(ns, 'path');
+				area.setAttribute('d', areaD);
+				area.setAttribute('class', 'dc-area');
+				area.setAttribute('fill', 'url(#sj-line-fill)');
+				svg.appendChild(area);
+
+				var line = document.createElementNS(ns, 'path');
+				line.setAttribute('d', lineD);
+				line.setAttribute('class', 'dc-line');
+				svg.appendChild(line);
+
+				for (var k = 0; k < pts.length; k++) {
+					(function(pt, isLast) {
+						if (isLast) {
+							var halo = document.createElementNS(ns, 'circle');
+							halo.setAttribute('cx', String(pt.x));
+							halo.setAttribute('cy', String(pt.y));
+							halo.setAttribute('r', '5');
+							halo.setAttribute('class', 'dc-dot-halo');
+							svg.appendChild(halo);
+						}
+						var dot = document.createElementNS(ns, 'circle');
+						dot.setAttribute('cx', String(pt.x));
+						dot.setAttribute('cy', String(pt.y));
+						dot.setAttribute('r', isLast ? '2.7' : '1.9');
+						dot.setAttribute('class', isLast ? 'dc-dot dc-dot-today' : 'dc-dot');
+						svg.appendChild(dot);
+
+						var hit = document.createElementNS(ns, 'circle');
+						hit.setAttribute('cx', String(pt.x));
+						hit.setAttribute('cy', String(pt.y));
+						hit.setAttribute('r', '8');
+						hit.setAttribute('class', 'dc-hit');
+						var ttl = document.createElementNS(ns, 'title');
+						ttl.textContent = pt.label + ': ' + pt.views.toLocaleString() + (isEnDoc ? ' views' : '회');
+						hit.appendChild(ttl);
+						hit.addEventListener('mouseenter', function() {
+							if (todayEl) todayEl.textContent = pt.label + ' · ' + pt.views.toLocaleString();
+							dot.setAttribute('r', '3.3');
+						});
+						hit.addEventListener('mouseleave', function() {
+							if (todayEl) todayEl.textContent = defaultTodayText;
+							dot.setAttribute('r', isLast ? '2.7' : '1.9');
+						});
+						svg.appendChild(hit);
+					})(pts[k], k === pts.length - 1);
+				}
+
+				chartEl.innerHTML = '';
+				chartEl.appendChild(svg);
+
+				if (axisEl && pts.length >= 2) {
+					axisEl.innerHTML = '';
+					var midIdx = Math.floor((pts.length - 1) / 2);
+					[0, midIdx, pts.length - 1].forEach(function(idx) {
+						var span = document.createElement('span');
+						span.textContent = pts[idx].label;
+						axisEl.appendChild(span);
+					});
 				}
 				if (wrapEl) wrapEl.style.display = '';
 			};
