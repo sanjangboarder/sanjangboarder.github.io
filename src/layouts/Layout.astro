@@ -56,6 +56,19 @@ const totalPosts = allPosts.filter(p => {
   return postLang === lang && p.data.category !== 'Sample';
 }).length;
 
+// 남은 변환작업 집계 (언어 무관 공통 기준, Sample 제외)
+const koAllPosts = allPosts.filter(p => (p.data.lang || 'ko') === 'ko' && p.data.category !== 'Sample');
+const enAllPosts = allPosts.filter(p => p.data.lang === 'en' && p.data.category !== 'Sample');
+const koTotalCount = koAllPosts.length;
+const koDoneCount = koAllPosts.filter(p => Boolean(p.data.rewritten)).length;
+const enDoneCount = enAllPosts.length;
+const koRemCount = Math.max(0, koTotalCount - koDoneCount);
+const enRemCount = Math.max(0, koTotalCount - enDoneCount);
+const koRemPct = koTotalCount > 0 ? ((koRemCount / koTotalCount) * 100).toFixed(1) : '0.0';
+const enRemPct = koTotalCount > 0 ? ((enRemCount / koTotalCount) * 100).toFixed(1) : '0.0';
+const koDonePct = koTotalCount > 0 ? ((koDoneCount / koTotalCount) * 100).toFixed(1) : '0.0';
+const enDonePct = koTotalCount > 0 ? ((enDoneCount / koTotalCount) * 100).toFixed(1) : '0.0';
+
 // 다국어 토글 URL 계산
 const pathname = Astro.url.pathname;
 let decodedPath = pathname;
@@ -389,6 +402,29 @@ const schemaJson = isArticle
 								<a href="https://sanjangboarder.duckdns.org" target="_blank" rel="noopener noreferrer" title="Server Portal" aria-label="Server Portal" class="social-icon">
 									<svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="sp-hub-grad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0F172A"></stop><stop offset="55%" stop-color="#0F4C5C"></stop><stop offset="100%" stop-color="#0284C7"></stop></linearGradient></defs><rect width="24" height="24" rx="5.5" fill="url(#sp-hub-grad)"></rect><rect x="5" y="5" width="6.2" height="6.2" rx="1.6" fill="#FFFFFF" fill-opacity="0.95"></rect><rect x="12.8" y="5" width="6.2" height="6.2" rx="1.6" fill="#38BDF8"></rect><rect x="5" y="12.8" width="6.2" height="6.2" rx="1.6" fill="#FFFFFF" fill-opacity="0.45"></rect><rect x="12.8" y="12.8" width="6.2" height="6.2" rx="1.6" fill="#FFFFFF" fill-opacity="0.9"></rect><circle cx="15.9" cy="8.1" r="1.25" fill="#34D399"></circle></svg>
 								</a>
+							</div>
+						</div>
+
+						<!-- Remaining Conversion Progress -->
+						<div class="migration-box">
+							<div class="migration-head">
+								<span class="migration-label">{isEn ? "Remaining Tasks" : "남은 변환작업"}</span>
+							</div>
+							<div class="migration-grid">
+								<div class="migration-chip" title={isEn ? `Korean: ${koDoneCount.toLocaleString()}/${koTotalCount.toLocaleString()} done (${koRemCount.toLocaleString()} left)` : `국문 변환: ${koDoneCount.toLocaleString()}/${koTotalCount.toLocaleString()} 완료 (${koRemCount.toLocaleString()}편 남음)`}>
+									<div class="migration-row">
+										<span class="migration-lang">Korea</span>
+										<span class="migration-pct mono tabular-nums">{koRemPct}%</span>
+									</div>
+									<div class="migration-bar"><span class="migration-bar-fill migration-bar-ko" style={`width:${koDonePct}%`}></span></div>
+								</div>
+								<div class="migration-chip" title={isEn ? `English: ${enDoneCount.toLocaleString()}/${koTotalCount.toLocaleString()} done (${enRemCount.toLocaleString()} left)` : `영문 번역: ${enDoneCount.toLocaleString()}/${koTotalCount.toLocaleString()} 완료 (${enRemCount.toLocaleString()}편 남음)`}>
+									<div class="migration-row">
+										<span class="migration-lang">English</span>
+										<span class="migration-pct mono tabular-nums">{enRemPct}%</span>
+									</div>
+									<div class="migration-bar"><span class="migration-bar-fill migration-bar-en" style={`width:${enDonePct}%`}></span></div>
+								</div>
 							</div>
 						</div>
 					</div>
